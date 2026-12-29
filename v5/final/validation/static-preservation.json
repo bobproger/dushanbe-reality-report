@@ -1,0 +1,20 @@
+{
+  "scope": "Exact V5 initial compact release to V5.1 lock static bytes excluding entry HTML and generated JS/CSS bundle.",
+  "priorTotalFiles": 1247,
+  "newTotalFiles": 1247,
+  "staticFiles": 1244,
+  "byteIdentical": 1244,
+  "bytesPreserved": 245792596,
+  "aggregateSHA256": "5520cf7a3c960d96f11eaa7653f61eeaec73b9c3e254f685e48497b3572b7556",
+  "mismatches": [],
+  "newStaticPaths": [],
+  "V5BundleSHA256": "a86ad2808074f5a009491c2e87e94811e1663ffadaaef1813e147bb8a69bfd5f",
+  "V51BundleSHA256": "72f4a178eaf546ff48965e6945f8b6c5dd6165370896009458fb84656e4b4497",
+  "V4ManifestSHA256": "4b5cd1338ea8847d17baeb17dd6331cb665d4b6633664c1dc585191ae7052c0d",
+  "coreGeodata": {
+    "city.json": "47468e48f304ba416e4f01982406fd71d6761c6c8a2f5ded6784eb489e46eddd",
+    "city.geojson": "d823944b42dca93571ad90eca4c74ccc0fa5157917893c67e31a2bf7922b8b1d",
+    "vegetation-index.json": "2db248707344a8b9f9cf6274b22571ff4a1d5a73bd146429710a7925e2b03f30"
+  },
+  "pass": true
+}

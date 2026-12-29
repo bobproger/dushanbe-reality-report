@@ -1,0 +1,1428 @@
+{
+  "stage": "V5.1 final LOW default + V5 fallback",
+  "dateUTC": "2026-12-29T20:25:52.311Z",
+  "method": "Actual Three.js WebGL 2 Chromium software SwiftShader. Frozen reproducible LOW frames, no phone FPS claims. Settling time not an interactive throughput benchmark; object counts not VRAM.",
+  "physicalPhone": false,
+  "checks": {
+    "knownV4Hashes": true,
+    "exactTilePackaging": true,
+    "lockedV51Bundle": true,
+    "servedKnownHashes": true,
+    "exactGeographicArea": true,
+    "actualV51Default": true,
+    "bridgeV51Coverage": true,
+    "wiresV51": true,
+    "actualV5CoreDetails": true,
+    "V4SubsystemsPreserved": true,
+    "realV51Frames": true,
+    "boundedV51Streaming": true,
+    "teleportUnload": true,
+    "cameraLocation": true,
+    "actualLocalAssets": true,
+    "cleanV51Runtime": true,
+    "V5Fallback": true
+  },
+  "route": [
+    {
+      "label": "KV07-Hafiz-Sherozi-west",
+      "osmRoad": 201618914,
+      "x": -878.372341,
+      "z": -368.429039,
+      "yaw": 2.7186993758315676,
+      "pitch": 0,
+      "height": 1.68,
+      "settleMilliseconds": 663.1999999999534,
+      "position": [
+        -878.372341,
+        -18.844350181703568,
+        -368.429039
+      ],
+      "floor": -20.524350181703568,
+      "profile": "low",
+      "drawCalls": 73,
+      "triangles": 107610,
+      "textures": 114,
+      "geometries": 324,
+      "resolution": [
+        544,
+        306
+      ],
+      "stream": {
+        "active": 15,
+        "near": 9,
+        "far": 6,
+        "pending": 0,
+        "wanted": 15,
+        "total": 192,
+        "assetsLoaded": 31,
+        "disposed": 16,
+        "aborted": 0,
+        "peakActive": 16,
+        "mode": "local",
+        "buildings": 10,
+        "roads": 92,
+        "areas": 72,
+        "outerGeometryBytes": 5274814,
+        "outerTriangles": 95927,
+        "outerBatches": 122,
+        "errors": [],
+        "quality": "low"
+      },
+      "streetV5": {
+        "streetPhotos": [
+          {
+            "photoId": "1111961806",
+            "date": "2020-09-30",
+            "gps": [
+              38.577539,
+              68.776055
+            ],
+            "world": [
+              -884.026862,
+              -370.702515
+            ],
+            "heading": 204.23,
+            "reportedGPSAccuracyM": 3.266,
+            "nearestWestCentreM": 6.094,
+            "nearestEastCentreM": 22.555,
+            "actualPairSeparationAtPhotoM": 16.461,
+            "observedLanes": 4,
+            "url": "https://api.kartaview.org/2.0/photo/1111961806"
+          },
+          {
+            "photoId": "1111961910",
+            "date": "2020-09-30",
+            "gps": [
+              38.574007,
+              68.774225
+            ],
+            "world": [
+              -1043.542636,
+              21.356425
+            ],
+            "heading": 202.42,
+            "reportedGPSAccuracyM": 3.183,
+            "nearestWestCentreM": 8.206,
+            "nearestEastCentreM": 25.795,
+            "actualPairSeparationAtPhotoM": 17.588,
+            "observedLanes": 4,
+            "url": "https://api.kartaview.org/2.0/photo/1111961910"
+          }
+        ],
+        "oldWidthM": 8,
+        "effectiveWidthEstimateM": 13.2,
+        "observedLanes": 4,
+        "medianWidthEstimateM": {
+          "min": 2.444,
+          "median": 4.286,
+          "max": 4.511
+        },
+        "pairSamples": 322,
+        "medianAndVergePolygons": 950,
+        "representativeLamps": 29,
+        "representativeOuterTrees": 199,
+        "localGrassCandidateCount": 13381,
+        "grassFailure": null,
+        "bridgeOSMIds": [
+          "1594890694",
+          "23344844",
+          "1597220715",
+          "30684005",
+          "1044690085"
+        ],
+        "bridgeClearanceEstimateM": 4.85,
+        "bridgeDeckThicknessM": 0.88,
+        "bridgeV51": true,
+        "pairedDeckVisualWidthEstimateM": 12.1,
+        "bridgeV51AdditionalOSMIds": [
+          "1597218394",
+          "23426297",
+          "1589493960",
+          "1589493961",
+          "23350911",
+          "30684027",
+          "1044708827",
+          "830429624"
+        ]
+      },
+      "pixelProbe": {
+        "n": 576,
+        "mean": 100.61747685185189,
+        "min": 3.3333333333333335,
+        "max": 241.66666666666666,
+        "quantizedColors": 156
+      }
+    },
+    {
+      "label": "KV-underpass-1114098834",
+      "sourcePhoto": 1114098834,
+      "x": -1009.7658194887651,
+      "z": -1084.2735663850247,
+      "yaw": 3.1031954100459185,
+      "pitch": 0,
+      "height": 1.68,
+      "settleMilliseconds": 1648.8999999999069,
+      "position": [
+        -1009.7658194887651,
+        -12.5063650188889,
+        -1084.2735663850247
+      ],
+      "floor": -14.1863650188889,
+      "profile": "low",
+      "drawCalls": 82,
+      "triangles": 382164,
+      "textures": 114,
+      "geometries": 341,
+      "resolution": [
+        544,
+        306
+      ],
+      "stream": {
+        "active": 12,
+        "near": 4,
+        "far": 8,
+        "pending": 0,
+        "wanted": 12,
+        "total": 192,
+        "assetsLoaded": 43,
+        "disposed": 31,
+        "aborted": 0,
+        "peakActive": 16,
+        "mode": "local",
+        "buildings": 12,
+        "roads": 116,
+        "areas": 47,
+        "outerGeometryBytes": 15071152,
+        "outerTriangles": 189060,
+        "outerBatches": 88,
+        "errors": [],
+        "quality": "low"
+      },
+      "streetV5": {
+        "streetPhotos": [
+          {
+            "photoId": "1111961806",
+            "date": "2020-09-30",
+            "gps": [
+              38.577539,
+              68.776055
+            ],
+            "world": [
+              -884.026862,
+              -370.702515
+            ],
+            "heading": 204.23,
+            "reportedGPSAccuracyM": 3.266,
+            "nearestWestCentreM": 6.094,
+            "nearestEastCentreM": 22.555,
+            "actualPairSeparationAtPhotoM": 16.461,
+            "observedLanes": 4,
+            "url": "https://api.kartaview.org/2.0/photo/1111961806"
+          },
+          {
+            "photoId": "1111961910",
+            "date": "2020-09-30",
+            "gps": [
+              38.574007,
+              68.774225
+            ],
+            "world": [
+              -1043.542636,
+              21.356425
+            ],
+            "heading": 202.42,
+            "reportedGPSAccuracyM": 3.183,
+            "nearestWestCentreM": 8.206,
+            "nearestEastCentreM": 25.795,
+            "actualPairSeparationAtPhotoM": 17.588,
+            "observedLanes": 4,
+            "url": "https://api.kartaview.org/2.0/photo/1111961910"
+          }
+        ],
+        "oldWidthM": 8,
+        "effectiveWidthEstimateM": 13.2,
+        "observedLanes": 4,
+        "medianWidthEstimateM": {
+          "min": 2.444,
+          "median": 4.286,
+          "max": 4.511
+        },
+        "pairSamples": 322,
+        "medianAndVergePolygons": 950,
+        "representativeLamps": 29,
+        "representativeOuterTrees": 199,
+        "localGrassCandidateCount": 13381,
+        "grassFailure": null,
+        "bridgeOSMIds": [
+          "1594890694",
+          "23344844",
+          "1597220715",
+          "30684005",
+          "1044690085"
+        ],
+        "bridgeClearanceEstimateM": 4.85,
+        "bridgeDeckThicknessM": 0.88,
+        "bridgeV51": true,
+        "pairedDeckVisualWidthEstimateM": 12.1,
+        "bridgeV51AdditionalOSMIds": [
+          "1597218394",
+          "23426297",
+          "1589493960",
+          "1589493961",
+          "23350911",
+          "30684027",
+          "1044708827",
+          "830429624"
+        ]
+      },
+      "pixelProbe": {
+        "n": 576,
+        "mean": 110.890625,
+        "min": 4.333333333333333,
+        "max": 243.33333333333334,
+        "quantizedColors": 125
+      }
+    },
+    {
+      "label": "KV-bridge-ramp-free-inspection",
+      "sourcePhoto": 1111961594,
+      "x": -1001.5006404207348,
+      "z": -985.9198403672075,
+      "yaw": -0.0647517152489896,
+      "pitch": 0,
+      "height": 6.8,
+      "free": true,
+      "settleMilliseconds": 5.300000000046566,
+      "position": [
+        -1001.5006404207348,
+        -7.171535190558903,
+        -985.9198403672075
+      ],
+      "floor": -13.971535190558903,
+      "profile": "low",
+      "drawCalls": 32,
+      "triangles": 365458,
+      "textures": 114,
+      "geometries": 319,
+      "resolution": [
+        544,
+        306
+      ],
+      "stream": {
+        "active": 8,
+        "near": 4,
+        "far": 4,
+        "pending": 0,
+        "wanted": 8,
+        "total": 192,
+        "assetsLoaded": 43,
+        "disposed": 35,
+        "aborted": 0,
+        "peakActive": 16,
+        "mode": "local",
+        "buildings": 8,
+        "roads": 109,
+        "areas": 35,
+        "outerGeometryBytes": 14543872,
+        "outerTriangles": 181348,
+        "outerBatches": 66,
+        "errors": [],
+        "quality": "low"
+      },
+      "streetV5": {
+        "streetPhotos": [
+          {
+            "photoId": "1111961806",
+            "date": "2020-09-30",
+            "gps": [
+              38.577539,
+              68.776055
+            ],
+            "world": [
+              -884.026862,
+              -370.702515
+            ],
+            "heading": 204.23,
+            "reportedGPSAccuracyM": 3.266,
+            "nearestWestCentreM": 6.094,
+            "nearestEastCentreM": 22.555,
+            "actualPairSeparationAtPhotoM": 16.461,
+            "observedLanes": 4,
+            "url": "https://api.kartaview.org/2.0/photo/1111961806"
+          },
+          {
+            "photoId": "1111961910",
+            "date": "2020-09-30",
+            "gps": [
+              38.574007,
+              68.774225
+            ],
+            "world": [
+              -1043.542636,
+              21.356425
+            ],
+            "heading": 202.42,
+            "reportedGPSAccuracyM": 3.183,
+            "nearestWestCentreM": 8.206,
+            "nearestEastCentreM": 25.795,
+            "actualPairSeparationAtPhotoM": 17.588,
+            "observedLanes": 4,
+            "url": "https://api.kartaview.org/2.0/photo/1111961910"
+          }
+        ],
+        "oldWidthM": 8,
+        "effectiveWidthEstimateM": 13.2,
+        "observedLanes": 4,
+        "medianWidthEstimateM": {
+          "min": 2.444,
+          "median": 4.286,
+          "max": 4.511
+        },
+        "pairSamples": 322,
+        "medianAndVergePolygons": 950,
+        "representativeLamps": 29,
+        "representativeOuterTrees": 199,
+        "localGrassCandidateCount": 13381,
+        "grassFailure": null,
+        "bridgeOSMIds": [
+          "1594890694",
+          "23344844",
+          "1597220715",
+          "30684005",
+          "1044690085"
+        ],
+        "bridgeClearanceEstimateM": 4.85,
+        "bridgeDeckThicknessM": 0.88,
+        "bridgeV51": true,
+        "pairedDeckVisualWidthEstimateM": 12.1,
+        "bridgeV51AdditionalOSMIds": [
+          "1597218394",
+          "23426297",
+          "1589493960",
+          "1589493961",
+          "23350911",
+          "30684027",
+          "1044708827",
+          "830429624"
+        ]
+      },
+      "pixelProbe": {
+        "n": 576,
+        "mean": 125.63020833333336,
+        "min": 12.333333333333334,
+        "max": 237,
+        "quantizedColors": 175
+      }
+    },
+    {
+      "label": "Opera-street",
+      "osmBuilding": 1582118154,
+      "x": 696,
+      "z": 679,
+      "yaw": -0.6610431688506869,
+      "pitch": 0.21236416866065658,
+      "height": 2.05,
+      "settleMilliseconds": 1710.5,
+      "position": [
+        696,
+        0.006310588661721628,
+        679
+      ],
+      "floor": -2.043689411338278,
+      "profile": "low",
+      "drawCalls": 225,
+      "triangles": 879412,
+      "textures": 134,
+      "geometries": 432,
+      "resolution": [
+        544,
+        306
+      ],
+      "stream": {
+        "active": 19,
+        "near": 9,
+        "far": 10,
+        "pending": 0,
+        "wanted": 19,
+        "total": 192,
+        "assetsLoaded": 62,
+        "disposed": 43,
+        "aborted": 0,
+        "peakActive": 19,
+        "mode": "local",
+        "buildings": 242,
+        "roads": 176,
+        "areas": 77,
+        "outerGeometryBytes": 20906871,
+        "outerTriangles": 636806,
+        "outerBatches": 281,
+        "errors": [],
+        "quality": "low"
+      },
+      "streetV5": {
+        "streetPhotos": [
+          {
+            "photoId": "1111961806",
+            "date": "2020-09-30",
+            "gps": [
+              38.577539,
+              68.776055
+            ],
+            "world": [
+              -884.026862,
+              -370.702515
+            ],
+            "heading": 204.23,
+            "reportedGPSAccuracyM": 3.266,
+            "nearestWestCentreM": 6.094,
+            "nearestEastCentreM": 22.555,
+            "actualPairSeparationAtPhotoM": 16.461,
+            "observedLanes": 4,
+            "url": "https://api.kartaview.org/2.0/photo/1111961806"
+          },
+          {
+            "photoId": "1111961910",
+            "date": "2020-09-30",
+            "gps": [
+              38.574007,
+              68.774225
+            ],
+            "world": [
+              -1043.542636,
+              21.356425
+            ],
+            "heading": 202.42,
+            "reportedGPSAccuracyM": 3.183,
+            "nearestWestCentreM": 8.206,
+            "nearestEastCentreM": 25.795,
+            "actualPairSeparationAtPhotoM": 17.588,
+            "observedLanes": 4,
+            "url": "https://api.kartaview.org/2.0/photo/1111961910"
+          }
+        ],
+        "oldWidthM": 8,
+        "effectiveWidthEstimateM": 13.2,
+        "observedLanes": 4,
+        "medianWidthEstimateM": {
+          "min": 2.444,
+          "median": 4.286,
+          "max": 4.511
+        },
+        "pairSamples": 322,
+        "medianAndVergePolygons": 950,
+        "representativeLamps": 29,
+        "representativeOuterTrees": 199,
+        "localGrassCandidateCount": 13381,
+        "grassFailure": null,
+        "bridgeOSMIds": [
+          "1594890694",
+          "23344844",
+          "1597220715",
+          "30684005",
+          "1044690085"
+        ],
+        "bridgeClearanceEstimateM": 4.85,
+        "bridgeDeckThicknessM": 0.88,
+        "bridgeV51": true,
+        "pairedDeckVisualWidthEstimateM": 12.1,
+        "bridgeV51AdditionalOSMIds": [
+          "1597218394",
+          "23426297",
+          "1589493960",
+          "1589493961",
+          "23350911",
+          "30684027",
+          "1044708827",
+          "830429624"
+        ]
+      },
+      "pixelProbe": {
+        "n": 576,
+        "mean": 133.43055555555537,
+        "min": 8.666666666666666,
+        "max": 243.66666666666666,
+        "quantizedColors": 167
+      }
+    },
+    {
+      "label": "Rudaki-Park-2026-Mapillary",
+      "osmStop": 300671943,
+      "x": 45.50795384517106,
+      "z": -81.09824041501984,
+      "yaw": 0.05288347633542756,
+      "pitch": 0,
+      "height": 1.68,
+      "settleMilliseconds": 1904.8999999999069,
+      "position": [
+        45.50795384517106,
+        4.590159076903421,
+        -81.09824041501984
+      ],
+      "floor": 2.9101590769034216,
+      "profile": "low",
+      "drawCalls": 317,
+      "triangles": 680954,
+      "textures": 195,
+      "geometries": 510,
+      "resolution": [
+        544,
+        306
+      ],
+      "stream": {
+        "active": 16,
+        "near": 5,
+        "far": 11,
+        "pending": 0,
+        "wanted": 16,
+        "total": 192,
+        "assetsLoaded": 78,
+        "disposed": 62,
+        "aborted": 0,
+        "peakActive": 19,
+        "mode": "local",
+        "buildings": 85,
+        "roads": 72,
+        "areas": 56,
+        "outerGeometryBytes": 2373314,
+        "outerTriangles": 43611,
+        "outerBatches": 129,
+        "errors": [],
+        "quality": "low"
+      },
+      "streetV5": {
+        "streetPhotos": [
+          {
+            "photoId": "1111961806",
+            "date": "2020-09-30",
+            "gps": [
+              38.577539,
+              68.776055
+            ],
+            "world": [
+              -884.026862,
+              -370.702515
+            ],
+            "heading": 204.23,
+            "reportedGPSAccuracyM": 3.266,
+            "nearestWestCentreM": 6.094,
+            "nearestEastCentreM": 22.555,
+            "actualPairSeparationAtPhotoM": 16.461,
+            "observedLanes": 4,
+            "url": "https://api.kartaview.org/2.0/photo/1111961806"
+          },
+          {
+            "photoId": "1111961910",
+            "date": "2020-09-30",
+            "gps": [
+              38.574007,
+              68.774225
+            ],
+            "world": [
+              -1043.542636,
+              21.356425
+            ],
+            "heading": 202.42,
+            "reportedGPSAccuracyM": 3.183,
+            "nearestWestCentreM": 8.206,
+            "nearestEastCentreM": 25.795,
+            "actualPairSeparationAtPhotoM": 17.588,
+            "observedLanes": 4,
+            "url": "https://api.kartaview.org/2.0/photo/1111961910"
+          }
+        ],
+        "oldWidthM": 8,
+        "effectiveWidthEstimateM": 13.2,
+        "observedLanes": 4,
+        "medianWidthEstimateM": {
+          "min": 2.444,
+          "median": 4.286,
+          "max": 4.511
+        },
+        "pairSamples": 322,
+        "medianAndVergePolygons": 950,
+        "representativeLamps": 29,
+        "representativeOuterTrees": 199,
+        "localGrassCandidateCount": 13381,
+        "grassFailure": null,
+        "bridgeOSMIds": [
+          "1594890694",
+          "23344844",
+          "1597220715",
+          "30684005",
+          "1044690085"
+        ],
+        "bridgeClearanceEstimateM": 4.85,
+        "bridgeDeckThicknessM": 0.88,
+        "bridgeV51": true,
+        "pairedDeckVisualWidthEstimateM": 12.1,
+        "bridgeV51AdditionalOSMIds": [
+          "1597218394",
+          "23426297",
+          "1589493960",
+          "1589493961",
+          "23350911",
+          "30684027",
+          "1044708827",
+          "830429624"
+        ]
+      },
+      "pixelProbe": {
+        "n": 576,
+        "mean": 107.38136574074078,
+        "min": 6,
+        "max": 233.33333333333334,
+        "quantizedColors": 239
+      }
+    },
+    {
+      "label": "rapid-teleport-bounce-Hafiz",
+      "osmRoad": 201618914,
+      "x": -878.372341,
+      "z": -368.429039,
+      "yaw": 2.7186993758315676,
+      "pitch": 0,
+      "height": 1.68,
+      "settleMilliseconds": 276.19999999995343,
+      "position": [
+        -878.372341,
+        -18.844350181703568,
+        -368.429039
+      ],
+      "floor": -20.524350181703568,
+      "profile": "low",
+      "drawCalls": 73,
+      "triangles": 107610,
+      "textures": 195,
+      "geometries": 504,
+      "resolution": [
+        544,
+        306
+      ],
+      "stream": {
+        "active": 15,
+        "near": 9,
+        "far": 6,
+        "pending": 0,
+        "wanted": 15,
+        "total": 192,
+        "assetsLoaded": 93,
+        "disposed": 78,
+        "aborted": 12,
+        "peakActive": 19,
+        "mode": "local",
+        "buildings": 10,
+        "roads": 92,
+        "areas": 72,
+        "outerGeometryBytes": 5274814,
+        "outerTriangles": 95927,
+        "outerBatches": 122,
+        "errors": [],
+        "quality": "low"
+      },
+      "streetV5": {
+        "streetPhotos": [
+          {
+            "photoId": "1111961806",
+            "date": "2020-09-30",
+            "gps": [
+              38.577539,
+              68.776055
+            ],
+            "world": [
+              -884.026862,
+              -370.702515
+            ],
+            "heading": 204.23,
+            "reportedGPSAccuracyM": 3.266,
+            "nearestWestCentreM": 6.094,
+            "nearestEastCentreM": 22.555,
+            "actualPairSeparationAtPhotoM": 16.461,
+            "observedLanes": 4,
+            "url": "https://api.kartaview.org/2.0/photo/1111961806"
+          },
+          {
+            "photoId": "1111961910",
+            "date": "2020-09-30",
+            "gps": [
+              38.574007,
+              68.774225
+            ],
+            "world": [
+              -1043.542636,
+              21.356425
+            ],
+            "heading": 202.42,
+            "reportedGPSAccuracyM": 3.183,
+            "nearestWestCentreM": 8.206,
+            "nearestEastCentreM": 25.795,
+            "actualPairSeparationAtPhotoM": 17.588,
+            "observedLanes": 4,
+            "url": "https://api.kartaview.org/2.0/photo/1111961910"
+          }
+        ],
+        "oldWidthM": 8,
+        "effectiveWidthEstimateM": 13.2,
+        "observedLanes": 4,
+        "medianWidthEstimateM": {
+          "min": 2.444,
+          "median": 4.286,
+          "max": 4.511
+        },
+        "pairSamples": 322,
+        "medianAndVergePolygons": 950,
+        "representativeLamps": 29,
+        "representativeOuterTrees": 199,
+        "localGrassCandidateCount": 13381,
+        "grassFailure": null,
+        "bridgeOSMIds": [
+          "1594890694",
+          "23344844",
+          "1597220715",
+          "30684005",
+          "1044690085"
+        ],
+        "bridgeClearanceEstimateM": 4.85,
+        "bridgeDeckThicknessM": 0.88,
+        "bridgeV51": true,
+        "pairedDeckVisualWidthEstimateM": 12.1,
+        "bridgeV51AdditionalOSMIds": [
+          "1597218394",
+          "23426297",
+          "1589493960",
+          "1589493961",
+          "23350911",
+          "30684027",
+          "1044708827",
+          "830429624"
+        ]
+      },
+      "pixelProbe": {
+        "n": 576,
+        "mean": 100.61747685185189,
+        "min": 3.3333333333333335,
+        "max": 241.66666666666666,
+        "quantizedColors": 156
+      }
+    }
+  ],
+  "fallback": {
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "runtime": {
+      "webgl2": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+      "bounds": [
+        -1118.033988749895,
+        -1118.033988749895,
+        1118.033988749895,
+        1118.033988749895
+      ],
+      "coreBounds": [
+        -250,
+        -250,
+        250,
+        250
+      ],
+      "origin": {
+        "lat": 38.5742,
+        "lon": 68.7862
+      },
+      "areaM2": 5000000,
+      "tiles": 192,
+      "counts": {
+        "buildings": 1861,
+        "roads": 1504,
+        "areas": 190,
+        "lines": 91,
+        "points": 915
+      },
+      "visualVersion": 5,
+      "manifestPath": "data/v4/manifest.json",
+      "groundV4": {
+        "satellite": "Copernicus Sentinel-2, 10m apparent color only",
+        "classMask": "OSM + Sentinel-2 + ESA WorldCover, classified; not surveyed individual placement",
+        "worldBounds": [
+          -1118.033988749895,
+          -1118.033988749895,
+          1118.033988749895,
+          1118.033988749895
+        ],
+        "dimensions": [
+          512,
+          512
+        ],
+        "contactAO": "actual footprints / canopy distance, indirect diffuse only",
+        "loadedTreeModels": [
+          "tree3_lod2_optimized",
+          "pineMedium_lod2_optimized",
+          "tree4_lod2_optimized"
+        ],
+        "failed": [],
+        "nearTreeCaps": {
+          "low": 7,
+          "medium": 14,
+          "high": 24,
+          "ultra": 36
+        },
+        "nearTreeDistances": {
+          "low": 25,
+          "medium": 43,
+          "high": 58,
+          "ultra": 76
+        }
+      },
+      "horizonV4": {
+        "triangles": 42720,
+        "vertices": 23057,
+        "extentM": 18000,
+        "absoluteElevationRangeM": [
+          669.98,
+          3048.97
+        ],
+        "source": "SRTM/Skadi + modified Copernicus Sentinel-2 October 2026, 140.625 m/px",
+        "interactive": false
+      },
+      "iconicV4": {
+        "id": 2418169686,
+        "x": -530.92818,
+        "z": -533.19732,
+        "heightM": 165,
+        "flagDimensionsM": [
+          60,
+          30
+        ],
+        "nominalClothTriangles": 1920,
+        "source": "OSM & official President of Tajikistan, ceremony 30 Aug 2011; flag graphic public-domain Wikimedia Commons",
+        "estimated": "mast taper, wind pose"
+      },
+      "streetV5": {
+        "streetPhotos": [
+          {
+            "photoId": "1111961806",
+            "date": "2020-09-30",
+            "gps": [
+              38.577539,
+              68.776055
+            ],
+            "world": [
+              -884.026862,
+              -370.702515
+            ],
+            "heading": 204.23,
+            "reportedGPSAccuracyM": 3.266,
+            "nearestWestCentreM": 6.094,
+            "nearestEastCentreM": 22.555,
+            "actualPairSeparationAtPhotoM": 16.461,
+            "observedLanes": 4,
+            "url": "https://api.kartaview.org/2.0/photo/1111961806"
+          },
+          {
+            "photoId": "1111961910",
+            "date": "2020-09-30",
+            "gps": [
+              38.574007,
+              68.774225
+            ],
+            "world": [
+              -1043.542636,
+              21.356425
+            ],
+            "heading": 202.42,
+            "reportedGPSAccuracyM": 3.183,
+            "nearestWestCentreM": 8.206,
+            "nearestEastCentreM": 25.795,
+            "actualPairSeparationAtPhotoM": 17.588,
+            "observedLanes": 4,
+            "url": "https://api.kartaview.org/2.0/photo/1111961910"
+          }
+        ],
+        "oldWidthM": 8,
+        "effectiveWidthEstimateM": 13.2,
+        "observedLanes": 4,
+        "medianWidthEstimateM": {
+          "min": 2.444,
+          "median": 4.286,
+          "max": 4.511
+        },
+        "pairSamples": 322,
+        "medianAndVergePolygons": 950,
+        "representativeLamps": 29,
+        "representativeOuterTrees": 199,
+        "localGrassCandidateCount": 13381,
+        "grassFailure": null,
+        "bridgeOSMIds": [
+          "1594890694",
+          "23344844",
+          "1597220715",
+          "30684005",
+          "1044690085"
+        ],
+        "bridgeClearanceEstimateM": 4.85,
+        "bridgeDeckThicknessM": 0.4,
+        "bridgeV51": false
+      },
+      "wiresV51": null,
+      "coreV5": {
+        "photo": "Mapillary 4584253471823640",
+        "osmStop": "300671943",
+        "observed": "flat canopy, dark frame, light fascia",
+        "approximateDimensionsM": [
+          10.4,
+          2.6,
+          2.9
+        ],
+        "status": "photo-informed representative shelter; 2026 view, no survey"
+      },
+      "whitewashedTrees": 12
+    },
+    "network": {
+      "externals": [],
+      "httpErrors": [],
+      "requestErrors": [],
+      "intentionalAborts": [],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "tileWarnings": []
+    },
+    "view": {
+      "label": "V5-fallback-Rudaki",
+      "osmStop": 300671943,
+      "x": 45.50795384517106,
+      "z": -81.09824041501984,
+      "yaw": 0.05288347633542756,
+      "pitch": 0,
+      "height": 1.68,
+      "settleMilliseconds": 3955.3000000000466,
+      "position": [
+        45.50795384517106,
+        4.590159076903421,
+        -81.09824041501984
+      ],
+      "floor": 2.9101590769034216,
+      "profile": "low",
+      "drawCalls": 315,
+      "triangles": 675054,
+      "textures": 175,
+      "geometries": 464,
+      "resolution": [
+        544,
+        306
+      ],
+      "stream": {
+        "active": 16,
+        "near": 6,
+        "far": 10,
+        "pending": 0,
+        "wanted": 16,
+        "total": 192,
+        "assetsLoaded": 30,
+        "disposed": 14,
+        "aborted": 0,
+        "peakActive": 16,
+        "mode": "local",
+        "buildings": 85,
+        "roads": 82,
+        "areas": 57,
+        "outerGeometryBytes": 2449826,
+        "outerTriangles": 44571,
+        "outerBatches": 132,
+        "errors": [],
+        "quality": "low"
+      },
+      "streetV5": {
+        "streetPhotos": [
+          {
+            "photoId": "1111961806",
+            "date": "2020-09-30",
+            "gps": [
+              38.577539,
+              68.776055
+            ],
+            "world": [
+              -884.026862,
+              -370.702515
+            ],
+            "heading": 204.23,
+            "reportedGPSAccuracyM": 3.266,
+            "nearestWestCentreM": 6.094,
+            "nearestEastCentreM": 22.555,
+            "actualPairSeparationAtPhotoM": 16.461,
+            "observedLanes": 4,
+            "url": "https://api.kartaview.org/2.0/photo/1111961806"
+          },
+          {
+            "photoId": "1111961910",
+            "date": "2020-09-30",
+            "gps": [
+              38.574007,
+              68.774225
+            ],
+            "world": [
+              -1043.542636,
+              21.356425
+            ],
+            "heading": 202.42,
+            "reportedGPSAccuracyM": 3.183,
+            "nearestWestCentreM": 8.206,
+            "nearestEastCentreM": 25.795,
+            "actualPairSeparationAtPhotoM": 17.588,
+            "observedLanes": 4,
+            "url": "https://api.kartaview.org/2.0/photo/1111961910"
+          }
+        ],
+        "oldWidthM": 8,
+        "effectiveWidthEstimateM": 13.2,
+        "observedLanes": 4,
+        "medianWidthEstimateM": {
+          "min": 2.444,
+          "median": 4.286,
+          "max": 4.511
+        },
+        "pairSamples": 322,
+        "medianAndVergePolygons": 950,
+        "representativeLamps": 29,
+        "representativeOuterTrees": 199,
+        "localGrassCandidateCount": 13381,
+        "grassFailure": null,
+        "bridgeOSMIds": [
+          "1594890694",
+          "23344844",
+          "1597220715",
+          "30684005",
+          "1044690085"
+        ],
+        "bridgeClearanceEstimateM": 4.85,
+        "bridgeDeckThicknessM": 0.4,
+        "bridgeV51": false
+      },
+      "pixelProbe": {
+        "n": 576,
+        "mean": 107.38136574074078,
+        "min": 6,
+        "max": 233.33333333333334,
+        "quantizedColors": 239
+      }
+    }
+  },
+  "lock": {
+    "bundle": "assets/index-Byg-_x4I.js",
+    "sha256": "72f4a178eaf546ff48965e6945f8b6c5dd6165370896009458fb84656e4b4497",
+    "explicitLock": true
+  },
+  "localPreservation": [
+    {
+      "file": "data/v4/manifest.json",
+      "expected": "4b5cd1338ea8847d17baeb17dd6331cb665d4b6633664c1dc585191ae7052c0d",
+      "actual": "4b5cd1338ea8847d17baeb17dd6331cb665d4b6633664c1dc585191ae7052c0d"
+    },
+    {
+      "file": "data/city.json",
+      "expected": "47468e48f304ba416e4f01982406fd71d6761c6c8a2f5ded6784eb489e46eddd",
+      "actual": "47468e48f304ba416e4f01982406fd71d6761c6c8a2f5ded6784eb489e46eddd"
+    },
+    {
+      "file": "data/city.geojson",
+      "expected": "d823944b42dca93571ad90eca4c74ccc0fa5157917893c67e31a2bf7922b8b1d",
+      "actual": "d823944b42dca93571ad90eca4c74ccc0fa5157917893c67e31a2bf7922b8b1d"
+    },
+    {
+      "file": "data/vegetation-index.json",
+      "expected": "2db248707344a8b9f9cf6274b22571ff4a1d5a73bd146429710a7925e2b03f30",
+      "actual": "2db248707344a8b9f9cf6274b22571ff4a1d5a73bd146429710a7925e2b03f30"
+    }
+  ],
+  "restoredSourceTileCheck": {
+    "tested": 384,
+    "mismatches": []
+  },
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "runtime": {
+    "webgl2": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "bounds": [
+      -1118.033988749895,
+      -1118.033988749895,
+      1118.033988749895,
+      1118.033988749895
+    ],
+    "coreBounds": [
+      -250,
+      -250,
+      250,
+      250
+    ],
+    "origin": {
+      "lat": 38.5742,
+      "lon": 68.7862
+    },
+    "areaM2": 5000000,
+    "tiles": 192,
+    "counts": {
+      "buildings": 1861,
+      "roads": 1504,
+      "areas": 190,
+      "lines": 91,
+      "points": 915
+    },
+    "visualVersion": 5.1,
+    "manifestPath": "data/v4/manifest.json",
+    "groundV4": {
+      "satellite": "Copernicus Sentinel-2, 10m apparent color only",
+      "classMask": "OSM + Sentinel-2 + ESA WorldCover, classified; not surveyed individual placement",
+      "worldBounds": [
+        -1118.033988749895,
+        -1118.033988749895,
+        1118.033988749895,
+        1118.033988749895
+      ],
+      "dimensions": [
+        512,
+        512
+      ],
+      "contactAO": "actual footprints / canopy distance, indirect diffuse only",
+      "loadedTreeModels": [
+        "tree3_lod2_optimized",
+        "tree4_lod2_optimized",
+        "pineMedium_lod2_optimized"
+      ],
+      "failed": [],
+      "nearTreeCaps": {
+        "low": 7,
+        "medium": 14,
+        "high": 24,
+        "ultra": 36
+      },
+      "nearTreeDistances": {
+        "low": 25,
+        "medium": 43,
+        "high": 58,
+        "ultra": 76
+      }
+    },
+    "horizonV4": {
+      "triangles": 42720,
+      "vertices": 23057,
+      "extentM": 18000,
+      "absoluteElevationRangeM": [
+        669.98,
+        3048.97
+      ],
+      "source": "SRTM/Skadi + modified Copernicus Sentinel-2 October 2026, 140.625 m/px",
+      "interactive": false
+    },
+    "iconicV4": {
+      "id": 2418169686,
+      "x": -530.92818,
+      "z": -533.19732,
+      "heightM": 165,
+      "flagDimensionsM": [
+        60,
+        30
+      ],
+      "nominalClothTriangles": 1920,
+      "source": "OSM & official President of Tajikistan, ceremony 30 Aug 2011; flag graphic public-domain Wikimedia Commons",
+      "estimated": "mast taper, wind pose"
+    },
+    "streetV5": {
+      "streetPhotos": [
+        {
+          "photoId": "1111961806",
+          "date": "2020-09-30",
+          "gps": [
+            38.577539,
+            68.776055
+          ],
+          "world": [
+            -884.026862,
+            -370.702515
+          ],
+          "heading": 204.23,
+          "reportedGPSAccuracyM": 3.266,
+          "nearestWestCentreM": 6.094,
+          "nearestEastCentreM": 22.555,
+          "actualPairSeparationAtPhotoM": 16.461,
+          "observedLanes": 4,
+          "url": "https://api.kartaview.org/2.0/photo/1111961806"
+        },
+        {
+          "photoId": "1111961910",
+          "date": "2020-09-30",
+          "gps": [
+            38.574007,
+            68.774225
+          ],
+          "world": [
+            -1043.542636,
+            21.356425
+          ],
+          "heading": 202.42,
+          "reportedGPSAccuracyM": 3.183,
+          "nearestWestCentreM": 8.206,
+          "nearestEastCentreM": 25.795,
+          "actualPairSeparationAtPhotoM": 17.588,
+          "observedLanes": 4,
+          "url": "https://api.kartaview.org/2.0/photo/1111961910"
+        }
+      ],
+      "oldWidthM": 8,
+      "effectiveWidthEstimateM": 13.2,
+      "observedLanes": 4,
+      "medianWidthEstimateM": {
+        "min": 2.444,
+        "median": 4.286,
+        "max": 4.511
+      },
+      "pairSamples": 322,
+      "medianAndVergePolygons": 950,
+      "representativeLamps": 29,
+      "representativeOuterTrees": 199,
+      "localGrassCandidateCount": 13381,
+      "grassFailure": null,
+      "bridgeOSMIds": [
+        "1594890694",
+        "23344844",
+        "1597220715",
+        "30684005",
+        "1044690085"
+      ],
+      "bridgeClearanceEstimateM": 4.85,
+      "bridgeDeckThicknessM": 0.88,
+      "bridgeV51": true,
+      "pairedDeckVisualWidthEstimateM": 12.1,
+      "bridgeV51AdditionalOSMIds": [
+        "1597218394",
+        "23426297",
+        "1589493960",
+        "1589493961",
+        "23350911",
+        "30684027",
+        "1044708827",
+        "830429624"
+      ]
+    },
+    "wiresV51": {
+      "wireWayIDs": [
+        671213668,
+        1425281641
+      ],
+      "representativeContactHeightM": 5.65,
+      "estimatedWireLengthM": 859,
+      "observations": "overhead parallel lines in June 19 2026 photo and multiple 2020 street frames; placements inferred"
+    },
+    "coreV5": {
+      "photo": "Mapillary 4584253471823640",
+      "osmStop": "300671943",
+      "observed": "flat canopy, dark frame, light fascia",
+      "approximateDimensionsM": [
+        10.4,
+        2.6,
+        2.9
+      ],
+      "status": "photo-informed representative shelter; 2026 view, no survey"
+    },
+    "whitewashedTrees": 12
+  },
+  "network": {
+    "externals": [],
+    "httpErrors": [],
+    "requestErrors": [],
+    "intentionalAborts": [
+      {
+        "path": "/data/v4/tiles/r11c11.json",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "path": "/data/v4/tiles/r10c11.json",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "path": "/data/v4/tiles/r11c10.json",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "path": "/data/v4/tiles/r04c01.json",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "path": "/data/v4/tiles/r05c01.json",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "path": "/data/v4/tiles/r04c00.json",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "path": "/data/v4/tiles/r00c00.json",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "path": "/data/v4/tiles/r00c01.json",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "path": "/data/v4/tiles/r01c00.json",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "path": "/data/v4/tiles/r11c11.json",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "path": "/data/v4/tiles/r10c11.json",
+        "error": "net::ERR_ABORTED"
+      },
+      {
+        "path": "/data/v4/tiles/r11c10.json",
+        "error": "net::ERR_ABORTED"
+      }
+    ],
+    "consoleErrors": [],
+    "pageErrors": [],
+    "tileWarnings": []
+  },
+  "servedKnownHashes": [
+    {
+      "file": "data/v4/manifest.json",
+      "status": 200,
+      "expected": "4b5cd1338ea8847d17baeb17dd6331cb665d4b6633664c1dc585191ae7052c0d",
+      "actual": "4b5cd1338ea8847d17baeb17dd6331cb665d4b6633664c1dc585191ae7052c0d"
+    },
+    {
+      "file": "data/city.json",
+      "status": 200,
+      "expected": "47468e48f304ba416e4f01982406fd71d6761c6c8a2f5ded6784eb489e46eddd",
+      "actual": "47468e48f304ba416e4f01982406fd71d6761c6c8a2f5ded6784eb489e46eddd"
+    },
+    {
+      "file": "data/city.geojson",
+      "status": 200,
+      "expected": "d823944b42dca93571ad90eca4c74ccc0fa5157917893c67e31a2bf7922b8b1d",
+      "actual": "d823944b42dca93571ad90eca4c74ccc0fa5157917893c67e31a2bf7922b8b1d"
+    },
+    {
+      "file": "data/vegetation-index.json",
+      "status": 200,
+      "expected": "2db248707344a8b9f9cf6274b22571ff4a1d5a73bd146429710a7925e2b03f30",
+      "actual": "2db248707344a8b9f9cf6274b22571ff4a1d5a73bd146429710a7925e2b03f30"
+    }
+  ],
+  "assets": {
+    "missing": [],
+    "v4NearTileFiles": 31,
+    "v4FarTileFiles": 46,
+    "v5AssetRequests": []
+  },
+  "bounce": {
+    "first": {
+      "calls": 73,
+      "triangles": 107610,
+      "geometries": 324,
+      "textures": 114
+    },
+    "return": {
+      "calls": 73,
+      "triangles": 107610,
+      "geometries": 504,
+      "textures": 195
+    },
+    "note": "One bounce is a bounded streaming smoke, not a long-term memory leakage proof. Shared caches may grow on first visits."
+  },
+  "pass": true
+}

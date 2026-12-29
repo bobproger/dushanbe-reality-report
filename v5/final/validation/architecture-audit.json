@@ -1,0 +1,114 @@
+{
+  "schema": "v51-photo-anchored-geometry-audit/1",
+  "scope": "actual mesh generation callbacks; no phone or runtime visual test",
+  "source": "2026-12-28T21:21:02Z",
+  "cameras": "docs/v51-camera-poses.json",
+  "runs": {
+    "near": {
+      "unmodifiedUnique": 1836,
+      "unmodifiedFragments": 2423,
+      "changedFragments": 7,
+      "triangleTotals": [
+        4243375,
+        4262917
+      ],
+      "invalid": 0,
+      "landmarks": {
+        "40444837": {
+          "parts": 2,
+          "trianglesV5Baseline": 5113,
+          "trianglesV51": 12381,
+          "highestV5Baseline": 12.780000000000001,
+          "highestV51": 11.89,
+          "matV5": {
+            "facadeFlatRoof": 17,
+            "wall": 1682,
+            "facadeIvory": 10210,
+            "glass": 360,
+            "metal": 112
+          }
+        },
+        "947187422": {
+          "parts": 2,
+          "trianglesV5Baseline": 7132,
+          "trianglesV51": 19476,
+          "highestV5Baseline": 14.83,
+          "highestV51": 13.41,
+          "matV5": {
+            "facadeFlatRoof": 4,
+            "wall": 2262,
+            "facadeIvory": 15868,
+            "glass": 602,
+            "metal": 740
+          }
+        },
+        "1582118154": {
+          "parts": 3,
+          "trianglesV5Baseline": 20735,
+          "trianglesV51": 20665,
+          "highestV5Baseline": 16.58,
+          "highestV51": 15.98,
+          "matV5": {
+            "facadeFlatRoof": 26,
+            "facadeIvory": 19228,
+            "wall": 8,
+            "glass": 765,
+            "metal": 638
+          }
+        }
+      }
+    },
+    "far": {
+      "unmodifiedUnique": 1833,
+      "unmodifiedFragments": 2328,
+      "changedFragments": 7,
+      "triangleTotals": [
+        127048,
+        133402
+      ],
+      "invalid": 0,
+      "landmarks": {
+        "40444837": {
+          "parts": 2,
+          "trianglesV5Baseline": 108,
+          "trianglesV51": 3098,
+          "highestV5Baseline": 12.780000000000001,
+          "highestV51": 11.360000000000001,
+          "matV5": {
+            "facadeFlatRoof": 16,
+            "wall": 1700,
+            "facadeIvory": 1016,
+            "glass": 366
+          }
+        },
+        "947187422": {
+          "parts": 2,
+          "trianglesV5Baseline": 44,
+          "trianglesV51": 3478,
+          "highestV5Baseline": 14.83,
+          "highestV51": 13.41,
+          "matV5": {
+            "facadeFlatRoof": 4,
+            "wall": 2262,
+            "facadeIvory": 676,
+            "glass": 536
+          }
+        },
+        "1582118154": {
+          "parts": 3,
+          "trianglesV5Baseline": 9505,
+          "trianglesV51": 9435,
+          "highestV5Baseline": 16.58,
+          "highestV51": 15.98,
+          "matV5": {
+            "facadeFlatRoof": 26,
+            "facadeIvory": 8406,
+            "wall": 8,
+            "glass": 561,
+            "metal": 434
+          }
+        }
+      }
+    }
+  }
+}

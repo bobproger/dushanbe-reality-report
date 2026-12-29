@@ -1,0 +1,205 @@
+{
+  "status": "source metadata completed, selected photo image reviews tracked separately",
+  "mapillaryUniqueIDs": 13381,
+  "kartaviewUniqueIDs": 1655,
+  "combinedDistinctProviderIDs": 15036,
+  "mapillaryBoundaryUncertain": 3,
+  "conservativeInteriorProviderIDsAtHalfCell": 15033,
+  "conservativeInteriorProviderIDsAt0_67mBuffer": 15029,
+  "mapillaryBorderWithin0_67m": 7,
+  "mapillarySequenceCount": 143,
+  "mapillaryYearHistogram": {
+    "2026": 2516,
+    "2019": 5027,
+    "2020": 4961,
+    "2018": 16,
+    "2024": 634,
+    "2022": 227
+  },
+  "mapillaryMinMaxCapture": [
+    "2018-10-07T05:06:34.015000Z",
+    "2026-06-19T12:49:12.097000Z"
+  ],
+  "mapillaryQuadrants": {
+    "NW": 2932,
+    "NE": 4692,
+    "SW": 1376,
+    "SE": 4381
+  },
+  "kartaviewQuadrants": {
+    "NW": 818,
+    "NE": 659,
+    "SW": 13,
+    "SE": 165
+  },
+  "mapillary2026Quadrants": {
+    "NW": 484,
+    "NE": 906,
+    "SE": 1126
+  },
+  "mapillary2026": 2516,
+  "mapillary2026Dates": {
+    "2026-06-19": 895,
+    "2026-04-23": 1619,
+    "2026-03-03": 2
+  },
+  "coverageAll": {
+    "gridSize": 50,
+    "cellSideM": 44.721359549995796,
+    "coveredCells": 718,
+    "totalCells": 2500,
+    "occupiedAreaGridFraction": 0.2872,
+    "note": "Grid contains camera positions. An occupied cell does NOT prove full visibility of that land parcel."
+  },
+  "coverage2026": {
+    "gridSize": 50,
+    "cellSideM": 44.721359549995796,
+    "coveredCells": 282,
+    "totalCells": 2500,
+    "occupiedAreaGridFraction": 0.1128,
+    "note": "Grid contains camera positions. An occupied cell does NOT prove full visibility of that land parcel."
+  },
+  "crossProviderLikelySameCapturePairs": [],
+  "duplicateCheck": "Exact provider IDs; cross provider candidate within 2s, 6m, heading ≤30° checked UTC±5h; no equal dates between Mapillary and KartaView. Pixel-identical duplicates not disproved by metadata alone. Consecutive images often overlap and do not imply unique independent viewpoints.",
+  "boundary": "Exact 5km² AOI AEQD; three Mapillary tile points within theoretical half-cell 0.33m are flagged; 7 points within 0.67m (conservative one-cell diagonal buffer). Actual 11-point comparison to oriented imagery service showed max 0.601m difference, source GPS uncertainty may be larger.",
+  "arcgisFeatureServerBoundingCount4602": "Separate provider oriented imagery API result; not equivalent to complete public Mapillary coverage tile enumeration. 30 record silent cap on features and returnIdsOnly. Do not sum with Mapillary count.",
+  "panoramaxOfficialFederationCount": 0,
+  "commonsSearchV4RawHitsNotCounted": 1049,
+  "sourceMapillary": {
+    "status": "complete bounded tile retrieval",
+    "source": "Mapillary public computed image-point coverage; accessed via official Esri Living Atlas public layer style",
+    "officialItem": "https://www.arcgis.com/home/item.html?id=6958f9f1ea0945d9a0e5925a0f3f452e",
+    "styleSource": "https://www.arcgis.com/sharing/rest/content/items/6958f9f1ea0945d9a0e5925a0f3f452e/resources/styles/root.json",
+    "z": 14,
+    "tileExtent": 4096,
+    "geometryBounds": [
+      -1118.033988749895,
+      -1118.033988749895,
+      1118.033988749895,
+      1118.033988749895
+    ],
+    "wgs84TileSelectionBbox": [
+      68.7733,
+      38.564,
+      68.7992,
+      38.5845
+    ],
+    "tilesProcessed": [
+      {
+        "z": 14,
+        "x": 11321,
+        "y": 6285,
+        "imageLayer": true,
+        "allPointFeaturesInTile": 4878,
+        "inAOIBeforeDedup": 95,
+        "sha256": "6415e1e974df7e815207a0c7b49c7a5269b6070593e9366abc093157ab01a2c8",
+        "bytes": 334808
+      },
+      {
+        "z": 14,
+        "x": 11322,
+        "y": 6285,
+        "imageLayer": true,
+        "allPointFeaturesInTile": 5050,
+        "inAOIBeforeDedup": 1650,
+        "sha256": "f6a92a3534d5e4c66ca74e3b2197ed3314ff90b2b8d8b9e76f58eff4bc65601c",
+        "bytes": 347348
+      },
+      {
+        "z": 14,
+        "x": 11323,
+        "y": 6285,
+        "imageLayer": true,
+        "allPointFeaturesInTile": 477,
+        "inAOIBeforeDedup": 63,
+        "sha256": "ea77d5d670cd5edeb7cdee107a2460e3121a379e63df3999ffa968b0c9629fcb",
+        "bytes": 35174
+      },
+      {
+        "z": 14,
+        "x": 11321,
+        "y": 6286,
+        "imageLayer": true,
+        "allPointFeaturesInTile": 4632,
+        "inAOIBeforeDedup": 194,
+        "sha256": "a1334b0db355bb33fb3bec40b5f9679814b0bebd2e80e16ccf5bca4659d5921e",
+        "bytes": 320057
+      },
+      {
+        "z": 14,
+        "x": 11322,
+        "y": 6286,
+        "imageLayer": true,
+        "allPointFeaturesInTile": 9907,
+        "inAOIBeforeDedup": 9907,
+        "sha256": "3c66885f52572b916d6d16a805f1e12fc3d7bb6baf4ee69ceae668b3f94bc612",
+        "bytes": 694553
+      },
+      {
+        "z": 14,
+        "x": 11323,
+        "y": 6286,
+        "imageLayer": true,
+        "allPointFeaturesInTile": 5151,
+        "inAOIBeforeDedup": 1004,
+        "sha256": "3febf56f4e409559eae11ad2bd10a500db3ae38ce851f2567a5ef7c82bf25c95",
+        "bytes": 354695
+      },
+      {
+        "z": 14,
+        "x": 11321,
+        "y": 6287,
+        "imageLayer": true,
+        "allPointFeaturesInTile": 6447,
+        "inAOIBeforeDedup": 0,
+        "sha256": "e71fa0b1aecf7b5f3cc8e67bb1879ab2e2660f95351cf912b5b17650ac30ba8f",
+        "bytes": 443677
+      },
+      {
+        "z": 14,
+        "x": 11322,
+        "y": 6287,
+        "imageLayer": true,
+        "allPointFeaturesInTile": 4010,
+        "inAOIBeforeDedup": 355,
+        "sha256": "83bf7e1a3ef3ab2f344c7fb82f7584578ccc4e92cacaca4d488dca3ef9ca64b7",
+        "bytes": 277119
+      },
+      {
+        "z": 14,
+        "x": 11323,
+        "y": 6287,
+        "imageLayer": true,
+        "allPointFeaturesInTile": 2841,
+        "inAOIBeforeDedup": 113,
+        "sha256": "58ae8b751e757a05c2564b5505451c1b60c23fa7bc88ecd05acbc0cae3d2094e",
+        "bytes": 196700
+      }
+    ],
+    "insideExactSquare": 13381,
+    "borderUncertain": 3,
+    "outsideProjectedSquareBeforeDedup": 30012,
+    "duplicatesAcrossTilesDiscarded": 0,
+    "apiBoundingCountPrior": 4602,
+    "license": "CC BY-SA 4.0 imagery",
+    "licenseURL": "https://help.mapillary.com/hc/en-us/articles/115001770409-CC-BY-SA-license-for-open-data",
+    "warning": "Image IDs are source capture records, not image-pixel downloads or visual inspection. MVT coordinate geometry quantized ~0.47m step; actual source GPS/calibration accuracy unknown and camera computed pose may differ. Main FeatureServer bbox count is separate; not all provider records necessarily agree due query/cache/dates."
+  },
+  "sourceKarta": {
+    "exactAOI": 1655,
+    "sequences": 15,
+    "dates": {
+      "2020-10-04": 253,
+      "2020-10-02": 290,
+      "2020-09-30": 238,
+      "2020-09-28": 669,
+      "2020-09-27": 205
+    },
+    "sourceStopped": false
+  },
+  "warning": "No all-frame image visual comparison, no claim of site-wide exact architecture from metadata. Counts refer to genuine provider source frame IDs, geographic positions and headings. Raw photographs not distributed.",
+  "sourceFiles": {
+    "mapillary-catalog.json": "8ea4358142e2de35ec08cae6ba2855eccac951be9c1d3496ecdbe2ccc8acb575",
+    "karta-catalog.json": "11214d2392a46250812d5176078a8df1e9785dbca7990972c44a435f618894d1"
+  }
+}

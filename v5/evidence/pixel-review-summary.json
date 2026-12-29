@@ -1,0 +1,22 @@
+{
+  "scope": "Snapshot of V5/V5.1 actual image verification and human-like visual review; separate from geographic catalog",
+  "catalogCountNominal": 15036,
+  "geoComparisonCount": 15033,
+  "geoComparisonWithWidestBoundaryBuffer": 15029,
+  "freshKartaDecodedUniqueSourceIDs": 786,
+  "freshKartaDistinctByteSHA256": 786,
+  "KartaAttempts": {
+    "decoded": 786,
+    "failure": 16,
+    "http_503": 3
+  },
+  "MapillaryBulkDecodedUniqueIDs": 100,
+  "MapillarySelectedIndependentDecodedIDs": 11,
+  "freshActualDecodedTotalConservative": 897,
+  "individualNewPhotoReviews": 62,
+  "contactSheetVisualScreening": 351,
+  "overlapIndividualAndBroad": 9,
+  "uniqueVisualScreeningAnyLevel": 404,
+  "priorV4ReviewedSeparate": 30,
+  "noted": "Actual images checked by decoder ≠ visual reviews. 3 Karta HTTP503 responses; stopped process, future retry only after delay/rechecking source health. No raw photos or signed URLs published."
+}

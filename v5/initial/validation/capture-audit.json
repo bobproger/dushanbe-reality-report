@@ -1,0 +1,711 @@
+{
+  "build": "initial V5, before V5.1",
+  "entrypointSHA256": "a86ad2808074f5a009491c2e87e94811e1663ffadaaef1813e147bb8a69bfd5f",
+  "geographicManifestSHA256": "4b5cd1338ea8847d17baeb17dd6331cb665d4b6633664c1dc585191ae7052c0d",
+  "captureManifestSHA256": "eb8ddaaa476126cc61efcb7bcc8fe6678672986d3aa9a26716ef9a31ca1c4871",
+  "captureValidation": {
+    "nativeFHD": 20,
+    "uniqueHashes": 20,
+    "matchingV4ExactCameras": 13,
+    "actualCanvas": true,
+    "completeStream": true,
+    "jsErrorCount": 0,
+    "httpFailedCount": 0,
+    "externalRuntimeRequests": 0,
+    "renderer": "ANGLE/SwiftShader software CPU",
+    "deviceTested": false
+  },
+  "ranges": {
+    "drawCalls": [
+      46,
+      2170
+    ],
+    "triangles": [
+      113459,
+      2452068
+    ],
+    "activeTiles": [
+      8,
+      192
+    ],
+    "nearTiles": [
+      0,
+      14
+    ],
+    "farTiles": [
+      0,
+      192
+    ]
+  },
+  "initialFrames": [
+    {
+      "id": "v5-match-landmark-palace-east",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "8c617e840a1c336e4009f4dd9b958084927b16dac1d9e4c54966a26c6d7e0645",
+      "nativeCanvas": true,
+      "drawCalls": 159,
+      "triangles": 392591,
+      "activeTiles": 27,
+      "nearTiles": 14,
+      "farTiles": 13,
+      "camera": {
+        "position": [
+          -505,
+          6.82632939543574,
+          -231
+        ],
+        "fov": 53,
+        "yaw": 1.5365631304855158,
+        "pitch": 0.07417025453753538
+      },
+      "alignment": "exact V4 absolute position and angles",
+      "clearanceM": 4.2
+    },
+    {
+      "id": "v5-match-landmark-museum-lake",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "72126e1a9dd7cb14eaecb3d78ffb8a4c96cc40b1e49fedfef237a05560880c92",
+      "nativeCanvas": true,
+      "drawCalls": 142,
+      "triangles": 343946,
+      "activeTiles": 22,
+      "nearTiles": 14,
+      "farTiles": 8,
+      "camera": {
+        "position": [
+          -538,
+          8.091264600269636,
+          -664
+        ],
+        "fov": 53,
+        "yaw": 0.4258504925062415,
+        "pitch": 0.06030499851669356
+      },
+      "alignment": "exact V4 absolute position and angles",
+      "clearanceM": 2.3999999999999995
+    },
+    {
+      "id": "v5-match-landmark-opera-street",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "8754c6e1be9bd2bbf2067b0d0e79e00dfd1ba8989bbfac150f6a8ac7b0a00c16",
+      "nativeCanvas": true,
+      "drawCalls": 368,
+      "triangles": 1479708,
+      "activeTiles": 24,
+      "nearTiles": 14,
+      "farTiles": 10,
+      "camera": {
+        "position": [
+          696,
+          0.006310588661721628,
+          679
+        ],
+        "fov": 53,
+        "yaw": -0.6610431688506869,
+        "pitch": 0.21236416866065658
+      },
+      "alignment": "exact V4 absolute position and angles",
+      "clearanceM": 2.05
+    },
+    {
+      "id": "v5-match-landmark-antiquities-approach",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "b26e3932488dc0d6ca903d2d7a182f89ef1a46bb0e17846fc7db4ddfdddd19c3",
+      "nativeCanvas": true,
+      "drawCalls": 1371,
+      "triangles": 2165833,
+      "activeTiles": 23,
+      "nearTiles": 10,
+      "farTiles": 13,
+      "camera": {
+        "position": [
+          407,
+          -6.982531115904443,
+          901
+        ],
+        "fov": 53,
+        "yaw": 0.6857295109062863,
+        "pitch": 0.1449380360884954
+      },
+      "alignment": "exact V4 absolute position and angles",
+      "clearanceM": 2.0999999999999996
+    },
+    {
+      "id": "v5-match-match-01-panorama-000",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "f9202441bd518dd009812a48b6d11d288108ba8b862aea56acebad7a6d11c051",
+      "nativeCanvas": true,
+      "drawCalls": 2170,
+      "triangles": 1644868,
+      "activeTiles": 192,
+      "nearTiles": 0,
+      "farTiles": 192,
+      "camera": {
+        "position": [
+          0,
+          2549.55912484,
+          88.978121
+        ],
+        "fov": 53,
+        "yaw": 0,
+        "pitch": -1.53589
+      },
+      "alignment": "exact V4 absolute position and angles",
+      "clearanceM": 2548
+    },
+    {
+      "id": "v5-match-match-16-district-06",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "1504252878ef2fd01a617767c32e41b2bba4b1333330a65c60ddffaffe79fec5",
+      "nativeCanvas": true,
+      "drawCalls": 1574,
+      "triangles": 2452068,
+      "activeTiles": 30,
+      "nearTiles": 14,
+      "farTiles": 16,
+      "camera": {
+        "position": [
+          661.767071,
+          31.900286174721366,
+          751.39693
+        ],
+        "fov": 53,
+        "yaw": 0.709341,
+        "pitch": -0.32
+      },
+      "alignment": "exact V4 absolute position and angles",
+      "clearanceM": 37.57976808410371
+    },
+    {
+      "id": "v5-match-match-26-street-r2c1",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "a5d8ef9653fc1d1569af171d481d0878b56eea9208616e4527525bba3c1702b9",
+      "nativeCanvas": true,
+      "drawCalls": 206,
+      "triangles": 266176,
+      "activeTiles": 28,
+      "nearTiles": 14,
+      "farTiles": 14,
+      "camera": {
+        "position": [
+          -853.817015,
+          -19.243072950553586,
+          -433.893638
+        ],
+        "fov": 53,
+        "yaw": -0.359088,
+        "pitch": 0.012
+      },
+      "alignment": "exact V4 absolute position and angles",
+      "clearanceM": 0.862500517470302
+    },
+    {
+      "id": "v5-match-photo-KV07-1111961806",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "8ba3fe791247e0c12f40f1fdecebb3e93d5c5b9f03ad6a51adda75325a047665",
+      "nativeCanvas": true,
+      "drawCalls": 128,
+      "triangles": 231364,
+      "activeTiles": 20,
+      "nearTiles": 14,
+      "farTiles": 6,
+      "camera": {
+        "position": [
+          -878.372341,
+          -18.844350181703568,
+          -368.429039
+        ],
+        "fov": 53,
+        "yaw": 2.7186993758315676,
+        "pitch": 0
+      },
+      "alignment": "exact V4 absolute position and angles",
+      "clearanceM": 1.6799999999999997
+    },
+    {
+      "id": "v5-match-photo-KV08-1111961910",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "e49d92cc057bfedbcad44f6a6e64873282c2495b0a0a48c2425831e900a31a19",
+      "nativeCanvas": true,
+      "drawCalls": 96,
+      "triangles": 200965,
+      "activeTiles": 13,
+      "nearTiles": 9,
+      "farTiles": 4,
+      "camera": {
+        "position": [
+          -1043.54,
+          -23.95424055188532,
+          21.36
+        ],
+        "fov": 53,
+        "yaw": 2.750289835292665,
+        "pitch": 0
+      },
+      "alignment": "exact V4 absolute position and angles",
+      "clearanceM": 1.6799999999999997
+    },
+    {
+      "id": "v5-match-photo-KV03-1107667850",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "8eecaf18b168238b645e6115310940188d5255fb135b54173ad6b66a5d147b4b",
+      "nativeCanvas": true,
+      "drawCalls": 376,
+      "triangles": 1034846,
+      "activeTiles": 25,
+      "nearTiles": 14,
+      "farTiles": 11,
+      "camera": {
+        "position": [
+          -186.47,
+          9.753512471257425,
+          -752.74
+        ],
+        "fov": 53,
+        "yaw": -1.5132004614790837,
+        "pitch": 0
+      },
+      "alignment": "exact V4 absolute position and angles",
+      "clearanceM": 1.6799999999999997
+    },
+    {
+      "id": "v5-match-photo-KV11-1108973838",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "b86291421910f8eceb34dea1ec69dabd7eef75a735218f0f1e1281b330fb9a59",
+      "nativeCanvas": true,
+      "drawCalls": 261,
+      "triangles": 1082954,
+      "activeTiles": 28,
+      "nearTiles": 14,
+      "farTiles": 14,
+      "camera": {
+        "position": [
+          464.315363,
+          12.995139314689668,
+          -428.822026
+        ],
+        "fov": 53,
+        "yaw": -0.06248278722139711,
+        "pitch": 0
+      },
+      "alignment": "exact V4 absolute position and angles",
+      "clearanceM": 1.6799999999999997
+    },
+    {
+      "id": "v5-match-photo-KV14-1111990154",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "4bfd00690b33506b2db6589636b6cae7f1ac51f064b606626a3d1e972f62a5f2",
+      "nativeCanvas": true,
+      "drawCalls": 325,
+      "triangles": 1690281,
+      "activeTiles": 18,
+      "nearTiles": 14,
+      "farTiles": 4,
+      "camera": {
+        "position": [
+          839.3,
+          8.404493272634625,
+          192.55
+        ],
+        "fov": 53,
+        "yaw": -0.7377506748180034,
+        "pitch": 0
+      },
+      "alignment": "exact V4 absolute position and angles",
+      "clearanceM": 1.6800000000000006
+    },
+    {
+      "id": "v5-match-photo-KV16-1111989946",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "ebc9792b83134daebacc8f62ea9dbb7126af94d567e1f2f82c8b622dbd54495c",
+      "nativeCanvas": true,
+      "drawCalls": 792,
+      "triangles": 2289227,
+      "activeTiles": 24,
+      "nearTiles": 12,
+      "farTiles": 12,
+      "camera": {
+        "position": [
+          722.897376,
+          -0.5525811211898384,
+          694.754675
+        ],
+        "fov": 53,
+        "yaw": -0.023387411976723893,
+        "pitch": 0
+      },
+      "alignment": "exact V4 absolute position and angles",
+      "clearanceM": 1.68
+    },
+    {
+      "id": "v5-museum-elevated-south",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "79055c0c59ef21e33508a91c77d8573b88927e2d63b67a9efb7854f3d736e96b",
+      "nativeCanvas": true,
+      "drawCalls": 148,
+      "triangles": 664043,
+      "activeTiles": 17,
+      "nearTiles": 14,
+      "farTiles": 3,
+      "camera": {
+        "position": [
+          -619,
+          38.60102920253599,
+          -739
+        ],
+        "fov": 53,
+        "yaw": 0.09966865249116202,
+        "pitch": -0.1715907134696852
+      },
+      "alignment": "target landmark (terrain-adjusted lookAt)",
+      "clearanceM": 31
+    },
+    {
+      "id": "v5-photo-hafiz-1111961806",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "43eb490f15deb8bf165492c8700b326ee48f190febefe17e09e3628a0f864816",
+      "nativeCanvas": true,
+      "drawCalls": 128,
+      "triangles": 231364,
+      "activeTiles": 18,
+      "nearTiles": 12,
+      "farTiles": 6,
+      "camera": {
+        "position": [
+          -878.3710368030463,
+          -18.844336370211245,
+          -368.43228960543405
+        ],
+        "fov": 53,
+        "yaw": 2.7186993758315676,
+        "pitch": 0
+      },
+      "alignment": "requested ground-relative camera",
+      "clearanceM": 1.6799999999999997
+    },
+    {
+      "id": "v5-photo-hafiz-1111961910",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "5d9fe967cc7175cb0976d9075c13260cb93305bbedb59340f5274e8d1b9f35d2",
+      "nativeCanvas": true,
+      "drawCalls": 96,
+      "triangles": 205566,
+      "activeTiles": 13,
+      "nearTiles": 9,
+      "farTiles": 4,
+      "camera": {
+        "position": [
+          -1035.925816684287,
+          -24.046510551788277,
+          24.41009809427498
+        ],
+        "fov": 53,
+        "yaw": 2.750289835292665,
+        "pitch": 0
+      },
+      "alignment": "requested ground-relative camera",
+      "clearanceM": 1.6799999999999997
+    },
+    {
+      "id": "v5-photo-mapillary-4584253471823640",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "cf952825ceae12eccf8991f0bbd23b52b677787c050e1afd2e6f9b4d49ccedf7",
+      "nativeCanvas": true,
+      "drawCalls": 613,
+      "triangles": 1865656,
+      "activeTiles": 23,
+      "nearTiles": 8,
+      "farTiles": 15,
+      "camera": {
+        "position": [
+          45.50795384517106,
+          4.590159076903421,
+          -81.09824041501984
+        ],
+        "fov": 53,
+        "yaw": 0.05288347633542756,
+        "pitch": 0
+      },
+      "alignment": "requested ground-relative camera",
+      "clearanceM": 1.6799999999999997
+    },
+    {
+      "id": "v5-photo-underpass-1114098834",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "4f7941df778c3e74144c0b890fdfe00357ebc6c4b7516ebd0ba05aea5cb90941",
+      "nativeCanvas": true,
+      "drawCalls": 93,
+      "triangles": 129013,
+      "activeTiles": 13,
+      "nearTiles": 5,
+      "farTiles": 8,
+      "camera": {
+        "position": [
+          -1009.7658194887651,
+          -12.5063650188889,
+          -1084.2735663850247
+        ],
+        "fov": 53,
+        "yaw": 3.1031954100459185,
+        "pitch": 0
+      },
+      "alignment": "requested ground-relative camera",
+      "clearanceM": 1.6799999999999997
+    },
+    {
+      "id": "v5-photo-bridge-ramp-1111961594",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "995b75ee7ac7ca68fdccae25e5e592bd8ea2ea4f062aab32ca9c9372cd5a640c",
+      "nativeCanvas": true,
+      "drawCalls": 46,
+      "triangles": 113459,
+      "activeTiles": 8,
+      "nearTiles": 8,
+      "farTiles": 0,
+      "camera": {
+        "position": [
+          -1001.5006404207348,
+          -12.291535190558903,
+          -985.9198403672075
+        ],
+        "fov": 53,
+        "yaw": -0.0647517152489896,
+        "pitch": 0
+      },
+      "alignment": "requested ground-relative camera",
+      "clearanceM": 1.6799999999999997
+    },
+    {
+      "id": "v5-photo-foteh-1116927578",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "c19afa3310d9157a70dfe4aabf6bc70d0d01cc38e6535113c02bf9f5be8720a1",
+      "nativeCanvas": true,
+      "drawCalls": 259,
+      "triangles": 765491,
+      "activeTiles": 25,
+      "nearTiles": 13,
+      "farTiles": 12,
+      "camera": {
+        "position": [
+          -73.10621565812,
+          13.595563644219245,
+          -759.0691722416125
+        ],
+        "fov": 53,
+        "yaw": -1.4763740142620034,
+        "pitch": 0
+      },
+      "alignment": "requested ground-relative camera",
+      "clearanceM": 1.6799999999999997
+    }
+  ],
+  "sameAbsolutePriorCameras": [
+    {
+      "current": "v5-match-landmark-palace-east",
+      "prior": "landmark-palace-east",
+      "maxXYZDeltaM": 0,
+      "maxOrientationDelta": 0,
+      "priorCaptureSHA256": "486826c30595492c0ac6558b4188eca50d8b0887a3db94e5b60ae8d74649b85f"
+    },
+    {
+      "current": "v5-match-landmark-museum-lake",
+      "prior": "landmark-museum-lake",
+      "maxXYZDeltaM": 0,
+      "maxOrientationDelta": 0,
+      "priorCaptureSHA256": "13655caaedaa26ce36d1ed3734e2d8ec8503680b6eec3d574b0ee9e07fdeb59f"
+    },
+    {
+      "current": "v5-match-landmark-opera-street",
+      "prior": "landmark-opera-street",
+      "maxXYZDeltaM": 0,
+      "maxOrientationDelta": 0,
+      "priorCaptureSHA256": "404924ac6694b479d76b3a3d912755d57b48f61257e283b46bd829007f005e2d"
+    },
+    {
+      "current": "v5-match-landmark-antiquities-approach",
+      "prior": "landmark-antiquities-approach",
+      "maxXYZDeltaM": 0,
+      "maxOrientationDelta": 0,
+      "priorCaptureSHA256": "82e1ac70ed0289e701c4a245bcf55e9509d4ff4d19a34ecd372e2d185c77f33a"
+    },
+    {
+      "current": "v5-match-match-01-panorama-000",
+      "prior": "match-01-panorama-000",
+      "maxXYZDeltaM": 0,
+      "maxOrientationDelta": 0,
+      "priorCaptureSHA256": "6269fa5fbbba36ed7fa9f964c253a67dad70d763eb708acec9c5da789c20384e"
+    },
+    {
+      "current": "v5-match-match-16-district-06",
+      "prior": "match-16-district-06",
+      "maxXYZDeltaM": 0.0,
+      "maxOrientationDelta": 0,
+      "priorCaptureSHA256": "a0e6147c9e21fe892091dbc20c809e5006061aa55126981489f341c7e9504b92"
+    },
+    {
+      "current": "v5-match-match-26-street-r2c1",
+      "prior": "match-26-street-r2c1",
+      "maxXYZDeltaM": 0.0,
+      "maxOrientationDelta": 0,
+      "priorCaptureSHA256": "329dd644b07954a5e37a6dff1f780c826abd82316970ad6af58750c3045c40ef"
+    },
+    {
+      "current": "v5-match-photo-KV07-1111961806",
+      "prior": "photo-KV07-1111961806",
+      "maxXYZDeltaM": 0.0,
+      "maxOrientationDelta": 0,
+      "priorCaptureSHA256": "9dfc44698951b3e9a8c122760abbf12c626bd610297173e73124145be6805861"
+    },
+    {
+      "current": "v5-match-photo-KV08-1111961910",
+      "prior": "photo-KV08-1111961910",
+      "maxXYZDeltaM": 0.0,
+      "maxOrientationDelta": 0,
+      "priorCaptureSHA256": "ac7d400b15e712284232a904fc8d87ec7a985e6025cfb187848d190d192d8463"
+    },
+    {
+      "current": "v5-match-photo-KV03-1107667850",
+      "prior": "photo-KV03-1107667850",
+      "maxXYZDeltaM": 0.0,
+      "maxOrientationDelta": 0,
+      "priorCaptureSHA256": "8eecaf18b168238b645e6115310940188d5255fb135b54173ad6b66a5d147b4b"
+    },
+    {
+      "current": "v5-match-photo-KV11-1108973838",
+      "prior": "photo-KV11-1108973838",
+      "maxXYZDeltaM": 0.0,
+      "maxOrientationDelta": 0,
+      "priorCaptureSHA256": "6541b35d68bc36383247139641c6720fb06a35e80bbb59c894d86c4b7be9036f"
+    },
+    {
+      "current": "v5-match-photo-KV14-1111990154",
+      "prior": "photo-KV14-1111990154",
+      "maxXYZDeltaM": 0.0,
+      "maxOrientationDelta": 0,
+      "priorCaptureSHA256": "289569ab52aca81f4d3ae88e2669a15a1a917603c33f222921cb6351667b0262"
+    },
+    {
+      "current": "v5-match-photo-KV16-1111989946",
+      "prior": "photo-KV16-1111989946",
+      "maxXYZDeltaM": 0.0,
+      "maxOrientationDelta": 0,
+      "priorCaptureSHA256": "5e525050a3f28e0866173c5f2baf899afe67a8fca71fd091ef8161b01ff89a8c"
+    }
+  ],
+  "referenceCountsAtAudit": {
+    "combinedDistinctProviderIDs": 15036,
+    "conservativeInteriorAt0_67m": 15029,
+    "mapillaryIDs": 13381,
+    "kartaIDs": 1655,
+    "mapillaryDecodedInCurrentCheckpoint": 80,
+    "kartaDecodedInCurrentLog": 625,
+    "kartaDistinctByteHashesInCurrentLog": 625,
+    "manuallyDetailedNewReviews": 62,
+    "manualNewAfterRestore": 30,
+    "recoveredReviewNotes": 32,
+    "broadContactSheetScreenedByRoot": 261,
+    "individualReviewOverlapUnknownForBroadScreen": true,
+    "geographicComparisonRecords": 15033,
+    "geographicComparisonIsNotVisualPixelMatch": true
+  },
+  "broadRouteObservations": [
+    {
+      "roads": [
+        "1589493960",
+        "1589493961",
+        "1597218394",
+        "23426297",
+        "23344834",
+        "684106471"
+      ],
+      "observed": "Repeated 2020 north/NW arterial street views display extensive parallel overhead trolley/power wires, wide marked carriageways, mature conifers and broadleaf rows, some alternating yellow/dark curbs, distant lattice power infrastructure; no proof of current exact lamp or cable positions."
+    },
+    {
+      "roads": [
+        "26325333",
+        "643299334",
+        "686568913",
+        "671977988",
+        "27564677"
+      ],
+      "observed": "Long urban street wall with mixed classical and modern glass frontages, some broad whitewashed tree trunks, overhead trolley wiring, signal crossarms, natural curb parking; transient 2020 construction hoardings/ads are NOT current geometry evidence."
+    },
+    {
+      "roads": [
+        "282208537",
+        "27462133"
+      ],
+      "observed": "Narrower side streets with dense mature canopy and low plaster/brick walled properties, street-level shopfronts, historic parked cars, old/modern facades, decorative lamps on civic adjacent road."
+    },
+    {
+      "roads": [
+        "26325337",
+        "1479625299",
+        "26325482",
+        "26325376",
+        "48286077"
+      ],
+      "observed": "Mixed traffic crossings with visible zebra stripes, curb paint and signal lamps; densely shaded streets with tall broadleaf or evergreen, narrow grass strips, occasional patterned paving. In 2020 construction fence varies by block; do not recreate as current. Apartment and institutional walls include off-white, beige, rose plaster, actual deeply shaded openings and different floor heights. Smaller residential/service streets have rough or partially patched surfaces and corner grass beds."
+    }
+  ]
+}

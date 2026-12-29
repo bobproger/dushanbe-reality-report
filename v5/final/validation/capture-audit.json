@@ -1,0 +1,353 @@
+{
+  "lock": "V5.1",
+  "renderSession": "4fdfae3b3192f55adfe098ef0caa2287606105ef045e9cb7ef3d199d726891ec",
+  "entrypointSHA256": "72f4a178eaf546ff48965e6945f8b6c5dd6165370896009458fb84656e4b4497",
+  "manifestSHA256": "4b5cd1338ea8847d17baeb17dd6331cb665d4b6633664c1dc585191ae7052c0d",
+  "allUniqueNativeFHD": 10,
+  "frameChecks": [
+    {
+      "id": "v51-photo-underpass-1114098834",
+      "sha256": "c60f7306f168dd1f6bc4da407dad9a82368467dca49e763f56adec17c4229558",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "camera": {
+        "position": [
+          -1009.7658194887651,
+          -12.5063650188889,
+          -1084.2735663850247
+        ],
+        "fov": 53,
+        "yaw": 3.1031954100459185,
+        "pitch": 0
+      },
+      "category": "v51-exact-v5",
+      "calls": 106,
+      "triangles": 576701,
+      "activeTiles": 13,
+      "eyeAboveGroundM": 1.6799999999999997,
+      "nearTiles": 5,
+      "farTiles": 8,
+      "sourcePhotoID": "1114098834",
+      "alignment": "Exact V5 baseline XYZ/heading/pitch/FOV; not automatically equal to a calibrated original photo. Prior capture SHA binds baseline."
+    },
+    {
+      "id": "v51-photo-bridge-ramp-1111961594",
+      "sha256": "f5abf67d12822f2a80b9e08158abbb875cbef47da5a0c4a16d2d1a1ed2117ca9",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "camera": {
+        "position": [
+          -1001.5006404207348,
+          -12.291535190558903,
+          -985.9198403672075
+        ],
+        "fov": 53,
+        "yaw": -0.0647517152489896,
+        "pitch": 0
+      },
+      "category": "v51-exact-v5",
+      "calls": 59,
+      "triangles": 561163,
+      "activeTiles": 8,
+      "eyeAboveGroundM": 1.6799999999999997,
+      "nearTiles": 8,
+      "farTiles": 0,
+      "sourcePhotoID": "1111961594",
+      "alignment": "Exact V5 baseline XYZ/heading/pitch/FOV; not automatically equal to a calibrated original photo. Prior capture SHA binds baseline."
+    },
+    {
+      "id": "v51-match-landmark-opera-street",
+      "sha256": "a742ee753176b413b8e6efb29bf77763a9aeff8465d6a37829523194e040acba",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "camera": {
+        "position": [
+          696,
+          0.006310588661721628,
+          679
+        ],
+        "fov": 53,
+        "yaw": -0.6610431688506869,
+        "pitch": 0.21236416866065658
+      },
+      "category": "v51-exact-v5",
+      "calls": 369,
+      "triangles": 1483834,
+      "activeTiles": 24,
+      "eyeAboveGroundM": 2.05,
+      "nearTiles": 14,
+      "farTiles": 10,
+      "sourcePhotoID": null,
+      "alignment": "Exact V5 baseline XYZ/heading/pitch/FOV; not automatically equal to a calibrated original photo. Prior capture SHA binds baseline."
+    },
+    {
+      "id": "v51-photo-mapillary-4584253471823640",
+      "sha256": "034afc330611dd5e1b6c6a80573c133459c609170d576683b154759beda18044",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "camera": {
+        "position": [
+          45.50795384517106,
+          4.590159076903421,
+          -81.09824041501984
+        ],
+        "fov": 53,
+        "yaw": 0.05288347633542756,
+        "pitch": 0
+      },
+      "category": "v51-exact-v5",
+      "calls": 615,
+      "triangles": 1874537,
+      "activeTiles": 23,
+      "eyeAboveGroundM": 1.6799999999999997,
+      "nearTiles": 8,
+      "farTiles": 15,
+      "sourcePhotoID": "4584253471823640",
+      "alignment": "Exact V5 baseline XYZ/heading/pitch/FOV; not automatically equal to a calibrated original photo. Prior capture SHA binds baseline."
+    },
+    {
+      "id": "v51-rudaki-road-aligned",
+      "sha256": "c27ac1a18cea96eb47e2062b5664a2f71c63bf6672bf43747af94825add52db1",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "camera": {
+        "position": [
+          31.42,
+          4.3084,
+          -81.1
+        ],
+        "fov": 53,
+        "yaw": 0.05288347633542756,
+        "pitch": 0
+      },
+      "category": "v51-photo-road-aligned",
+      "calls": 600,
+      "triangles": 1616017,
+      "activeTiles": 23,
+      "eyeAboveGroundM": 1.6799999999999997,
+      "nearTiles": 8,
+      "farTiles": 15,
+      "sourcePhotoID": "4584253471823640",
+      "alignment": "Approximate alternative photo-comparison pose; ~14m lateral correction not claimed as accurate GPS. FOV/pitch and camera height uncalibrated. Original raw GPS camera/rendered image remain separate.",
+      "photoCameraAlignment": {
+        "mode": "manual road-aligned comparison, not original camera GPS",
+        "sourceRoadId": 671213668,
+        "offsetM": 14.088,
+        "originalXZ": [
+          45.50795384517106,
+          -81.09824041501984
+        ],
+        "inference": "Photo foreground shows car hood and roadway; raw provider GPS falls on sidewalk. Candidate centerline chosen separately from original; >14m offset not within confirmed GPS error. Orientation unchanged."
+      }
+    },
+    {
+      "id": "v51-tsum-raw-gps",
+      "sha256": "ae310e5ddc9a67a76c23c85ba93296c5a9d9609682529b9c4be3543c7cfe0f71",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "camera": {
+        "position": [
+          -80.52839257778038,
+          12.57192285058776,
+          -743.0195305721996
+        ],
+        "fov": 53,
+        "yaw": -1.8481468165754413,
+        "pitch": 0
+      },
+      "category": "v51-raw-diagnostic",
+      "calls": 306,
+      "triangles": 805188,
+      "activeTiles": 27,
+      "eyeAboveGroundM": 1.6799999999999997,
+      "nearTiles": 12,
+      "farTiles": 15,
+      "sourcePhotoID": "2214274869345916",
+      "alignment": "Provider exact reported GPS + reported heading; ground-relative 1.68m / pitch0 / runtime vertical FOV53 are comparison settings, not calibrated photographic camera. Original GPS might be inaccurate and view may be obstructed."
+    },
+    {
+      "id": "v51-tsum-road-aligned",
+      "sha256": "0e87cb4687f3aad491778165b243eb6f25582b36e2c42848e4b95697f0edca99",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "camera": {
+        "position": [
+          -81.6,
+          13.078031184272609,
+          -758.8
+        ],
+        "fov": 53,
+        "yaw": -1.8481468165754413,
+        "pitch": 0
+      },
+      "category": "v51-photo-road-aligned",
+      "calls": 271,
+      "triangles": 773746,
+      "activeTiles": 27,
+      "eyeAboveGroundM": 1.6799999999999997,
+      "nearTiles": 12,
+      "farTiles": 15,
+      "sourcePhotoID": "2214274869345916",
+      "alignment": "Preserve original provider GPS separately. Approximate road-aligned pose with offset reported; not verified camera extrinsics. Runtime vertical FOV53 differs from original FOV.",
+      "photoCameraAlignment": {
+        "mode": "explicitly approximate road-aligned pose",
+        "originalXZ": [
+          -80.52839257778038,
+          -743.0195305721996
+        ],
+        "offsetM": 15.817,
+        "sourceRoadId": 27564677,
+        "reason": "Original provider GPS inside mapped retail footprint; street-level photo visually depicts road/parking. Nearest approximate aligned point chosen from known Foteh Niyozi roadway geometry, not a survey correction."
+      }
+    },
+    {
+      "id": "v51-sw-apartment-raw-gps",
+      "sha256": "a6cf9e99fe013f4ea8c64dafbcb2108c3ee42ea9ee401be0c8c7faa8c9eabcae",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "camera": {
+        "position": [
+          -102.50826183135537,
+          -9.992688149212995,
+          1111.4219765681164
+        ],
+        "fov": 53,
+        "yaw": 1.9065952684245886,
+        "pitch": 0
+      },
+      "category": "v51-photo-reference",
+      "calls": 99,
+      "triangles": 386248,
+      "activeTiles": 12,
+      "eyeAboveGroundM": 1.6799999999999997,
+      "nearTiles": 7,
+      "farTiles": 5,
+      "sourcePhotoID": "1996908894103938",
+      "alignment": "Provider exact reported GPS + reported heading; ground-relative 1.68m / pitch0 / runtime vertical FOV53 are comparison settings, not calibrated photographic camera. Original GPS might be inaccurate and view may be obstructed."
+    },
+    {
+      "id": "v51-photo-foteh-1116927578",
+      "sha256": "3afee27ed5e97bdef290192c7202d4333f6204b886ef03bd115fe9843ff6c0c3",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "camera": {
+        "position": [
+          -73.10621565812,
+          13.595563644219245,
+          -759.0691722416125
+        ],
+        "fov": 53,
+        "yaw": -1.4763740142620034,
+        "pitch": 0
+      },
+      "category": "v51-exact-v5",
+      "calls": 265,
+      "triangles": 787644,
+      "activeTiles": 25,
+      "eyeAboveGroundM": 1.6799999999999997,
+      "nearTiles": 13,
+      "farTiles": 12,
+      "sourcePhotoID": "1116927578",
+      "alignment": "Exact V5 baseline XYZ/heading/pitch/FOV; not automatically equal to a calibrated original photo. Prior capture SHA binds baseline."
+    },
+    {
+      "id": "v51-museum-elevated-south",
+      "sha256": "1765655d49636dba54aa96e41298d331ac7fd079d98e14bf8b855a7020dff50c",
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "camera": {
+        "position": [
+          -619,
+          38.60102920253599,
+          -739
+        ],
+        "fov": 53,
+        "yaw": 0.09966865249116202,
+        "pitch": -0.1715907134696852
+      },
+      "category": "v51-exact-v5",
+      "calls": 150,
+      "triangles": 667599,
+      "activeTiles": 17,
+      "eyeAboveGroundM": 31,
+      "nearTiles": 14,
+      "farTiles": 3,
+      "sourcePhotoID": null,
+      "alignment": "Exact V5 baseline XYZ/heading/pitch/FOV; not automatically equal to a calibrated original photo. Prior capture SHA binds baseline."
+    }
+  ],
+  "exactV5Pairs": [
+    {
+      "priorId": "v5-photo-underpass-1114098834",
+      "currentId": "v51-photo-underpass-1114098834",
+      "priorSHA256": "4f7941df778c3e74144c0b890fdfe00357ebc6c4b7516ebd0ba05aea5cb90941",
+      "currentSHA256": "c60f7306f168dd1f6bc4da407dad9a82368467dca49e763f56adec17c4229558",
+      "exactXYZDeltaM": 0.0,
+      "exactOrientationDelta": 0.0
+    },
+    {
+      "priorId": "v5-photo-bridge-ramp-1111961594",
+      "currentId": "v51-photo-bridge-ramp-1111961594",
+      "priorSHA256": "995b75ee7ac7ca68fdccae25e5e592bd8ea2ea4f062aab32ca9c9372cd5a640c",
+      "currentSHA256": "f5abf67d12822f2a80b9e08158abbb875cbef47da5a0c4a16d2d1a1ed2117ca9",
+      "exactXYZDeltaM": 0.0,
+      "exactOrientationDelta": 0.0
+    },
+    {
+      "priorId": "v5-match-landmark-opera-street",
+      "currentId": "v51-match-landmark-opera-street",
+      "priorSHA256": "8754c6e1be9bd2bbf2067b0d0e79e00dfd1ba8989bbfac150f6a8ac7b0a00c16",
+      "currentSHA256": "a742ee753176b413b8e6efb29bf77763a9aeff8465d6a37829523194e040acba",
+      "exactXYZDeltaM": 0,
+      "exactOrientationDelta": 0.0
+    },
+    {
+      "priorId": "v5-photo-mapillary-4584253471823640",
+      "currentId": "v51-photo-mapillary-4584253471823640",
+      "priorSHA256": "cf952825ceae12eccf8991f0bbd23b52b677787c050e1afd2e6f9b4d49ccedf7",
+      "currentSHA256": "034afc330611dd5e1b6c6a80573c133459c609170d576683b154759beda18044",
+      "exactXYZDeltaM": 0.0,
+      "exactOrientationDelta": 0.0
+    },
+    {
+      "priorId": "v5-photo-foteh-1116927578",
+      "currentId": "v51-photo-foteh-1116927578",
+      "priorSHA256": "c19afa3310d9157a70dfe4aabf6bc70d0d01cc38e6535113c02bf9f5be8720a1",
+      "currentSHA256": "3afee27ed5e97bdef290192c7202d4333f6204b886ef03bd115fe9843ff6c0c3",
+      "exactXYZDeltaM": 0.0,
+      "exactOrientationDelta": 0.0
+    },
+    {
+      "priorId": "v5-museum-elevated-south",
+      "currentId": "v51-museum-elevated-south",
+      "priorSHA256": "79055c0c59ef21e33508a91c77d8573b88927e2d63b67a9efb7854f3d736e96b",
+      "currentSHA256": "1765655d49636dba54aa96e41298d331ac7fd079d98e14bf8b855a7020dff50c",
+      "exactXYZDeltaM": 0,
+      "exactOrientationDelta": 0.0
+    }
+  ],
+  "zeroJSAndHttpErrors": true,
+  "noExternalRuntimeRequests": true,
+  "softwareGpu": "ANGLE SwiftShader / CPU",
+  "nativePhoneTested": false
+}

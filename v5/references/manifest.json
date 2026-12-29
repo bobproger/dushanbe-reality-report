@@ -1,0 +1,276 @@
+{
+  "schema": "DUSHANBE REALITY V5 safe public geographic-photo-reference registry; IDs/metadata only",
+  "rows": 15033,
+  "shards": 16,
+  "bytes": 4459098,
+  "sourceCsvSHA256": "7126f12ec9fa245d3c89398f45b7d5a86358bccac105adaef0875a61beef77e0",
+  "providers": {
+    "KartaView": 1655,
+    "Mapillary": 13378
+  },
+  "states": {
+    "near-road-aligned": 12891,
+    "review-georegistration": 2142
+  },
+  "visualReview": "not implied for every row",
+  "nominalProviderIDs": 15036,
+  "borderCriterion": {
+    "halfCellMarginM": 0.33,
+    "excluded": 3,
+    "sensitivityMarginM": 0.67,
+    "sensitivityInteriorCount": 15029,
+    "independentPoseSampleCount": 11,
+    "maxVectorTileVsFeatureServiceDifferenceM": 0.601,
+    "notGPSAccuracy": true
+  },
+  "parts": [
+    {
+      "path": "references/part-01.csv",
+      "rows": 1000,
+      "firstRow": 1,
+      "lastRow": 1000,
+      "bytes": 263619,
+      "sha256": "b4d7d57d2629051e039b6227e921445e42dd47d6ade8c0551d5fde0679decdc7",
+      "providerCounts": {
+        "KartaView": 1000
+      },
+      "registrationStates": {
+        "near-road-aligned": 900,
+        "review-georegistration": 100
+      }
+    },
+    {
+      "path": "references/part-02.csv",
+      "rows": 1000,
+      "firstRow": 1001,
+      "lastRow": 2000,
+      "bytes": 270560,
+      "sha256": "bf2e4941bee464c9ca95016f10b51eaa5a79956d96beb463c05b5fbc1985c7d7",
+      "providerCounts": {
+        "KartaView": 655,
+        "Mapillary": 345
+      },
+      "registrationStates": {
+        "near-road-aligned": 848,
+        "review-georegistration": 152
+      }
+    },
+    {
+      "path": "references/part-03.csv",
+      "rows": 1000,
+      "firstRow": 2001,
+      "lastRow": 3000,
+      "bytes": 283299,
+      "sha256": "2195e9c2a75826bb57b25470efb92e15acba34c91bca498ffe7301a3c12f91d7",
+      "providerCounts": {
+        "Mapillary": 1000
+      },
+      "registrationStates": {
+        "near-road-aligned": 926,
+        "review-georegistration": 74
+      }
+    },
+    {
+      "path": "references/part-04.csv",
+      "rows": 1000,
+      "firstRow": 3001,
+      "lastRow": 4000,
+      "bytes": 290907,
+      "sha256": "12ca72a5d6353ee31d806fd6d16794ff179b7ea3d514f00350794708efb7b66b",
+      "providerCounts": {
+        "Mapillary": 1000
+      },
+      "registrationStates": {
+        "near-road-aligned": 905,
+        "review-georegistration": 95
+      }
+    },
+    {
+      "path": "references/part-05.csv",
+      "rows": 1000,
+      "firstRow": 4001,
+      "lastRow": 5000,
+      "bytes": 302827,
+      "sha256": "93fe4304920cc25db45000978bcb6fb256afae5b3113aac8f88727386bdd7f48",
+      "providerCounts": {
+        "Mapillary": 1000
+      },
+      "registrationStates": {
+        "near-road-aligned": 836,
+        "review-georegistration": 164
+      }
+    },
+    {
+      "path": "references/part-06.csv",
+      "rows": 1000,
+      "firstRow": 5001,
+      "lastRow": 6000,
+      "bytes": 302239,
+      "sha256": "39c9a9ba3e63ed5d56d106c959a3e980ec7734ab47284fc0dcc337096ab640e6",
+      "providerCounts": {
+        "Mapillary": 1000
+      },
+      "registrationStates": {
+        "near-road-aligned": 842,
+        "review-georegistration": 158
+      }
+    },
+    {
+      "path": "references/part-07.csv",
+      "rows": 1000,
+      "firstRow": 6001,
+      "lastRow": 7000,
+      "bytes": 301880,
+      "sha256": "7c8a1647000fd0fa4d2aa870f835a202d5fb033c302a4305f2163abae2729f0f",
+      "providerCounts": {
+        "Mapillary": 1000
+      },
+      "registrationStates": {
+        "near-road-aligned": 840,
+        "review-georegistration": 160
+      }
+    },
+    {
+      "path": "references/part-08.csv",
+      "rows": 1000,
+      "firstRow": 7001,
+      "lastRow": 8000,
+      "bytes": 300923,
+      "sha256": "604a489ebb6ff0dd9f3ed5f6e9b1d051e7ab0422bba67efa8d58ee723ef6571f",
+      "providerCounts": {
+        "Mapillary": 1000
+      },
+      "registrationStates": {
+        "near-road-aligned": 852,
+        "review-georegistration": 148
+      }
+    },
+    {
+      "path": "references/part-09.csv",
+      "rows": 1000,
+      "firstRow": 8001,
+      "lastRow": 9000,
+      "bytes": 301822,
+      "sha256": "cba3266ad74ab8754f94080e75376ef86b60b84dfe0c2e4ba19793333ad8b0f4",
+      "providerCounts": {
+        "Mapillary": 1000
+      },
+      "registrationStates": {
+        "near-road-aligned": 842,
+        "review-georegistration": 158
+      }
+    },
+    {
+      "path": "references/part-10.csv",
+      "rows": 1000,
+      "firstRow": 9001,
+      "lastRow": 10000,
+      "bytes": 302905,
+      "sha256": "76701d7335a09c2a91c09daa3144b6178b99c4663e136c149932bf71287e5e93",
+      "providerCounts": {
+        "Mapillary": 1000
+      },
+      "registrationStates": {
+        "near-road-aligned": 845,
+        "review-georegistration": 155
+      }
+    },
+    {
+      "path": "references/part-11.csv",
+      "rows": 1000,
+      "firstRow": 10001,
+      "lastRow": 11000,
+      "bytes": 303251,
+      "sha256": "84de8f8291c4208d7566d7146b4338a2d60997c95f53da88068757f5089c653c",
+      "providerCounts": {
+        "Mapillary": 1000
+      },
+      "registrationStates": {
+        "near-road-aligned": 839,
+        "review-georegistration": 161
+      }
+    },
+    {
+      "path": "references/part-12.csv",
+      "rows": 1000,
+      "firstRow": 11001,
+      "lastRow": 12000,
+      "bytes": 302852,
+      "sha256": "d02147dcc024da1b4dd10a88018ff5b24e415f14a213fbcb1e8d376bd6968ba2",
+      "providerCounts": {
+        "Mapillary": 1000
+      },
+      "registrationStates": {
+        "near-road-aligned": 839,
+        "review-georegistration": 161
+      }
+    },
+    {
+      "path": "references/part-13.csv",
+      "rows": 1000,
+      "firstRow": 12001,
+      "lastRow": 13000,
+      "bytes": 303258,
+      "sha256": "6a1639c1ba0105c19ee3a7ca946d1c10f69291024bde3bef2f8bcd6856f3e6a2",
+      "providerCounts": {
+        "Mapillary": 1000
+      },
+      "registrationStates": {
+        "review-georegistration": 176,
+        "near-road-aligned": 824
+      }
+    },
+    {
+      "path": "references/part-14.csv",
+      "rows": 1000,
+      "firstRow": 13001,
+      "lastRow": 14000,
+      "bytes": 306684,
+      "sha256": "b8f0006d33c46e32b24920696986e60fc197eb3fa9f1689802357f739be2651c",
+      "providerCounts": {
+        "Mapillary": 1000
+      },
+      "registrationStates": {
+        "near-road-aligned": 868,
+        "review-georegistration": 132
+      }
+    },
+    {
+      "path": "references/part-15.csv",
+      "rows": 1000,
+      "firstRow": 14001,
+      "lastRow": 15000,
+      "bytes": 312145,
+      "sha256": "f4bb98a3a78f3ddb98f0e61ad5171b0bf27bd48f9b0561bd3909b63b13160867",
+      "providerCounts": {
+        "Mapillary": 1000
+      },
+      "registrationStates": {
+        "near-road-aligned": 854,
+        "review-georegistration": 146
+      }
+    },
+    {
+      "path": "references/part-16.csv",
+      "rows": 33,
+      "firstRow": 15001,
+      "lastRow": 15033,
+      "bytes": 9927,
+      "sha256": "1aa0b5a9b9446d3d454c7dca75310218bb5853a5bce6afd2ada40fc7ef9ee14e",
+      "providerCounts": {
+        "Mapillary": 33
+      },
+      "registrationStates": {
+        "near-road-aligned": 31,
+        "review-georegistration": 2
+      }
+    }
+  ],
+  "license": {
+    "photoReferences": "CC BY-SA 4.0 per provider; source images not distributed",
+    "OSM": "ODbL 1.0, OpenStreetMap contributors; V3 derived OSM base linked in registry",
+    "ML": "Microsoft Global ML Building Footprints, CDLA-Permissive-2.0; IDs are candidate polygons, not measured facade geometry",
+    "derivedGeographicRegistry": "ODbL 1.0, attribution to OpenStreetMap contributors, Mapillary, KartaView and Microsoft; provider source material retains its own license. The registry contains derived coordinates/IDs/linkage and no coverage vector tiles or photo binaries.",
+    "mapillaryMetadata": "https://help.mapillary.com/hc/en-us/articles/115001777705-OpenStreetMap-compatibility"
+  }
+}

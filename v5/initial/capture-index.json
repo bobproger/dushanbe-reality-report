@@ -1,0 +1,1024 @@
+{
+  "version": "V5 initial (intermediate, before V5.1)",
+  "fingerprint": "6e36d9e53180514800a92b17caf7353382532b822a243d782405db85b41fa092",
+  "count": 20,
+  "categories": {
+    "matched-v4": 13,
+    "landmark-inspection": 1,
+    "photo-reference": 6
+  },
+  "resolution": [
+    1920,
+    1080
+  ],
+  "source": "Actual renderer captured PNG; public JPEG quality95/subsampling 4:4:4/no resize; known bridge and facade defects are retained as evidence",
+  "physicalAndroidTested": false,
+  "frames": [
+    {
+      "id": "v5-match-landmark-palace-east",
+      "number": 1,
+      "filename": "v5-match-landmark-palace-east.png",
+      "category": "matched-v4",
+      "description": "Same V4 absolute camera: landmark-palace-east",
+      "gps": {
+        "lat": 38.57628079909282,
+        "lon": 68.78040477380888
+      },
+      "actualPosition": [
+        -505,
+        6.82632939543574,
+        -231
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -505,
+          6.82632939543574,
+          -231
+        ],
+        "fov": 53,
+        "yaw": 1.5365631304855158,
+        "pitch": 0.07417025453753538
+      },
+      "eyeAboveFinalGroundM": 4.2,
+      "requestedOriginalHeight": 4.2,
+      "quality": "medium",
+      "stats": {
+        "calls": 159,
+        "triangles": 392591,
+        "textures": 157,
+        "geometries": 474,
+        "profile": "medium",
+        "visualVersion": 5
+      },
+      "buildFingerprint": "6e36d9e53180514800a92b17caf7353382532b822a243d782405db85b41fa092",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "8c617e840a1c336e4009f4dd9b958084927b16dac1d9e4c54966a26c6d7e0645",
+      "originalBytes": 3089136,
+      "priorFrameID": "landmark-palace-east",
+      "priorFrameSHA256": "486826c30595492c0ac6558b4188eca50d8b0887a3db94e5b60ae8d74649b85f",
+      "alignment": "exact V4 absolute position and angles",
+      "relativeURL": "screenshots/v5-match-landmark-palace-east.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedJpegSHA256": "456d4c9abcf40cb3edcd3ae16e8515a7882a18060161b38571cdc3012f86b5f8",
+      "publishedJpegBytes": 615988,
+      "gitBlobSHA": "6b6c237dcdae34338b29934862d80c61590573a2"
+    },
+    {
+      "id": "v5-match-landmark-museum-lake",
+      "number": 2,
+      "filename": "v5-match-landmark-museum-lake.png",
+      "category": "matched-v4",
+      "description": "Same V4 absolute camera: landmark-museum-lake",
+      "gps": {
+        "lat": 38.580181418947916,
+        "lon": 68.78002574196557
+      },
+      "actualPosition": [
+        -538,
+        8.091264600269636,
+        -664
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -538,
+          8.091264600269636,
+          -664
+        ],
+        "fov": 53,
+        "yaw": 0.4258504925062415,
+        "pitch": 0.06030499851669356
+      },
+      "eyeAboveFinalGroundM": 2.3999999999999995,
+      "requestedOriginalHeight": 2.3999999999999995,
+      "quality": "medium",
+      "stats": {
+        "calls": 142,
+        "triangles": 343946,
+        "textures": 246,
+        "geometries": 1009,
+        "profile": "medium",
+        "visualVersion": 5
+      },
+      "buildFingerprint": "6e36d9e53180514800a92b17caf7353382532b822a243d782405db85b41fa092",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "72126e1a9dd7cb14eaecb3d78ffb8a4c96cc40b1e49fedfef237a05560880c92",
+      "originalBytes": 2975306,
+      "priorFrameID": "landmark-museum-lake",
+      "priorFrameSHA256": "13655caaedaa26ce36d1ed3734e2d8ec8503680b6eec3d574b0ee9e07fdeb59f",
+      "alignment": "exact V4 absolute position and angles",
+      "relativeURL": "screenshots/v5-match-landmark-museum-lake.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedJpegSHA256": "c4ab5471c7028a757289c59c054a7a0bc2e2adfc592bbda2f4736451ef7ac79a",
+      "publishedJpegBytes": 579705,
+      "gitBlobSHA": "c692ca12722390ac3538ae48364130b7232bf6bd"
+    },
+    {
+      "id": "v5-match-landmark-opera-street",
+      "number": 3,
+      "filename": "v5-match-landmark-opera-street.png",
+      "category": "matched-v4",
+      "description": "Same V4 absolute camera: landmark-opera-street",
+      "gps": {
+        "lat": 38.568083013342,
+        "lon": 68.79418617643945
+      },
+      "actualPosition": [
+        696,
+        0.006310588661721628,
+        679
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          696,
+          0.006310588661721628,
+          679
+        ],
+        "fov": 53,
+        "yaw": -0.6610431688506869,
+        "pitch": 0.21236416866065658
+      },
+      "eyeAboveFinalGroundM": 2.05,
+      "requestedOriginalHeight": 2.05,
+      "quality": "medium",
+      "stats": {
+        "calls": 368,
+        "triangles": 1479708,
+        "textures": 171,
+        "geometries": 545,
+        "profile": "medium",
+        "visualVersion": 5
+      },
+      "buildFingerprint": "6e36d9e53180514800a92b17caf7353382532b822a243d782405db85b41fa092",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "8754c6e1be9bd2bbf2067b0d0e79e00dfd1ba8989bbfac150f6a8ac7b0a00c16",
+      "originalBytes": 2707304,
+      "priorFrameID": "landmark-opera-street",
+      "priorFrameSHA256": "404924ac6694b479d76b3a3d912755d57b48f61257e283b46bd829007f005e2d",
+      "alignment": "exact V4 absolute position and angles",
+      "relativeURL": "screenshots/v5-match-landmark-opera-street.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedJpegSHA256": "59c4086f7d80c500d72ce7ec5b3721bb708030c4928766591b35add757c6da70",
+      "publishedJpegBytes": 547067,
+      "gitBlobSHA": "5af2a738259b906e8bb7edf360403f713d55cf96"
+    },
+    {
+      "id": "v5-match-landmark-antiquities-approach",
+      "number": 4,
+      "filename": "v5-match-landmark-antiquities-approach.png",
+      "category": "matched-v4",
+      "description": "Same V4 absolute camera: landmark-antiquities-approach",
+      "gps": {
+        "lat": 38.566083322967394,
+        "lon": 68.790869947878
+      },
+      "actualPosition": [
+        407,
+        -6.982531115904443,
+        901
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          407,
+          -6.982531115904443,
+          901
+        ],
+        "fov": 53,
+        "yaw": 0.6857295109062863,
+        "pitch": 0.1449380360884954
+      },
+      "eyeAboveFinalGroundM": 2.0999999999999996,
+      "requestedOriginalHeight": 2.0999999999999996,
+      "quality": "medium",
+      "stats": {
+        "calls": 1371,
+        "triangles": 2165833,
+        "textures": 212,
+        "geometries": 1010,
+        "profile": "medium",
+        "visualVersion": 5
+      },
+      "buildFingerprint": "6e36d9e53180514800a92b17caf7353382532b822a243d782405db85b41fa092",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "b26e3932488dc0d6ca903d2d7a182f89ef1a46bb0e17846fc7db4ddfdddd19c3",
+      "originalBytes": 3719656,
+      "priorFrameID": "landmark-antiquities-approach",
+      "priorFrameSHA256": "82e1ac70ed0289e701c4a245bcf55e9509d4ff4d19a34ecd372e2d185c77f33a",
+      "alignment": "exact V4 absolute position and angles",
+      "relativeURL": "screenshots/v5-match-landmark-antiquities-approach.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedJpegSHA256": "d50595b8befa8203ae537e042aac66096b0d96e4a721413d58b21e88f4677f8b",
+      "publishedJpegBytes": 902501,
+      "gitBlobSHA": "018d5a93c66ef0cf75bf9353adbd8613916a01fe"
+    },
+    {
+      "id": "v5-match-match-01-panorama-000",
+      "number": 5,
+      "filename": "v5-match-match-01-panorama-000.png",
+      "category": "matched-v4",
+      "description": "Same V4 absolute camera: match-01-panorama-000",
+      "gps": {
+        "lat": 38.5733984,
+        "lon": 68.7862
+      },
+      "actualPosition": [
+        0,
+        2549.55912484,
+        88.978121
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          0,
+          2549.55912484,
+          88.978121
+        ],
+        "fov": 53,
+        "yaw": 0,
+        "pitch": -1.53589
+      },
+      "eyeAboveFinalGroundM": 2548,
+      "requestedOriginalHeight": 2548,
+      "quality": "medium",
+      "stats": {
+        "calls": 2170,
+        "triangles": 1644868,
+        "textures": 246,
+        "geometries": 1849,
+        "profile": "medium",
+        "visualVersion": 5
+      },
+      "buildFingerprint": "6e36d9e53180514800a92b17caf7353382532b822a243d782405db85b41fa092",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "f9202441bd518dd009812a48b6d11d288108ba8b862aea56acebad7a6d11c051",
+      "originalBytes": 2607309,
+      "priorFrameID": "match-01-panorama-000",
+      "priorFrameSHA256": "6269fa5fbbba36ed7fa9f964c253a67dad70d763eb708acec9c5da789c20384e",
+      "alignment": "exact V4 absolute position and angles",
+      "relativeURL": "screenshots/v5-match-match-01-panorama-000.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedJpegSHA256": "67f19cbb15a9875886bb7c9fa043acbfd50ad27159ab78efa47f60f9f05ca8e1",
+      "publishedJpegBytes": 703721,
+      "gitBlobSHA": "30f6205ad97dec4abc4b8d8ae685c12edb8419af"
+    },
+    {
+      "id": "v5-match-match-16-district-06",
+      "number": 6,
+      "filename": "v5-match-match-16-district-06.png",
+      "category": "matched-v4",
+      "description": "Same V4 absolute camera: match-16-district-06",
+      "gps": {
+        "lat": 38.5674309,
+        "lon": 68.7937933
+      },
+      "actualPosition": [
+        661.767071,
+        31.900286174721366,
+        751.39693
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          661.767071,
+          31.900286174721366,
+          751.39693
+        ],
+        "fov": 53,
+        "yaw": 0.709341,
+        "pitch": -0.32
+      },
+      "eyeAboveFinalGroundM": 37.57976808410371,
+      "requestedOriginalHeight": 37.57976808410371,
+      "quality": "medium",
+      "stats": {
+        "calls": 1574,
+        "triangles": 2452068,
+        "textures": 246,
+        "geometries": 1084,
+        "profile": "medium",
+        "visualVersion": 5
+      },
+      "buildFingerprint": "6e36d9e53180514800a92b17caf7353382532b822a243d782405db85b41fa092",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "1504252878ef2fd01a617767c32e41b2bba4b1333330a65c60ddffaffe79fec5",
+      "originalBytes": 3733905,
+      "priorFrameID": "match-16-district-06",
+      "priorFrameSHA256": "a0e6147c9e21fe892091dbc20c809e5006061aa55126981489f341c7e9504b92",
+      "alignment": "exact V4 absolute position and angles",
+      "relativeURL": "screenshots/v5-match-match-16-district-06.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedJpegSHA256": "ef329d718bd6bfdfbeca4b65887152de84953b249979d44c6d0f43b30774eec3",
+      "publishedJpegBytes": 904403,
+      "gitBlobSHA": "deb3132427ccf8e5c4308af462cf06a329e82830"
+    },
+    {
+      "id": "v5-match-match-26-street-r2c1",
+      "number": 7,
+      "filename": "v5-match-match-26-street-r2c1.png",
+      "category": "matched-v4",
+      "description": "Same V4 absolute camera: match-26-street-r2c1",
+      "gps": {
+        "lat": 38.5781083,
+        "lon": 68.7764016
+      },
+      "actualPosition": [
+        -853.817015,
+        -19.243072950553586,
+        -433.893638
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -853.817015,
+          -19.243072950553586,
+          -433.893638
+        ],
+        "fov": 53,
+        "yaw": -0.359088,
+        "pitch": 0.012
+      },
+      "eyeAboveFinalGroundM": 0.862500517470302,
+      "requestedOriginalHeight": 0.862500517470302,
+      "quality": "medium",
+      "stats": {
+        "calls": 206,
+        "triangles": 266176,
+        "textures": 246,
+        "geometries": 1056,
+        "profile": "medium",
+        "visualVersion": 5
+      },
+      "buildFingerprint": "6e36d9e53180514800a92b17caf7353382532b822a243d782405db85b41fa092",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "a5d8ef9653fc1d1569af171d481d0878b56eea9208616e4527525bba3c1702b9",
+      "originalBytes": 3394613,
+      "priorFrameID": "match-26-street-r2c1",
+      "priorFrameSHA256": "329dd644b07954a5e37a6dff1f780c826abd82316970ad6af58750c3045c40ef",
+      "alignment": "exact V4 absolute position and angles",
+      "relativeURL": "screenshots/v5-match-match-26-street-r2c1.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedJpegSHA256": "e61e6c34eab62e524238204182d71830c5009565ac087cfd927c7791d7c930d0",
+      "publishedJpegBytes": 834339,
+      "gitBlobSHA": "d50144afd853fdb9a193a5cee2f620a637791048"
+    },
+    {
+      "id": "v5-match-photo-KV07-1111961806",
+      "number": 8,
+      "filename": "v5-match-photo-KV07-1111961806.png",
+      "category": "matched-v4",
+      "description": "Same V4 absolute camera: photo-KV07-1111961806",
+      "gps": {
+        "lat": 38.57751852521503,
+        "lon": 68.77611989355879
+      },
+      "actualPosition": [
+        -878.372341,
+        -18.844350181703568,
+        -368.429039
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -878.372341,
+          -18.844350181703568,
+          -368.429039
+        ],
+        "fov": 53,
+        "yaw": 2.7186993758315676,
+        "pitch": 0
+      },
+      "eyeAboveFinalGroundM": 1.6799999999999997,
+      "requestedOriginalHeight": 1.6799999999999997,
+      "quality": "medium",
+      "stats": {
+        "calls": 128,
+        "triangles": 231364,
+        "textures": 246,
+        "geometries": 1031,
+        "profile": "medium",
+        "visualVersion": 5
+      },
+      "buildFingerprint": "6e36d9e53180514800a92b17caf7353382532b822a243d782405db85b41fa092",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "8ba3fe791247e0c12f40f1fdecebb3e93d5c5b9f03ad6a51adda75325a047665",
+      "originalBytes": 3217242,
+      "priorFrameID": "photo-KV07-1111961806",
+      "priorFrameSHA256": "9dfc44698951b3e9a8c122760abbf12c626bd610297173e73124145be6805861",
+      "alignment": "exact V4 absolute position and angles",
+      "relativeURL": "screenshots/v5-match-photo-KV07-1111961806.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedJpegSHA256": "c5209bf43f281b3b2f56af790fbdd62dabd6b449212d2c75439f155cafdc842e",
+      "publishedJpegBytes": 779689,
+      "gitBlobSHA": "db84dbcdef3250aa91e6fb50fb551277cc5812c3"
+    },
+    {
+      "id": "v5-match-photo-KV08-1111961910",
+      "number": 9,
+      "filename": "v5-match-photo-KV08-1111961910.png",
+      "category": "matched-v4",
+      "description": "Same V4 absolute camera: photo-KV08-1111961910",
+      "gps": {
+        "lat": 38.57400696780018,
+        "lon": 68.77422503025468
+      },
+      "actualPosition": [
+        -1043.54,
+        -23.95424055188532,
+        21.36
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -1043.54,
+          -23.95424055188532,
+          21.36
+        ],
+        "fov": 53,
+        "yaw": 2.750289835292665,
+        "pitch": 0
+      },
+      "eyeAboveFinalGroundM": 1.6799999999999997,
+      "requestedOriginalHeight": 1.6799999999999997,
+      "quality": "medium",
+      "stats": {
+        "calls": 96,
+        "triangles": 200965,
+        "textures": 246,
+        "geometries": 985,
+        "profile": "medium",
+        "visualVersion": 5
+      },
+      "buildFingerprint": "6e36d9e53180514800a92b17caf7353382532b822a243d782405db85b41fa092",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "e49d92cc057bfedbcad44f6a6e64873282c2495b0a0a48c2425831e900a31a19",
+      "originalBytes": 3471594,
+      "priorFrameID": "photo-KV08-1111961910",
+      "priorFrameSHA256": "ac7d400b15e712284232a904fc8d87ec7a985e6025cfb187848d190d192d8463",
+      "alignment": "exact V4 absolute position and angles",
+      "relativeURL": "screenshots/v5-match-photo-KV08-1111961910.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedJpegSHA256": "de422d56f67e4bfd420c72fdc30e213d82cf7c57c22c69edc4ecb99ff455a343",
+      "publishedJpegBytes": 846347,
+      "gitBlobSHA": "55bc2508319d122f9e8ce0dc7365247ddd27df75"
+    },
+    {
+      "id": "v5-match-photo-KV03-1107667850",
+      "number": 10,
+      "filename": "v5-match-photo-KV03-1107667850.png",
+      "category": "matched-v4",
+      "description": "Same V4 absolute camera: photo-KV03-1107667850",
+      "gps": {
+        "lat": 38.58098096772767,
+        "lon": 68.78405998762365
+      },
+      "actualPosition": [
+        -186.47,
+        9.753512471257425,
+        -752.74
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -186.47,
+          9.753512471257425,
+          -752.74
+        ],
+        "fov": 53,
+        "yaw": -1.5132004614790837,
+        "pitch": 0
+      },
+      "eyeAboveFinalGroundM": 1.6799999999999997,
+      "requestedOriginalHeight": 1.6799999999999997,
+      "quality": "medium",
+      "stats": {
+        "calls": 376,
+        "triangles": 1034846,
+        "textures": 246,
+        "geometries": 1043,
+        "profile": "medium",
+        "visualVersion": 5
+      },
+      "buildFingerprint": "6e36d9e53180514800a92b17caf7353382532b822a243d782405db85b41fa092",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "8eecaf18b168238b645e6115310940188d5255fb135b54173ad6b66a5d147b4b",
+      "originalBytes": 2973206,
+      "priorFrameID": "photo-KV03-1107667850",
+      "priorFrameSHA256": "8eecaf18b168238b645e6115310940188d5255fb135b54173ad6b66a5d147b4b",
+      "alignment": "exact V4 absolute position and angles",
+      "relativeURL": "screenshots/v5-match-photo-KV03-1107667850.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedJpegSHA256": "eb7e88c8e5bee7b4df4420163c57507066d011a59e28dbd9acd093116dd2af46",
+      "publishedJpegBytes": 522989,
+      "gitBlobSHA": "114f0607cd9ae08e319237247e878d80f4977a87"
+    },
+    {
+      "id": "v5-match-photo-KV11-1108973838",
+      "number": 11,
+      "filename": "v5-match-photo-KV11-1108973838.png",
+      "category": "matched-v4",
+      "description": "Same V4 absolute camera: photo-KV11-1108973838",
+      "gps": {
+        "lat": 38.578062882461644,
+        "lon": 68.7915284733356
+      },
+      "actualPosition": [
+        464.315363,
+        12.995139314689668,
+        -428.822026
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          464.315363,
+          12.995139314689668,
+          -428.822026
+        ],
+        "fov": 53,
+        "yaw": -0.06248278722139711,
+        "pitch": 0
+      },
+      "eyeAboveFinalGroundM": 1.6799999999999997,
+      "requestedOriginalHeight": 1.6799999999999997,
+      "quality": "medium",
+      "stats": {
+        "calls": 261,
+        "triangles": 1082954,
+        "textures": 246,
+        "geometries": 1062,
+        "profile": "medium",
+        "visualVersion": 5
+      },
+      "buildFingerprint": "6e36d9e53180514800a92b17caf7353382532b822a243d782405db85b41fa092",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "b86291421910f8eceb34dea1ec69dabd7eef75a735218f0f1e1281b330fb9a59",
+      "originalBytes": 4484317,
+      "priorFrameID": "photo-KV11-1108973838",
+      "priorFrameSHA256": "6541b35d68bc36383247139641c6720fb06a35e80bbb59c894d86c4b7be9036f",
+      "alignment": "exact V4 absolute position and angles",
+      "relativeURL": "screenshots/v5-match-photo-KV11-1108973838.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedJpegSHA256": "bf274d97c5b244e8aae2092fe15338dc940797496ab3de8dc6961b2d8a315c2d",
+      "publishedJpegBytes": 1133171,
+      "gitBlobSHA": "a08ef7dfaeb977561f1cf93d059692af507e884c"
+    },
+    {
+      "id": "v5-match-photo-KV14-1111990154",
+      "number": 12,
+      "filename": "v5-match-photo-KV14-1111990154.png",
+      "category": "matched-v4",
+      "description": "Same V4 absolute camera: photo-KV14-1111990154",
+      "gps": {
+        "lat": 38.57246503400176,
+        "lon": 68.79583104171243
+      },
+      "actualPosition": [
+        839.3,
+        8.404493272634625,
+        192.55
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          839.3,
+          8.404493272634625,
+          192.55
+        ],
+        "fov": 53,
+        "yaw": -0.7377506748180034,
+        "pitch": 0
+      },
+      "eyeAboveFinalGroundM": 1.6800000000000006,
+      "requestedOriginalHeight": 1.6800000000000006,
+      "quality": "medium",
+      "stats": {
+        "calls": 325,
+        "triangles": 1690281,
+        "textures": 246,
+        "geometries": 1007,
+        "profile": "medium",
+        "visualVersion": 5
+      },
+      "buildFingerprint": "6e36d9e53180514800a92b17caf7353382532b822a243d782405db85b41fa092",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "4bfd00690b33506b2db6589636b6cae7f1ac51f064b606626a3d1e972f62a5f2",
+      "originalBytes": 4611567,
+      "priorFrameID": "photo-KV14-1111990154",
+      "priorFrameSHA256": "289569ab52aca81f4d3ae88e2669a15a1a917603c33f222921cb6351667b0262",
+      "alignment": "exact V4 absolute position and angles",
+      "relativeURL": "screenshots/v5-match-photo-KV14-1111990154.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedJpegSHA256": "2999d25e44e5db4077f57ef7cd71c32ee3998540dcb8532b9a7b42ae888ea185",
+      "publishedJpegBytes": 1080731,
+      "gitBlobSHA": "2928ab77a2508f4afabaa436cd1f2a6e1f5d5ba0"
+    },
+    {
+      "id": "v5-match-photo-KV16-1111989946",
+      "number": 13,
+      "filename": "v5-match-photo-KV16-1111989946.png",
+      "category": "matched-v4",
+      "description": "Same V4 absolute camera: photo-KV16-1111989946",
+      "gps": {
+        "lat": 38.56794106714168,
+        "lon": 68.79449479114173
+      },
+      "actualPosition": [
+        722.897376,
+        -0.5525811211898384,
+        694.754675
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          722.897376,
+          -0.5525811211898384,
+          694.754675
+        ],
+        "fov": 53,
+        "yaw": -0.023387411976723893,
+        "pitch": 0
+      },
+      "eyeAboveFinalGroundM": 1.68,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 792,
+        "triangles": 2289227,
+        "textures": 246,
+        "geometries": 1072,
+        "profile": "medium",
+        "visualVersion": 5
+      },
+      "buildFingerprint": "6e36d9e53180514800a92b17caf7353382532b822a243d782405db85b41fa092",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "ebc9792b83134daebacc8f62ea9dbb7126af94d567e1f2f82c8b622dbd54495c",
+      "originalBytes": 3417367,
+      "priorFrameID": "photo-KV16-1111989946",
+      "priorFrameSHA256": "5e525050a3f28e0866173c5f2baf899afe67a8fca71fd091ef8161b01ff89a8c",
+      "alignment": "exact V4 absolute position and angles",
+      "relativeURL": "screenshots/v5-match-photo-KV16-1111989946.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedJpegSHA256": "746af7502816678be2e3fa9605dab07fcb1faf742d1d3d40be17f6cb57dc6ba1",
+      "publishedJpegBytes": 629163,
+      "gitBlobSHA": "acfdd2718cafd145144607531cc7768b5ba364d6"
+    },
+    {
+      "id": "v5-museum-elevated-south",
+      "number": 14,
+      "filename": "v5-museum-elevated-south.png",
+      "category": "landmark-inspection",
+      "description": "National Museum elevated south view (repeat known V4 supplemental pose recipe)",
+      "gps": {
+        "lat": 38.580856996309734,
+        "lon": 68.77909609382121
+      },
+      "actualPosition": [
+        -619,
+        38.60102920253599,
+        -739
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -619,
+          38.60102920253599,
+          -739
+        ],
+        "fov": 53,
+        "yaw": 0.09966865249116202,
+        "pitch": -0.1715907134696852
+      },
+      "eyeAboveFinalGroundM": 31,
+      "requestedOriginalHeight": 31,
+      "quality": "medium",
+      "stats": {
+        "calls": 148,
+        "triangles": 664043,
+        "textures": 176,
+        "geometries": 486,
+        "profile": "medium",
+        "visualVersion": 5
+      },
+      "buildFingerprint": "6e36d9e53180514800a92b17caf7353382532b822a243d782405db85b41fa092",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "79055c0c59ef21e33508a91c77d8573b88927e2d63b67a9efb7854f3d736e96b",
+      "originalBytes": 3232089,
+      "alignment": "target landmark (terrain-adjusted lookAt)",
+      "relativeURL": "screenshots/v5-museum-elevated-south.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedJpegSHA256": "1c5448942493e9d44fe64e5e9ede9b810ef0c077089e8b8cc83ec95a827b3da0",
+      "publishedJpegBytes": 682165,
+      "gitBlobSHA": "4ec69aa81acaf2c0ae1f7c63ce83849d6e1da9b5"
+    },
+    {
+      "id": "v5-photo-hafiz-1111961806",
+      "number": 15,
+      "filename": "v5-photo-hafiz-1111961806.png",
+      "category": "photo-reference",
+      "description": "Hafiz Sherozi: separate 1.68 m camera on same mapped street, width-sensitive comparison",
+      "gps": {
+        "lat": 38.577518554499086,
+        "lon": 68.77611990852151
+      },
+      "actualPosition": [
+        -878.3710368030463,
+        -18.844336370211245,
+        -368.43228960543405
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -878.3710368030463,
+          -18.844336370211245,
+          -368.43228960543405
+        ],
+        "fov": 53,
+        "yaw": 2.7186993758315676,
+        "pitch": 0
+      },
+      "eyeAboveFinalGroundM": 1.6799999999999997,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 128,
+        "triangles": 231364,
+        "textures": 244,
+        "geometries": 1016,
+        "profile": "medium",
+        "visualVersion": 5
+      },
+      "buildFingerprint": "6e36d9e53180514800a92b17caf7353382532b822a243d782405db85b41fa092",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "43eb490f15deb8bf165492c8700b326ee48f190febefe17e09e3628a0f864816",
+      "originalBytes": 3217795,
+      "alignment": "requested ground-relative camera",
+      "relativeURL": "screenshots/v5-photo-hafiz-1111961806.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedJpegSHA256": "f6ea4955ec0d2e2c8bb76aa53c9411f53157268bba1e11ba235aa8d2d068a245",
+      "publishedJpegBytes": 779201,
+      "gitBlobSHA": "e1495383d0d436126bde59b2f8d010a48acd222f"
+    },
+    {
+      "id": "v5-photo-hafiz-1111961910",
+      "number": 16,
+      "filename": "v5-photo-hafiz-1111961910.png",
+      "category": "photo-reference",
+      "description": "Hafiz Sherozi: separate 1.68 m camera on same mapped street, width-sensitive comparison",
+      "gps": {
+        "lat": 38.57397950016879,
+        "lon": 68.7743124100762
+      },
+      "actualPosition": [
+        -1035.925816684287,
+        -24.046510551788277,
+        24.41009809427498
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -1035.925816684287,
+          -24.046510551788277,
+          24.41009809427498
+        ],
+        "fov": 53,
+        "yaw": 2.750289835292665,
+        "pitch": 0
+      },
+      "eyeAboveFinalGroundM": 1.6799999999999997,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 96,
+        "triangles": 205566,
+        "textures": 244,
+        "geometries": 1010,
+        "profile": "medium",
+        "visualVersion": 5
+      },
+      "buildFingerprint": "6e36d9e53180514800a92b17caf7353382532b822a243d782405db85b41fa092",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "5d9fe967cc7175cb0976d9075c13260cb93305bbedb59340f5274e8d1b9f35d2",
+      "originalBytes": 3123905,
+      "alignment": "requested ground-relative camera",
+      "relativeURL": "screenshots/v5-photo-hafiz-1111961910.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedJpegSHA256": "08d74f3517998efd5dd5ac5c8967646d8bdf3a87925104307d98ece458bfc859",
+      "publishedJpegBytes": 769781,
+      "gitBlobSHA": "ff95d9765934a78495f0e1e49997785d4f6e5e91"
+    },
+    {
+      "id": "v5-photo-mapillary-4584253471823640",
+      "number": 17,
+      "filename": "v5-photo-mapillary-4584253471823640.png",
+      "category": "photo-reference",
+      "description": "Rudaki station / 2026 Mapillary camera",
+      "gps": {
+        "lat": 38.574930565063,
+        "lon": 68.786722225642
+      },
+      "actualPosition": [
+        45.50795384517106,
+        4.590159076903421,
+        -81.09824041501984
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          45.50795384517106,
+          4.590159076903421,
+          -81.09824041501984
+        ],
+        "fov": 53,
+        "yaw": 0.05288347633542756,
+        "pitch": 0
+      },
+      "eyeAboveFinalGroundM": 1.6799999999999997,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 613,
+        "triangles": 1865656,
+        "textures": 240,
+        "geometries": 1027,
+        "profile": "medium",
+        "visualVersion": 5
+      },
+      "buildFingerprint": "6e36d9e53180514800a92b17caf7353382532b822a243d782405db85b41fa092",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "cf952825ceae12eccf8991f0bbd23b52b677787c050e1afd2e6f9b4d49ccedf7",
+      "originalBytes": 4111957,
+      "alignment": "requested ground-relative camera",
+      "relativeURL": "screenshots/v5-photo-mapillary-4584253471823640.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedJpegSHA256": "de9394069e7925bbd2d90cb6797c83db2d1b963539186733379d92e4dd8425c7",
+      "publishedJpegBytes": 1044009,
+      "gitBlobSHA": "0580e74d84a0a94cee7b8de27ac0a5fa56ef06b7"
+    },
+    {
+      "id": "v5-photo-underpass-1114098834",
+      "number": 18,
+      "filename": "v5-photo-underpass-1114098834.png",
+      "category": "photo-reference",
+      "description": "Northwest Khvaydullaev facing south to grade-separated overpass",
+      "gps": {
+        "lat": 38.583967,
+        "lon": 68.774611
+      },
+      "actualPosition": [
+        -1009.7658194887651,
+        -12.5063650188889,
+        -1084.2735663850247
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -1009.7658194887651,
+          -12.5063650188889,
+          -1084.2735663850247
+        ],
+        "fov": 53,
+        "yaw": 3.1031954100459185,
+        "pitch": 0
+      },
+      "eyeAboveFinalGroundM": 1.6799999999999997,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 93,
+        "triangles": 129013,
+        "textures": 244,
+        "geometries": 1000,
+        "profile": "medium",
+        "visualVersion": 5
+      },
+      "buildFingerprint": "6e36d9e53180514800a92b17caf7353382532b822a243d782405db85b41fa092",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "4f7941df778c3e74144c0b890fdfe00357ebc6c4b7516ebd0ba05aea5cb90941",
+      "originalBytes": 2721828,
+      "alignment": "requested ground-relative camera",
+      "relativeURL": "screenshots/v5-photo-underpass-1114098834.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedJpegSHA256": "90a94563b36fef05b7e9ccadeb3cbc571812e14fc0281626b58d6216dd5ca09c",
+      "publishedJpegBytes": 492342,
+      "gitBlobSHA": "130a7a9ec10deba14bc95af947319026ca50d636"
+    },
+    {
+      "id": "v5-photo-bridge-ramp-1111961594",
+      "number": 19,
+      "filename": "v5-photo-bridge-ramp-1111961594.png",
+      "category": "photo-reference",
+      "description": "NW raised bridge ramp northbound; inspect rail and grade",
+      "gps": {
+        "lat": 38.583081,
+        "lon": 68.774706
+      },
+      "actualPosition": [
+        -1001.5006404207348,
+        -12.291535190558903,
+        -985.9198403672075
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -1001.5006404207348,
+          -12.291535190558903,
+          -985.9198403672075
+        ],
+        "fov": 53,
+        "yaw": -0.0647517152489896,
+        "pitch": 0
+      },
+      "eyeAboveFinalGroundM": 1.6799999999999997,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 46,
+        "triangles": 113459,
+        "textures": 244,
+        "geometries": 959,
+        "profile": "medium",
+        "visualVersion": 5
+      },
+      "buildFingerprint": "6e36d9e53180514800a92b17caf7353382532b822a243d782405db85b41fa092",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "995b75ee7ac7ca68fdccae25e5e592bd8ea2ea4f062aab32ca9c9372cd5a640c",
+      "originalBytes": 2873645,
+      "alignment": "requested ground-relative camera",
+      "relativeURL": "screenshots/v5-photo-bridge-ramp-1111961594.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedJpegSHA256": "af57101fcb3a4ad5d329d315d52f7c390c5ddba98d452c0b4a21228ec492a23c",
+      "publishedJpegBytes": 521906,
+      "gitBlobSHA": "e8e5e7fe3f2f38fa1eea72d358917a5504e372ea"
+    },
+    {
+      "id": "v5-photo-foteh-1116927578",
+      "number": 20,
+      "filename": "v5-photo-foteh-1116927578.png",
+      "category": "photo-reference",
+      "description": "Foteh Niyozi diverse actual shopfronts / shaded street",
+      "gps": {
+        "lat": 38.581038,
+        "lon": 68.785361
+      },
+      "actualPosition": [
+        -73.10621565812,
+        13.595563644219245,
+        -759.0691722416125
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -73.10621565812,
+          13.595563644219245,
+          -759.0691722416125
+        ],
+        "fov": 53,
+        "yaw": -1.4763740142620034,
+        "pitch": 0
+      },
+      "eyeAboveFinalGroundM": 1.6799999999999997,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 259,
+        "triangles": 765491,
+        "textures": 246,
+        "geometries": 1048,
+        "profile": "medium",
+        "visualVersion": 5
+      },
+      "buildFingerprint": "6e36d9e53180514800a92b17caf7353382532b822a243d782405db85b41fa092",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "c19afa3310d9157a70dfe4aabf6bc70d0d01cc38e6535113c02bf9f5be8720a1",
+      "originalBytes": 3116562,
+      "alignment": "requested ground-relative camera",
+      "relativeURL": "screenshots/v5-photo-foteh-1116927578.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedJpegSHA256": "17f77540fb12af748b21b587e6cebe379ea7f25131ccc8f1916a3c1690fd07fb",
+      "publishedJpegBytes": 585140,
+      "gitBlobSHA": "2b018e0c3a2ee3ad86693d08f503330abdfc3810"
+    }
+  ]
+}

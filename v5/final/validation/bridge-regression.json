@@ -1,0 +1,231 @@
+{
+  "scope": "Actual V5.1 CPU bridge construction from mapped geography and core wires. Estimated widths/clearance, not engineering survey.",
+  "manifestSHA256": "4b5cd1338ea8847d17baeb17dd6331cb665d4b6633664c1dc585191ae7052c0d",
+  "checks": {
+    "bothMappedBridgeWays": true,
+    "closedSlabs": true,
+    "clearLowerRoads": true,
+    "safeSupports": true,
+    "mainApproachesJoined": true,
+    "actualTaggedWires": true,
+    "walkwayTapersBothEnds": true,
+    "integratedV51Only": true
+  },
+  "mainFragments": [
+    {
+      "tile": "r00c00",
+      "id": 1594890694,
+      "bridge": "yes",
+      "layer": "1",
+      "originalWidth": 13.4,
+      "renderWidth": 12.1,
+      "points": 2,
+      "slab": 0.88
+    },
+    {
+      "tile": "r00c00",
+      "id": 1597218394,
+      "bridge": "yes",
+      "layer": "1",
+      "originalWidth": 13.4,
+      "renderWidth": 12.1,
+      "points": 2,
+      "slab": 0.88
+    }
+  ],
+  "crossings": [
+    {
+      "upper": 1594890694,
+      "lower": 201618919,
+      "x": -1005.974788270033,
+      "z": -1018.3260889530299,
+      "deckY": -6.833067282715361,
+      "bottomY": -7.713067282715361,
+      "lowerRoadY": -12.700772883776658,
+      "clearanceM": 4.987705601061297
+    },
+    {
+      "upper": 1594890694,
+      "lower": 666188755,
+      "x": -1012.6216280973158,
+      "z": -1018.6460542652273,
+      "deckY": -6.833067282715361,
+      "bottomY": -7.713067282715361,
+      "lowerRoadY": -12.591329555776671,
+      "clearanceM": 4.87826227306131
+    },
+    {
+      "upper": 1597218394,
+      "lower": 201618919,
+      "x": -1005.4325707934919,
+      "z": -1030.6196489355616,
+      "deckY": -6.833067282715361,
+      "bottomY": -7.713067282715361,
+      "lowerRoadY": -12.730854198765229,
+      "clearanceM": 5.017786916049868
+    },
+    {
+      "upper": 1597218394,
+      "lower": 666188755,
+      "x": -1012.1156599357682,
+      "z": -1030.9133001082741,
+      "deckY": -6.833067282715361,
+      "bottomY": -7.713067282715361,
+      "lowerRoadY": -12.565124193789668,
+      "clearanceM": 4.852056911074307
+    }
+  ],
+  "supportTiles": [
+    {
+      "id": "r00c00",
+      "parts": 105,
+      "kinds": [
+        "bridge abutment",
+        "photo-visible retaining wall",
+        "glazed bay plinth",
+        "glazed bay back",
+        "glazed bay pier"
+      ]
+    }
+  ],
+  "deckSamples": [
+    {
+      "tile": "r00c00",
+      "road": 1594890694,
+      "faces": 6,
+      "topY": -6.855067282715361,
+      "bottomY": -7.713067282715361,
+      "verticalThickness": 0.8579999999999997,
+      "windingOK": true
+    },
+    {
+      "tile": "r00c00",
+      "road": 1597218394,
+      "faces": 6,
+      "topY": -6.855067282715361,
+      "bottomY": -7.713067282715361,
+      "verticalThickness": 0.8579999999999997,
+      "windingOK": true
+    }
+  ],
+  "approachConnections": [
+    {
+      "upper": 1594890694,
+      "approach": 23344844,
+      "coordinate": [
+        -970.08567,
+        -1016.59846
+      ],
+      "heightGapM": 0
+    },
+    {
+      "upper": 1594890694,
+      "approach": 30684005,
+      "coordinate": [
+        -970.08567,
+        -1016.59846
+      ],
+      "heightGapM": 8.881784197001252e-16
+    },
+    {
+      "upper": 1594890694,
+      "approach": 1597220715,
+      "coordinate": [
+        -1054.24607,
+        -1020.64977
+      ],
+      "heightGapM": 0
+    },
+    {
+      "upper": 1597218394,
+      "approach": 23426297,
+      "coordinate": [
+        -969.53523,
+        -1029.04234
+      ],
+      "heightGapM": 0
+    },
+    {
+      "upper": 1597218394,
+      "approach": 30684027,
+      "coordinate": [
+        -969.53523,
+        -1029.04234
+      ],
+      "heightGapM": 8.881784197001252e-16
+    },
+    {
+      "upper": 1597218394,
+      "approach": 1589493960,
+      "coordinate": [
+        -1053.3993,
+        -1032.72728
+      ],
+      "heightGapM": 0
+    }
+  ],
+  "warnings": [],
+  "wires": {
+    "status": {
+      "wireWayIDs": [
+        671213668,
+        1425281641
+      ],
+      "representativeContactHeightM": 5.65,
+      "estimatedWireLengthM": 859,
+      "observations": "overhead parallel lines in June 19 2026 photo and multiple 2020 street frames; placements inferred"
+    },
+    "meshes": 2,
+    "triangles": 5900,
+    "wireNonfinite": 0
+  },
+  "totals": {
+    "bridgeTiles": 1,
+    "slabFaces": 12,
+    "nonfinite": 0,
+    "windingErrors": 0,
+    "supports": 105,
+    "supportViolations": 0,
+    "underpassFaces": 6358,
+    "supportKinds": {
+      "bridge abutment": 38,
+      "photo-visible retaining wall": 39,
+      "glazed bay plinth": 7,
+      "glazed bay back": 7,
+      "glazed bay pier": 14
+    }
+  },
+  "walkwayFade": {
+    "eastGapM": 0,
+    "westGapM": 0,
+    "centralGapM": 5.979194763830053
+  },
+  "integrated": [
+    {
+      "visualV51": false,
+      "changedInput": false,
+      "supportCount": 0,
+      "triangles": 3940,
+      "bridgeMeshes": [],
+      "released": true
+    },
+    {
+      "visualV51": true,
+      "changedInput": false,
+      "supportCount": 105,
+      "triangles": 16646,
+      "bridgeMeshes": [
+        {
+          "name": "r00c00 / v51BridgeConcrete",
+          "triangles": 792
+        },
+        {
+          "name": "r00c00 / v51RetainingStone",
+          "triangles": 3298
+        }
+      ],
+      "released": true
+    }
+  ],
+  "pass": true
+}
