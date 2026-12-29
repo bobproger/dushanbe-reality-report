@@ -1,0 +1,2480 @@
+{
+  "version": "V4",
+  "fingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+  "summary": {
+    "count": 50,
+    "categories": {
+      "matched-v3": 12,
+      "reference-camera": 18,
+      "landmark": 5,
+      "additional-v3": 15
+    },
+    "originalPNGBytes": 172606852,
+    "publicJPEGBytes": 37926268,
+    "qaPass": true,
+    "source": "Actual Three.js WebGL2 canvas; actual captures verified before JPEG conversion",
+    "nativeResolution": [
+      1920,
+      1080
+    ],
+    "nativeAndroidTested": false,
+    "jpeg": {
+      "quality": 95,
+      "subsampling": "4:4:4",
+      "lossy": true,
+      "resize": false
+    }
+  },
+  "frames": [
+    {
+      "id": "match-01-panorama-000",
+      "number": 1,
+      "filename": "match-01-panorama-000.png",
+      "category": "matched-v3",
+      "description": "Весь участок 5 км²: азимут положения камеры 0°, наклон 88°.",
+      "gps": {
+        "lat": 38.5733984,
+        "lon": 68.7862
+      },
+      "actualPosition": [
+        0,
+        2549.55912484,
+        88.978121
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          0,
+          2549.55912484,
+          88.978121
+        ],
+        "fov": 53,
+        "yaw": 0,
+        "pitch": -1.53589
+      },
+      "eyeAboveFinalGroundM": 2548,
+      "requestedOriginalHeight": 2548,
+      "quality": "medium",
+      "stats": {
+        "calls": 2155,
+        "triangles": 1604103,
+        "textures": 190,
+        "geometries": 1777,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "6269fa5fbbba36ed7fa9f964c253a67dad70d763eb708acec9c5da789c20384e",
+      "originalBytes": 2606372,
+      "relativeURL": "screenshots/match-01-panorama-000.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/match-01-panorama-000.jpg",
+      "publishedJpegSHA256": "3e74c992045359a978769f70d5c7ba73ece200223b4a08760a6188c32fca66fb",
+      "publishedJpegBytes": 702893,
+      "gitBlobSHA": "2c971b9504192bc3f09893df907c513b2bc4ca0f"
+    },
+    {
+      "id": "match-11-district-01",
+      "number": 2,
+      "filename": "match-11-district-01.png",
+      "category": "matched-v3",
+      "description": "Район у «проспект Хафиза Шерози»: высота 23 м над землёй.",
+      "gps": {
+        "lat": 38.5810015,
+        "lon": 68.777021
+      },
+      "actualPosition": [
+        -799.812497,
+        6.4361513726742,
+        -755.061961
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -799.812497,
+          6.4361513726742,
+          -755.061961
+        ],
+        "fov": 53,
+        "yaw": -2.898798,
+        "pitch": -0.26
+      },
+      "eyeAboveFinalGroundM": 20.916521216739785,
+      "requestedOriginalHeight": 23,
+      "quality": "medium",
+      "stats": {
+        "calls": 1148,
+        "triangles": 878560,
+        "textures": 212,
+        "geometries": 968,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "96b49f5ee8555b7fac92a05826ce1eac382d58161be5e7e6404460b75ce99b41",
+      "originalBytes": 3390367,
+      "relativeURL": "screenshots/match-11-district-01.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/match-11-district-01.jpg",
+      "publishedJpegSHA256": "fde682229768ac2d58f57ccb9e404818f3a6e8864c172feaf6e68ddb198186e8",
+      "publishedJpegBytes": 605094,
+      "gitBlobSHA": "176a452cf03ed2d807325ddedbb9d23e8ca066be"
+    },
+    {
+      "id": "match-14-district-04",
+      "number": 3,
+      "filename": "match-14-district-04.png",
+      "category": "matched-v3",
+      "description": "Район у «местный проезд»: высота 42 м над землёй.",
+      "gps": {
+        "lat": 38.5777258,
+        "lon": 68.7963398
+      },
+      "actualPosition": [
+        883.570807,
+        56.140051057771025,
+        -391.437951
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          883.570807,
+          56.140051057771025,
+          -391.437951
+        ],
+        "fov": 53,
+        "yaw": 2.214701,
+        "pitch": -0.35
+      },
+      "eyeAboveFinalGroundM": 41.029668439080496,
+      "requestedOriginalHeight": 42,
+      "quality": "medium",
+      "stats": {
+        "calls": 1382,
+        "triangles": 1773060,
+        "textures": 220,
+        "geometries": 983,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "c589323cee3a3629de97a8842bb00c39039c234d360f4c9419c755359a58c108",
+      "originalBytes": 3556811,
+      "relativeURL": "screenshots/match-14-district-04.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/match-14-district-04.jpg",
+      "publishedJpegSHA256": "f3a1f6521cf170b5eef602ffc9ee248d0e38fb695eb1d29e0288ced6ec0173bd",
+      "publishedJpegBytes": 844933,
+      "gitBlobSHA": "286b80e3ed0d2d22bb6306c71c37082bcbc1a195"
+    },
+    {
+      "id": "match-16-district-06",
+      "number": 4,
+      "filename": "match-16-district-06.png",
+      "category": "matched-v3",
+      "description": "Район у «проспект Рудаки»: высота 38 м над землёй.",
+      "gps": {
+        "lat": 38.5674309,
+        "lon": 68.7937933
+      },
+      "actualPosition": [
+        661.767071,
+        31.900286174721366,
+        751.39693
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          661.767071,
+          31.900286174721366,
+          751.39693
+        ],
+        "fov": 53,
+        "yaw": 0.709341,
+        "pitch": -0.32
+      },
+      "eyeAboveFinalGroundM": 37.57976808410371,
+      "requestedOriginalHeight": 38,
+      "quality": "medium",
+      "stats": {
+        "calls": 1452,
+        "triangles": 1841271,
+        "textures": 178,
+        "geometries": 991,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "a0e6147c9e21fe892091dbc20c809e5006061aa55126981489f341c7e9504b92",
+      "originalBytes": 3728431,
+      "relativeURL": "screenshots/match-16-district-06.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/match-16-district-06.jpg",
+      "publishedJpegSHA256": "e3baf81bd467d46d62a93aa221c93959cda294a4f16d6e2f1ace3b967e12fc14",
+      "publishedJpegBytes": 902697,
+      "gitBlobSHA": "002836212f65bd5cc4d36902c29cec2bc91fdf30"
+    },
+    {
+      "id": "match-22-street-r1c2",
+      "number": 5,
+      "filename": "match-22-street-r1c2.png",
+      "category": "matched-v3",
+      "description": "Уличный сектор 1/2, «проспект Исмоила Сомони», высота глаз 1,68 м.",
+      "gps": {
+        "lat": 38.5821748,
+        "lon": 68.7822299
+      },
+      "actualPosition": [
+        -345.92812,
+        11.530483677561794,
+        -885.272588
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -345.92812,
+          11.530483677561794,
+          -885.272588
+        ],
+        "fov": 53,
+        "yaw": 3.139538,
+        "pitch": 0.018
+      },
+      "eyeAboveFinalGroundM": 1.748920773900112,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 1507,
+        "triangles": 1820583,
+        "textures": 232,
+        "geometries": 1023,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "6fc31f156529b5106330792ee3be44f764735ada56919efa90eb80b3f63e18bf",
+      "originalBytes": 3377895,
+      "relativeURL": "screenshots/match-22-street-r1c2.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/match-22-street-r1c2.jpg",
+      "publishedJpegSHA256": "42927f91c85bf4b50d2cd85311b8ddbc25723760b0e30a54d136639c3f23ce1e",
+      "publishedJpegBytes": 692941,
+      "gitBlobSHA": "f6dbdfcad45d8b00b38c7fda707fd607aa782c66"
+    },
+    {
+      "id": "match-26-street-r2c1",
+      "number": 6,
+      "filename": "match-26-street-r2c1.png",
+      "category": "matched-v3",
+      "description": "Уличный сектор 2/1, «проспект Хафиза Шерози», высота глаз 1,68 м.",
+      "gps": {
+        "lat": 38.5781083,
+        "lon": 68.7764016
+      },
+      "actualPosition": [
+        -853.817015,
+        -19.243072950553586,
+        -433.893638
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -853.817015,
+          -19.243072950553586,
+          -433.893638
+        ],
+        "fov": 53,
+        "yaw": -0.359088,
+        "pitch": 0.012
+      },
+      "eyeAboveFinalGroundM": 0.862500517470302,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 189,
+        "triangles": 544522,
+        "textures": 205,
+        "geometries": 995,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "329dd644b07954a5e37a6dff1f780c826abd82316970ad6af58750c3045c40ef",
+      "originalBytes": 4389406,
+      "relativeURL": "screenshots/match-26-street-r2c1.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/match-26-street-r2c1.jpg",
+      "publishedJpegSHA256": "b926535f4789fb42c032d5607ac70c6428bd7d1e0e91cf8c210f72dff2b4511f",
+      "publishedJpegBytes": 1090094,
+      "gitBlobSHA": "705df5394c0a4a294e7e4228b629ad439112f93d"
+    },
+    {
+      "id": "match-28-street-r2c3",
+      "number": 7,
+      "filename": "match-28-street-r2c3.png",
+      "category": "matched-v3",
+      "description": "Уличный сектор 2/3, «пешеходная дорожка», высота глаз 1,68 м.",
+      "gps": {
+        "lat": 38.5781555,
+        "lon": 68.7861811
+      },
+      "actualPosition": [
+        -1.64349,
+        10.35392239837242,
+        -439.084665
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -1.64349,
+          10.35392239837242,
+          -439.084665
+        ],
+        "fov": 53,
+        "yaw": 3.138897,
+        "pitch": -0.018
+      },
+      "eyeAboveFinalGroundM": 1.761918473638998,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 1383,
+        "triangles": 1986828,
+        "textures": 233,
+        "geometries": 996,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "822d7d82ef4021cb7583bd4f58e49ae5e54ebcc0abbd53a19bfbdd3e3e90c215",
+      "originalBytes": 4299738,
+      "relativeURL": "screenshots/match-28-street-r2c3.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/match-28-street-r2c3.jpg",
+      "publishedJpegSHA256": "3fc644af6f0751859bfdf2dd0e1785121ccc6ba97efaeec7d8064a799ed8c34b",
+      "publishedJpegBytes": 1121152,
+      "gitBlobSHA": "80085d7b3bb2ce8496a632dd790823b5722d5c6b"
+    },
+    {
+      "id": "match-31-street-r3c1",
+      "number": 8,
+      "filename": "match-31-street-r3c1.png",
+      "category": "matched-v3",
+      "description": "Уличный сектор 3/1, «пешеходная дорожка», высота глаз 1,68 м.",
+      "gps": {
+        "lat": 38.5743105,
+        "lon": 68.7760032
+      },
+      "actualPosition": [
+        -888.57689,
+        -19.989462290762788,
+        -12.310086
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -888.57689,
+          -19.989462290762788,
+          -12.310086
+        ],
+        "fov": 53,
+        "yaw": -0.337245,
+        "pitch": 0.012
+      },
+      "eyeAboveFinalGroundM": 1.6823866781189452,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 141,
+        "triangles": 284630,
+        "textures": 212,
+        "geometries": 954,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "a4928f52152564730a7d4f55c781e7d22629de0e4e95c3f92cb2200d39b1772e",
+      "originalBytes": 4760791,
+      "relativeURL": "screenshots/match-31-street-r3c1.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/match-31-street-r3c1.jpg",
+      "publishedJpegSHA256": "f18dd7d5ffb6c9892002ddb30214546df012d1260924abbbabd99ebe16b7b771",
+      "publishedJpegBytes": 1281927,
+      "gitBlobSHA": "ab7c08ff386383060fd22ee4a11ebbd85ed3e8d3"
+    },
+    {
+      "id": "match-33-street-r3c3",
+      "number": 9,
+      "filename": "match-33-street-r3c3.png",
+      "category": "matched-v3",
+      "description": "Уличный сектор 3/3, «пешеходная дорожка», высота глаз 1,68 м.",
+      "gps": {
+        "lat": 38.574141,
+        "lon": 68.7861331
+      },
+      "actualPosition": [
+        -5.826669,
+        1.7889244816061096,
+        6.545133
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -5.826669,
+          1.7889244816061096,
+          6.545133
+        ],
+        "fov": 53,
+        "yaw": 3.063785,
+        "pitch": -0.018
+      },
+      "eyeAboveFinalGroundM": 1.68,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 795,
+        "triangles": 2609621,
+        "textures": 255,
+        "geometries": 1050,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "d88b4496c519b9fa0602ea3f9f5f49434fd85f72a162d0bd590093ded370f460",
+      "originalBytes": 3679718,
+      "relativeURL": "screenshots/match-33-street-r3c3.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/match-33-street-r3c3.jpg",
+      "publishedJpegSHA256": "e7f484b2f2e7426f744449eab1825a1d97636b52969aebcdbd85f6e0f0d8e999",
+      "publishedJpegBytes": 878254,
+      "gitBlobSHA": "e380c3a22e0acff8890c257f62d103758ff7c258"
+    },
+    {
+      "id": "match-35-street-r3c5",
+      "number": 10,
+      "filename": "match-35-street-r3c5.png",
+      "category": "matched-v3",
+      "description": "Уличный сектор 3/5, «местный проезд», высота глаз 1,68 м.",
+      "gps": {
+        "lat": 38.5743942,
+        "lon": 68.7962691
+      },
+      "actualPosition": [
+        877.449436,
+        11.910043991634907,
+        -21.602215
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          877.449436,
+          11.910043991634907,
+          -21.602215
+        ],
+        "fov": 53,
+        "yaw": 2.244162,
+        "pitch": -0.004
+      },
+      "eyeAboveFinalGroundM": 1.3795072974651834,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 1110,
+        "triangles": 1718765,
+        "textures": 255,
+        "geometries": 1073,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "9771c3d52559d2ec64e4f2bc784782d6614723a3bba55b30ae582b65c62bbd55",
+      "originalBytes": 3720401,
+      "relativeURL": "screenshots/match-35-street-r3c5.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/match-35-street-r3c5.jpg",
+      "publishedJpegSHA256": "e4d3eaba3c48ffa4ff827a8e06ffe00a5eb5bfca9523f18ce150f550d82ef800",
+      "publishedJpegBytes": 691889,
+      "gitBlobSHA": "92782991c6c486cf81942c4584ce4ebb68264827"
+    },
+    {
+      "id": "match-39-street-r4c4",
+      "number": 11,
+      "filename": "match-39-street-r4c4.png",
+      "category": "matched-v3",
+      "description": "Уличный сектор 4/4, «улица Хусейнзаде», высота глаз 1,68 м.",
+      "gps": {
+        "lat": 38.5700463,
+        "lon": 68.7913072
+      },
+      "actualPosition": [
+        445.087642,
+        -0.534978174376876,
+        461.078591
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          445.087642,
+          -0.534978174376876,
+          461.078591
+        ],
+        "fov": 53,
+        "yaw": 2.260876,
+        "pitch": 0.026
+      },
+      "eyeAboveFinalGroundM": 0.930961475189064,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 291,
+        "triangles": 1204925,
+        "textures": 255,
+        "geometries": 1059,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "c0da3a13133dd51ed4c88de368e8421703331497d7070c0c723c7fda78f513ca",
+      "originalBytes": 3635995,
+      "relativeURL": "screenshots/match-39-street-r4c4.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/match-39-street-r4c4.jpg",
+      "publishedJpegSHA256": "3b80b170afc9ff5af8693a1c9518b3295fe44d462b7533323c4f387a1da0c352",
+      "publishedJpegBytes": 866498,
+      "gitBlobSHA": "9d72563b8e51f1dc70fc7adfc200cde51b83c2c9"
+    },
+    {
+      "id": "match-43-street-r5c3",
+      "number": 12,
+      "filename": "match-43-street-r5c3.png",
+      "category": "matched-v3",
+      "description": "Уличный сектор 5/3, «улица Шарифджона Хусейнзаде», высота глаз 1,68 м.",
+      "gps": {
+        "lat": 38.5664936,
+        "lon": 68.7858841
+      },
+      "actualPosition": [
+        -27.53248,
+        -5.804305747448013,
+        855.469609
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -27.53248,
+          -5.804305747448013,
+          855.469609
+        ],
+        "fov": 53,
+        "yaw": -0.866806,
+        "pitch": -0.018
+      },
+      "eyeAboveFinalGroundM": 2.4604081145371337,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 694,
+        "triangles": 2086654,
+        "textures": 255,
+        "geometries": 1061,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "21807e8984c74ee986759b166a177a161494cc81b8c211e35fbe6e1102d13055",
+      "originalBytes": 3069458,
+      "relativeURL": "screenshots/match-43-street-r5c3.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/match-43-street-r5c3.jpg",
+      "publishedJpegSHA256": "2d33c634f33bbac3c75a9fc0c5591dd52086d1ae3d352b181b4e0fe2ac8be040",
+      "publishedJpegBytes": 592475,
+      "gitBlobSHA": "5ed61ed3733479c23b31b4decf17279ed61c6427"
+    },
+    {
+      "id": "photo-KV01-1108974446",
+      "number": 13,
+      "filename": "photo-KV01-1108974446.png",
+      "category": "reference-camera",
+      "description": "Приближённый GPS-ракурс KartaView KV01 — улица Хувайдуллаева",
+      "gps": {
+        "lat": 38.583008020479454,
+        "lon": 68.77457495431446
+      },
+      "actualPosition": [
+        -1012.92,
+        -12.105745302673753,
+        -977.82
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -1012.92,
+          -12.105745302673753,
+          -977.82
+        ],
+        "fov": 53,
+        "yaw": 3.1201251037902633,
+        "pitch": 0
+      },
+      "eyeAboveFinalGroundM": 1.6799999999999997,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 120,
+        "triangles": 231512,
+        "textures": 255,
+        "geometries": 981,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "f707b307798904266245c42dba74af0f2201d284569f2fa5365d106eaa9f2918",
+      "originalBytes": 3406448,
+      "relativeURL": "screenshots/photo-KV01-1108974446.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/photo-KV01-1108974446.jpg",
+      "publishedJpegSHA256": "a281e8fc6d9a8b52a03cc523565450bac3194c471914440a7c3fb7d5cd5fb2f1",
+      "publishedJpegBytes": 809099,
+      "gitBlobSHA": "2daca81e91f42f090203c071760790c563f533ef"
+    },
+    {
+      "id": "photo-KV02-1108932154",
+      "number": 14,
+      "filename": "photo-KV02-1108932154.png",
+      "category": "reference-camera",
+      "description": "Приближённый GPS-ракурс KartaView KV02 — проспект Исмоила Сомони",
+      "gps": {
+        "lat": 38.583195858520895,
+        "lon": 68.77917158569171
+      },
+      "actualPosition": [
+        -612.402143,
+        4.897288020237466,
+        -998.630784
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -612.402143,
+          4.897288020237466,
+          -998.630784
+        ],
+        "fov": 53,
+        "yaw": -1.647067215107049,
+        "pitch": 0
+      },
+      "eyeAboveFinalGroundM": 1.6800000000000002,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 173,
+        "triangles": 541031,
+        "textures": 255,
+        "geometries": 1003,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "0b831a9b5724ca7c91f108e96e6c89135f080a5369e0073e6f589b934f9ebf60",
+      "originalBytes": 3499902,
+      "relativeURL": "screenshots/photo-KV02-1108932154.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/photo-KV02-1108932154.jpg",
+      "publishedJpegSHA256": "3f3721a965ef01bced35b0f2366e0b0cd546e4d9cc36e65d9560abcc9167928d",
+      "publishedJpegBytes": 738349,
+      "gitBlobSHA": "c02beb47537d005a507fe87a9e7b56af448130d9"
+    },
+    {
+      "id": "photo-KV03-1107667850",
+      "number": 15,
+      "filename": "photo-KV03-1107667850.png",
+      "category": "reference-camera",
+      "description": "Приближённый GPS-ракурс KartaView KV03 — улица Фотех Ниёзи",
+      "gps": {
+        "lat": 38.58098096772767,
+        "lon": 68.78405998762365
+      },
+      "actualPosition": [
+        -186.47,
+        9.753512471257425,
+        -752.74
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -186.47,
+          9.753512471257425,
+          -752.74
+        ],
+        "fov": 53,
+        "yaw": -1.5132004614790837,
+        "pitch": 0
+      },
+      "eyeAboveFinalGroundM": 1.6799999999999997,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 376,
+        "triangles": 1034846,
+        "textures": 255,
+        "geometries": 1061,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "8eecaf18b168238b645e6115310940188d5255fb135b54173ad6b66a5d147b4b",
+      "originalBytes": 2973206,
+      "relativeURL": "screenshots/photo-KV03-1107667850.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/photo-KV03-1107667850.jpg",
+      "publishedJpegSHA256": "eb7e88c8e5bee7b4df4420163c57507066d011a59e28dbd9acd093116dd2af46",
+      "publishedJpegBytes": 522989,
+      "gitBlobSHA": "114f0607cd9ae08e319237247e878d80f4977a87"
+    },
+    {
+      "id": "photo-KV04-1116927662",
+      "number": 16,
+      "filename": "photo-KV04-1116927662.png",
+      "category": "reference-camera",
+      "description": "Приближённый GPS-ракурс KartaView KV04 — service",
+      "gps": {
+        "lat": 38.581184005170584,
+        "lon": 68.78891395694475
+      },
+      "actualPosition": [
+        236.48,
+        13.64171568277163,
+        -775.28
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          236.48,
+          13.64171568277163,
+          -775.28
+        ],
+        "fov": 53,
+        "yaw": -1.4973179652859354,
+        "pitch": 0
+      },
+      "eyeAboveFinalGroundM": 1.6799999999999997,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 181,
+        "triangles": 517570,
+        "textures": 255,
+        "geometries": 1077,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "b86f513ce35fc5bc115d6ba00db3abc0d3f9dac0ef0d3f23894899e0f30bb76c",
+      "originalBytes": 3216608,
+      "relativeURL": "screenshots/photo-KV04-1116927662.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/photo-KV04-1116927662.jpg",
+      "publishedJpegSHA256": "4a4225c3f03dd7d2eaec0fcfe3f0d3cfb9e80fa7df1848de5ae8657832388176",
+      "publishedJpegBytes": 590367,
+      "gitBlobSHA": "64ad5e89d7de13bd913d1f35a79ad005bb4f99fa"
+    },
+    {
+      "id": "photo-KV05-1114569250",
+      "number": 17,
+      "filename": "photo-KV05-1114569250.png",
+      "category": "reference-camera",
+      "description": "Приближённый GPS-ракурс KartaView KV05 — улица Мирзо Турсунзаде",
+      "gps": {
+        "lat": 38.58183897406117,
+        "lon": 68.79374998279704
+      },
+      "actualPosition": [
+        657.86,
+        22.6083618115013,
+        -848.01
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          657.86,
+          22.6083618115013,
+          -848.01
+        ],
+        "fov": 53,
+        "yaw": 2.4780184719815495,
+        "pitch": 0
+      },
+      "eyeAboveFinalGroundM": 1.6799999999999997,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 1521,
+        "triangles": 2126553,
+        "textures": 255,
+        "geometries": 1057,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "687cdaa2f0911f1ee8bf94d6a87443c2ba229e651905b10a95c4ff6146471ae8",
+      "originalBytes": 3223278,
+      "relativeURL": "screenshots/photo-KV05-1114569250.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/photo-KV05-1114569250.jpg",
+      "publishedJpegSHA256": "ff52d31092f5e6ce7101a7893d15cff0fae5aac02c32fed7f2aa43b00fd48fa4",
+      "publishedJpegBytes": 595513,
+      "gitBlobSHA": "b872ca24a38f858829a04f47efc898892067b9d7"
+    },
+    {
+      "id": "photo-KV06-1114098186",
+      "number": 18,
+      "filename": "photo-KV06-1114098186.png",
+      "category": "reference-camera",
+      "description": "Приближённый GPS-ракурс KartaView KV06 — улица Шотемур",
+      "gps": {
+        "lat": 38.57883703805509,
+        "lon": 68.7978539817412
+      },
+      "actualPosition": [
+        1015.5,
+        23.328036117011962,
+        -514.81
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          1015.5,
+          23.328036117011962,
+          -514.81
+        ],
+        "fov": 53,
+        "yaw": 1.555611962302546,
+        "pitch": 0
+      },
+      "eyeAboveFinalGroundM": 1.6799999999999997,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 329,
+        "triangles": 819997,
+        "textures": 255,
+        "geometries": 1050,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "98c37121615ac39354ac048861550609d3d16d1ddea6e0cdf450a54518e40805",
+      "originalBytes": 3509500,
+      "relativeURL": "screenshots/photo-KV06-1114098186.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/photo-KV06-1114098186.jpg",
+      "publishedJpegSHA256": "b42803258a875c125522f72e770feb0e0da4dd11bbe7bad200c1b923538be2e3",
+      "publishedJpegBytes": 699211,
+      "gitBlobSHA": "bdd2c956f68996d91a5a26bd7ab9ce61494be39e"
+    },
+    {
+      "id": "photo-KV07-1111961806",
+      "number": 19,
+      "filename": "photo-KV07-1111961806.png",
+      "category": "reference-camera",
+      "description": "Приближённый GPS-ракурс KartaView KV07 — проспект Хафиза Шерози",
+      "gps": {
+        "lat": 38.57751852521503,
+        "lon": 68.77611989355879
+      },
+      "actualPosition": [
+        -878.372341,
+        -18.844350181703568,
+        -368.429039
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -878.372341,
+          -18.844350181703568,
+          -368.429039
+        ],
+        "fov": 53,
+        "yaw": 2.7186993758315676,
+        "pitch": 0
+      },
+      "eyeAboveFinalGroundM": 1.6799999999999997,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 113,
+        "triangles": 503692,
+        "textures": 211,
+        "geometries": 964,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "9dfc44698951b3e9a8c122760abbf12c626bd610297173e73124145be6805861",
+      "originalBytes": 4548013,
+      "relativeURL": "screenshots/photo-KV07-1111961806.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/photo-KV07-1111961806.jpg",
+      "publishedJpegSHA256": "c7d6102798b732f81896d84758d19c2bdf916d0591548ec93b56079f48155276",
+      "publishedJpegBytes": 1137110,
+      "gitBlobSHA": "b7b291847b28fe9b342e50cbba067ebc751fef62"
+    },
+    {
+      "id": "photo-KV08-1111961910",
+      "number": 20,
+      "filename": "photo-KV08-1111961910.png",
+      "category": "reference-camera",
+      "description": "Приближённый GPS-ракурс KartaView KV08 — проспект Хафиза Шерози",
+      "gps": {
+        "lat": 38.57400696780018,
+        "lon": 68.77422503025468
+      },
+      "actualPosition": [
+        -1043.54,
+        -23.95424055188532,
+        21.36
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -1043.54,
+          -23.95424055188532,
+          21.36
+        ],
+        "fov": 53,
+        "yaw": 2.750289835292665,
+        "pitch": 0
+      },
+      "eyeAboveFinalGroundM": 1.6799999999999997,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 76,
+        "triangles": 450031,
+        "textures": 255,
+        "geometries": 946,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "ac7d400b15e712284232a904fc8d87ec7a985e6025cfb187848d190d192d8463",
+      "originalBytes": 4575947,
+      "relativeURL": "screenshots/photo-KV08-1111961910.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/photo-KV08-1111961910.jpg",
+      "publishedJpegSHA256": "ec2f933d77e848d3a53b18d45a77cd764bdf1b87ad3fb264e1bfa98b99201c50",
+      "publishedJpegBytes": 1078393,
+      "gitBlobSHA": "ac37b83a0b246ac0151fee3dac3e45e1adc4a4bc"
+    },
+    {
+      "id": "photo-KV09-1108932358",
+      "number": 21,
+      "filename": "photo-KV09-1108932358.png",
+      "category": "reference-camera",
+      "description": "Приближённый GPS-ракурс KartaView KV09 — проспект Исмоила Сомони",
+      "gps": {
+        "lat": 38.57768088340949,
+        "lon": 68.78220138376787
+      },
+      "actualPosition": [
+        -348.435408,
+        3.9862213001025717,
+        -386.411408
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -348.435408,
+          3.9862213001025717,
+          -386.411408
+        ],
+        "fov": 53,
+        "yaw": -3.121346834266659,
+        "pitch": 0
+      },
+      "eyeAboveFinalGroundM": 1.6799999999999997,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 850,
+        "triangles": 1288860,
+        "textures": 255,
+        "geometries": 1019,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "1cd8b2850a40a13a8a9a849d12713bba57c434d65af21c1d0c5e7315362d079f",
+      "originalBytes": 3717125,
+      "relativeURL": "screenshots/photo-KV09-1108932358.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/photo-KV09-1108932358.jpg",
+      "publishedJpegSHA256": "d29a90209ae577032450702077eb45357559187e4047ef2d39bf5597438d104a",
+      "publishedJpegBytes": 826263,
+      "gitBlobSHA": "5dde3e296437860a42a5c91d5056164cbd983fb8"
+    },
+    {
+      "id": "photo-KV10-1114098430",
+      "number": 22,
+      "filename": "photo-KV10-1114098430.png",
+      "category": "reference-camera",
+      "description": "Приближённый GPS-ракурс KartaView KV10 — проспект Рудаки",
+      "gps": {
+        "lat": 38.57869402366346,
+        "lon": 68.78656103745703
+      },
+      "actualPosition": [
+        31.46,
+        10.144002900278373,
+        -498.87
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          31.46,
+          10.144002900278373,
+          -498.87
+        ],
+        "fov": 53,
+        "yaw": 1.6992525597416792,
+        "pitch": 0
+      },
+      "eyeAboveFinalGroundM": 1.6799999999999997,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 403,
+        "triangles": 871973,
+        "textures": 255,
+        "geometries": 1052,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "dd24067e12f25b07573151c140369859151360e724091385d2935ffcd309cffe",
+      "originalBytes": 3217534,
+      "relativeURL": "screenshots/photo-KV10-1114098430.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/photo-KV10-1114098430.jpg",
+      "publishedJpegSHA256": "06fea1a5d786e96503fdd9dec8ca049b7bee4367a333ce89e53bb12aee6f3a15",
+      "publishedJpegBytes": 619437,
+      "gitBlobSHA": "d2444afd32325c0ca3f1857f8255b55be931bd26"
+    },
+    {
+      "id": "photo-KV11-1108973838",
+      "number": 23,
+      "filename": "photo-KV11-1108973838.png",
+      "category": "reference-camera",
+      "description": "Приближённый GPS-ракурс KartaView KV11 — улица Пушкина",
+      "gps": {
+        "lat": 38.578062882461644,
+        "lon": 68.7915284733356
+      },
+      "actualPosition": [
+        464.315363,
+        12.995139314689668,
+        -428.822026
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          464.315363,
+          12.995139314689668,
+          -428.822026
+        ],
+        "fov": 53,
+        "yaw": -0.06248278722139711,
+        "pitch": 0
+      },
+      "eyeAboveFinalGroundM": 1.6799999999999997,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 265,
+        "triangles": 1105262,
+        "textures": 255,
+        "geometries": 1054,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "6541b35d68bc36383247139641c6720fb06a35e80bbb59c894d86c4b7be9036f",
+      "originalBytes": 4484316,
+      "relativeURL": "screenshots/photo-KV11-1108973838.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/photo-KV11-1108973838.jpg",
+      "publishedJpegSHA256": "b40e8678a5d8d2018a25e0653b09ca603cf1350c1075efb4aeffc30119b1cdb3",
+      "publishedJpegBytes": 1133195,
+      "gitBlobSHA": "56e6f3693098fb7380870f29ab63835cedef709b"
+    },
+    {
+      "id": "photo-KV12-1107662194",
+      "number": 24,
+      "filename": "photo-KV12-1107662194.png",
+      "category": "reference-camera",
+      "description": "Приближённый GPS-ракурс KartaView KV12 — улица Мирзо Турсунзаде",
+      "gps": {
+        "lat": 38.57768403301766,
+        "lon": 68.79368195470639
+      },
+      "actualPosition": [
+        651.97,
+        16.974933365507532,
+        -386.78
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          651.97,
+          16.974933365507532,
+          -386.78
+        ],
+        "fov": 53,
+        "yaw": 0.0675442420521799,
+        "pitch": 0
+      },
+      "eyeAboveFinalGroundM": 1.6799999999999997,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 310,
+        "triangles": 960269,
+        "textures": 255,
+        "geometries": 1061,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "a85d3fefc80178d7c4c1c9de89759a53c842f11c67b6d1e127ce0461b76b7377",
+      "originalBytes": 3287123,
+      "relativeURL": "screenshots/photo-KV12-1107662194.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/photo-KV12-1107662194.jpg",
+      "publishedJpegSHA256": "e3119c5efcdc8cec6e35da675468e92d6bcfebd861631e5b6ce3cd668253134b",
+      "publishedJpegBytes": 620450,
+      "gitBlobSHA": "1b94a40ecf4ba0e6be937cd856253eb6e5df0b3d"
+    },
+    {
+      "id": "photo-KV13-1116931986",
+      "number": 25,
+      "filename": "photo-KV13-1116931986.png",
+      "category": "reference-camera",
+      "description": "Приближённый GPS-ракурс KartaView KV13 — residential",
+      "gps": {
+        "lat": 38.57534604123749,
+        "lon": 68.79428096524678
+      },
+      "actualPosition": [
+        704.19,
+        12.534815451386399,
+        -127.25
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          704.19,
+          12.534815451386399,
+          -127.25
+        ],
+        "fov": 53,
+        "yaw": -1.5470598489677738,
+        "pitch": 0
+      },
+      "eyeAboveFinalGroundM": 1.6799999999999997,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 164,
+        "triangles": 597039,
+        "textures": 255,
+        "geometries": 1005,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "9ac33775c9934aa74f2d527f5a448d86df73aef9903cf0dccf9bd088553da3c7",
+      "originalBytes": 3074270,
+      "relativeURL": "screenshots/photo-KV13-1116931986.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/photo-KV13-1116931986.jpg",
+      "publishedJpegSHA256": "d49ceb2e565cf2841532321f7bf6a88395101147bd05585bfe374f3478ac8067",
+      "publishedJpegBytes": 541748,
+      "gitBlobSHA": "a2bd674521963c0fa643077d840eaf52829271a7"
+    },
+    {
+      "id": "photo-KV14-1111990154",
+      "number": 26,
+      "filename": "photo-KV14-1111990154.png",
+      "category": "reference-camera",
+      "description": "Приближённый GPS-ракурс KartaView KV14 — улица Пулоди",
+      "gps": {
+        "lat": 38.57246503400176,
+        "lon": 68.79583104171243
+      },
+      "actualPosition": [
+        839.3,
+        8.404493272634625,
+        192.55
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          839.3,
+          8.404493272634625,
+          192.55
+        ],
+        "fov": 53,
+        "yaw": -0.7377506748180034,
+        "pitch": 0
+      },
+      "eyeAboveFinalGroundM": 1.6800000000000006,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 325,
+        "triangles": 1690281,
+        "textures": 255,
+        "geometries": 1007,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "289569ab52aca81f4d3ae88e2669a15a1a917603c33f222921cb6351667b0262",
+      "originalBytes": 4611513,
+      "relativeURL": "screenshots/photo-KV14-1111990154.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/photo-KV14-1111990154.jpg",
+      "publishedJpegSHA256": "800c1e6581dfaacc98716b086d9ef656174cb81c5c3a1551b715fe02207a366a",
+      "publishedJpegBytes": 1080763,
+      "gitBlobSHA": "e76bc9d02dfcca25836364d986f6240b2f939612"
+    },
+    {
+      "id": "photo-KV15-1111990002",
+      "number": 27,
+      "filename": "photo-KV15-1111990002.png",
+      "category": "reference-camera",
+      "description": "Приближённый GPS-ракурс KartaView KV15 — residential",
+      "gps": {
+        "lat": 38.56955402648271,
+        "lon": 68.79375902422258
+      },
+      "actualPosition": [
+        658.76,
+        1.842802873886524,
+        515.71
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          658.76,
+          1.842802873886524,
+          515.71
+        ],
+        "fov": 53,
+        "yaw": -0.06387905062299248,
+        "pitch": 0
+      },
+      "eyeAboveFinalGroundM": 1.68,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 458,
+        "triangles": 1925113,
+        "textures": 255,
+        "geometries": 1068,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "11d99ebe556d573271960be27840cd066289dab50182226bb96adfed575afcef",
+      "originalBytes": 4320287,
+      "relativeURL": "screenshots/photo-KV15-1111990002.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/photo-KV15-1111990002.jpg",
+      "publishedJpegSHA256": "ae67adfa155fe293867cf5c160aa7da0c8906889622deda0de1c406b393cb6fc",
+      "publishedJpegBytes": 1065798,
+      "gitBlobSHA": "ccd94bec520fd32cbe30dec7a203c015ed3a16dc"
+    },
+    {
+      "id": "photo-KV16-1111989946",
+      "number": 28,
+      "filename": "photo-KV16-1111989946.png",
+      "category": "reference-camera",
+      "description": "Приближённый GPS-ракурс KartaView KV16 — улица Нисор Мухаммад",
+      "gps": {
+        "lat": 38.56794106714168,
+        "lon": 68.79449479114173
+      },
+      "actualPosition": [
+        722.897376,
+        -0.5525811211898384,
+        694.754675
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          722.897376,
+          -0.5525811211898384,
+          694.754675
+        ],
+        "fov": 53,
+        "yaw": -0.023387411976723893,
+        "pitch": 0
+      },
+      "eyeAboveFinalGroundM": 1.68,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 606,
+        "triangles": 1398088,
+        "textures": 255,
+        "geometries": 1073,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "5e525050a3f28e0866173c5f2baf899afe67a8fca71fd091ef8161b01ff89a8c",
+      "originalBytes": 3429382,
+      "relativeURL": "screenshots/photo-KV16-1111989946.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/photo-KV16-1111989946.jpg",
+      "publishedJpegSHA256": "4c943ffa439bd9568d6d0a9d295e6be7539c3de9b40555844c47a9959f348ae3",
+      "publishedJpegBytes": 635456,
+      "gitBlobSHA": "6a5eebdc6d6acc08394f5792eb627f35a46a81f6"
+    },
+    {
+      "id": "photo-KV17-1111989750",
+      "number": 29,
+      "filename": "photo-KV17-1111989750.png",
+      "category": "reference-camera",
+      "description": "Приближённый GPS-ракурс KartaView KV17 — 1-й проезд улицы Бофанда",
+      "gps": {
+        "lat": 38.5654955719854,
+        "lon": 68.79218043428949
+      },
+      "actualPosition": [
+        521.217077,
+        -8.801392607278904,
+        966.237978
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          521.217077,
+          -8.801392607278904,
+          966.237978
+        ],
+        "fov": 53,
+        "yaw": -0.855385866402421,
+        "pitch": 0
+      },
+      "eyeAboveFinalGroundM": 1.6799999999999997,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 296,
+        "triangles": 802767,
+        "textures": 255,
+        "geometries": 1076,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "96f547e0f25d100887442006f59f503e97d224d992e31e4bc7ba01653572fa81",
+      "originalBytes": 3428285,
+      "relativeURL": "screenshots/photo-KV17-1111989750.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/photo-KV17-1111989750.jpg",
+      "publishedJpegSHA256": "49dfa6cf6a25e572b30db854584c0906352792f0a42ece358c580c244f4d61c4",
+      "publishedJpegBytes": 623756,
+      "gitBlobSHA": "0792d63a30b8eb3a7b91a459a9dbb2729a621cd6"
+    },
+    {
+      "id": "photo-KV18-1111989914",
+      "number": 30,
+      "filename": "photo-KV18-1111989914.png",
+      "category": "reference-camera",
+      "description": "Приближённый GPS-ракурс KartaView KV18 — проспект Рудаки",
+      "gps": {
+        "lat": 38.56738918958251,
+        "lon": 68.79340710585302
+      },
+      "actualPosition": [
+        628.109578,
+        -4.022868858684686,
+        756.025078
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          628.109578,
+          -4.022868858684686,
+          756.025078
+        ],
+        "fov": 53,
+        "yaw": -2.2237239999659755,
+        "pitch": 0
+      },
+      "eyeAboveFinalGroundM": 1.6799999999999997,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 307,
+        "triangles": 767901,
+        "textures": 255,
+        "geometries": 1034,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "cdce018e01b8e6bf2b8413f7baaf931a675276086b52a83df62acad4e6c7b399",
+      "originalBytes": 2740196,
+      "relativeURL": "screenshots/photo-KV18-1111989914.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/photo-KV18-1111989914.jpg",
+      "publishedJpegSHA256": "f15e0a9fa2f2f8a660b247e79737d9f1be68091aad3df83fe61c908a2b17ce0e",
+      "publishedJpegBytes": 496655,
+      "gitBlobSHA": "84de34a7a80f50affffd1c89e63ce8bc6950a9d4"
+    },
+    {
+      "id": "landmark-palace-east",
+      "number": 31,
+      "filename": "landmark-palace-east.png",
+      "category": "landmark",
+      "description": "Целевой архитектурный осмотр: palace-east",
+      "gps": {
+        "lat": 38.57628079909282,
+        "lon": 68.78040477380888
+      },
+      "actualPosition": [
+        -505,
+        6.82632939543574,
+        -231
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -505,
+          6.82632939543574,
+          -231
+        ],
+        "fov": 53,
+        "yaw": 1.5365631304855158,
+        "pitch": 0.07417025453753538
+      },
+      "eyeAboveFinalGroundM": 4.2,
+      "requestedOriginalHeight": 4.2,
+      "quality": "medium",
+      "stats": {
+        "calls": 162,
+        "triangles": 320851,
+        "textures": 212,
+        "geometries": 965,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "486826c30595492c0ac6558b4188eca50d8b0887a3db94e5b60ae8d74649b85f",
+      "originalBytes": 3053410,
+      "relativeURL": "screenshots/landmark-palace-east.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/landmark-palace-east.jpg",
+      "publishedJpegSHA256": "0bec42667d1b98fc9f80cc6f2a7eb1c93636b011c52970f62512c57d89c996c9",
+      "publishedJpegBytes": 606596,
+      "gitBlobSHA": "e4c0082701b874346928474cca35b1b57f31cbc7"
+    },
+    {
+      "id": "landmark-museum-lake",
+      "number": 32,
+      "filename": "landmark-museum-lake.png",
+      "category": "landmark",
+      "description": "Целевой архитектурный осмотр: museum-lake",
+      "gps": {
+        "lat": 38.580181418947916,
+        "lon": 68.78002574196557
+      },
+      "actualPosition": [
+        -538,
+        8.091264600269636,
+        -664
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -538,
+          8.091264600269636,
+          -664
+        ],
+        "fov": 53,
+        "yaw": 0.4258504925062415,
+        "pitch": 0.06030499851669356
+      },
+      "eyeAboveFinalGroundM": 2.3999999999999995,
+      "requestedOriginalHeight": 2.4,
+      "quality": "medium",
+      "stats": {
+        "calls": 133,
+        "triangles": 188519,
+        "textures": 255,
+        "geometries": 1000,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "13655caaedaa26ce36d1ed3734e2d8ec8503680b6eec3d574b0ee9e07fdeb59f",
+      "originalBytes": 2973462,
+      "relativeURL": "screenshots/landmark-museum-lake.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/landmark-museum-lake.jpg",
+      "publishedJpegSHA256": "10e4a5b016e02c8289d4ab534b24090a25fed0e43fe9e3eaafad23aabcf92710",
+      "publishedJpegBytes": 579817,
+      "gitBlobSHA": "a1046c2e9e2360e2513c275dada88d79a180b44a"
+    },
+    {
+      "id": "landmark-opera-street",
+      "number": 33,
+      "filename": "landmark-opera-street.png",
+      "category": "landmark",
+      "description": "Целевой архитектурный осмотр: opera-street",
+      "gps": {
+        "lat": 38.568083013342,
+        "lon": 68.79418617643945
+      },
+      "actualPosition": [
+        696,
+        0.006310588661721628,
+        679
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          696,
+          0.006310588661721628,
+          679
+        ],
+        "fov": 53,
+        "yaw": -0.6610431688506869,
+        "pitch": 0.21236416866065658
+      },
+      "eyeAboveFinalGroundM": 2.05,
+      "requestedOriginalHeight": 2.05,
+      "quality": "medium",
+      "stats": {
+        "calls": 225,
+        "triangles": 635109,
+        "textures": 255,
+        "geometries": 1048,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "404924ac6694b479d76b3a3d912755d57b48f61257e283b46bd829007f005e2d",
+      "originalBytes": 2720819,
+      "relativeURL": "screenshots/landmark-opera-street.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/landmark-opera-street.jpg",
+      "publishedJpegSHA256": "e2dae1540666f770863c6ef47790e2833040f39b58a6c1a916e53858781d3746",
+      "publishedJpegBytes": 553340,
+      "gitBlobSHA": "3e16caa34d6bf26dcb8c7aee8801c715e7156ed5"
+    },
+    {
+      "id": "landmark-antiquities-approach",
+      "number": 34,
+      "filename": "landmark-antiquities-approach.png",
+      "category": "landmark",
+      "description": "Целевой архитектурный осмотр: antiquities-approach",
+      "gps": {
+        "lat": 38.566083322967394,
+        "lon": 68.790869947878
+      },
+      "actualPosition": [
+        407,
+        -6.982531115904443,
+        901
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          407,
+          -6.982531115904443,
+          901
+        ],
+        "fov": 53,
+        "yaw": 0.6857295109062863,
+        "pitch": 0.1449380360884954
+      },
+      "eyeAboveFinalGroundM": 2.0999999999999996,
+      "requestedOriginalHeight": 2.1,
+      "quality": "medium",
+      "stats": {
+        "calls": 1365,
+        "triangles": 2183840,
+        "textures": 255,
+        "geometries": 1042,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "82e1ac70ed0289e701c4a245bcf55e9509d4ff4d19a34ecd372e2d185c77f33a",
+      "originalBytes": 3678519,
+      "relativeURL": "screenshots/landmark-antiquities-approach.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/landmark-antiquities-approach.jpg",
+      "publishedJpegSHA256": "795bff8d8a4731ca35ed154f8207fcc5fcdccd1cd22c9ee6e5671019fc70ea38",
+      "publishedJpegBytes": 880371,
+      "gitBlobSHA": "845dd58a98d8a013735ed22f12ff1484ac68c6ba"
+    },
+    {
+      "id": "landmark-flagpole",
+      "number": 35,
+      "filename": "landmark-flagpole.png",
+      "category": "landmark",
+      "description": "Целевой архитектурный осмотр: flagpole",
+      "gps": {
+        "lat": 38.57901940602944,
+        "lon": 68.78156364301583
+      },
+      "actualPosition": [
+        -404,
+        12.437680493782093,
+        -535
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -404,
+          12.437680493782093,
+          -535
+        ],
+        "fov": 53,
+        "yaw": 1.5865430566447654,
+        "pitch": 0.5365014764140054
+      },
+      "eyeAboveFinalGroundM": 7.999999999999999,
+      "requestedOriginalHeight": 8,
+      "quality": "medium",
+      "stats": {
+        "calls": 171,
+        "triangles": 571271,
+        "textures": 212,
+        "geometries": 988,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "63bf1f9f16850019759526f86e3b9ce3d61ca415f1365cbf4969f55e5c7b5359",
+      "originalBytes": 1805819,
+      "relativeURL": "screenshots/landmark-flagpole.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/landmark-flagpole.jpg",
+      "publishedJpegSHA256": "efe7284947c94825acc4daff836c78ba89e7b6cbf49be47fe73c613f3ee79909",
+      "publishedJpegBytes": 288963,
+      "gitBlobSHA": "6b2770adf0c6e9978a46711bd5673a6c6660b6d9"
+    },
+    {
+      "id": "additional-03-panorama-042",
+      "number": 36,
+      "filename": "additional-03-panorama-042.png",
+      "category": "additional-v3",
+      "description": "Весь участок 5 км²: азимут положения камеры 42°, наклон 57°.",
+      "gps": {
+        "lat": 38.560513,
+        "lon": 68.8018945
+      },
+      "actualPosition": [
+        1367.927187,
+        3140,
+        1519.237054
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          1367.927187,
+          3140,
+          1519.237054
+        ],
+        "fov": 53,
+        "yaw": 0.733038,
+        "pitch": -0.994838
+      },
+      "eyeAboveFinalGroundM": 3148.017,
+      "requestedOriginalHeight": 3148,
+      "quality": "medium",
+      "stats": {
+        "calls": 2127,
+        "triangles": 1462490,
+        "textures": 255,
+        "geometries": 1843,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "b51fee95f5205b3e2c1edf5ae961dc24cd82412e4cc624e09e1634761c8df5a8",
+      "originalBytes": 1693878,
+      "relativeURL": "screenshots/additional-03-panorama-042.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/additional-03-panorama-042.jpg",
+      "publishedJpegSHA256": "a258fcb0e24a5f22987e2424e797e139b5dedeaa79c3d593794895c8049a85e3",
+      "publishedJpegBytes": 417908,
+      "gitBlobSHA": "f24896752e31afdbca493ab8a25458add2f28ad8"
+    },
+    {
+      "id": "additional-07-panorama-188",
+      "number": 37,
+      "filename": "additional-07-panorama-188.png",
+      "category": "additional-v3",
+      "description": "Весь участок 5 км²: азимут положения камеры 188°, наклон 63°.",
+      "gps": {
+        "lat": 38.586436,
+        "lon": 68.784009
+      },
+      "actualPosition": [
+        -190.895742,
+        2702.972533916002,
+        -1358.293779
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -190.895742,
+          2702.972533916002,
+          -1358.293779
+        ],
+        "fov": 53,
+        "yaw": -3.001966,
+        "pitch": -1.099557
+      },
+      "eyeAboveFinalGroundM": 2692.231835875466,
+      "requestedOriginalHeight": 2692,
+      "quality": "medium",
+      "stats": {
+        "calls": 2127,
+        "triangles": 1462490,
+        "textures": 255,
+        "geometries": 1843,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "b46e4d7ab9b4b111260ae6fd40f8faf19d01b61ad87482a748bca2081238a69e",
+      "originalBytes": 2253430,
+      "relativeURL": "screenshots/additional-07-panorama-188.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/additional-07-panorama-188.jpg",
+      "publishedJpegSHA256": "6eee7da12ba02142370b5473861e73cb658ac51010cff532475c4ea5c94be905",
+      "publishedJpegBytes": 597067,
+      "gitBlobSHA": "fd4d81595b9a9df540ef4c2a3382e5bb9d4a76db"
+    },
+    {
+      "id": "additional-12-district-02",
+      "number": 38,
+      "filename": "additional-12-district-02.png",
+      "category": "additional-v3",
+      "description": "Район у «местный проезд»: высота 34 м над землёй.",
+      "gps": {
+        "lat": 38.5824571,
+        "lon": 68.7833496
+      },
+      "actualPosition": [
+        -248.362164,
+        41.168883639868994,
+        -916.598308
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -248.362164,
+          41.168883639868994,
+          -916.598308
+        ],
+        "fov": 53,
+        "yaw": 2.068688,
+        "pitch": -0.32
+      },
+      "eyeAboveFinalGroundM": 33.59143988846341,
+      "requestedOriginalHeight": 34,
+      "quality": "medium",
+      "stats": {
+        "calls": 318,
+        "triangles": 587765,
+        "textures": 255,
+        "geometries": 1058,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "4227b22c5ff92e08ce130636b7f8a939ba5d938922ed68a92cac3752dc6511da",
+      "originalBytes": 3623281,
+      "relativeURL": "screenshots/additional-12-district-02.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/additional-12-district-02.jpg",
+      "publishedJpegSHA256": "84f20fcfec8494a47eb1cccc33d996053602eed462694a0ca01daa1e8e98982e",
+      "publishedJpegBytes": 781705,
+      "gitBlobSHA": "8c627f3241a231cdd0e8c2da31ec1a139eb9c0c5"
+    },
+    {
+      "id": "additional-13-district-03",
+      "number": 39,
+      "filename": "additional-13-district-03.png",
+      "category": "additional-v3",
+      "description": "Район у «улица Фотех Ниёзи»: высота 28 м над землёй.",
+      "gps": {
+        "lat": 38.5811935,
+        "lon": 68.7911151
+      },
+      "actualPosition": [
+        428.273265,
+        41.51103037012325,
+        -776.337293
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          428.273265,
+          41.51103037012325,
+          -776.337293
+        ],
+        "fov": 53,
+        "yaw": 1.947535,
+        "pitch": -0.3
+      },
+      "eyeAboveFinalGroundM": 27.91580153611263,
+      "requestedOriginalHeight": 28,
+      "quality": "medium",
+      "stats": {
+        "calls": 909,
+        "triangles": 1206963,
+        "textures": 258,
+        "geometries": 1051,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "ba486cd5457e9785a08efad88ad65083f44e84173dc7759b9a09e684b758f3cd",
+      "originalBytes": 3532806,
+      "relativeURL": "screenshots/additional-13-district-03.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/additional-13-district-03.jpg",
+      "publishedJpegSHA256": "2817360da43b2f1635d34e011c64d05293df85a0f1fdaf03ca81f7ae6e4f369d",
+      "publishedJpegBytes": 766168,
+      "gitBlobSHA": "1d4b0616b7ecaf120cdcb7b89d3604f1b7c4cf1e"
+    },
+    {
+      "id": "additional-20-district-10",
+      "number": 40,
+      "filename": "additional-20-district-10.png",
+      "category": "additional-v3",
+      "description": "Район у «пешеходная дорожка»: высота 27 м над землёй.",
+      "gps": {
+        "lat": 38.5757451,
+        "lon": 68.7798882
+      },
+      "actualPosition": [
+        -550.01473,
+        26.839583448573144,
+        -171.540017
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -550.01473,
+          26.839583448573144,
+          -171.540017
+        ],
+        "fov": 53,
+        "yaw": -0.554507,
+        "pitch": -0.32
+      },
+      "eyeAboveFinalGroundM": 26.985895464725935,
+      "requestedOriginalHeight": 27,
+      "quality": "medium",
+      "stats": {
+        "calls": 170,
+        "triangles": 346765,
+        "textures": 258,
+        "geometries": 1024,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "9166b9ee4d6923ba058403c9bffc0e64dc35ce19bf07d9d8420b079b4f1d70d3",
+      "originalBytes": 4137186,
+      "relativeURL": "screenshots/additional-20-district-10.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/additional-20-district-10.jpg",
+      "publishedJpegSHA256": "3cdbd65e646d884b07e98571564e70fcd0f23e00280e407898928f901425c874",
+      "publishedJpegBytes": 932791,
+      "gitBlobSHA": "80ae0ff325de3c3101ce6762267dc6dd2218ed51"
+    },
+    {
+      "id": "additional-23-street-r1c3",
+      "number": 41,
+      "filename": "additional-23-street-r1c3.png",
+      "category": "additional-v3",
+      "description": "Уличный сектор 1/3, «местный проезд», высота глаз 1,68 м.",
+      "gps": {
+        "lat": 38.5821423,
+        "lon": 68.7861598
+      },
+      "actualPosition": [
+        -3.50041,
+        13.993760534521758,
+        -881.654
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -3.50041,
+          13.993760534521758,
+          -881.654
+        ],
+        "fov": 53,
+        "yaw": 3.125207,
+        "pitch": -0.018
+      },
+      "eyeAboveFinalGroundM": 1.4091794897480554,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 1493,
+        "triangles": 1926701,
+        "textures": 258,
+        "geometries": 1063,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "49265a87a61f3cc3e2cd95abe97d388805bc4fc64037cb3188db18592aa6bd86",
+      "originalBytes": 3222623,
+      "relativeURL": "screenshots/additional-23-street-r1c3.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/additional-23-street-r1c3.jpg",
+      "publishedJpegSHA256": "81ec6988b5aaf18c4a0aa6aded6dfe59ef7e59579fff19d8800c84862e6a15ee",
+      "publishedJpegBytes": 564237,
+      "gitBlobSHA": "007dea9be9ae454adbd7eed0ccba48a9bf0a4c68"
+    },
+    {
+      "id": "additional-25-street-r1c5",
+      "number": 42,
+      "filename": "additional-25-street-r1c5.png",
+      "category": "additional-v3",
+      "description": "Уличный сектор 1/5, «улица Гурминджа Завкибекова», высота глаз 1,68 м.",
+      "gps": {
+        "lat": 38.581776,
+        "lon": 68.796236
+      },
+      "actualPosition": [
+        874.478283,
+        25.043492655002574,
+        -841.044219
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          874.478283,
+          25.043492655002574,
+          -841.044219
+        ],
+        "fov": 53,
+        "yaw": 1.609546,
+        "pitch": -0.004
+      },
+      "eyeAboveFinalGroundM": 2.2274077073560434,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 242,
+        "triangles": 710780,
+        "textures": 258,
+        "geometries": 1038,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "e80544b4d7d3574b2308d6dc82f5f713d21e73d9443ad3e126681f8b9b86a07d",
+      "originalBytes": 3262785,
+      "relativeURL": "screenshots/additional-25-street-r1c5.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/additional-25-street-r1c5.jpg",
+      "publishedJpegSHA256": "772c55437f27b836908db9b908be8635c21866cab085cbcaf04f2fd184dec44c",
+      "publishedJpegBytes": 560342,
+      "gitBlobSHA": "d4b7b03c41e4ef1a95a0f37764f2527b4e7ff3c6"
+    },
+    {
+      "id": "additional-29-street-r2c4",
+      "number": 43,
+      "filename": "additional-29-street-r2c4.png",
+      "category": "additional-v3",
+      "description": "Уличный сектор 2/4, «улица Пушкина», высота глаз 1,68 м.",
+      "gps": {
+        "lat": 38.5781312,
+        "lon": 68.7915135
+      },
+      "actualPosition": [
+        463.012501,
+        13.548711574167413,
+        -436.400441
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          463.012501,
+          13.548711574167413,
+          -436.400441
+        ],
+        "fov": 53,
+        "yaw": 3.139331,
+        "pitch": 0.026
+      },
+      "eyeAboveFinalGroundM": 2.0984333033504274,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 745,
+        "triangles": 1545155,
+        "textures": 258,
+        "geometries": 1030,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "c7a784c250b58b5b665c413024652d710862298e9a262b9b5e3944fb8d122527",
+      "originalBytes": 4311868,
+      "relativeURL": "screenshots/additional-29-street-r2c4.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/additional-29-street-r2c4.jpg",
+      "publishedJpegSHA256": "459512dee60ea9c33729e2d99e28875c6cbf3d5e8544165418198eef46ed878d",
+      "publishedJpegBytes": 1185252,
+      "gitBlobSHA": "f03c1e03835ae12ddd66e8197f9066dfc9ecde97"
+    },
+    {
+      "id": "additional-34-street-r3c4",
+      "number": 44,
+      "filename": "additional-34-street-r3c4.png",
+      "category": "additional-v3",
+      "description": "Уличный сектор 3/4, «Улица Пушкина», высота глаз 1,68 м.",
+      "gps": {
+        "lat": 38.5742655,
+        "lon": 68.7915497
+      },
+      "actualPosition": [
+        466.192589,
+        12.096556274901905,
+        -7.28478
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          466.192589,
+          12.096556274901905,
+          -7.28478
+        ],
+        "fov": 53,
+        "yaw": 0.259885,
+        "pitch": 0.026
+      },
+      "eyeAboveFinalGroundM": 2.6279413114674384,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 385,
+        "triangles": 1023517,
+        "textures": 258,
+        "geometries": 1062,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "9d5d3a91631ca71d05c38fa4afabe6723a636ca1745043629ddbbd31e6d1ab7a",
+      "originalBytes": 3499931,
+      "relativeURL": "screenshots/additional-34-street-r3c4.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/additional-34-street-r3c4.jpg",
+      "publishedJpegSHA256": "3ce7e7720eef9b446e56bea88fe0814fba42d7b1432e6708cce6135ab96575da",
+      "publishedJpegBytes": 704725,
+      "gitBlobSHA": "10d0d164d9c108df97c7e33c80e217487dd695f7"
+    },
+    {
+      "id": "additional-38-street-r4c3",
+      "number": 45,
+      "filename": "additional-38-street-r4c3.png",
+      "category": "additional-v3",
+      "description": "Уличный сектор 4/3, «местный проезд», высота глаз 1,68 м.",
+      "gps": {
+        "lat": 38.5704065,
+        "lon": 68.7864792
+      },
+      "actualPosition": [
+        24.327601,
+        2.743593157781182,
+        421.102691
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          24.327601,
+          2.743593157781182,
+          421.102691
+        ],
+        "fov": 53,
+        "yaw": -2.456535,
+        "pitch": -0.018
+      },
+      "eyeAboveFinalGroundM": 2.7651748899340394,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 227,
+        "triangles": 1042551,
+        "textures": 258,
+        "geometries": 1038,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "1ff9d32b1b9f01f8b2a73d566e174edd86d1d6e80a0475fb735fef9dfd3b9849",
+      "originalBytes": 3437753,
+      "relativeURL": "screenshots/additional-38-street-r4c3.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/additional-38-street-r4c3.jpg",
+      "publishedJpegSHA256": "fa964a3cbc16007fa4ace1dec85ecf30592ae3689ec37f5945d29181fdc22f97",
+      "publishedJpegBytes": 702790,
+      "gitBlobSHA": "af8aa7d9567e8e94952081e60ccb2001dbf6359f"
+    },
+    {
+      "id": "additional-44-street-r5c4",
+      "number": 46,
+      "filename": "additional-44-street-r5c4.png",
+      "category": "additional-v3",
+      "description": "Уличный сектор 5/4, «улица Академиков Раджабовых», высота глаз 1,68 м.",
+      "gps": {
+        "lat": 38.5662273,
+        "lon": 68.7912163
+      },
+      "actualPosition": [
+        437.186225,
+        -6.885068619775579,
+        885.015796
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          437.186225,
+          -6.885068619775579,
+          885.015796
+        ],
+        "fov": 53,
+        "yaw": -0.877316,
+        "pitch": 0.026
+      },
+      "eyeAboveFinalGroundM": 1.8908831085665625,
+      "requestedOriginalHeight": 1.68,
+      "quality": "medium",
+      "stats": {
+        "calls": 290,
+        "triangles": 880546,
+        "textures": 258,
+        "geometries": 1061,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "2908fc387aa2ae7cd5a626176586874062f96d7e8c98e97f3d63b1ba85ff1c31",
+      "originalBytes": 3554080,
+      "relativeURL": "screenshots/additional-44-street-r5c4.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/additional-44-street-r5c4.jpg",
+      "publishedJpegSHA256": "0646d38b6cf25a0724e3d55641c070dd98ee33ff69543cf19cda5c3fdba522f6",
+      "publishedJpegBytes": 828941,
+      "gitBlobSHA": "f1ac596d23235847c29200f94a880eccaf30435c"
+    },
+    {
+      "id": "additional-46-edge-north",
+      "number": 47,
+      "filename": "additional-46-edge-north.png",
+      "category": "additional-v3",
+      "description": "Граница участка: север, вид вдоль кромки или с угла внутрь. Высота 34 м.",
+      "gps": {
+        "lat": 38.5841205,
+        "lon": 68.7817763
+      },
+      "actualPosition": [
+        -385.442218,
+        48.166955520565025,
+        -1101.263479
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -385.442218,
+          48.166955520565025,
+          -1101.263479
+        ],
+        "fov": 53,
+        "yaw": -1.853054,
+        "pitch": -0.3
+      },
+      "eyeAboveFinalGroundM": 34.91348919485428,
+      "requestedOriginalHeight": 34,
+      "quality": "medium",
+      "stats": {
+        "calls": 185,
+        "triangles": 475144,
+        "textures": 258,
+        "geometries": 992,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "38be2fec94ef3a0009bfd921bb393abfa86c05e6902b78ad05da531f1a13d44d",
+      "originalBytes": 2892696,
+      "relativeURL": "screenshots/additional-46-edge-north.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/additional-46-edge-north.jpg",
+      "publishedJpegSHA256": "4e73814b51f0fb3257b6adcb5e41df81f29e9a7a483ea2ef76be87f345a270ee",
+      "publishedJpegBytes": 725350,
+      "gitBlobSHA": "1372ccdb77ee3b4af00a33c5b6a85dea6f56e05a"
+    },
+    {
+      "id": "additional-47-edge-east",
+      "number": 48,
+      "filename": "additional-47-edge-east.png",
+      "category": "additional-v3",
+      "description": "Граница участка: восток, вид вдоль кромки или с угла внутрь. Высота 25 м.",
+      "gps": {
+        "lat": 38.5803501,
+        "lon": 68.7988385
+      },
+      "actualPosition": [
+        1101.263479,
+        54.33408921834419,
+        -682.783357
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          1101.263479,
+          54.33408921834419,
+          -682.783357
+        ],
+        "fov": 53,
+        "yaw": 2.83189,
+        "pitch": -0.3
+      },
+      "eyeAboveFinalGroundM": 25.77218184098482,
+      "requestedOriginalHeight": 25,
+      "quality": "medium",
+      "stats": {
+        "calls": 129,
+        "triangles": 369148,
+        "textures": 258,
+        "geometries": 991,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "5bd832ce70b0ff0b0a85dbb09124fecb6d0a6be96322c3e1c2139132eca08c37",
+      "originalBytes": 3095825,
+      "relativeURL": "screenshots/additional-47-edge-east.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/additional-47-edge-east.jpg",
+      "publishedJpegSHA256": "0c8340d69af76eb473a3ba1b5221dcde159dfc2a422c2210dd2af820bdcbf0b5",
+      "publishedJpegBytes": 712743,
+      "gitBlobSHA": "ef59a5087a10284543fb36b8e0325b9fc26fa47c"
+    },
+    {
+      "id": "additional-48-edge-south",
+      "number": 49,
+      "filename": "additional-48-edge-south.png",
+      "category": "additional-v3",
+      "description": "Граница участка: юг, вид вдоль кромки или с угла внутрь. Высота 42 м.",
+      "gps": {
+        "lat": 38.5642792,
+        "lon": 68.791507
+      },
+      "actualPosition": [
+        462.530661,
+        33.13580199205971,
+        1101.263479
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          462.530661,
+          33.13580199205971,
+          1101.263479
+        ],
+        "fov": 53,
+        "yaw": 1.243058,
+        "pitch": -0.3
+      },
+      "eyeAboveFinalGroundM": 42.00521290397241,
+      "requestedOriginalHeight": 42,
+      "quality": "medium",
+      "stats": {
+        "calls": 146,
+        "triangles": 547765,
+        "textures": 258,
+        "geometries": 994,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "d120db1f269ede98eaec24a74eacc7ea6125e91cc9b8c125a62ab16f4ed3343b",
+      "originalBytes": 3034584,
+      "relativeURL": "screenshots/additional-48-edge-south.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/additional-48-edge-south.jpg",
+      "publishedJpegSHA256": "6c8536ad57f86f2ee63f9a7905b90c773875a93a2f95537e3a232a874e2b0fc7",
+      "publishedJpegBytes": 709554,
+      "gitBlobSHA": "3ba2b0a11d74ba6da76b57f12ee2fe847e8c99ba"
+    },
+    {
+      "id": "additional-49-edge-west",
+      "number": 50,
+      "filename": "additional-49-edge-west.png",
+      "category": "additional-v3",
+      "description": "Граница участка: запад, вид вдоль кромки или с угла внутрь. Высота 28 м.",
+      "gps": {
+        "lat": 38.5720168,
+        "lon": 68.773563
+      },
+      "actualPosition": [
+        -1101.263479,
+        -2.3546097655683873,
+        242.277965
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -1101.263479,
+          -2.3546097655683873,
+          242.277965
+        ],
+        "fov": 53,
+        "yaw": -0.309703,
+        "pitch": -0.3
+      },
+      "eyeAboveFinalGroundM": 26.935079345574543,
+      "requestedOriginalHeight": 28,
+      "quality": "medium",
+      "stats": {
+        "calls": 121,
+        "triangles": 480150,
+        "textures": 258,
+        "geometries": 983,
+        "profile": "medium",
+        "visualVersion": 4
+      },
+      "buildFingerprint": "ef68ba980b1cec01cc7022f6eaf561d76c6cafc68f5e17cdf3bd2be2efb3fbf2",
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "originalPngSHA256": "dd35a604ae962d4598959b59bfab61b8bf73a96cfc0cd11cde86d75c5832fb59",
+      "originalBytes": 3343781,
+      "relativeURL": "screenshots/additional-49-edge-west.jpg",
+      "actualCanvasCapture": true,
+      "sourceWidth": 1920,
+      "sourceHeight": 1080,
+      "publishedFile": "screenshots/additional-49-edge-west.jpg",
+      "publishedJpegSHA256": "f931c477ed494593211be3af7ff495c7771cba0c5feca28224021fbcdaca7f7d",
+      "publishedJpegBytes": 742209,
+      "gitBlobSHA": "f63a3b58b72daca0af5efdefa0e67012b6af1edb"
+    }
+  ]
+}

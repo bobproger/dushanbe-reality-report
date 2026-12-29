@@ -1,0 +1,28 @@
+DUSHANBE REALITY V4 — geographic layers; separate from artistic models.
+
+Contains modified Copernicus Sentinel data 2026.
+Sentinel-2C Level 2A, scene S2C_42SVH_20261022_0_L2A, 2026-10-22; accessed via Element 84 Earth Search / Sentinel-2 Cloud-Optimized GeoTIFFs on AWS. Source and crop metadata are in manifest.json.
+https://registry.opendata.aws/sentinel-2-l2a-cogs/
+https://documentation.dataspace.copernicus.eu/FAQ.html
+Source true-color and spectral data reprojected/cropped/resampled; no optical details below nominal 10-meter ground sampling distance claimed.
+
+© ESA WorldCover project 2021 / Contains modified Copernicus Sentinel data (2021) processed by ESA WorldCover consortium.
+ESA WorldCover 10 m 2021 v200, Zanaga et al., DOI 10.5281/zenodo.7254221, CC BY 4.0.
+https://doi.org/10.5281/zenodo.7254221 ; https://creativecommons.org/licenses/by/4.0/
+Categorical map reprojected/cropped; combined with NDVI, OSM and heuristic weights for the visual/vegetation guidance mask. The mask is not an individually surveyed tree inventory.
+
+© OpenStreetMap contributors. OSM data under Open Database License 1.0 (ODbL).
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+Source database extract 2026-12-28T21:21:02Z by Geofabrik; building/road/park/water semantics used in derived masks and independent gap audit. Full underlying OSM derivative geometry and attribution are provided by V3 geodata deliverables.
+
+Microsoft Global ML Building Footprints, 2026-11-12 distribution index, tile 123100201.
+https://github.com/microsoft/GlobalMLBuildingFootprints
+License: CDLA-Permissive-2.0 (license text accompanies the data in CDLA-Permissive-2.0.txt).
+Only optional candidate footprints and audit statistics are derived here. Current existence, source survey date per feature, architecture, and height are NOT known for each candidate. Do not represent candidate polygons as independently verified current buildings or import them into OSM.
+
+Capella Space Open Data, CC BY 4.0; CAPELLA_C15_SP_GEO_HH_20241208171142_20241208171217, 2024-12-08.
+https://support.capellaspace.com/what-is-the-capella-open-data-program ; https://creativecommons.org/licenses/by/4.0/
+Reprojected radar preview used only for evidence in the geographic report, NOT optical or surface-color texture. SAR distortion and timing differences apply. Source details in manifest.json.
+
+No proprietary imagery downloaded; OpenAerialMap query returned only a DEM (no optical photos). See geographic report and manifest.

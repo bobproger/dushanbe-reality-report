@@ -1,0 +1,8 @@
+Vegetation atlas: combines V3 Jacaranda by Rico Cilliers (Poly Haven, CC0-1.0) with original billboard albedo images for Maple and Pine by LOLIPOP (CC BY 4.0), as listed in public/data/assets.json:
+https://polyhaven.com/a/jacaranda_tree
+https://sketchfab.com/3d-models/maple-trees-pack-lowpoly-game-ready-lods-b5d2833c258f4054a01ee2b4ef85adf0
+https://sketchfab.com/3d-models/pine-trees-pack-lowpoly-game-ready-lods-e1e9c07b8e2e445c943fec660beefba2
+Changes: crop/vertical orient/resize and pack three original model views per atlas row. Actual local species not surveyed.
+
+Dushanbe flagpole: actual OSM node 2418169686, mast 165m / flag 30×60m verified at official inaugural ceremony (https://president.tj/node/613). The national flag vector is CC0/public domain at https://commons.wikimedia.org/wiki/File:Flag_of_Tajikistan.svg ; rasterized to 1024×512 with Inkscape. Mast taper and flag wind pose illustrative, not structural survey.
+Exterior brick PBR: Poly Haven brick_wall_02, Dimitrios Savva, CC0; https://polyhaven.com/a/brick_wall_02 . Verified source maps, physically scaled 2m scan.
