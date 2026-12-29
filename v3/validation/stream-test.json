@@ -1,0 +1,717 @@
+{
+  "stage": "DUSHANBE REALITY V3, independent streaming regression",
+  "dateUTC": "2026-12-29T19:15:09.723Z",
+  "method": "Actual Three.js WebGL2 release, LOW frozen-deterministic frames; no FPS claims. Application floor probes test continuity, not an independent terrain survey.",
+  "physicalPhone": false,
+  "externals": [],
+  "httpErrors": [],
+  "requestErrors": [],
+  "intentionalRequestAborts": [
+    {
+      "url": "/data/v3/tiles/r01c00.json",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "/data/v3/tiles/r00c00.json",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "/data/v3/tiles/r00c01.json",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "/data/v3/tiles/r13c12.json",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "/data/v3/tiles/r12c12.json",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "/data/v3/tiles/r13c13.json",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "/data/v3/tiles/r01c13.json",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "/data/v3/tiles/r01c12.json",
+      "error": "net::ERR_ABORTED"
+    },
+    {
+      "url": "/data/v3/tiles/r00c13.json",
+      "error": "net::ERR_ABORTED"
+    }
+  ],
+  "consoleErrors": [],
+  "streamWarnings": [],
+  "pageErrors": [],
+  "route": [
+    {
+      "label": "start",
+      "ms": 480.20000000298023,
+      "pos": [
+        -25,
+        1.9424675296805054,
+        30
+      ],
+      "floor": 0.26246752968050535,
+      "stats": {
+        "geometry": 299,
+        "textures": 105,
+        "drawCalls": 397,
+        "triangles": 586401,
+        "resolution": [
+          326,
+          204
+        ]
+      },
+      "stream": {
+        "active": 15,
+        "near": 4,
+        "far": 11,
+        "pending": 0,
+        "wanted": 15,
+        "total": 192,
+        "assetsLoaded": 15,
+        "disposed": 0,
+        "aborted": 0,
+        "peakActive": 15,
+        "mode": "local",
+        "buildings": 29,
+        "roads": 44,
+        "areas": 41,
+        "outerGeometryBytes": 1516166,
+        "outerTriangles": 17436,
+        "outerBatches": 69,
+        "errors": [],
+        "quality": "low"
+      }
+    },
+    {
+      "label": "NW",
+      "ms": 319.3999999910593,
+      "pos": [
+        -1002.4139,
+        -14.323055828387275,
+        -943.9104
+      ],
+      "floor": -16.003055828387275,
+      "stats": {
+        "geometry": 278,
+        "textures": 105,
+        "drawCalls": 21,
+        "triangles": 9857,
+        "resolution": [
+          326,
+          204
+        ]
+      },
+      "stream": {
+        "active": 8,
+        "near": 6,
+        "far": 2,
+        "pending": 0,
+        "wanted": 8,
+        "total": 192,
+        "assetsLoaded": 23,
+        "disposed": 15,
+        "aborted": 0,
+        "peakActive": 15,
+        "mode": "local",
+        "buildings": 6,
+        "roads": 120,
+        "areas": 37,
+        "outerGeometryBytes": 1797468,
+        "outerTriangles": 21188,
+        "outerBatches": 61,
+        "errors": [],
+        "quality": "low"
+      }
+    },
+    {
+      "label": "SE",
+      "ms": 465.70000000298023,
+      "pos": [
+        918.0892,
+        -6.555190860086148,
+        994.3617
+      ],
+      "floor": -8.235190860086147,
+      "stats": {
+        "geometry": 286,
+        "textures": 111,
+        "drawCalls": 35,
+        "triangles": 91541,
+        "resolution": [
+          326,
+          204
+        ]
+      },
+      "stream": {
+        "active": 10,
+        "near": 6,
+        "far": 4,
+        "pending": 0,
+        "wanted": 10,
+        "total": 192,
+        "assetsLoaded": 33,
+        "disposed": 23,
+        "aborted": 0,
+        "peakActive": 15,
+        "mode": "local",
+        "buildings": 97,
+        "roads": 70,
+        "areas": 28,
+        "outerGeometryBytes": 8531470,
+        "outerTriangles": 109995,
+        "outerBatches": 68,
+        "errors": [],
+        "quality": "low"
+      }
+    },
+    {
+      "label": "NE",
+      "ms": 495.29999999701977,
+      "pos": [
+        958.4981,
+        23.235920591749558,
+        -938.9503
+      ],
+      "floor": 21.555920591749558,
+      "stats": {
+        "geometry": 286,
+        "textures": 111,
+        "drawCalls": 38,
+        "triangles": 65219,
+        "resolution": [
+          326,
+          204
+        ]
+      },
+      "stream": {
+        "active": 9,
+        "near": 8,
+        "far": 1,
+        "pending": 0,
+        "wanted": 9,
+        "total": 192,
+        "assetsLoaded": 42,
+        "disposed": 33,
+        "aborted": 0,
+        "peakActive": 15,
+        "mode": "local",
+        "buildings": 143,
+        "roads": 68,
+        "areas": 27,
+        "outerGeometryBytes": 6886192,
+        "outerTriangles": 88622,
+        "outerBatches": 67,
+        "errors": [],
+        "quality": "low"
+      }
+    },
+    {
+      "label": "SW",
+      "ms": 1828,
+      "pos": [
+        -936.6896,
+        -30.748341775307843,
+        971.9805
+      ],
+      "floor": -32.42834177530784,
+      "stats": {
+        "geometry": 280,
+        "textures": 111,
+        "drawCalls": 29,
+        "triangles": 65726,
+        "resolution": [
+          326,
+          204
+        ]
+      },
+      "stream": {
+        "active": 8,
+        "near": 8,
+        "far": 0,
+        "pending": 0,
+        "wanted": 8,
+        "total": 192,
+        "assetsLoaded": 50,
+        "disposed": 42,
+        "aborted": 0,
+        "peakActive": 15,
+        "mode": "local",
+        "buildings": 80,
+        "roads": 77,
+        "areas": 18,
+        "outerGeometryBytes": 4949571,
+        "outerTriangles": 63206,
+        "outerBatches": 57,
+        "errors": [],
+        "quality": "low"
+      }
+    },
+    {
+      "label": "repeat-1-NW",
+      "ms": 169.90000000596046,
+      "pos": [
+        -1002.4139,
+        -14.323055828387275,
+        -943.9104
+      ],
+      "floor": -16.003055828387275,
+      "stats": {
+        "geometry": 828,
+        "textures": 160,
+        "drawCalls": 21,
+        "triangles": 9857,
+        "resolution": [
+          326,
+          204
+        ]
+      },
+      "stream": {
+        "active": 8,
+        "near": 6,
+        "far": 2,
+        "pending": 0,
+        "wanted": 8,
+        "total": 192,
+        "assetsLoaded": 248,
+        "disposed": 240,
+        "aborted": 0,
+        "peakActive": 192,
+        "mode": "local",
+        "buildings": 6,
+        "roads": 120,
+        "areas": 37,
+        "outerGeometryBytes": 1797468,
+        "outerTriangles": 21188,
+        "outerBatches": 61,
+        "errors": [],
+        "quality": "low"
+      }
+    },
+    {
+      "label": "repeat-1-SE",
+      "ms": 344.70000000298023,
+      "pos": [
+        918.0892,
+        -6.555190860086148,
+        994.3617
+      ],
+      "floor": -8.235190860086147,
+      "stats": {
+        "geometry": 827,
+        "textures": 160,
+        "drawCalls": 35,
+        "triangles": 91541,
+        "resolution": [
+          326,
+          204
+        ]
+      },
+      "stream": {
+        "active": 10,
+        "near": 6,
+        "far": 4,
+        "pending": 0,
+        "wanted": 10,
+        "total": 192,
+        "assetsLoaded": 258,
+        "disposed": 248,
+        "aborted": 0,
+        "peakActive": 192,
+        "mode": "local",
+        "buildings": 97,
+        "roads": 70,
+        "areas": 28,
+        "outerGeometryBytes": 8531470,
+        "outerTriangles": 109995,
+        "outerBatches": 68,
+        "errors": [],
+        "quality": "low"
+      }
+    },
+    {
+      "label": "repeat-2-NW",
+      "ms": 155.80000001192093,
+      "pos": [
+        -1002.4139,
+        -14.323055828387275,
+        -943.9104
+      ],
+      "floor": -16.003055828387275,
+      "stats": {
+        "geometry": 819,
+        "textures": 160,
+        "drawCalls": 21,
+        "triangles": 9857,
+        "resolution": [
+          326,
+          204
+        ]
+      },
+      "stream": {
+        "active": 8,
+        "near": 6,
+        "far": 2,
+        "pending": 0,
+        "wanted": 8,
+        "total": 192,
+        "assetsLoaded": 266,
+        "disposed": 258,
+        "aborted": 0,
+        "peakActive": 192,
+        "mode": "local",
+        "buildings": 6,
+        "roads": 120,
+        "areas": 37,
+        "outerGeometryBytes": 1797468,
+        "outerTriangles": 21188,
+        "outerBatches": 61,
+        "errors": [],
+        "quality": "low"
+      }
+    },
+    {
+      "label": "repeat-2-SE",
+      "ms": 170.8999999910593,
+      "pos": [
+        918.0892,
+        -6.555190860086148,
+        994.3617
+      ],
+      "floor": -8.235190860086147,
+      "stats": {
+        "geometry": 827,
+        "textures": 160,
+        "drawCalls": 35,
+        "triangles": 91541,
+        "resolution": [
+          326,
+          204
+        ]
+      },
+      "stream": {
+        "active": 10,
+        "near": 6,
+        "far": 4,
+        "pending": 0,
+        "wanted": 10,
+        "total": 192,
+        "assetsLoaded": 276,
+        "disposed": 266,
+        "aborted": 0,
+        "peakActive": 192,
+        "mode": "local",
+        "buildings": 97,
+        "roads": 70,
+        "areas": 28,
+        "outerGeometryBytes": 8531470,
+        "outerTriangles": 109995,
+        "outerBatches": 68,
+        "errors": [],
+        "quality": "low"
+      }
+    },
+    {
+      "label": "repeat-3-NW",
+      "ms": 138.20000000298023,
+      "pos": [
+        -1002.4139,
+        -14.323055828387275,
+        -943.9104
+      ],
+      "floor": -16.003055828387275,
+      "stats": {
+        "geometry": 819,
+        "textures": 160,
+        "drawCalls": 21,
+        "triangles": 9857,
+        "resolution": [
+          326,
+          204
+        ]
+      },
+      "stream": {
+        "active": 8,
+        "near": 6,
+        "far": 2,
+        "pending": 0,
+        "wanted": 8,
+        "total": 192,
+        "assetsLoaded": 284,
+        "disposed": 276,
+        "aborted": 0,
+        "peakActive": 192,
+        "mode": "local",
+        "buildings": 6,
+        "roads": 120,
+        "areas": 37,
+        "outerGeometryBytes": 1797468,
+        "outerTriangles": 21188,
+        "outerBatches": 61,
+        "errors": [],
+        "quality": "low"
+      }
+    },
+    {
+      "label": "repeat-3-SE",
+      "ms": 277.09999999403954,
+      "pos": [
+        918.0892,
+        -6.555190860086148,
+        994.3617
+      ],
+      "floor": -8.235190860086147,
+      "stats": {
+        "geometry": 827,
+        "textures": 160,
+        "drawCalls": 35,
+        "triangles": 91541,
+        "resolution": [
+          326,
+          204
+        ]
+      },
+      "stream": {
+        "active": 10,
+        "near": 6,
+        "far": 4,
+        "pending": 0,
+        "wanted": 10,
+        "total": 192,
+        "assetsLoaded": 294,
+        "disposed": 284,
+        "aborted": 0,
+        "peakActive": 192,
+        "mode": "local",
+        "buildings": 97,
+        "roads": 70,
+        "areas": 28,
+        "outerGeometryBytes": 8531470,
+        "outerTriangles": 109995,
+        "outerBatches": 68,
+        "errors": [],
+        "quality": "low"
+      }
+    },
+    {
+      "label": "return-centre",
+      "ms": 199.09999999403954,
+      "pos": [
+        -25,
+        1.9424675296805054,
+        30
+      ],
+      "floor": 0.26246752968050535,
+      "stats": {
+        "geometry": 840,
+        "textures": 160,
+        "drawCalls": 397,
+        "triangles": 586401,
+        "resolution": [
+          326,
+          204
+        ]
+      },
+      "stream": {
+        "active": 15,
+        "near": 4,
+        "far": 11,
+        "pending": 0,
+        "wanted": 15,
+        "total": 192,
+        "assetsLoaded": 317,
+        "disposed": 302,
+        "aborted": 9,
+        "peakActive": 192,
+        "mode": "local",
+        "buildings": 29,
+        "roads": 44,
+        "areas": 41,
+        "outerGeometryBytes": 1516166,
+        "outerTriangles": 17436,
+        "outerBatches": 69,
+        "errors": [],
+        "quality": "low"
+      }
+    }
+  ],
+  "checks": {
+    "compactV2Identity": true,
+    "coreIdentity": true,
+    "exactArea": true,
+    "seamFloor": true,
+    "staysInsideGroundBoundary": true,
+    "routeTileBudget": true,
+    "overviewLOD": true,
+    "disposedWhenLeaving": true,
+    "boundedRepeatedMemory": true,
+    "tessellatedMeshEdges": true,
+    "cleanRuntime": true
+  },
+  "releaseAssetsPreserved": {
+    "method": "All unchanged V2 compact static runtime asset SHA256 hashes, excluding HTML entry point + application JS/CSS bundles. Extra V3 resources not counted.",
+    "fileCount": 445,
+    "bytes": 231265536,
+    "aggregateSHA256": "5eec8e66168b3c7ca320c86480ca10f1527fdafb3f1e23362ba12ff80ce37c75",
+    "mismatches": []
+  },
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "appEntrySHA256": [
+    "317a10d377675b05a44c99edde8d86a6de6589285b98724366ee024a952f11b7"
+  ],
+  "manifestSHA256": "25c1960017edb31bb6f373c1392015e17aa21946e700ac72bee75b294b501b27",
+  "servedV2Data": [
+    {
+      "file": "public/data/city.json",
+      "expected": "47468e48f304ba416e4f01982406fd71d6761c6c8a2f5ded6784eb489e46eddd",
+      "actual": "47468e48f304ba416e4f01982406fd71d6761c6c8a2f5ded6784eb489e46eddd",
+      "status": 200
+    },
+    {
+      "file": "public/data/city.geojson",
+      "expected": "d823944b42dca93571ad90eca4c74ccc0fa5157917893c67e31a2bf7922b8b1d",
+      "actual": "d823944b42dca93571ad90eca4c74ccc0fa5157917893c67e31a2bf7922b8b1d",
+      "status": 200
+    },
+    {
+      "file": "public/data/vegetation-index.json",
+      "expected": "2db248707344a8b9f9cf6274b22571ff4a1d5a73bd146429710a7925e2b03f30",
+      "actual": "2db248707344a8b9f9cf6274b22571ff4a1d5a73bd146429710a7925e2b03f30",
+      "status": 200
+    }
+  ],
+  "boundaries": {
+    "bounds": [
+      -1118.033988749895,
+      -1118.033988749895,
+      1118.033988749895,
+      1118.033988749895
+    ],
+    "areaM2": 5000000,
+    "terrainGrid": [
+      83,
+      83
+    ],
+    "tileCount": 192,
+    "coreSeamSamples": 404,
+    "coreSeamMaxDifferenceM": 0.001071870613364112,
+    "outerMin": -33.77846724781111,
+    "outerMax": 32.335779407559,
+    "coreFinite": true,
+    "outerFinite": true
+  },
+  "outerWayRoadIDs": {
+    "NW": 30684005,
+    "SE": 26394670,
+    "NE": 871041442,
+    "SW": 33700550
+  },
+  "aerial": {
+    "stream": {
+      "active": 192,
+      "near": 0,
+      "far": 192,
+      "pending": 0,
+      "wanted": 192,
+      "total": 192,
+      "assetsLoaded": 242,
+      "disposed": 50,
+      "aborted": 0,
+      "peakActive": 192,
+      "mode": "panorama",
+      "buildings": 1389,
+      "roads": 475,
+      "areas": 443,
+      "outerGeometryBytes": 18016376,
+      "outerTriangles": 197771,
+      "outerBatches": 677,
+      "errors": [],
+      "quality": "low"
+    },
+    "gpu": 1476
+  },
+  "fastTravel": {
+    "active": 8,
+    "near": 8,
+    "far": 0,
+    "pending": 0,
+    "wanted": 8,
+    "total": 192,
+    "assetsLoaded": 302,
+    "disposed": 294,
+    "aborted": 9,
+    "peakActive": 192,
+    "mode": "local",
+    "buildings": 80,
+    "roads": 77,
+    "areas": 18,
+    "outerGeometryBytes": 4949571,
+    "outerTriangles": 63206,
+    "outerBatches": 57,
+    "errors": [],
+    "quality": "low"
+  },
+  "edgeWalk": {
+    "position": [
+      1117.8339887498948,
+      13.246014868208492,
+      -5.351274978693262e-15
+    ],
+    "bounds": [
+      -1118.033988749895,
+      -1118.033988749895,
+      1118.033988749895,
+      1118.033988749895
+    ]
+  },
+  "repeatMemory": [
+    {
+      "pose": "NW",
+      "geometries": 828,
+      "textures": 160
+    },
+    {
+      "pose": "SE",
+      "geometries": 827,
+      "textures": 160
+    },
+    {
+      "pose": "NW",
+      "geometries": 819,
+      "textures": 160
+    },
+    {
+      "pose": "SE",
+      "geometries": 827,
+      "textures": 160
+    },
+    {
+      "pose": "NW",
+      "geometries": 819,
+      "textures": 160
+    },
+    {
+      "pose": "SE",
+      "geometries": 827,
+      "textures": 160
+    }
+  ],
+  "memoryCaveat": "Checks for growth on repeated identical round trips AFTER first full-city overview; match-by-position geometry counts may drop as LOD work finishes. V2 core GPU buffers/textures that were first drawn by the overview may remain resident. Renderer object counts do not directly measure driver VRAM.",
+  "meshSeams": {
+    "method": "Vertical ray vs actual tessellated V3 terrain buffers, alternating near/far LOD; matched against V2 original field on core seam. Metric local coordinates.",
+    "edgePairs": 36,
+    "corePairs": 20,
+    "outerSamples": 20,
+    "missingRays": 0,
+    "maxOuterTileMismatchM": 0.0036226385391273652,
+    "maxCoreMismatchM": 0.0012769941516665995,
+    "maxOuterElevDifferenceFromSamplerM": 9.513947603068118e-7
+  },
+  "pass": true
+}

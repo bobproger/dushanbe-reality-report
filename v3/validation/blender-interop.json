@@ -1,0 +1,75 @@
+{
+  "scope": "One actual Three.js near tile, metric glTF geometry and vertex colors; scanned PBR textures and foliage atlas intentionally omitted",
+  "threeRevision": "188",
+  "tile": {
+    "id": "r03c07",
+    "bounds": [
+      0,
+      -638.87656499994,
+      159.7191412499849,
+      -479.157423749955
+    ],
+    "path": "data/v3/tiles/r03c07.json",
+    "overviewPath": "data/v3/overview/r03c07.json",
+    "bytes": 15668,
+    "overviewBytes": 6798,
+    "counts": {
+      "buildings": 7,
+      "roads": 32,
+      "areas": 7,
+      "lines": 0,
+      "points": 22
+    }
+  },
+  "meshes": 10,
+  "triangles": 37744,
+  "sourceBoundsThree": {
+    "min": [
+      -0.9381588671950567,
+      6.880000114440918,
+      -638.9793967186974
+    ],
+    "max": [
+      160.12064850585182,
+      83.63959503173828,
+      -477.69997777338494
+    ]
+  },
+  "glb": "source-models/v3-r03c07-geometry.glb",
+  "bytes": 2987352,
+  "sha256": "f36acff66707ce1b3fd732753b992377370c649fa8af0f755431d0b228784444",
+  "headlessReimport": {
+    "blenderVersion": "4.3.2",
+    "meshObjects": 10,
+    "triangles": 37744,
+    "invalidMeshRepairs": 0,
+    "nonfiniteWorldVertices": 0,
+    "meshObjectsMissingUV": 0,
+    "worldBoundsZUp": {
+      "min": [
+        -0.9381561279296875,
+        477.699951171875,
+        6.880000114440918
+      ],
+      "max": [
+        160.1206512451172,
+        638.9793701171875,
+        83.63959503173828
+      ]
+    },
+    "expectedBoundsZUp": {
+      "min": [
+        -0.9381588671950567,
+        477.69997777338494,
+        6.880000114440918
+      ],
+      "max": [
+        160.12064850585182,
+        638.9793967186974,
+        83.63959503173828
+      ]
+    },
+    "maxBoundsErrorMetres": 2.6601509944157442e-05,
+    "passed": true
+  }
+}

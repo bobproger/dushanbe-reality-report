@@ -1,0 +1,2602 @@
+{
+  "project": "DUSHANBE REALITY V3",
+  "capture": "Native THREE.WebGLRenderer canvas; original unchanged PNG bytes",
+  "configuration": {
+    "quality": "medium",
+    "viewport": {
+      "width": 1920,
+      "height": 1080,
+      "deviceScaleFactor": 1
+    },
+    "fastSoftwareCapture": true,
+    "renderer": "WebGL2 (ANGLE SwiftShader)",
+    "poseManifestSHA256": "740bb2116ac348d857ccaee76c8d2b6c3c0c247d03ae3ff4274785e5378334b1"
+  },
+  "summary": {
+    "captured": 50,
+    "expected": 50,
+    "uniqueHashes": 50,
+    "sameBuild": true,
+    "categories": {
+      "aerial": 10,
+      "district": 10,
+      "street": 25,
+      "boundary": 5
+    },
+    "allActualCanvas": true,
+    "complete": true,
+    "nativePhoneTested": false
+  },
+  "frames": [
+    {
+      "number": 1,
+      "id": "01-panorama-000",
+      "filename": "01-panorama-000.png",
+      "category": "aerial",
+      "description": "Весь участок 5 км²: азимут положения камеры 0°, наклон 88°.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 1230673,
+      "imageSHA256": "6a0c37444832f36ae172a78dde3593f2d048c5a82f8009c5d3e61537bb5f9b53",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        0,
+        2549.55912484,
+        88.978121
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          0,
+          2549.55912484,
+          88.978121
+        ],
+        "fov": 53,
+        "yaw": 0,
+        "pitch": -1.53589
+      },
+      "heightAboveGroundM": 2548,
+      "groundY": 1.559124839999999,
+      "gps": {
+        "lat": 38.5733984,
+        "lon": 68.7862
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "34a4bd31f2fdc30eefe29c958cb1ae90eae6c3ea",
+      "sourceFeatures": [],
+      "relativeURL": "screenshots/01-panorama-000.png",
+      "drawCalls": 1887,
+      "trianglesIncludingPasses": 1455912,
+      "streaming": {
+        "mode": "panorama",
+        "active": 192,
+        "near": 0,
+        "far": 192,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 2,
+      "id": "02-panorama-004",
+      "filename": "02-panorama-004.png",
+      "category": "aerial",
+      "description": "Весь участок 5 км²: азимут положения камеры 4°, наклон 68°.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 1215255,
+      "imageSHA256": "54003b218c63be3adab6cfb9ead3c0a83d3d04d8ce66a78c70b4eba7c1d50db1",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        75.193431,
+        2654.8968205720034,
+        1075.316158
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          75.193431,
+          2654.8968205720034,
+          1075.316158
+        ],
+        "fov": 53,
+        "yaw": 0.069813,
+        "pitch": -1.186824
+      },
+      "heightAboveGroundM": 2668,
+      "groundY": -13.103179427996757,
+      "gps": {
+        "lat": 38.5645131,
+        "lon": 68.7870628
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "d66c334a7bc139f252c061c32fb319ed01b709b7",
+      "sourceFeatures": [],
+      "relativeURL": "screenshots/02-panorama-004.png",
+      "drawCalls": 1859,
+      "trianglesIncludingPasses": 1314299,
+      "streaming": {
+        "mode": "panorama",
+        "active": 192,
+        "near": 0,
+        "far": 192,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 3,
+      "id": "03-panorama-042",
+      "filename": "03-panorama-042.png",
+      "category": "aerial",
+      "description": "Весь участок 5 км²: азимут положения камеры 42°, наклон 57°.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 1121739,
+      "imageSHA256": "626d47fe20d5b216053b273ea3350d009f1a791cbce240e0eb438760e1b0b474",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        1367.927187,
+        3140,
+        1519.237054
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          1367.927187,
+          3140,
+          1519.237054
+        ],
+        "fov": 53,
+        "yaw": 0.733038,
+        "pitch": -0.994838
+      },
+      "heightAboveGroundM": 3148,
+      "groundY": -8,
+      "gps": {
+        "lat": 38.560513,
+        "lon": 68.8018945
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "4c3b14d23a7554f9ecec3c3e4e8f0a8d0d5fffe8",
+      "sourceFeatures": [],
+      "relativeURL": "screenshots/03-panorama-042.png",
+      "drawCalls": 1859,
+      "trianglesIncludingPasses": 1314299,
+      "streaming": {
+        "mode": "panorama",
+        "active": 192,
+        "near": 0,
+        "far": 192,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 4,
+      "id": "04-panorama-079",
+      "filename": "04-panorama-079.png",
+      "category": "aerial",
+      "description": "Весь участок 5 км²: азимут положения камеры 79°, наклон 52°.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 1199583,
+      "imageSHA256": "abdd6493f0ff58a0232d01a88fee74c4f5d0a2a7157d3ecd3d039fd52c11d629",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        1862.108975,
+        2432.5453937857333,
+        361.957318
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          1862.108975,
+          2432.5453937857333,
+          361.957318
+        ],
+        "fov": 53,
+        "yaw": 1.37881,
+        "pitch": -0.907571
+      },
+      "heightAboveGroundM": 2428,
+      "groundY": 4.545393785733061,
+      "gps": {
+        "lat": 38.5709374,
+        "lon": 68.8075674
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "74c4f8158ce76bba65b130a80e39cd4dc4363ab2",
+      "sourceFeatures": [],
+      "relativeURL": "screenshots/04-panorama-079.png",
+      "drawCalls": 1859,
+      "trianglesIncludingPasses": 1314299,
+      "streaming": {
+        "mode": "panorama",
+        "active": 192,
+        "near": 0,
+        "far": 192,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 5,
+      "id": "05-panorama-116",
+      "filename": "05-panorama-116.png",
+      "category": "aerial",
+      "description": "Весь участок 5 км²: азимут положения камеры 116°, наклон 54°.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 1158304,
+      "imageSHA256": "bd96df518757725502faf674653e1b07c77075739a2e510ced972cdec119858f",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        1867.614602,
+        2891.2901526995215,
+        -910.896504
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          1867.614602,
+          2891.2901526995215,
+          -910.896504
+        ],
+        "fov": 53,
+        "yaw": 2.024582,
+        "pitch": -0.942478
+      },
+      "heightAboveGroundM": 2860,
+      "groundY": 31.29015269952161,
+      "gps": {
+        "lat": 38.5824038,
+        "lon": 68.807634
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "fd49f7b6f660193a223f5b831850883af0d8f8b0",
+      "sourceFeatures": [],
+      "relativeURL": "screenshots/05-panorama-116.png",
+      "drawCalls": 1859,
+      "trianglesIncludingPasses": 1314299,
+      "streaming": {
+        "mode": "panorama",
+        "active": 192,
+        "near": 0,
+        "far": 192,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 6,
+      "id": "06-panorama-151",
+      "filename": "06-panorama-151.png",
+      "category": "aerial",
+      "description": "Весь участок 5 км²: азимут положения камеры 151°, наклон 58°.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 1210547,
+      "imageSHA256": "aa808cd556f292b1c13183f20c57f16c8133ef12ad804eaf6e4ced4d85ab7628",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        931.851663,
+        3102.7322020395904,
+        -1681.1049
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          931.851663,
+          3102.7322020395904,
+          -1681.1049
+        ],
+        "fov": 53,
+        "yaw": 2.635447,
+        "pitch": -1.012291
+      },
+      "heightAboveGroundM": 3076,
+      "groundY": 26.732202039590465,
+      "gps": {
+        "lat": 38.5893436,
+        "lon": 68.7968956
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "d50ba901953f635ac5fd1578f70e86f060f83a73",
+      "sourceFeatures": [],
+      "relativeURL": "screenshots/06-panorama-151.png",
+      "drawCalls": 1859,
+      "trianglesIncludingPasses": 1314299,
+      "streaming": {
+        "mode": "panorama",
+        "active": 192,
+        "near": 0,
+        "far": 192,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 7,
+      "id": "07-panorama-188",
+      "filename": "07-panorama-188.png",
+      "category": "aerial",
+      "description": "Весь участок 5 км²: азимут положения камеры 188°, наклон 63°.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 1351195,
+      "imageSHA256": "6fa75d8aa89a230968a7443cab277eae4c43e23ffb8eda5facaa92997f57c18a",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        -190.895742,
+        2702.972533916002,
+        -1358.293779
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -190.895742,
+          2702.972533916002,
+          -1358.293779
+        ],
+        "fov": 53,
+        "yaw": -3.001966,
+        "pitch": -1.099557
+      },
+      "heightAboveGroundM": 2692,
+      "groundY": 10.972533916001634,
+      "gps": {
+        "lat": 38.586436,
+        "lon": 68.784009
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "f8572622da4966e1245540dc8aebf9dac2c970aa",
+      "sourceFeatures": [],
+      "relativeURL": "screenshots/07-panorama-188.png",
+      "drawCalls": 1859,
+      "trianglesIncludingPasses": 1314299,
+      "streaming": {
+        "mode": "panorama",
+        "active": 192,
+        "near": 0,
+        "far": 192,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 8,
+      "id": "08-panorama-226",
+      "filename": "08-panorama-226.png",
+      "category": "aerial",
+      "description": "Весь участок 5 км²: азимут положения камеры 226°, наклон 55°.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 1329633,
+      "imageSHA256": "94cbcc65054096c785bd00591fc048025c25bc67ef5a8df7aa770125402bb365",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        -1549.341676,
+        3063.281,
+        -1496.181865
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -1549.341676,
+          3063.281,
+          -1496.181865
+        ],
+        "fov": 53,
+        "yaw": -2.338741,
+        "pitch": -0.959931
+      },
+      "heightAboveGroundM": 3076,
+      "groundY": -12.719,
+      "gps": {
+        "lat": 38.5876769,
+        "lon": 68.7684174
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "5839793d921260c0f6461d3346f4245aa67576dd",
+      "sourceFeatures": [],
+      "relativeURL": "screenshots/08-panorama-226.png",
+      "drawCalls": 1859,
+      "trianglesIncludingPasses": 1314299,
+      "streaming": {
+        "mode": "panorama",
+        "active": 192,
+        "near": 0,
+        "far": 192,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 9,
+      "id": "09-panorama-273",
+      "filename": "09-panorama-273.png",
+      "category": "aerial",
+      "description": "Весь участок 5 км²: азимут положения камеры 273°, наклон 59°.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 1352282,
+      "imageSHA256": "22b00f01faad9f2a1befae890ca41be977dbd0831755bda666bf41f63a2754ef",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        -1442.489334,
+        2374.3760551715527,
+        75.597663
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -1442.489334,
+          2374.3760551715527,
+          75.597663
+        ],
+        "fov": 53,
+        "yaw": -1.518436,
+        "pitch": -1.029744
+      },
+      "heightAboveGroundM": 2404,
+      "groundY": -29.623944828447467,
+      "gps": {
+        "lat": 38.5735178,
+        "lon": 68.7696471
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "4a03b0bb41552480a5e771d69a94825d61b8d5f0",
+      "sourceFeatures": [],
+      "relativeURL": "screenshots/09-panorama-273.png",
+      "drawCalls": 1859,
+      "trianglesIncludingPasses": 1314299,
+      "streaming": {
+        "mode": "panorama",
+        "active": 192,
+        "near": 0,
+        "far": 192,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 10,
+      "id": "10-panorama-315",
+      "filename": "10-panorama-315.png",
+      "category": "aerial",
+      "description": "Весь участок 5 км²: азимут положения камеры 315°, наклон 56°.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 1251808,
+      "imageSHA256": "227e4988a651e450b926b816335c055b7d2485c3c73aac48aa7b260d85ddf9ab",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        -1489.990382,
+        3093,
+        1489.990382
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -1489.990382,
+          3093,
+          1489.990382
+        ],
+        "fov": 53,
+        "yaw": -0.785398,
+        "pitch": -0.977384
+      },
+      "heightAboveGroundM": 3124,
+      "groundY": -31,
+      "gps": {
+        "lat": 38.5607763,
+        "lon": 68.769105
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "dc1d465b1420f26fa4c1ffb5c1df0ac7a2303c67",
+      "sourceFeatures": [],
+      "relativeURL": "screenshots/10-panorama-315.png",
+      "drawCalls": 1859,
+      "trianglesIncludingPasses": 1314299,
+      "streaming": {
+        "mode": "panorama",
+        "active": 192,
+        "near": 0,
+        "far": 192,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 11,
+      "id": "11-district-01",
+      "filename": "11-district-01.png",
+      "category": "district",
+      "description": "Район у «проспект Хафиза Шерози»: высота 23 м над землёй.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 3220096,
+      "imageSHA256": "a9c8a7d8e2ded87f004aa3ea245fe85e59b892f5261de143254d35fac68c3ae2",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        -799.812497,
+        6.4361513726742,
+        -755.061961
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -799.812497,
+          6.4361513726742,
+          -755.061961
+        ],
+        "fov": 53,
+        "yaw": -2.898798,
+        "pitch": -0.26
+      },
+      "heightAboveGroundM": 23,
+      "groundY": -16.5638486273258,
+      "gps": {
+        "lat": 38.5810015,
+        "lon": 68.777021
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "6923cfd5595c338d88b6ab823febbb9a6cedd67f",
+      "sourceFeatures": [
+        752987720
+      ],
+      "relativeURL": "screenshots/11-district-01.png",
+      "drawCalls": 1128,
+      "trianglesIncludingPasses": 740903,
+      "streaming": {
+        "mode": "local",
+        "active": 31,
+        "near": 14,
+        "far": 17,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 12,
+      "id": "12-district-02",
+      "filename": "12-district-02.png",
+      "category": "district",
+      "description": "Район у «местный проезд»: высота 34 м над землёй.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 3606580,
+      "imageSHA256": "2ff3a2502990a270d5a92d237da8990cdd1aab71c67dabd1b60cbb88c05facff",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        -248.362164,
+        41.168883639868994,
+        -916.598308
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -248.362164,
+          41.168883639868994,
+          -916.598308
+        ],
+        "fov": 53,
+        "yaw": 2.068688,
+        "pitch": -0.32
+      },
+      "heightAboveGroundM": 34,
+      "groundY": 7.168883639868996,
+      "gps": {
+        "lat": 38.5824571,
+        "lon": 68.7833496
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "492baf06dc73442cfc564409a93256dc6d190c9f",
+      "sourceFeatures": [
+        1425281655
+      ],
+      "relativeURL": "screenshots/12-district-02.png",
+      "drawCalls": 169,
+      "trianglesIncludingPasses": 273830,
+      "streaming": {
+        "mode": "local",
+        "active": 27,
+        "near": 12,
+        "far": 15,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 13,
+      "id": "13-district-03",
+      "filename": "13-district-03.png",
+      "category": "district",
+      "description": "Район у «улица Фотех Ниёзи»: высота 28 м над землёй.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 3269471,
+      "imageSHA256": "d1d1d1f0b8893581b49f2af763cc309bd80ea0468dee24f1804dc6fc72daa5f8",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        428.273265,
+        41.51103037012325,
+        -776.337293
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          428.273265,
+          41.51103037012325,
+          -776.337293
+        ],
+        "fov": 53,
+        "yaw": 1.947535,
+        "pitch": -0.3
+      },
+      "heightAboveGroundM": 28,
+      "groundY": 13.511030370123253,
+      "gps": {
+        "lat": 38.5811935,
+        "lon": 68.7911151
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "1af2fc5887bf20556219ea5f1933ebe012459f94",
+      "sourceFeatures": [
+        26325337
+      ],
+      "relativeURL": "screenshots/13-district-03.png",
+      "drawCalls": 842,
+      "trianglesIncludingPasses": 893771,
+      "streaming": {
+        "mode": "local",
+        "active": 29,
+        "near": 14,
+        "far": 15,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 14,
+      "id": "14-district-04",
+      "filename": "14-district-04.png",
+      "category": "district",
+      "description": "Район у «местный проезд»: высота 42 м над землёй.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 3198725,
+      "imageSHA256": "b2694bbf1292d58ec24aa5dd534984ae9412012806024dd3343e25fc8e87bcf6",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        883.570807,
+        56.140051057771025,
+        -391.437951
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          883.570807,
+          56.140051057771025,
+          -391.437951
+        ],
+        "fov": 53,
+        "yaw": 2.214701,
+        "pitch": -0.35
+      },
+      "heightAboveGroundM": 42,
+      "groundY": 14.140051057771023,
+      "gps": {
+        "lat": 38.5777258,
+        "lon": 68.7963398
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "aa047f774d434a5a5adc5978e91f336343cc8903",
+      "sourceFeatures": [
+        816373113
+      ],
+      "relativeURL": "screenshots/14-district-04.png",
+      "drawCalls": 1314,
+      "trianglesIncludingPasses": 1315820,
+      "streaming": {
+        "mode": "local",
+        "active": 26,
+        "near": 12,
+        "far": 14,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 15,
+      "id": "15-district-05",
+      "filename": "15-district-05.png",
+      "category": "district",
+      "description": "Район у «улица Мирзо Турсунзаде»: высота 21 м над землёй.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 3551817,
+      "imageSHA256": "951712b078b8ed3455d3cf44b99e8838404d484d203a017c32d63d5f46588bcf",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        830.552984,
+        28.062666797131584,
+        187.821338
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          830.552984,
+          28.062666797131584,
+          187.821338
+        ],
+        "fov": 53,
+        "yaw": 0.921393,
+        "pitch": -0.26
+      },
+      "heightAboveGroundM": 21,
+      "groundY": 7.062666797131585,
+      "gps": {
+        "lat": 38.5725076,
+        "lon": 68.7957307
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "9df1c5289754d541212e976fba2f84c2debd4049",
+      "sourceFeatures": [
+        282208538
+      ],
+      "relativeURL": "screenshots/15-district-05.png",
+      "drawCalls": 1327,
+      "trianglesIncludingPasses": 1755020,
+      "streaming": {
+        "mode": "local",
+        "active": 29,
+        "near": 15,
+        "far": 14,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 16,
+      "id": "16-district-06",
+      "filename": "16-district-06.png",
+      "category": "district",
+      "description": "Район у «проспект Рудаки»: высота 38 м над землёй.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 3418312,
+      "imageSHA256": "8e6289377b7996242ea1aabab0fa32c893382fde7bfce88668a742a5b44adc50",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        661.767071,
+        31.900286174721366,
+        751.39693
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          661.767071,
+          31.900286174721366,
+          751.39693
+        ],
+        "fov": 53,
+        "yaw": 0.709341,
+        "pitch": -0.32
+      },
+      "heightAboveGroundM": 38,
+      "groundY": -6.0997138252786325,
+      "gps": {
+        "lat": 38.5674309,
+        "lon": 68.7937933
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "f6df652406a4247173a9eddb5c138360714de63a",
+      "sourceFeatures": [
+        23344851
+      ],
+      "relativeURL": "screenshots/16-district-06.png",
+      "drawCalls": 1348,
+      "trianglesIncludingPasses": 1380717,
+      "streaming": {
+        "mode": "local",
+        "active": 30,
+        "near": 14,
+        "far": 16,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 17,
+      "id": "17-district-07",
+      "filename": "17-district-07.png",
+      "category": "district",
+      "description": "Район у «кӯчаи И. Нарзиқулов»: высота 31 м над землёй.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 3732781,
+      "imageSHA256": "94bbe0a9d93e35fd6fbe6bf5575fddaf3f77599aa8f25c5abc26c4c5d5406aac",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        106.437738,
+        19.991098697821243,
+        950.377245
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          106.437738,
+          19.991098697821243,
+          950.377245
+        ],
+        "fov": 53,
+        "yaw": 0.494147,
+        "pitch": -0.3
+      },
+      "heightAboveGroundM": 31,
+      "groundY": -11.008901302178757,
+      "gps": {
+        "lat": 38.5656386,
+        "lon": 68.7874213
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "35414ae204cf07a85962204d7270fff9d3b281bd",
+      "sourceFeatures": [
+        26324908
+      ],
+      "relativeURL": "screenshots/17-district-07.png",
+      "drawCalls": 1298,
+      "trianglesIncludingPasses": 1636484,
+      "streaming": {
+        "mode": "local",
+        "active": 26,
+        "near": 12,
+        "far": 14,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 18,
+      "id": "18-district-08",
+      "filename": "18-district-08.png",
+      "category": "district",
+      "description": "Район у «местный проезд»: высота 25 м над землёй.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 3014963,
+      "imageSHA256": "484650ae250a3df1b09561b8083da00462b76dddc67e13eb8738661f92482fd3",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        -469.300012,
+        17.37337992817198,
+        683.176896
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -469.300012,
+          17.37337992817198,
+          683.176896
+        ],
+        "fov": 53,
+        "yaw": 1.3679,
+        "pitch": -0.35
+      },
+      "heightAboveGroundM": 25,
+      "groundY": -7.626620071828022,
+      "gps": {
+        "lat": 38.5680455,
+        "lon": 68.7808151
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "827d144f3a6174c38a1b9a1a688f7056bccd0020",
+      "sourceFeatures": [
+        486282249
+      ],
+      "relativeURL": "screenshots/18-district-08.png",
+      "drawCalls": 125,
+      "trianglesIncludingPasses": 206379,
+      "streaming": {
+        "mode": "local",
+        "active": 27,
+        "near": 14,
+        "far": 13,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 19,
+      "id": "19-district-09",
+      "filename": "19-district-09.png",
+      "category": "district",
+      "description": "Район у «местный проезд»: высота 35 м над землёй.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 3361492,
+      "imageSHA256": "03d47e5b47b28646e01d5f70215a4bb6ce44767c09d86c42d6a1057bdcaefabf",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        -984.191441,
+        9.6765610712891,
+        377.167077
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -984.191441,
+          9.6765610712891,
+          377.167077
+        ],
+        "fov": 53,
+        "yaw": -1.505615,
+        "pitch": -0.26
+      },
+      "heightAboveGroundM": 35,
+      "groundY": -25.3234389287109,
+      "gps": {
+        "lat": 38.5708018,
+        "lon": 68.7749066
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "2d3cb80823ea8e6c4b076930282dcad5ce8cb242",
+      "sourceFeatures": [
+        227410735
+      ],
+      "relativeURL": "screenshots/19-district-09.png",
+      "drawCalls": 1285,
+      "trianglesIncludingPasses": 1160537,
+      "streaming": {
+        "mode": "local",
+        "active": 25,
+        "near": 11,
+        "far": 14,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 20,
+      "id": "20-district-10",
+      "filename": "20-district-10.png",
+      "category": "district",
+      "description": "Район у «пешеходная дорожка»: высота 27 м над землёй.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 3926167,
+      "imageSHA256": "8138f4745d2e24709c6187ec525e16e8d1e6180bf0f8050e67af8adc028d588e",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        -550.01473,
+        26.839583448573144,
+        -171.540017
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -550.01473,
+          26.839583448573144,
+          -171.540017
+        ],
+        "fov": 53,
+        "yaw": -0.554507,
+        "pitch": -0.32
+      },
+      "heightAboveGroundM": 27,
+      "groundY": -0.1604165514268558,
+      "gps": {
+        "lat": 38.5757451,
+        "lon": 68.7798882
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "1e9bfd29445539f2f5b3d9eafdef4cda9c5bdc91",
+      "sourceFeatures": [
+        520892166
+      ],
+      "relativeURL": "screenshots/20-district-10.png",
+      "drawCalls": 111,
+      "trianglesIncludingPasses": 57247,
+      "streaming": {
+        "mode": "local",
+        "active": 26,
+        "near": 14,
+        "far": 12,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 21,
+      "id": "21-street-r1c1",
+      "filename": "21-street-r1c1.png",
+      "category": "street",
+      "description": "Уличный сектор 1/1, «пешеходная дорожка», высота глаз 1,68 м.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 3139009,
+      "imageSHA256": "2f3efd0c399ae114092175a2ea563877d9f16c5a6947ccf02ade811a738d3539",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        -844.940867,
+        -11.775178296007578,
+        -891.682022
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -844.940867,
+          -11.775178296007578,
+          -891.682022
+        ],
+        "fov": 53,
+        "yaw": -2.951387,
+        "pitch": 0.012
+      },
+      "heightAboveGroundM": 1.68,
+      "groundY": -13.455178296007578,
+      "gps": {
+        "lat": 38.5822322,
+        "lon": 68.7765029
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "3e00a625b4b1bf6cb9758657701b90695c4a4a00",
+      "sourceFeatures": [
+        1278168010
+      ],
+      "relativeURL": "screenshots/21-street-r1c1.png",
+      "drawCalls": 106,
+      "trianglesIncludingPasses": 43400,
+      "streaming": {
+        "mode": "local",
+        "active": 25,
+        "near": 12,
+        "far": 13,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 22,
+      "id": "22-street-r1c2",
+      "filename": "22-street-r1c2.png",
+      "category": "street",
+      "description": "Уличный сектор 1/2, «проспект Исмоила Сомони», высота глаз 1,68 м.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 3071382,
+      "imageSHA256": "40269c8582066c9f7dddf10d93c0a0aa2c4ef540626c86f8d6ed60054b234734",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        -345.92812,
+        11.530483677561794,
+        -885.272588
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -345.92812,
+          11.530483677561794,
+          -885.272588
+        ],
+        "fov": 53,
+        "yaw": 3.139538,
+        "pitch": 0.018
+      },
+      "heightAboveGroundM": 1.68,
+      "groundY": 9.850483677561794,
+      "gps": {
+        "lat": 38.5821748,
+        "lon": 68.7822299
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "4374c107b128f3da48a6ab8782346bb5b1e33420",
+      "sourceFeatures": [
+        27462133
+      ],
+      "relativeURL": "screenshots/22-street-r1c2.png",
+      "drawCalls": 1308,
+      "trianglesIncludingPasses": 1366559,
+      "streaming": {
+        "mode": "local",
+        "active": 29,
+        "near": 12,
+        "far": 17,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 23,
+      "id": "23-street-r1c3",
+      "filename": "23-street-r1c3.png",
+      "category": "street",
+      "description": "Уличный сектор 1/3, «местный проезд», высота глаз 1,68 м.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 3257582,
+      "imageSHA256": "b2c7fc2493cad8a82b8d9cabcdaeac379f404f5d2d265771592692df3162e791",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        -3.50041,
+        13.993760534521758,
+        -881.654
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -3.50041,
+          13.993760534521758,
+          -881.654
+        ],
+        "fov": 53,
+        "yaw": 3.125207,
+        "pitch": -0.018
+      },
+      "heightAboveGroundM": 1.68,
+      "groundY": 12.313760534521759,
+      "gps": {
+        "lat": 38.5821423,
+        "lon": 68.7861598
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "71f01e3380d6cc51451bd0d180e6b145f67b1799",
+      "sourceFeatures": [
+        486304832
+      ],
+      "relativeURL": "screenshots/23-street-r1c3.png",
+      "drawCalls": 1313,
+      "trianglesIncludingPasses": 1401150,
+      "streaming": {
+        "mode": "local",
+        "active": 29,
+        "near": 12,
+        "far": 17,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 24,
+      "id": "24-street-r1c4",
+      "filename": "24-street-r1c4.png",
+      "category": "street",
+      "description": "Уличный сектор 1/4, «пешеходная дорожка», высота глаз 1,68 м.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 3199494,
+      "imageSHA256": "0c020f4eb5049c40565b5fe8ddd5655b403331b21ea1e8a5e6b9259f6befd720",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        439.15803,
+        15.025478922083318,
+        -874.884991
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          439.15803,
+          15.025478922083318,
+          -874.884991
+        ],
+        "fov": 53,
+        "yaw": -3.126488,
+        "pitch": 0.026
+      },
+      "heightAboveGroundM": 1.68,
+      "groundY": 13.345478922083318,
+      "gps": {
+        "lat": 38.5820812,
+        "lon": 68.79124
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "12cd4b7ae2c37b41df27b8f24715cf66e139b6c7",
+      "sourceFeatures": [
+        486300900
+      ],
+      "relativeURL": "screenshots/24-street-r1c4.png",
+      "drawCalls": 1235,
+      "trianglesIncludingPasses": 1306949,
+      "streaming": {
+        "mode": "local",
+        "active": 29,
+        "near": 12,
+        "far": 17,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 25,
+      "id": "25-street-r1c5",
+      "filename": "25-street-r1c5.png",
+      "category": "street",
+      "description": "Уличный сектор 1/5, «улица Гурминджа Завкибекова», высота глаз 1,68 м.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 3245247,
+      "imageSHA256": "01c79dc7004f2a525534e4f298a93ea234f969a855989bd82f1a4e1532a49f99",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        874.478283,
+        25.043492655002574,
+        -841.044219
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          874.478283,
+          25.043492655002574,
+          -841.044219
+        ],
+        "fov": 53,
+        "yaw": 1.609546,
+        "pitch": -0.004
+      },
+      "heightAboveGroundM": 1.68,
+      "groundY": 23.363492655002574,
+      "gps": {
+        "lat": 38.581776,
+        "lon": 68.796236
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "2d2f3827a6898345e6ea334356dab6d77198f323",
+      "sourceFeatures": [
+        27583129
+      ],
+      "relativeURL": "screenshots/25-street-r1c5.png",
+      "drawCalls": 152,
+      "trianglesIncludingPasses": 271126,
+      "streaming": {
+        "mode": "local",
+        "active": 27,
+        "near": 15,
+        "far": 12,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 26,
+      "id": "26-street-r2c1",
+      "filename": "26-street-r2c1.png",
+      "category": "street",
+      "description": "Уличный сектор 2/1, «проспект Хафиза Шерози», высота глаз 1,68 м.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 2957713,
+      "imageSHA256": "14aa3c63280876b67d8a74b7e530102d65b3acd7e2404339ef9463a471a998a0",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        -853.817015,
+        -19.243072950553586,
+        -433.893638
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -853.817015,
+          -19.243072950553586,
+          -433.893638
+        ],
+        "fov": 53,
+        "yaw": -0.359088,
+        "pitch": 0.012
+      },
+      "heightAboveGroundM": 1.68,
+      "groundY": -20.923072950553586,
+      "gps": {
+        "lat": 38.5781083,
+        "lon": 68.7764016
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "9f62ba440f0461514f56e6fe20cfd87fb75b24b7",
+      "sourceFeatures": [
+        201618914
+      ],
+      "relativeURL": "screenshots/26-street-r2c1.png",
+      "drawCalls": 134,
+      "trianglesIncludingPasses": 51187,
+      "streaming": {
+        "mode": "local",
+        "active": 27,
+        "near": 14,
+        "far": 13,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 27,
+      "id": "27-street-r2c2",
+      "filename": "27-street-r2c2.png",
+      "category": "street",
+      "description": "Уличный сектор 2/2, «местный проезд», высота глаз 1,68 м.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 2958683,
+      "imageSHA256": "49770939535490d49494a71ec236deb60e6751b5f752ed99a236825329199df9",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        -438.78348,
+        5.693108270615307,
+        -432.809452
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -438.78348,
+          5.693108270615307,
+          -432.809452
+        ],
+        "fov": 53,
+        "yaw": -1.546865,
+        "pitch": 0.018
+      },
+      "heightAboveGroundM": 1.68,
+      "groundY": 4.013108270615307,
+      "gps": {
+        "lat": 38.5780988,
+        "lon": 68.7811645
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "2fa187559894742306c9236d6e165b98c9f96c58",
+      "sourceFeatures": [
+        486281855
+      ],
+      "relativeURL": "screenshots/27-street-r2c2.png",
+      "drawCalls": 584,
+      "trianglesIncludingPasses": 1037061,
+      "streaming": {
+        "mode": "local",
+        "active": 25,
+        "near": 14,
+        "far": 11,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 28,
+      "id": "28-street-r2c3",
+      "filename": "28-street-r2c3.png",
+      "category": "street",
+      "description": "Уличный сектор 2/3, «пешеходная дорожка», высота глаз 1,68 м.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 3387149,
+      "imageSHA256": "b5a390afdd5f556ea89a57f2f55bb13e9ed74aba4452f322ffb88ef2dce04aec",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        -1.64349,
+        10.35392239837242,
+        -439.084665
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -1.64349,
+          10.35392239837242,
+          -439.084665
+        ],
+        "fov": 53,
+        "yaw": 3.138897,
+        "pitch": -0.018
+      },
+      "heightAboveGroundM": 1.68,
+      "groundY": 8.67392239837242,
+      "gps": {
+        "lat": 38.5781555,
+        "lon": 68.7861811
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "eb74a40d1030381b117080ea08f0b27ae2813990",
+      "sourceFeatures": [
+        253745903
+      ],
+      "relativeURL": "screenshots/28-street-r2c3.png",
+      "drawCalls": 1275,
+      "trianglesIncludingPasses": 1374042,
+      "streaming": {
+        "mode": "local",
+        "active": 22,
+        "near": 14,
+        "far": 8,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 29,
+      "id": "29-street-r2c4",
+      "filename": "29-street-r2c4.png",
+      "category": "street",
+      "description": "Уличный сектор 2/4, «улица Пушкина», высота глаз 1,68 м.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 2830753,
+      "imageSHA256": "8ee48db06e8575b5b03381b178d278b0cb545e8ec52282d44d3dfcea647f5237",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        463.012501,
+        13.548711574167413,
+        -436.400441
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          463.012501,
+          13.548711574167413,
+          -436.400441
+        ],
+        "fov": 53,
+        "yaw": 3.139331,
+        "pitch": 0.026
+      },
+      "heightAboveGroundM": 1.68,
+      "groundY": 11.868711574167413,
+      "gps": {
+        "lat": 38.5781312,
+        "lon": 68.7915135
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "375f1d553914da51034454c1a3f3c8590eacff9a",
+      "sourceFeatures": [
+        26325482
+      ],
+      "relativeURL": "screenshots/29-street-r2c4.png",
+      "drawCalls": 667,
+      "trianglesIncludingPasses": 801321,
+      "streaming": {
+        "mode": "local",
+        "active": 24,
+        "near": 14,
+        "far": 10,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 30,
+      "id": "30-street-r2c5",
+      "filename": "30-street-r2c5.png",
+      "category": "street",
+      "description": "Уличный сектор 2/5, «улица Шотемур», высота глаз 1,68 м.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 2953324,
+      "imageSHA256": "cf49e1317d78ca8eb4e086aaed12079262a3b948e2583d71e8e8c3e882596fce",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        888.315472,
+        20.82918846889103,
+        -504.947264
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          888.315472,
+          20.82918846889103,
+          -504.947264
+        ],
+        "fov": 53,
+        "yaw": 1.562291,
+        "pitch": -0.004
+      },
+      "heightAboveGroundM": 1.68,
+      "groundY": 19.14918846889103,
+      "gps": {
+        "lat": 38.5787483,
+        "lon": 68.7963944
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "6e41b158a5abd0247e13b8ca219d4b0dcb662247",
+      "sourceFeatures": [
+        774917101
+      ],
+      "relativeURL": "screenshots/30-street-r2c5.png",
+      "drawCalls": 1191,
+      "trianglesIncludingPasses": 1269792,
+      "streaming": {
+        "mode": "local",
+        "active": 27,
+        "near": 14,
+        "far": 13,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 31,
+      "id": "31-street-r3c1",
+      "filename": "31-street-r3c1.png",
+      "category": "street",
+      "description": "Уличный сектор 3/1, «пешеходная дорожка», высота глаз 1,68 м.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 3978673,
+      "imageSHA256": "756fa3ac912b9d8d4235113673e146be87e63db233878c6f7799434ead2ea0e6",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        -888.57689,
+        -19.989462290762788,
+        -12.310086
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -888.57689,
+          -19.989462290762788,
+          -12.310086
+        ],
+        "fov": 53,
+        "yaw": -0.337245,
+        "pitch": 0.012
+      },
+      "heightAboveGroundM": 1.68,
+      "groundY": -21.669462290762787,
+      "gps": {
+        "lat": 38.5743105,
+        "lon": 68.7760032
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "e23572e682095a7de1ae9233a16c556a292c53b1",
+      "sourceFeatures": [
+        674245427
+      ],
+      "relativeURL": "screenshots/31-street-r3c1.png",
+      "drawCalls": 100,
+      "trianglesIncludingPasses": 44232,
+      "streaming": {
+        "mode": "local",
+        "active": 24,
+        "near": 12,
+        "far": 12,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 32,
+      "id": "32-street-r3c2",
+      "filename": "32-street-r3c2.png",
+      "category": "street",
+      "description": "Уличный сектор 3/2, «улица Шероз», высота глаз 1,68 м.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 3365142,
+      "imageSHA256": "95fa273b433e91ef3951fc9799af116653ec377eb09fd8d0b737350ad4b40949",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        -453.498949,
+        0.4401801111837289,
+        -1.639616
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -453.498949,
+          0.4401801111837289,
+          -1.639616
+        ],
+        "fov": 53,
+        "yaw": -0.00108,
+        "pitch": 0.018
+      },
+      "heightAboveGroundM": 1.68,
+      "groundY": -1.239819888816271,
+      "gps": {
+        "lat": 38.5742147,
+        "lon": 68.7809959
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "e8e011eb7914536c0b966404e81d1970a022d05f",
+      "sourceFeatures": [
+        26325500
+      ],
+      "relativeURL": "screenshots/32-street-r3c2.png",
+      "drawCalls": 165,
+      "trianglesIncludingPasses": 297036,
+      "streaming": {
+        "mode": "local",
+        "active": 28,
+        "near": 16,
+        "far": 12,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 33,
+      "id": "33-street-r3c3",
+      "filename": "33-street-r3c3.png",
+      "category": "street",
+      "description": "Уличный сектор 3/3, «пешеходная дорожка», высота глаз 1,68 м.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 3693490,
+      "imageSHA256": "7adb70f7a3f34ab0ed43c48ef759394f878568623355a1295695ef8da8a67ad3",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        -5.826669,
+        1.7889244816061096,
+        6.545133
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -5.826669,
+          1.7889244816061096,
+          6.545133
+        ],
+        "fov": 53,
+        "yaw": 3.063785,
+        "pitch": -0.018
+      },
+      "heightAboveGroundM": 1.68,
+      "groundY": 0.10892448160610967,
+      "gps": {
+        "lat": 38.574141,
+        "lon": 68.7861331
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "01d0d405600a42eeb43cb44ba70701dc1f6e4e2a",
+      "sourceFeatures": [
+        1430672566
+      ],
+      "relativeURL": "screenshots/33-street-r3c3.png",
+      "drawCalls": 755,
+      "trianglesIncludingPasses": 2365452,
+      "streaming": {
+        "mode": "local",
+        "active": 26,
+        "near": 12,
+        "far": 14,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 34,
+      "id": "34-street-r3c4",
+      "filename": "34-street-r3c4.png",
+      "category": "street",
+      "description": "Уличный сектор 3/4, «Улица Пушкина», высота глаз 1,68 м.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 3544271,
+      "imageSHA256": "8db92dffa725277fcfe7ea4083b46dc4b57d77a36988e72ac91c2995d2caa7c0",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        466.192589,
+        12.096556274901905,
+        -7.28478
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          466.192589,
+          12.096556274901905,
+          -7.28478
+        ],
+        "fov": 53,
+        "yaw": 0.259885,
+        "pitch": 0.026
+      },
+      "heightAboveGroundM": 1.68,
+      "groundY": 10.416556274901906,
+      "gps": {
+        "lat": 38.5742655,
+        "lon": 68.7915497
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "49dd46f9cd37534c86c8bb0c3b7b08be2ef169d2",
+      "sourceFeatures": [
+        666188757
+      ],
+      "relativeURL": "screenshots/34-street-r3c4.png",
+      "drawCalls": 264,
+      "trianglesIncludingPasses": 702627,
+      "streaming": {
+        "mode": "local",
+        "active": 28,
+        "near": 15,
+        "far": 13,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 35,
+      "id": "35-street-r3c5",
+      "filename": "35-street-r3c5.png",
+      "category": "street",
+      "description": "Уличный сектор 3/5, «местный проезд», высота глаз 1,68 м.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 3709098,
+      "imageSHA256": "47f8fc74ef52bd2888acd4f0c4604e104960cd4dd30cf169c9bb0851c938e8c1",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        877.449436,
+        11.910043991634907,
+        -21.602215
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          877.449436,
+          11.910043991634907,
+          -21.602215
+        ],
+        "fov": 53,
+        "yaw": 2.244162,
+        "pitch": -0.004
+      },
+      "heightAboveGroundM": 1.68,
+      "groundY": 10.230043991634908,
+      "gps": {
+        "lat": 38.5743942,
+        "lon": 68.7962691
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "986c7f8b02922ef0d6e82701afcc8b67bdcf2a5c",
+      "sourceFeatures": [
+        482964910
+      ],
+      "relativeURL": "screenshots/35-street-r3c5.png",
+      "drawCalls": 948,
+      "trianglesIncludingPasses": 1132957,
+      "streaming": {
+        "mode": "local",
+        "active": 27,
+        "near": 14,
+        "far": 13,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 36,
+      "id": "36-street-r4c1",
+      "filename": "36-street-r4c1.png",
+      "category": "street",
+      "description": "Уличный сектор 4/1, «местный проезд», высота глаз 1,68 м.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 2996920,
+      "imageSHA256": "3cdfcd775fb636fd5c3954285e9e2ba6198b31849a64eea32617baf588c81f07",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        -711.468281,
+        -19.25460144024704,
+        443.384968
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -711.468281,
+          -19.25460144024704,
+          443.384968
+        ],
+        "fov": 53,
+        "yaw": 3.127882,
+        "pitch": 0.012
+      },
+      "heightAboveGroundM": 1.68,
+      "groundY": -20.93460144024704,
+      "gps": {
+        "lat": 38.5702055,
+        "lon": 68.7780361
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "8a658fe87c19a9e164b25e088de0f03240d1c832",
+      "sourceFeatures": [
+        486285798
+      ],
+      "relativeURL": "screenshots/36-street-r4c1.png",
+      "drawCalls": 110,
+      "trianglesIncludingPasses": 90475,
+      "streaming": {
+        "mode": "local",
+        "active": 26,
+        "near": 13,
+        "far": 13,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 37,
+      "id": "37-street-r4c2",
+      "filename": "37-street-r4c2.png",
+      "category": "street",
+      "description": "Уличный сектор 4/2, «местный проезд», высота глаз 1,68 м.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 2673849,
+      "imageSHA256": "ae32df2897d39c24d18720b6bed6774da2d5d44ff3c378502eb742906cc99b68",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        -415.709834,
+        -4.918438054326129,
+        447.866638
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -415.709834,
+          -4.918438054326129,
+          447.866638
+        ],
+        "fov": 53,
+        "yaw": -1.544883,
+        "pitch": 0.018
+      },
+      "heightAboveGroundM": 1.68,
+      "groundY": -6.598438054326128,
+      "gps": {
+        "lat": 38.5701653,
+        "lon": 68.7814298
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "93c185816163e24bf046933441048dd0d1e7f11f",
+      "sourceFeatures": [
+        1426471755
+      ],
+      "relativeURL": "screenshots/37-street-r4c2.png",
+      "drawCalls": 684,
+      "trianglesIncludingPasses": 732157,
+      "streaming": {
+        "mode": "local",
+        "active": 27,
+        "near": 15,
+        "far": 12,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 38,
+      "id": "38-street-r4c3",
+      "filename": "38-street-r4c3.png",
+      "category": "street",
+      "description": "Уличный сектор 4/3, «местный проезд», высота глаз 1,68 м.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 3374851,
+      "imageSHA256": "7d4eb1845a1142b973660e0a66958935063c0edee70f2b509dd4a75feb6e6015",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        24.327601,
+        2.743593157781182,
+        421.102691
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          24.327601,
+          2.743593157781182,
+          421.102691
+        ],
+        "fov": 53,
+        "yaw": -2.456535,
+        "pitch": -0.018
+      },
+      "heightAboveGroundM": 1.68,
+      "groundY": 1.0635931577811821,
+      "gps": {
+        "lat": 38.5704065,
+        "lon": 68.7864792
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "6ce016a6e95ba4c501fb7dc395d3dbb955c216fd",
+      "sourceFeatures": [
+        108068921
+      ],
+      "relativeURL": "screenshots/38-street-r4c3.png",
+      "drawCalls": 150,
+      "trianglesIncludingPasses": 613779,
+      "streaming": {
+        "mode": "local",
+        "active": 26,
+        "near": 14,
+        "far": 12,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 39,
+      "id": "39-street-r4c4",
+      "filename": "39-street-r4c4.png",
+      "category": "street",
+      "description": "Уличный сектор 4/4, «улица Хусейнзаде», высота глаз 1,68 м.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 3185320,
+      "imageSHA256": "63619a209b0432fde2e3dbf736e76c6821fc44a0ff524ecf1231487030c14e93",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        445.087642,
+        -0.534978174376876,
+        461.078591
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          445.087642,
+          -0.534978174376876,
+          461.078591
+        ],
+        "fov": 53,
+        "yaw": 2.260876,
+        "pitch": 0.026
+      },
+      "heightAboveGroundM": 1.68,
+      "groundY": -2.214978174376876,
+      "gps": {
+        "lat": 38.5700463,
+        "lon": 68.7913072
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "e5ea7cf843771df92a989772d4a64024e029dc02",
+      "sourceFeatures": [
+        637110307
+      ],
+      "relativeURL": "screenshots/39-street-r4c4.png",
+      "drawCalls": 170,
+      "trianglesIncludingPasses": 393471,
+      "streaming": {
+        "mode": "local",
+        "active": 29,
+        "near": 14,
+        "far": 15,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 40,
+      "id": "40-street-r4c5",
+      "filename": "40-street-r4c5.png",
+      "category": "street",
+      "description": "Уличный сектор 4/5, «Улица Бехзод», высота глаз 1,68 м.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 2901939,
+      "imageSHA256": "af938ea8506bd4d1a114ce4e6eb18c0d6739d8cc634f58bacc5dc8e66820ed26",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        913.24544,
+        6.576817591506214,
+        474.665988
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          913.24544,
+          6.576817591506214,
+          474.665988
+        ],
+        "fov": 53,
+        "yaw": 2.273554,
+        "pitch": -0.004
+      },
+      "heightAboveGroundM": 1.68,
+      "groundY": 4.896817591506214,
+      "gps": {
+        "lat": 38.5699235,
+        "lon": 68.7966792
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "3971f34576b252570d401e88d7b2bf1902bf1dcb",
+      "sourceFeatures": [
+        26325396
+      ],
+      "relativeURL": "screenshots/40-street-r4c5.png",
+      "drawCalls": 165,
+      "trianglesIncludingPasses": 277051,
+      "streaming": {
+        "mode": "local",
+        "active": 29,
+        "near": 12,
+        "far": 17,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 41,
+      "id": "41-street-r5c1",
+      "filename": "41-street-r5c1.png",
+      "category": "street",
+      "description": "Уличный сектор 5/1, «улица Джамиля», высота глаз 1,68 м.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 3113883,
+      "imageSHA256": "78ea67f0b593d3032145478d2d544cf53e65a32c20e04ad64b6e3a7e3a864728",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        -875.147551,
+        -30.299190737205194,
+        867.761567
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -875.147551,
+          -30.299190737205194,
+          867.761567
+        ],
+        "fov": 53,
+        "yaw": 1.163446,
+        "pitch": 0.012
+      },
+      "heightAboveGroundM": 1.68,
+      "groundY": -31.979190737205194,
+      "gps": {
+        "lat": 38.5663824,
+        "lon": 68.7761585
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "8f8674550baa011192b41be1c11f06278a740998",
+      "sourceFeatures": [
+        482790861
+      ],
+      "relativeURL": "screenshots/41-street-r5c1.png",
+      "drawCalls": 79,
+      "trianglesIncludingPasses": 121390,
+      "streaming": {
+        "mode": "local",
+        "active": 12,
+        "near": 10,
+        "far": 2,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 42,
+      "id": "42-street-r5c2",
+      "filename": "42-street-r5c2.png",
+      "category": "street",
+      "description": "Уличный сектор 5/2, «местный проезд», высота глаз 1,68 м.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 3588491,
+      "imageSHA256": "92ba734f619d4a4c8fdb4c93e5998afd54eb21b969b121020d23b9496fdffb8e",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        -431.459156,
+        -11.840618911752944,
+        881.302102
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -431.459156,
+          -11.840618911752944,
+          881.302102
+        ],
+        "fov": 53,
+        "yaw": 0.344021,
+        "pitch": 0.018
+      },
+      "heightAboveGroundM": 1.68,
+      "groundY": -13.520618911752944,
+      "gps": {
+        "lat": 38.5662608,
+        "lon": 68.7812494
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "6ab699909a0ae9183ffec834d181ef390f0aa0bc",
+      "sourceFeatures": [
+        1246220483
+      ],
+      "relativeURL": "screenshots/42-street-r5c2.png",
+      "drawCalls": 563,
+      "trianglesIncludingPasses": 560534,
+      "streaming": {
+        "mode": "local",
+        "active": 27,
+        "near": 12,
+        "far": 15,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 43,
+      "id": "43-street-r5c3",
+      "filename": "43-street-r5c3.png",
+      "category": "street",
+      "description": "Уличный сектор 5/3, «улица Шарифджона Хусейнзаде», высота глаз 1,68 м.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 3031012,
+      "imageSHA256": "83159c892b6e1818752f423290d6aaa434366e03088f88834d8e76e9bd1c250c",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        -27.53248,
+        -5.804305747448013,
+        855.469609
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -27.53248,
+          -5.804305747448013,
+          855.469609
+        ],
+        "fov": 53,
+        "yaw": -0.866806,
+        "pitch": -0.018
+      },
+      "heightAboveGroundM": 1.68,
+      "groundY": -7.484305747448013,
+      "gps": {
+        "lat": 38.5664936,
+        "lon": 68.7858841
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "7cb5101dd7cde7d814b64d0c46c12149de7d3712",
+      "sourceFeatures": [
+        26325083
+      ],
+      "relativeURL": "screenshots/43-street-r5c3.png",
+      "drawCalls": 603,
+      "trianglesIncludingPasses": 1285655,
+      "streaming": {
+        "mode": "local",
+        "active": 26,
+        "near": 14,
+        "far": 12,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 44,
+      "id": "44-street-r5c4",
+      "filename": "44-street-r5c4.png",
+      "category": "street",
+      "description": "Уличный сектор 5/4, «улица Академиков Раджабовых», высота глаз 1,68 м.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 2757710,
+      "imageSHA256": "82253bbc88dc7a741c2e8c057f3ace89b5c7bae2a2a8512294a494cc57e331d7",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        437.186225,
+        -6.885068619775579,
+        885.015796
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          437.186225,
+          -6.885068619775579,
+          885.015796
+        ],
+        "fov": 53,
+        "yaw": -0.877316,
+        "pitch": 0.026
+      },
+      "heightAboveGroundM": 1.68,
+      "groundY": -8.565068619775579,
+      "gps": {
+        "lat": 38.5662273,
+        "lon": 68.7912163
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "688283c639860e9284c0bc6aa2a510dc9e579ad8",
+      "sourceFeatures": [
+        26293551
+      ],
+      "relativeURL": "screenshots/44-street-r5c4.png",
+      "drawCalls": 159,
+      "trianglesIncludingPasses": 304840,
+      "streaming": {
+        "mode": "local",
+        "active": 25,
+        "near": 12,
+        "far": 13,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 45,
+      "id": "45-street-r5c5",
+      "filename": "45-street-r5c5.png",
+      "category": "street",
+      "description": "Уличный сектор 5/5, «местный проезд», высота глаз 1,68 м.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 3334068,
+      "imageSHA256": "03ef851225a2aeb0cf6162b6a78b6de4d18b6a2962116a6c1e5a8729b7ff449a",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        914.573464,
+        -4.4140887155711255,
+        859.518002
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          914.573464,
+          -4.4140887155711255,
+          859.518002
+        ],
+        "fov": 53,
+        "yaw": 0.72048,
+        "pitch": -0.004
+      },
+      "heightAboveGroundM": 1.68,
+      "groundY": -6.094088715571125,
+      "gps": {
+        "lat": 38.5664566,
+        "lon": 68.7966939
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "2e7fbe8fa7cb818a70b3921abc20e070ca6d5361",
+      "sourceFeatures": [
+        1426694250
+      ],
+      "relativeURL": "screenshots/45-street-r5c5.png",
+      "drawCalls": 155,
+      "trianglesIncludingPasses": 219679,
+      "streaming": {
+        "mode": "local",
+        "active": 26,
+        "near": 11,
+        "far": 15,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 46,
+      "id": "46-edge-north",
+      "filename": "46-edge-north.png",
+      "category": "boundary",
+      "description": "Граница участка: север, вид вдоль кромки или с угла внутрь. Высота 34 м.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 2778328,
+      "imageSHA256": "e69d3535463e2e7d6460b8c9951a0c1c83203e8a386f28f3e89a8dcbae9627fe",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        -385.442218,
+        48.166955520565025,
+        -1101.263479
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -385.442218,
+          48.166955520565025,
+          -1101.263479
+        ],
+        "fov": 53,
+        "yaw": -1.853054,
+        "pitch": -0.3
+      },
+      "heightAboveGroundM": 34,
+      "groundY": 14.166955520565029,
+      "gps": {
+        "lat": 38.5841205,
+        "lon": 68.7817763
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "e2b8d14f31fb9c8b4591184977713106efbcb3b2",
+      "sourceFeatures": [],
+      "relativeURL": "screenshots/46-edge-north.png",
+      "drawCalls": 92,
+      "trianglesIncludingPasses": 185163,
+      "streaming": {
+        "mode": "local",
+        "active": 16,
+        "near": 7,
+        "far": 9,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 47,
+      "id": "47-edge-east",
+      "filename": "47-edge-east.png",
+      "category": "boundary",
+      "description": "Граница участка: восток, вид вдоль кромки или с угла внутрь. Высота 25 м.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 3100193,
+      "imageSHA256": "abfdae85333beab7d03088f091bff4ad556f45e0587393294e3c1d534e2e6a66",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        1101.263479,
+        54.33408921834419,
+        -682.783357
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          1101.263479,
+          54.33408921834419,
+          -682.783357
+        ],
+        "fov": 53,
+        "yaw": 2.83189,
+        "pitch": -0.3
+      },
+      "heightAboveGroundM": 25,
+      "groundY": 29.33408921834419,
+      "gps": {
+        "lat": 38.5803501,
+        "lon": 68.7988385
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "5b6cf454bba94811f03ee01e748251d4fec87801",
+      "sourceFeatures": [],
+      "relativeURL": "screenshots/47-edge-east.png",
+      "drawCalls": 89,
+      "trianglesIncludingPasses": 119459,
+      "streaming": {
+        "mode": "local",
+        "active": 16,
+        "near": 7,
+        "far": 9,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 48,
+      "id": "48-edge-south",
+      "filename": "48-edge-south.png",
+      "category": "boundary",
+      "description": "Граница участка: юг, вид вдоль кромки или с угла внутрь. Высота 42 м.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 2905400,
+      "imageSHA256": "2a8c826e0e57c189b1b601c2b4157192d712a883edc154516e3b9e9eca80efcb",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        462.530661,
+        33.13580199205971,
+        1101.263479
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          462.530661,
+          33.13580199205971,
+          1101.263479
+        ],
+        "fov": 53,
+        "yaw": 1.243058,
+        "pitch": -0.3
+      },
+      "heightAboveGroundM": 42,
+      "groundY": -8.864198007940285,
+      "gps": {
+        "lat": 38.5642792,
+        "lon": 68.791507
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "2fa79782b3e4cd509f3b8de610f290dc57bd6a1e",
+      "sourceFeatures": [],
+      "relativeURL": "screenshots/48-edge-south.png",
+      "drawCalls": 92,
+      "trianglesIncludingPasses": 232632,
+      "streaming": {
+        "mode": "local",
+        "active": 17,
+        "near": 8,
+        "far": 9,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 49,
+      "id": "49-edge-west",
+      "filename": "49-edge-west.png",
+      "category": "boundary",
+      "description": "Граница участка: запад, вид вдоль кромки или с угла внутрь. Высота 28 м.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 2993660,
+      "imageSHA256": "2aa074a14d728f7e17a923201011880c107dd7f88a61d30003ae666db8cd46bb",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        -1101.263479,
+        -2.3546097655683873,
+        242.277965
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          -1101.263479,
+          -2.3546097655683873,
+          242.277965
+        ],
+        "fov": 53,
+        "yaw": -0.309703,
+        "pitch": -0.3
+      },
+      "heightAboveGroundM": 28,
+      "groundY": -30.354609765568387,
+      "gps": {
+        "lat": 38.5720168,
+        "lon": 68.773563
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "097ee5f09a9c451643afe0980aedc9c57443a142",
+      "sourceFeatures": [],
+      "relativeURL": "screenshots/49-edge-west.png",
+      "drawCalls": 80,
+      "trianglesIncludingPasses": 33785,
+      "streaming": {
+        "mode": "local",
+        "active": 16,
+        "near": 6,
+        "far": 10,
+        "pending": 0,
+        "total": 192
+      }
+    },
+    {
+      "number": 50,
+      "id": "50-edge-ne",
+      "filename": "50-edge-ne.png",
+      "category": "boundary",
+      "description": "Граница участка: северо-восток, вид вдоль кромки или с угла внутрь. Высота 65 м.",
+      "status": "PASS",
+      "quality": "medium",
+      "bytes": 2795168,
+      "imageSHA256": "a37435bcf9cec1f67caefd16db25cf2f478594779d23e2094f2c97f714d7b7c7",
+      "actualWidth": 1920,
+      "actualHeight": 1080,
+      "actualCanvasCapture": true,
+      "actualPosition": [
+        1090.250844,
+        95.98869794134077,
+        -1090.250844
+      ],
+      "actualCameraTelemetry": {
+        "position": [
+          1090.250844,
+          95.98869794134077,
+          -1090.250844
+        ],
+        "fov": 53,
+        "yaw": 2.334921,
+        "pitch": -0.3
+      },
+      "heightAboveGroundM": 65,
+      "groundY": 30.988697941340767,
+      "gps": {
+        "lat": 38.5840208,
+        "lon": 68.7987127
+      },
+      "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+      "buildFingerprint": "b7e45dd2ba89a8b26c92f4a85604cff5fc8e5bd16b9e8496f4fc2aab66a8538e",
+      "gitBlobSHA": "0f658d08f53958c97d63abdf68a4fa0b5e9945c9",
+      "sourceFeatures": [],
+      "relativeURL": "screenshots/50-edge-ne.png",
+      "drawCalls": 86,
+      "trianglesIncludingPasses": 89739,
+      "streaming": {
+        "mode": "local",
+        "active": 15,
+        "near": 4,
+        "far": 11,
+        "pending": 0,
+        "total": 192
+      }
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+DUSHANBE REALITY V3 · источники картографии и изображений
+
+© OpenStreetMap contributors. Источник: https://www.openstreetmap.org/copyright ; ODbL 1.0 https://opendatacommons.org/licenses/odbl/1-0/. Данные карты извлечены из снимка Geofabrik https://download.geofabrik.de/asia/tajikistan.html . Изменения: фильтр по области, метрическая проекция, разбиение на ячейки, упрощение для уровней детализации. Производная база и полный реестр геоданных: ./v3-derived-geodata.zip и ./geography.md.
+Рельеф: Mapzen / Tilezen Terrain Tiles; SRTM and GMTED2010 terrain data courtesy of the U.S. Geological Survey. https://registry.opendata.aws/terrain-tiles/ ; полная атрибуция: https://github.com/tilezen/joerd/blob/master/docs/attribution.md . Высоты интерполированы; натурной съёмкой не являются.
+Карта границ — производный картографический рисунок, не спутниковый снимок. PNG галереи — оригинальные кадры исполняемой Three.js-сцены; в галерее нет чужих уличных фотографий.
+
+Dushanbe reconstruction — third-party visual asset credits
+Poly Haven resources: CC0 1.0 https://polyhaven.com/license; ambientCG resources: CC0 1.0 https://docs.ambientcg.com/license/
+asphalt: asphalt_02 by Rob Tuytel — https://polyhaven.com/a/asphalt_02
+asphaltClean: clean_asphalt by Dimitrios Savva — https://polyhaven.com/a/clean_asphalt
+asphaltFine: asphalt_03 by Dario Barresi, Charlotte Baglioni — https://polyhaven.com/a/asphalt_03
+asphaltRepair: asphalt_04 by Jenelle van Heerden, Sergej Majboroda — https://polyhaven.com/a/asphalt_04
+brick: brick_pavement_02 by Charlotte Baglioni — https://polyhaven.com/a/brick_pavement_02
+bronzePatina: Metal013 by ambientCG / Lennart Demes — https://ambientcg.com/a/Metal013
+bronzeWarm: Metal013 by ambientCG / Lennart Demes — https://ambientcg.com/a/Metal013
+bronzeWorn: Metal015 by ambientCG / Lennart Demes — https://ambientcg.com/a/Metal015
+civicIvory: Travertine009 by ambientCG / Lennart Demes — https://ambientcg.com/a/Travertine009
+civicIvoryMatte: Marble014 by ambientCG / Lennart Demes — https://ambientcg.com/a/Marble014
+civicMarble: Marble014 by ambientCG / Lennart Demes — https://ambientcg.com/a/Marble014
+cleanPlaster: white_plaster_02 by Rob Tuytel — https://polyhaven.com/a/white_plaster_02
+concrete: concrete_floor_03 by Rob Tuytel, Matterfield — https://polyhaven.com/a/concrete_floor_03
+copperSmooth: Metal035 by ambientCG / Lennart Demes — https://ambientcg.com/a/Metal035
+curb: concrete_floor_worn_02 by Dimitrios Savva — https://polyhaven.com/a/concrete_floor_worn_02
+goldPolished: Metal035 by ambientCG / Lennart Demes — https://ambientcg.com/a/Metal035
+granite: granite_tile_02 by Charlotte Baglioni — https://polyhaven.com/a/granite_tile_02
+graniteDark: granite_tile by Charlotte Baglioni — https://polyhaven.com/a/granite_tile
+graniteSolid: granite_tile_03 by Charlotte Baglioni — https://polyhaven.com/a/granite_tile_03
+graniteSpeckle: Granite004B by ambientCG / Lennart Demes — https://ambientcg.com/a/Granite004B
+graniteStairs: granite_tile_04 by Amal Kumar — https://polyhaven.com/a/granite_tile_04
+grass: grass_ground by Charlotte Baglioni — https://polyhaven.com/a/grass_ground
+greenGrass: leafy_grass by Charlotte Baglioni — https://polyhaven.com/a/leafy_grass
+marble: marble_01 by Rob Tuytel — https://polyhaven.com/a/marble_01
+metal: metal_plate_02 by Rob Tuytel — https://polyhaven.com/a/metal_plate_02
+monumentGranite: Granite004B by ambientCG / Lennart Demes — https://ambientcg.com/a/Granite004B
+neutralPlaster: white_plaster_02 by Rob Tuytel — https://polyhaven.com/a/white_plaster_02
+paving: concrete_pavers_02 by Amal Kumar — https://polyhaven.com/a/concrete_pavers_02
+pavingSlab: floor_tiles_09 by Rob Tuytel — https://polyhaven.com/a/floor_tiles_09
+plaster: white_plaster_rough_01 by Rob Tuytel — https://polyhaven.com/a/white_plaster_rough_01
+plazaGray: concrete_floor_03 by Rob Tuytel, Matterfield — https://polyhaven.com/a/concrete_floor_03
+plazaStone: Travertine001 by ambientCG / Lennart Demes — https://ambientcg.com/a/Travertine001
+plazaStoneAlt: Marble018 by ambientCG / Lennart Demes — https://ambientcg.com/a/Marble018
+plazaStoneFallback: sandstone_cracks by Rob Tuytel — https://polyhaven.com/a/sandstone_cracks
+plazaStoneMatte: Marble018 by ambientCG / Lennart Demes — https://ambientcg.com/a/Marble018
+redPlaster: white_plaster_02 by Rob Tuytel — https://polyhaven.com/a/white_plaster_02
+roof: grey_roof_01 by Rob Tuytel — https://polyhaven.com/a/grey_roof_01
+soil: stadium_limestone_gravel_floor by Dimitrios Savva — https://polyhaven.com/a/stadium_limestone_gravel_floor
+stone: sandstone_blocks_04 by Rob Tuytel — https://polyhaven.com/a/sandstone_blocks_04
+stoneWhite: white_sandstone_blocks_02 by Rob Tuytel — https://polyhaven.com/a/white_sandstone_blocks_02
+wood: oak_wood_planks by Dimitrios Savva — https://polyhaven.com/a/oak_wood_planks
+Sky: https://polyhaven.com/a/kloofendal_43d_clear_puresky — Greg Zaal, CC0.
+V2 sky: Kloofendal 48d Partly Cloudy (Pure Sky) by Greg Zaal (original) and Jarod Guest (sky edits), CC0. https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
+bench: painted_wooden_bench by Kirill Sannikov; CC0-1.0 https://polyhaven.com/a/painted_wooden_bench; Converted from original source glTF to GLB; centered and grounded.
+bin: metal_trash_can by GurJas Studios; CC0-1.0 https://polyhaven.com/a/metal_trash_can; Converted from original source glTF to GLB; centered and grounded.
+carSUV: crv25-91c66738 by Palma123 JAAT; CC-BY-4.0 https://sketchfab.com/3d-models/2025-honda-cr-v-15-vtec-turbo-cvt-91c6673859444597bf006a0ef8570005; Based on 2025 Honda CR-V 1.5 VTEC Turbo CVT by Palma123 JAAT, CC BY 4.0. Converted, resized, oriented, and decimated for city scene. Corrected absent roughness factors and added clearcoat to painted surface.
+carSUV_lod2: crv25-91c66738 by Palma123 JAAT; CC-BY-4.0 https://sketchfab.com/3d-models/2025-honda-cr-v-15-vtec-turbo-cvt-91c6673859444597bf006a0ef8570005; Based on 2025 Honda CR-V 1.5 VTEC Turbo CVT by Palma123 JAAT, CC BY 4.0. Converted, resized, oriented, and decimated for city scene. Corrected absent roughness factors and added clearcoat to painted surface.
+carSedan: accord18-54c22744 by roflowhale; CC-BY-4.0 https://sketchfab.com/3d-models/2018-honda-accord-54c227442c4b42dfbaa25e474ad9d736; Based on 2018 Honda Accord by roflowhale, CC BY 4.0. Converted, resized, oriented, and decimated for city scene.
+carSedan_lod2: accord18-54c22744 by roflowhale; CC-BY-4.0 https://sketchfab.com/3d-models/2018-honda-accord-54c227442c4b42dfbaa25e474ad9d736; Based on 2018 Honda Accord by roflowhale, CC BY 4.0. Converted, resized, oriented, and decimated for city scene.
+carVan: odyssey-175ce6fb by MattDoesBlender; CC-BY-4.0 https://sketchfab.com/3d-models/honda-odessey-175ce6fbbb11469ab068965ce4854554; Based on Honda Odessey by MattDoesBlender, CC BY 4.0. Converted, resized, oriented, and decimated for city scene.
+carVan_lod2: odyssey-175ce6fb by MattDoesBlender; CC-BY-4.0 https://sketchfab.com/3d-models/honda-odessey-175ce6fbbb11469ab068965ce4854554; Based on Honda Odessey by MattDoesBlender, CC BY 4.0. Converted, resized, oriented, and decimated for city scene.
+cedarLike: pine_pine_large_1 by LOLIPOP; CC-BY-4.0 https://sketchfab.com/3d-models/pine-trees-pack-lowpoly-game-ready-lods-e1e9c07b8e2e445c943fec660beefba2; Pine Trees pack by LOLIPOP, CC BY 4.0. Whole branch/trunk/canopy shape broadened and vertically compacted; geometry and real scanned texture retained.
+cedarLike_billboard: pine_pine_large_1_billboard by LOLIPOP; CC-BY-4.0 https://sketchfab.com/3d-models/pine-trees-pack-lowpoly-game-ready-lods-e1e9c07b8e2e445c943fec660beefba2; Pine Trees pack by LOLIPOP, CC BY 4.0. Whole branch/trunk/canopy shape broadened and vertically compacted; geometry and real scanned texture retained.
+cedarLike_lod2: pine_pine_large_1_lod2 by LOLIPOP; CC-BY-4.0 https://sketchfab.com/3d-models/pine-trees-pack-lowpoly-game-ready-lods-e1e9c07b8e2e445c943fec660beefba2; Pine Trees pack by LOLIPOP, CC BY 4.0. Whole branch/trunk/canopy shape broadened and vertically compacted; geometry and real scanned texture retained.
+cypress: cypress_refined by vinish.dev, LOLIPOP; CC-BY-4.0 https://vinish.dev/free-3d-models/trees; Italian Cypress by vinish.dev, CC BY 4.0; foliage adapted from Realistic fir trees pack by LOLIPOP, CC BY 4.0. Cropped, rotated and color-calibrated foliage sprite, grounded and normalized, mobile card LOD. Representative columnar evergreen, not a surveyed or botanically verified individual. Foliage: https://sketchfab.com/3d-models/realistic-fir-trees-pack-lods-gameready-f58e8b6d733e4b0586e5b7db847b89e7
+cypress_lod2: Italian Cypress by vinish.dev, LOLIPOP; CC-BY-4.0 https://vinish.dev/free-3d-models/trees; Italian Cypress by vinish.dev, CC BY 4.0; foliage adapted from Realistic fir trees pack by LOLIPOP, CC BY 4.0. Cropped, rotated and color-calibrated foliage sprite, grounded and normalized, mobile card LOD. Representative columnar evergreen, not a surveyed or botanically verified individual. Foliage: https://sketchfab.com/3d-models/realistic-fir-trees-pack-lods-gameready-f58e8b6d733e4b0586e5b7db847b89e7
+fern: fern_02 by Rob Tuytel, Rico Cilliers; CC0-1.0 https://polyhaven.com/a/fern_02; Converted from original source glTF to GLB; centered and grounded.
+fern_lod2: fern_02 by Rob Tuytel, Rico Cilliers; CC0-1.0 https://polyhaven.com/a/fern_02; Converted from original source glTF to GLB; centered and grounded.
+fir: fir_christmas_tree_2_lod0 by LOLIPOP; CC-BY-4.0 https://sketchfab.com/3d-models/realistic-fir-trees-pack-lods-gameready-f58e8b6d733e4b0586e5b7db847b89e7; 3D tree model by LOLIPOP, CC BY 4.0. Converted to GLB and normalized base/origin.
+fir_billboard: fir_christmas_tree_2_billboard by LOLIPOP; CC-BY-4.0 https://sketchfab.com/3d-models/realistic-fir-trees-pack-lods-gameready-f58e8b6d733e4b0586e5b7db847b89e7; 3D tree model by LOLIPOP, CC BY 4.0. Converted to GLB and normalized base/origin.
+fir_lod2: fir_christmas_tree_2_lod2 by LOLIPOP; CC-BY-4.0 https://sketchfab.com/3d-models/realistic-fir-trees-pack-lods-gameready-f58e8b6d733e4b0586e5b7db847b89e7; 3D tree model by LOLIPOP, CC BY 4.0. Converted to GLB and normalized base/origin.
+flowerOrange: flower_gazania by James Ray Cock, Jenelle van Heerden; CC0-1.0 https://polyhaven.com/a/flower_gazania; Converted from original source glTF to GLB; centered and grounded.
+flowerOrange_billboard: flower_gazania by James Ray Cock, Jenelle van Heerden; CC0-1.0 https://polyhaven.com/a/flower_gazania; Converted from original source glTF to GLB; centered and grounded.
+flowerOrange_lod2: flower_gazania by James Ray Cock, Jenelle van Heerden; CC0-1.0 https://polyhaven.com/a/flower_gazania; Converted from original source glTF to GLB; centered and grounded.
+flowerPink: periwinkle_plant by Amal Kumar; CC0-1.0 https://polyhaven.com/a/periwinkle_plant; Converted from original source glTF to GLB; centered and grounded.
+flowerPink_billboard: periwinkle_plant by Amal Kumar; CC0-1.0 https://polyhaven.com/a/periwinkle_plant; Converted from original source glTF to GLB; centered and grounded.
+flowerPink_lod2: periwinkle_plant by Amal Kumar; CC0-1.0 https://polyhaven.com/a/periwinkle_plant; Converted from original source glTF to GLB; centered and grounded.
+flowerPurple: periwinkle_plant by Amal Kumar; CC0-1.0 https://polyhaven.com/a/periwinkle_plant; Converted from original source glTF to GLB; centered and grounded.
+flowerPurple_billboard: periwinkle_plant by Amal Kumar; CC0-1.0 https://polyhaven.com/a/periwinkle_plant; Converted from original source glTF to GLB; centered and grounded.
+flowerPurple_lod2: periwinkle_plant by Amal Kumar; CC0-1.0 https://polyhaven.com/a/periwinkle_plant; Converted from original source glTF to GLB; centered and grounded.
+flowerWhite: periwinkle_plant by Amal Kumar; CC0-1.0 https://polyhaven.com/a/periwinkle_plant; Converted from original source glTF to GLB; centered and grounded.
+flowerWhite_billboard: periwinkle_plant by Amal Kumar; CC0-1.0 https://polyhaven.com/a/periwinkle_plant; Converted from original source glTF to GLB; centered and grounded.
+flowerWhite_lod2: periwinkle_plant by Amal Kumar; CC0-1.0 https://polyhaven.com/a/periwinkle_plant; Converted from original source glTF to GLB; centered and grounded.
+flowerYellow: flower_empodium by Jenelle van Heerden, Rico Cilliers; CC0-1.0 https://polyhaven.com/a/flower_empodium; Converted from original source glTF to GLB; centered and grounded.
+flowerYellow_billboard: flower_empodium by Jenelle van Heerden, Rico Cilliers; CC0-1.0 https://polyhaven.com/a/flower_empodium; Converted from original source glTF to GLB; centered and grounded.
+flowerYellow_lod2: flower_empodium by Jenelle van Heerden, Rico Cilliers; CC0-1.0 https://polyhaven.com/a/flower_empodium; Converted from original source glTF to GLB; centered and grounded.
+grassTuft: grass_bermuda_01 by Rico Cilliers; CC0-1.0 https://polyhaven.com/a/grass_bermuda_01; Converted from original source glTF to GLB; centered and grounded.
+grassTuft_lod2: grass_bermuda_01 by Rico Cilliers; CC0-1.0 https://polyhaven.com/a/grass_bermuda_01; Converted from original source glTF to GLB; centered and grounded.
+lamp: street_lamp_01 by Josh Dean; CC0-1.0 https://polyhaven.com/a/street_lamp_01; Converted from original source glTF to GLB; centered and grounded.
+pine: pine_pine_big_1_lod0 by LOLIPOP; CC-BY-4.0 https://sketchfab.com/3d-models/pine-trees-pack-lowpoly-game-ready-lods-e1e9c07b8e2e445c943fec660beefba2; 3D tree model by LOLIPOP, CC BY 4.0. Converted to GLB and normalized base/origin. Foliage switched from alpha blending to coverage-matched alpha test.
+pineLarge: pine_pine_large_1_lod0 by LOLIPOP; CC-BY-4.0 https://sketchfab.com/3d-models/pine-trees-pack-lowpoly-game-ready-lods-e1e9c07b8e2e445c943fec660beefba2; Pine trees pack by LOLIPOP CC BY 4.0. Converted and grounded; foliage alpha-test optimized. Representative conifer, not a verified specimen. Foliage switched from alpha blending to coverage-matched alpha test.
+pineLarge_billboard: pine_pine_large_1_billboard by LOLIPOP; CC-BY-4.0 https://sketchfab.com/3d-models/pine-trees-pack-lowpoly-game-ready-lods-e1e9c07b8e2e445c943fec660beefba2; Pine trees pack by LOLIPOP CC BY 4.0. Converted and grounded; foliage alpha-test optimized. Representative conifer, not a verified specimen. Foliage switched from alpha blending to coverage-matched alpha test.
+pineLarge_lod2: pine_pine_large_1_lod2 by LOLIPOP; CC-BY-4.0 https://sketchfab.com/3d-models/pine-trees-pack-lowpoly-game-ready-lods-e1e9c07b8e2e445c943fec660beefba2; Pine trees pack by LOLIPOP CC BY 4.0. Converted and grounded; foliage alpha-test optimized. Representative conifer, not a verified specimen. Foliage switched from alpha blending to coverage-matched alpha test.
+pineMedium: pine_pine_medium_1_lod0 by LOLIPOP; CC-BY-4.0 https://sketchfab.com/3d-models/pine-trees-pack-lowpoly-game-ready-lods-e1e9c07b8e2e445c943fec660beefba2; Pine trees pack by LOLIPOP CC BY 4.0. Converted and grounded; foliage alpha-test optimized. Representative conifer, not a verified specimen. Foliage switched from alpha blending to coverage-matched alpha test.
+pineMedium_billboard: pine_pine_medium_1_billboard by LOLIPOP; CC-BY-4.0 https://sketchfab.com/3d-models/pine-trees-pack-lowpoly-game-ready-lods-e1e9c07b8e2e445c943fec660beefba2; Pine trees pack by LOLIPOP CC BY 4.0. Converted and grounded; foliage alpha-test optimized. Representative conifer, not a verified specimen. Foliage switched from alpha blending to coverage-matched alpha test.
+pineMedium_lod2: pine_pine_medium_1_lod2 by LOLIPOP; CC-BY-4.0 https://sketchfab.com/3d-models/pine-trees-pack-lowpoly-game-ready-lods-e1e9c07b8e2e445c943fec660beefba2; Pine trees pack by LOLIPOP CC BY 4.0. Converted and grounded; foliage alpha-test optimized. Representative conifer, not a verified specimen. Foliage switched from alpha blending to coverage-matched alpha test.
+pine_billboard: pine_pine_big_1_billboard by LOLIPOP; CC-BY-4.0 https://sketchfab.com/3d-models/pine-trees-pack-lowpoly-game-ready-lods-e1e9c07b8e2e445c943fec660beefba2; 3D tree model by LOLIPOP, CC BY 4.0. Converted to GLB and normalized base/origin. Foliage switched from alpha blending to coverage-matched alpha test.
+pine_lod2: pine_pine_big_1_lod2 by LOLIPOP; CC-BY-4.0 https://sketchfab.com/3d-models/pine-trees-pack-lowpoly-game-ready-lods-e1e9c07b8e2e445c943fec660beefba2; 3D tree model by LOLIPOP, CC BY 4.0. Converted to GLB and normalized base/origin. Foliage switched from alpha blending to coverage-matched alpha test.
+seating: modular_street_seating by Stuart Attenborrow; CC0-1.0 https://polyhaven.com/a/modular_street_seating; Converted from original source glTF to GLB; centered and grounded.
+shrubGreen: shrub_03 by Rico Cilliers; CC0-1.0 https://polyhaven.com/a/shrub_03; Converted from original source glTF to GLB; centered and grounded.
+shrubGreen_lod2: shrub_03 by Rico Cilliers; CC0-1.0 https://polyhaven.com/a/shrub_03; Converted from original source glTF to GLB; centered and grounded.
+shrubTall: shrub_02 by Rico Cilliers; CC0-1.0 https://polyhaven.com/a/shrub_02; Converted from original source glTF to GLB; centered and grounded.
+shrubTall_lod2: shrub_02 by Rico Cilliers; CC0-1.0 https://polyhaven.com/a/shrub_02; Converted from original source glTF to GLB; centered and grounded.
+shrubs: shrub_04 by Rico Cilliers; CC0-1.0 https://polyhaven.com/a/shrub_04; Converted from original source glTF to GLB; centered and grounded.
+tree: maple_acer_large_1_lod0 by LOLIPOP; CC-BY-4.0 https://sketchfab.com/3d-models/maple-trees-pack-lowpoly-game-ready-lods-b5d2833c258f4054a01ee2b4ef85adf0; 3D tree model by LOLIPOP, CC BY 4.0. Converted to GLB and normalized base/origin. Foliage switched from alpha blending to coverage-matched alpha test.
+tree2: maple_acer_medium_1_lod0 by LOLIPOP; CC-BY-4.0 https://sketchfab.com/3d-models/maple-trees-pack-lowpoly-game-ready-lods-b5d2833c258f4054a01ee2b4ef85adf0; 3D tree model by LOLIPOP, CC BY 4.0. Converted to GLB and normalized base/origin. Foliage switched from alpha blending to coverage-matched alpha test.
+tree2_billboard: maple_acer_medium_1_billboard by LOLIPOP; CC-BY-4.0 https://sketchfab.com/3d-models/maple-trees-pack-lowpoly-game-ready-lods-b5d2833c258f4054a01ee2b4ef85adf0; 3D tree model by LOLIPOP, CC BY 4.0. Converted to GLB and normalized base/origin. Foliage switched from alpha blending to coverage-matched alpha test.
+tree2_lod2: maple_acer_medium_1_lod2 by LOLIPOP; CC-BY-4.0 https://sketchfab.com/3d-models/maple-trees-pack-lowpoly-game-ready-lods-b5d2833c258f4054a01ee2b4ef85adf0; 3D tree model by LOLIPOP, CC BY 4.0. Converted to GLB and normalized base/origin. Foliage switched from alpha blending to coverage-matched alpha test.
+tree3: maple_acer_medium_3_lod0 by LOLIPOP; CC-BY-4.0 https://sketchfab.com/3d-models/maple-trees-pack-lowpoly-game-ready-lods-b5d2833c258f4054a01ee2b4ef85adf0; 3D tree model by LOLIPOP, CC BY 4.0. Converted to GLB and normalized base/origin. Foliage switched from alpha blending to coverage-matched alpha test.
+tree3_billboard: maple_acer_medium_3_billboard by LOLIPOP; CC-BY-4.0 https://sketchfab.com/3d-models/maple-trees-pack-lowpoly-game-ready-lods-b5d2833c258f4054a01ee2b4ef85adf0; 3D tree model by LOLIPOP, CC BY 4.0. Converted to GLB and normalized base/origin. Foliage switched from alpha blending to coverage-matched alpha test.
+tree3_lod2: maple_acer_medium_3_lod2 by LOLIPOP; CC-BY-4.0 https://sketchfab.com/3d-models/maple-trees-pack-lowpoly-game-ready-lods-b5d2833c258f4054a01ee2b4ef85adf0; 3D tree model by LOLIPOP, CC BY 4.0. Converted to GLB and normalized base/origin. Foliage switched from alpha blending to coverage-matched alpha test.
+tree4: jacaranda_tree by Rob Tuytel, Rico Cilliers; CC0-1.0 https://polyhaven.com/a/jacaranda_tree; Converted from original source glTF to GLB; centered and grounded.
+tree4_billboard: jacaranda_tree by Rob Tuytel, Rico Cilliers; CC0-1.0 https://polyhaven.com/a/jacaranda_tree; Converted from original source glTF to GLB; centered and grounded.
+tree4_lod2: jacaranda_tree by Rob Tuytel, Rico Cilliers; CC0-1.0 https://polyhaven.com/a/jacaranda_tree; Converted from original source glTF to GLB; centered and grounded.
+tree_billboard: maple_acer_large_1_billboard by LOLIPOP; CC-BY-4.0 https://sketchfab.com/3d-models/maple-trees-pack-lowpoly-game-ready-lods-b5d2833c258f4054a01ee2b4ef85adf0; 3D tree model by LOLIPOP, CC BY 4.0. Converted to GLB and normalized base/origin. Foliage switched from alpha blending to coverage-matched alpha test.
+tree_lod2: maple_acer_large_1_lod2 by LOLIPOP; CC-BY-4.0 https://sketchfab.com/3d-models/maple-trees-pack-lowpoly-game-ready-lods-b5d2833c258f4054a01ee2b4ef85adf0; 3D tree model by LOLIPOP, CC BY 4.0. Converted to GLB and normalized base/origin. Foliage switched from alpha blending to coverage-matched alpha test.
+weed: weed_plant_02 by Rob Tuytel, Rico Cilliers; CC0-1.0 https://polyhaven.com/a/weed_plant_02; Converted from original source glTF to GLB; centered and grounded.
+weed_lod2: weed_plant_02 by Rob Tuytel, Rico Cilliers; CC0-1.0 https://polyhaven.com/a/weed_plant_02; Converted from original source glTF to GLB; centered and grounded.
+CC BY 4.0 license: https://creativecommons.org/licenses/by/4.0/
+
+DUSHANBE REALITY v2 monument (reference-informed original reconstruction):
+MakeHuman base mesh and anatomical targets, CC0 1.0, MakeHuman Community, https://github.com/makehumancommunity/makehuman (asset license included in source-models/monument-v2).
+Lion statue by Artec 3D, https://www.artec3d.com/3d-models/lion-statue, CC BY 3.0 https://creativecommons.org/licenses/by/3.0/. Cropped/scaled/decimated head and mane adapted to independently authored reclining body; not a scan of the Dushanbe statues.

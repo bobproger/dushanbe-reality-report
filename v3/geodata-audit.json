@@ -1,0 +1,108 @@
+{
+  "counts": {
+    "buildings": 1070,
+    "roads": 1504,
+    "areas": 190,
+    "lines": 91,
+    "points": 915
+  },
+  "newRegionCounts": {
+    "buildings": 1047,
+    "roads": 1391,
+    "areas": 172,
+    "lines": 85,
+    "points": 866
+  },
+  "tileFragments": {
+    "points": 866,
+    "lines": 186,
+    "roads": 2402,
+    "areas": 719,
+    "buildings": 1484
+  },
+  "overviewFragments": {
+    "lines": 21,
+    "roads": 475,
+    "areas": 443,
+    "buildings": 1389
+  },
+  "byteCounts": {
+    "path": 1618303,
+    "overviewPath": 846776
+  },
+  "areaRatio": 20,
+  "sideMeters": 2236.06797749979,
+  "tileCount": 192,
+  "geoBounds": [
+    [
+      68.77336836094797,
+      38.58427099762584
+    ],
+    [
+      68.79903163905203,
+      38.58427099762584
+    ],
+    [
+      68.79902805638831,
+      38.56412757876162
+    ],
+    [
+      68.77337194361169,
+      38.56412757876162
+    ]
+  ],
+  "audit": {
+    "existingV2BuildingsNotDuplicated": 23,
+    "connectedRoadJunctions": 1822,
+    "timestampCurrentSnapshot": "2026-12-28T21:21:02Z"
+  },
+  "tagSummaries": {
+    "highway": {
+      "secondary": 22,
+      "trunk": 39,
+      "tertiary": 59,
+      "trunk_link": 21,
+      "residential": 71,
+      "service": 584,
+      "tertiary_link": 3,
+      "unclassified": 4,
+      "footway": 571,
+      "secondary_link": 2,
+      "steps": 14,
+      "path": 1
+    },
+    "widthConfidence": {
+      "OSM lanes × estimated width": 87,
+      "estimated by highway class": 1303,
+      "OSM width": 1
+    },
+    "heightConfidence": {
+      "OSM levels × estimated storey height": 340,
+      "estimated by building tag; unmeasured": 700,
+      "OSM height": 7
+    }
+  },
+  "terrain": {
+    "width": 83,
+    "height": 83,
+    "minX": -1118.033988749895,
+    "minZ": -1118.033988749895,
+    "maxX": 1118.033988749895,
+    "maxZ": 1118.033988749895,
+    "baseElevation": 833,
+    "verticalDatum": "EGM96 orthometric",
+    "sampleGridM": 27.269121676826703,
+    "source": "AWS Open Data Terrain Tiles, Mapzen/Tilezen Skadi, SRTM-derived 1 arc-second mosaic; bilinear, possible rooftop/canopy effects",
+    "sourceURL": "https://s3.amazonaws.com/elevation-tiles-prod/skadi/N38/N38E068.hgt.gz",
+    "nativeResolution": "1 arc-second",
+    "observedRangeAbsoluteM": [
+      796.102,
+      865.608
+    ]
+  },
+  "sources": {
+    "osm": "https://download.geofabrik.de/asia/tajikistan.html",
+    "dem": "https://registry.opendata.aws/terrain-tiles/"
+  },
+  "dataLicense": "ODbL 1.0; © OpenStreetMap contributors"
+}

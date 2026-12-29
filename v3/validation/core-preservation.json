@@ -1,0 +1,15 @@
+{
+  "source": "V2 delivered source ZIP",
+  "checkedFilesByGroup": {
+    "public/assets/": 402,
+    "source-models/": 68,
+    "public/data/": 9
+  },
+  "checkedBytes": 479868438,
+  "mismatches": [
+    "public/data/buildings-assets.json",
+    "public/data/assets.json"
+  ],
+  "missing": [],
+  "manifestDifferencesExplanation": "Differences existed due to V2 ZIP prior packaging: optimized asset paths, omitted unused entries and originalGlb metadata; V3 compact release preserves all 445 prior site resource hashes."
+}

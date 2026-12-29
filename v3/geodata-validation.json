@@ -1,0 +1,22 @@
+{
+  "verifiedTiles": 192,
+  "verifiedFiles": 384,
+  "invalidPolygonFragments": 0,
+  "boundsFailures": 0,
+  "nonFiniteCoordinates": 0,
+  "duplicateWithinTile": 0,
+  "positiveAreaOverlapWithV2": 0,
+  "sourceFeaturesCompared": 3561,
+  "maxAreaDifferencePerSourceM2": 0.011181287467479706,
+  "maxLengthDifferencePerSourceM": 1.976803718051201e-05,
+  "signedMeanDEMErrorAgainstOpenTopoDataM": 0.0018859649000059007,
+  "rmseDEMErrorAgainstOpenTopoDataM": 0.2765775866640999,
+  "maxAbsDEMErrorM": 0.49999999997726263,
+  "independentDEMSamples": 2025,
+  "cornerRoundTripErrorMaxM": 1.2221449270153732e-09,
+  "sha256V2City": "47468e48f304ba416e4f01982406fd71d6761c6c8a2f5ded6784eb489e46eddd",
+  "rawPbfMd5": "da5d57e5aed49bc0b7447423d678d1a6",
+  "sourceCountDifferencesOverTolerance": [],
+  "outerAreaM2": 5000000.0,
+  "newAnnulusAreaM2": 4750000.0
+}

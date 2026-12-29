@@ -1,0 +1,182 @@
+{
+  "assay": "Water-polygon total width sampled 2 cm inside adjoining tile edges. Differences include actual shoreline angle and GIS rounding. Not a hydrological simulation or hardware test.",
+  "fragments": 80,
+  "pairs": [
+    {
+      "tileA": "r00c00",
+      "tileB": "r01c00",
+      "widthA": 14.073,
+      "widthB": 14.0738,
+      "absoluteDeltaM": 0.0009
+    },
+    {
+      "tileA": "r00c00",
+      "tileB": "r00c01",
+      "widthA": 89.8527,
+      "widthB": 89.7825,
+      "absoluteDeltaM": 0.0702
+    },
+    {
+      "tileA": "r00c01",
+      "tileB": "r01c01",
+      "widthA": 74.1168,
+      "widthB": 74.1143,
+      "absoluteDeltaM": 0.0026
+    },
+    {
+      "tileA": "r00c07",
+      "tileB": "r01c07",
+      "widthA": 0.2388,
+      "widthB": 0.158,
+      "absoluteDeltaM": 0.0808
+    },
+    {
+      "tileA": "r01c00",
+      "tileB": "r01c01",
+      "widthA": 145.8108,
+      "widthB": 145.9396,
+      "absoluteDeltaM": 0.1288
+    },
+    {
+      "tileA": "r01c01",
+      "tileB": "r02c01",
+      "widthA": 99.7263,
+      "widthB": 99.7297,
+      "absoluteDeltaM": 0.0034
+    },
+    {
+      "tileA": "r01c07",
+      "tileB": "r02c07",
+      "widthA": 8.0601,
+      "widthB": 7.9798,
+      "absoluteDeltaM": 0.0803
+    },
+    {
+      "tileA": "r02c00",
+      "tileB": "r02c01",
+      "widthA": 32.4795,
+      "widthB": 32.4809,
+      "absoluteDeltaM": 0.0014
+    },
+    {
+      "tileA": "r02c01",
+      "tileB": "r03c01",
+      "widthA": 56.4434,
+      "widthB": 56.4313,
+      "absoluteDeltaM": 0.0121
+    },
+    {
+      "tileA": "r02c03",
+      "tileB": "r03c03",
+      "widthA": 105.6283,
+      "widthB": 105.8594,
+      "absoluteDeltaM": 0.2311
+    },
+    {
+      "tileA": "r02c03",
+      "tileB": "r02c04",
+      "widthA": 8.6508,
+      "widthB": 8.6686,
+      "absoluteDeltaM": 0.0179
+    },
+    {
+      "tileA": "r02c04",
+      "tileB": "r03c04",
+      "widthA": 30.0014,
+      "widthB": 29.935,
+      "absoluteDeltaM": 0.0663
+    },
+    {
+      "tileA": "r03c00",
+      "tileB": "r03c01",
+      "widthA": 41.9979,
+      "widthB": 41.9216,
+      "absoluteDeltaM": 0.0764
+    },
+    {
+      "tileA": "r03c01",
+      "tileB": "r04c01",
+      "widthA": 45.9513,
+      "widthB": 45.947,
+      "absoluteDeltaM": 0.0043
+    },
+    {
+      "tileA": "r03c02",
+      "tileB": "r03c03",
+      "widthA": 10.8176,
+      "widthB": 10.7453,
+      "absoluteDeltaM": 0.0722
+    },
+    {
+      "tileA": "r03c03",
+      "tileB": "r03c04",
+      "widthA": 123.8651,
+      "widthB": 123.8723,
+      "absoluteDeltaM": 0.0072
+    },
+    {
+      "tileA": "r04c01",
+      "tileB": "r05c01",
+      "widthA": 23.6235,
+      "widthB": 23.6242,
+      "absoluteDeltaM": 0.0007
+    },
+    {
+      "tileA": "r04c06",
+      "tileB": "r05c06",
+      "widthA": 6.5088,
+      "widthB": 6.5091,
+      "absoluteDeltaM": 0.0004
+    },
+    {
+      "tileA": "r04c07",
+      "tileB": "r05c07",
+      "widthA": 6.5551,
+      "widthB": 6.5551,
+      "absoluteDeltaM": 0.0
+    },
+    {
+      "tileA": "r05c00",
+      "tileB": "r06c00",
+      "widthA": 49.0614,
+      "widthB": 49.0511,
+      "absoluteDeltaM": 0.0103
+    },
+    {
+      "tileA": "r05c00",
+      "tileB": "r05c01",
+      "widthA": 65.4932,
+      "widthB": 65.4688,
+      "absoluteDeltaM": 0.0244
+    },
+    {
+      "tileA": "r06c00",
+      "tileB": "r07c00",
+      "widthA": 56.0364,
+      "widthB": 56.0452,
+      "absoluteDeltaM": 0.0088
+    },
+    {
+      "tileA": "r07c00",
+      "tileB": "r08c00",
+      "widthA": 5.1322,
+      "widthB": 5.1166,
+      "absoluteDeltaM": 0.0156
+    },
+    {
+      "tileA": "r07c00",
+      "tileB": "r07c01",
+      "widthA": 28.4304,
+      "widthB": 28.4835,
+      "absoluteDeltaM": 0.0531
+    },
+    {
+      "tileA": "r07c04",
+      "tileB": "r07c05",
+      "widthA": 17.1287,
+      "widthB": 17.1287,
+      "absoluteDeltaM": 0.0
+    }
+  ],
+  "largestCrossSectionDeltaM": 0.2311
+}
