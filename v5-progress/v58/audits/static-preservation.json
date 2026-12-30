@@ -1,0 +1,8 @@
+{
+  "scope": "V57 locked build vs final V58 actual build static paths excluding generated entry HTML/JS",
+  "staticPathsBefore": 1220,
+  "staticPathsAfter": 1220,
+  "byteIdentical": 1220,
+  "changedOrMissing": [],
+  "pass": true
+}

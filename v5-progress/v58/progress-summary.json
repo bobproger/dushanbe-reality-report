@@ -1,0 +1,39 @@
+{
+  "sourceSnapshotUTC": "2026-12-30T03:33:00Z",
+  "finalRegressionUTC": "2026-12-30T03:38:47.366Z",
+  "verifiedOriginalByteHashes": 2338,
+  "providers": {
+    "KartaView": 1012,
+    "MapillaryBulk": 1315,
+    "MapillarySeparate": 11
+  },
+  "sourceGoal": 5000,
+  "sourceGoalCompleted": false,
+  "newSourceDownloadsV58": 0,
+  "visualScreenedUniqueAnyLevelOriginals": 1747,
+  "individualDetailedReviewsCumulative": 124,
+  "individualNewV58FromAlreadyScreened": 27,
+  "breakdown": {
+    "independentV57PhotoToRuntime": 19,
+    "historicalSouthwestV57PhotoToRuntime": 3,
+    "towerNewIndividualSourceReviews": 5
+  },
+  "additionalHistoricalBroadNotesNotIndividual": 9,
+  "provisionalThumbnailsWithoutOriginalHashNotCounted": 17,
+  "geoCatalogMatchesSeparate": 15033,
+  "interactiveAreaKm2": 5,
+  "streamingCells": 192,
+  "siteDeployedVersion": 5.1,
+  "localVerifiedVersion": 5.8,
+  "finalPosePairs": 6,
+  "finalOriginalNativeFHDPNG": 12,
+  "finalProfiles": {
+    "MEDIUM": 4,
+    "LOW": 2
+  },
+  "regressionPass": "13/13",
+  "regressionSHA256": "0a3399714b8658cc566e57d35282d9061247a358a671da67f20f93382ebb5ce9",
+  "physicalAndroidTested": false,
+  "providerStopUnchanged": "Mapillary CDN network policy stop not retried or bypassed; KartaView remains paused after 503.",
+  "limitations": "No original photography published; no calibrated physical photo cameras and no phone FPS claim. V5.8 local only."
+}

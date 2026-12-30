@@ -1,0 +1,118 @@
+{
+  "scope": "Historical southwest 2019–2020 Mapillary references, 3 actual V5.7 app capture comparisons, plus nine additional broad notes not counted as individual comparisons; not contemporary/camera-calibrated survey",
+  "individualActualAppMatched": 3,
+  "otherHistoricBroadNotes": 9,
+  "newProviderDownloads": 0,
+  "physicalPhoneTested": false,
+  "montage": "App-only sheet validated against 3 originals, max downsampled mean pixel difference 0.349",
+  "records": [
+    {
+      "sourceId": "773637373298416",
+      "sourceUrl": "https://www.mapillary.com/app/?pKey=773637373298416",
+      "sourceDate": "2019-11-02T10:47:42.497000Z",
+      "publicGps": [
+        38.5710772022,
+        68.7821763754
+      ],
+      "sourceHeadingDeg": 307.69764776214,
+      "nearestApproxOsmWay": "26325500",
+      "nearestApproxDistanceM": 2,
+      "observation": "Mixed mature deciduous/conical evergreens, right warm beige tower with windows and balconies, dashed center, curb parking; V5.7 bare verge, anonymous glass-grid tower, no lane marks or foreground trees.",
+      "runtime": {
+        "version": 5.7,
+        "originalPngSHA256": "219c6b7ec6f81ee9c67207d5dba15904f1e5b1beb6024a80e4bc59429a02ba7c",
+        "nativeSize": [
+          1920,
+          1080
+        ],
+        "actualCamera": {
+          "position": [
+            -350.6467,
+            -3.318364338862607,
+            346.6458
+          ],
+          "fov": 53,
+          "yaw": -5.370337054091104,
+          "pitch": 0
+        },
+        "profile": "low",
+        "drawCalls": 163,
+        "triangles": 305655,
+        "buildFingerprint": "57aa7afd6f6c4f828eb58dd5849b1acf9996149a2b000b8db1ed8cb686aa738d",
+        "status": "PASS"
+      }
+    },
+    {
+      "sourceId": "2838441853089906",
+      "sourceUrl": "https://www.mapillary.com/app/?pKey=2838441853089906",
+      "sourceDate": "2020-06-18T05:31:57.099000Z",
+      "publicGps": [
+        38.5694456821,
+        68.7831044197
+      ],
+      "sourceHeadingDeg": 179.89362219769,
+      "nearestApproxOsmWay": "1426411863",
+      "nearestApproxDistanceM": 4,
+      "observation": "June shade canopy, mature trunks both sides, near right parking; V5.7 wide open road, virtually no canopy and no curb parking; height of modern buildings may have changed.",
+      "runtime": {
+        "version": 5.7,
+        "originalPngSHA256": "1947e124062d5d9f7ddba41dca053ab26af21b49a743c562b3b4f4473a51b33f",
+        "nativeSize": [
+          1920,
+          1080
+        ],
+        "actualCamera": {
+          "position": [
+            -269.7766,
+            -3.610086751499928,
+            527.7596
+          ],
+          "fov": 53,
+          "yaw": -3.139736010688448,
+          "pitch": 0
+        },
+        "profile": "low",
+        "drawCalls": 121,
+        "triangles": 510607,
+        "buildFingerprint": "57aa7afd6f6c4f828eb58dd5849b1acf9996149a2b000b8db1ed8cb686aa738d",
+        "status": "PASS"
+      }
+    },
+    {
+      "sourceId": "176369514392795",
+      "sourceUrl": "https://www.mapillary.com/app/?pKey=176369514392795",
+      "sourceDate": "2020-03-31T02:07:54.131000Z",
+      "publicGps": [
+        38.5688375225,
+        68.783313632
+      ],
+      "sourceHeadingDeg": 164.32813034836,
+      "nearestApproxOsmWay": "1426471760",
+      "nearestApproxDistanceM": 3.3,
+      "observation": "Historic red-and-white shop canopy left, tall buildings beyond, trees, parking both sides, overhead wires; V5.7 dark generic glass/grid towers, little storefront detail, no far canopy or parking.",
+      "runtime": {
+        "version": 5.7,
+        "originalPngSHA256": "90f629bba644edc3228bf06d46fc408ce0678787f1b45c5d6e7f1d2e0949489b",
+        "nativeSize": [
+          1920,
+          1080
+        ],
+        "actualCamera": {
+          "position": [
+            -251.546,
+            -4.771972498044445,
+            595.2703
+          ],
+          "fov": 53,
+          "yaw": -2.868066928225298,
+          "pitch": 0
+        },
+        "profile": "low",
+        "drawCalls": 113,
+        "triangles": 473461,
+        "buildFingerprint": "57aa7afd6f6c4f828eb58dd5849b1acf9996149a2b000b8db1ed8cb686aa738d",
+        "status": "PASS"
+      }
+    }
+  ]
+}

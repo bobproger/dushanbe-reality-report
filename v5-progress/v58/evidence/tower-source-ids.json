@@ -1,0 +1,127 @@
+{
+  "scope": "Seven public exterior street views of mapped tower; 5 new individual reviews and 2 previously reviewed references, none new downloads. Photo originals not redistributed. No interior or exact survey claims.",
+  "osmWayID": 1375041549,
+  "retainedExistingMaxHeightEstimateM": 47.8,
+  "confidence": "high exterior silhouette and location correspondence by axial and oblique views from same sequence; exact decorative dimensions not surveyed; no interior claims",
+  "sources": [
+    {
+      "sourceId": "1321252600174149",
+      "sourceUrl": "https://www.mapillary.com/app/?pKey=1321252600174149",
+      "sourceDate": "2026-06-19T12:46:58.094000Z",
+      "publicGps": [
+        38.5829496938,
+        68.7850517035
+      ],
+      "localXZ": [
+        -100.0541,
+        -971.2819
+      ],
+      "sourceHeadingDeg": 91.41028436283102,
+      "individualReviewNewInV58": false,
+      "reusedEarlier": true,
+      "sourceImageLicense": "CC BY-SA 4.0"
+    },
+    {
+      "sourceId": "1037179165404216",
+      "sourceUrl": "https://www.mapillary.com/app/?pKey=1037179165404216",
+      "sourceDate": "2026-06-19T12:47:00.088000Z",
+      "publicGps": [
+        38.5829455004,
+        68.7851053476
+      ],
+      "localXZ": [
+        -95.3799,
+        -970.8163
+      ],
+      "sourceHeadingDeg": 94.80305299966267,
+      "individualReviewNewInV58": false,
+      "reusedEarlier": true,
+      "sourceImageLicense": "CC BY-SA 4.0"
+    },
+    {
+      "sourceId": "1539194874283463",
+      "sourceUrl": "https://www.mapillary.com/app/?pKey=1539194874283463",
+      "sourceDate": "2026-06-19T12:46:47.096000Z",
+      "publicGps": [
+        38.5829790476,
+        68.784686923
+      ],
+      "localXZ": [
+        -131.8383,
+        -974.5408
+      ],
+      "sourceHeadingDeg": 89.61554608052171,
+      "individualReviewNewInV58": true,
+      "reusedEarlier": false,
+      "sourceImageLicense": "CC BY-SA 4.0"
+    },
+    {
+      "sourceId": "900936133022192",
+      "sourceUrl": "https://www.mapillary.com/app/?pKey=900936133022192",
+      "sourceDate": "2026-06-19T12:46:44.096000Z",
+      "publicGps": [
+        38.583004208,
+        68.78439188
+      ],
+      "localXZ": [
+        -157.5461,
+        -977.3343
+      ],
+      "sourceHeadingDeg": 90.16916543520017,
+      "individualReviewNewInV58": true,
+      "reusedEarlier": false,
+      "sourceImageLicense": "CC BY-SA 4.0"
+    },
+    {
+      "sourceId": "2149543639110114",
+      "sourceUrl": "https://www.mapillary.com/app/?pKey=2149543639110114",
+      "sourceDate": "2026-06-19T12:48:35.095000Z",
+      "publicGps": [
+        38.5816832764,
+        68.7866449356
+      ],
+      "localXZ": [
+        38.7691,
+        -830.6995
+      ],
+      "sourceHeadingDeg": 13.068582006076724,
+      "individualReviewNewInV58": true,
+      "reusedEarlier": false,
+      "sourceImageLicense": "CC BY-SA 4.0"
+    },
+    {
+      "sourceId": "1042780821742350",
+      "sourceUrl": "https://www.mapillary.com/app/?pKey=1042780821742350",
+      "sourceDate": "2026-06-19T12:48:34.096000Z",
+      "publicGps": [
+        38.5816539221,
+        68.7866342068
+      ],
+      "localXZ": [
+        37.8343,
+        -827.4409
+      ],
+      "sourceHeadingDeg": 13.76665661930258,
+      "individualReviewNewInV58": true,
+      "reusedEarlier": false,
+      "sourceImageLicense": "CC BY-SA 4.0"
+    },
+    {
+      "sourceId": "1295049055944637",
+      "sourceUrl": "https://www.mapillary.com/app/?pKey=1295049055944637",
+      "sourceDate": "2026-06-19T12:48:24.093000Z",
+      "publicGps": [
+        38.5815113438,
+        68.786585927
+      ],
+      "localXZ": [
+        33.6275,
+        -811.6136
+      ],
+      "sourceHeadingDeg": 6.741148409202253,
+      "individualReviewNewInV58": true,
+      "reusedEarlier": false,
+      "sourceImageLicense": "CC BY-SA 4.0"
+    }
+  ]
+}

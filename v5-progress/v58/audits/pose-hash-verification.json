@@ -1,0 +1,473 @@
+{
+  "scope": "Final V5.8 local combined runtime only; independently verified 6 exact V5.7→5.8 virtual-camera pairs, 12 actual native FHD WebGL PNGs, all distinct original hashes; source photography is not embedded; montage panels resized. Virtual camera consistency is not a metric-calibrated match to physical source-camera.",
+  "nativeOriginalsRechecked": 12,
+  "distinctOriginalPngSHA256": 12,
+  "pairs": [
+    {
+      "category": "street",
+      "frameId": "v58-north-1321252600174149",
+      "sourceId": "1321252600174149",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=1321252600174149",
+      "technicalView": false,
+      "sameVirtualCamera": true,
+      "sourcePoseLimit": "Approximate source GPS/heading only, not calibrated photo registration; same camera within app.",
+      "before": {
+        "version": 5.7,
+        "nativeSize": [
+          1920,
+          1080
+        ],
+        "originalPngSHA256": "4b600dab715c1448c3c916d811727d0ac979046b4c37640f31539891fd746ecf",
+        "originalPngBytes": 2649367,
+        "actualCamera": {
+          "position": [
+            -100.0541,
+            14.071631207962719,
+            -971.2819
+          ],
+          "fov": 53,
+          "yaw": -1.5954104323156884,
+          "pitch": 0
+        },
+        "buildFingerprint": "33bbfc29eb20cf8bb381ae3a97d896dbf3681f099230c433b4b820d6eabca3c1",
+        "profile": "medium",
+        "drawCalls": 297,
+        "triangles": 659025,
+        "activeTiles": 21,
+        "status": "PASS",
+        "jsErrors": 0,
+        "failedRequests": 0
+      },
+      "after": {
+        "version": 5.8,
+        "nativeSize": [
+          1920,
+          1080
+        ],
+        "originalPngSHA256": "3aa7f14af1ed89c9e3fad798c18566bcc0c4070874e52642637afc82ab4321d6",
+        "originalPngBytes": 2716743,
+        "actualCamera": {
+          "position": [
+            -100.0541,
+            14.071631207962719,
+            -971.2819
+          ],
+          "fov": 53,
+          "yaw": -1.5954104323156884,
+          "pitch": 0
+        },
+        "buildFingerprint": "a64347e14ae6b1b6d3bab8e2bdbe8015a86a5d123947c6257b535b05b61c0d71",
+        "profile": "medium",
+        "drawCalls": 332,
+        "triangles": 727710,
+        "activeTiles": 21,
+        "status": "PASS",
+        "jsErrors": 0,
+        "failedRequests": 0
+      },
+      "deltaDrawCalls": 35,
+      "deltaTriangles": 68685
+    },
+    {
+      "category": "street",
+      "frameId": "v58-north-2190056618516515",
+      "sourceId": "2190056618516515",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=2190056618516515",
+      "technicalView": false,
+      "sameVirtualCamera": true,
+      "sourcePoseLimit": "Approximate source GPS/heading only, not calibrated photo registration; same camera within app.",
+      "before": {
+        "version": 5.7,
+        "nativeSize": [
+          1920,
+          1080
+        ],
+        "originalPngSHA256": "0c2d7e7eacc08c8dc8fea45d19df0176a28e0038dfce8b4ff1c3d1c2af768748",
+        "originalPngBytes": 2526389,
+        "actualCamera": {
+          "position": [
+            -92.1081,
+            14.306593039105408,
+            -969.4198
+          ],
+          "fov": 53,
+          "yaw": -1.795383811521422,
+          "pitch": 0
+        },
+        "buildFingerprint": "33bbfc29eb20cf8bb381ae3a97d896dbf3681f099230c433b4b820d6eabca3c1",
+        "profile": "medium",
+        "drawCalls": 331,
+        "triangles": 690624,
+        "activeTiles": 23,
+        "status": "PASS",
+        "jsErrors": 0,
+        "failedRequests": 0
+      },
+      "after": {
+        "version": 5.8,
+        "nativeSize": [
+          1920,
+          1080
+        ],
+        "originalPngSHA256": "ce539ecd31dc50ec38a9992a6f86b564d40fd3a83ba9aed9af6b1bf04116ab29",
+        "originalPngBytes": 2622170,
+        "actualCamera": {
+          "position": [
+            -92.1081,
+            14.306593039105408,
+            -969.4198
+          ],
+          "fov": 53,
+          "yaw": -1.795383811521422,
+          "pitch": 0
+        },
+        "buildFingerprint": "a64347e14ae6b1b6d3bab8e2bdbe8015a86a5d123947c6257b535b05b61c0d71",
+        "profile": "medium",
+        "drawCalls": 366,
+        "triangles": 760261,
+        "activeTiles": 23,
+        "status": "PASS",
+        "jsErrors": 0,
+        "failedRequests": 0
+      },
+      "deltaDrawCalls": 35,
+      "deltaTriangles": 69637
+    },
+    {
+      "category": "street",
+      "frameId": "v58-north-1337573655018803",
+      "sourceId": "1337573655018803",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=1337573655018803",
+      "technicalView": false,
+      "sameVirtualCamera": true,
+      "sourcePoseLimit": "Approximate source GPS/heading only, not calibrated photo registration; same camera within app.",
+      "before": {
+        "version": 5.7,
+        "nativeSize": [
+          1920,
+          1080
+        ],
+        "originalPngSHA256": "a55d2d9b6a2571542d24673af6dde9a05d3a54c4daaf9004990778e5883866df",
+        "originalPngBytes": 2483254,
+        "actualCamera": {
+          "position": [
+            -89.3036,
+            14.30638270651855,
+            -967.5577
+          ],
+          "fov": 53,
+          "yaw": -2.033055530187654,
+          "pitch": 0
+        },
+        "buildFingerprint": "33bbfc29eb20cf8bb381ae3a97d896dbf3681f099230c433b4b820d6eabca3c1",
+        "profile": "medium",
+        "drawCalls": 363,
+        "triangles": 778437,
+        "activeTiles": 24,
+        "status": "PASS",
+        "jsErrors": 0,
+        "failedRequests": 0
+      },
+      "after": {
+        "version": 5.8,
+        "nativeSize": [
+          1920,
+          1080
+        ],
+        "originalPngSHA256": "f386474298f7963323106fac5c27c0b18888c834eb9020e15558f0eee67aa75c",
+        "originalPngBytes": 2612294,
+        "actualCamera": {
+          "position": [
+            -89.3036,
+            14.30638270651855,
+            -967.5577
+          ],
+          "fov": 53,
+          "yaw": -2.033055530187654,
+          "pitch": 0
+        },
+        "buildFingerprint": "a64347e14ae6b1b6d3bab8e2bdbe8015a86a5d123947c6257b535b05b61c0d71",
+        "profile": "medium",
+        "drawCalls": 397,
+        "triangles": 848026,
+        "activeTiles": 24,
+        "status": "PASS",
+        "jsErrors": 0,
+        "failedRequests": 0
+      },
+      "deltaDrawCalls": 34,
+      "deltaTriangles": 69589
+    },
+    {
+      "category": "street",
+      "frameId": "v58-north-technical-lamp",
+      "sourceId": null,
+      "sourceURL": null,
+      "technicalView": true,
+      "sameVirtualCamera": true,
+      "sourcePoseLimit": "Approximate source GPS/heading only, not calibrated photo registration; same camera within app.",
+      "before": {
+        "version": 5.7,
+        "nativeSize": [
+          1920,
+          1080
+        ],
+        "originalPngSHA256": "9bdd53f313fa2035ce065c41b456ac6d034f4133316affa9f9b7cd06e0b24f56",
+        "originalPngBytes": 1458274,
+        "actualCamera": {
+          "position": [
+            -79,
+            17.424931322618992,
+            -964.2
+          ],
+          "fov": 53,
+          "yaw": -2.139,
+          "pitch": 0.53
+        },
+        "buildFingerprint": "33bbfc29eb20cf8bb381ae3a97d896dbf3681f099230c433b4b820d6eabca3c1",
+        "profile": "medium",
+        "drawCalls": 292,
+        "triangles": 707820,
+        "activeTiles": 25,
+        "status": "PASS",
+        "jsErrors": 0,
+        "failedRequests": 0
+      },
+      "after": {
+        "version": 5.8,
+        "nativeSize": [
+          1920,
+          1080
+        ],
+        "originalPngSHA256": "3e12abfe8d157b89879ee9944440851674a0b33e4fa88b8ab13ff2a38b2d22b6",
+        "originalPngBytes": 1675733,
+        "actualCamera": {
+          "position": [
+            -79,
+            17.424931322618992,
+            -964.2
+          ],
+          "fov": 53,
+          "yaw": -2.139,
+          "pitch": 0.53
+        },
+        "buildFingerprint": "a64347e14ae6b1b6d3bab8e2bdbe8015a86a5d123947c6257b535b05b61c0d71",
+        "profile": "medium",
+        "drawCalls": 321,
+        "triangles": 770453,
+        "activeTiles": 25,
+        "status": "PASS",
+        "jsErrors": 0,
+        "failedRequests": 0
+      },
+      "deltaDrawCalls": 29,
+      "deltaTriangles": 62633
+    },
+    {
+      "category": "tower",
+      "frameId": "v58-tower-1539194874283463",
+      "sourceId": "1539194874283463",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=1539194874283463",
+      "technicalView": false,
+      "sameVirtualCamera": true,
+      "sourcePoseLimit": "Approximate source GPS/heading only, not calibrated photo registration; same camera within app.",
+      "before": {
+        "version": 5.7,
+        "nativeSize": [
+          1920,
+          1080
+        ],
+        "originalPngSHA256": "e426dfb1a159106f039938a9de9f31c298ba473aa899c67f75fcd466b165e820",
+        "originalPngBytes": 2571702,
+        "actualCamera": {
+          "position": [
+            -131.8383,
+            12.542260386332723,
+            -974.5408
+          ],
+          "fov": 53,
+          "yaw": -1.5640863400778033,
+          "pitch": 0
+        },
+        "buildFingerprint": "57aa7afd6f6c4f828eb58dd5849b1acf9996149a2b000b8db1ed8cb686aa738d",
+        "profile": "low",
+        "drawCalls": 137,
+        "triangles": 328647,
+        "activeTiles": 14,
+        "status": "PASS",
+        "jsErrors": 0,
+        "failedRequests": 0
+      },
+      "after": {
+        "version": 5.8,
+        "nativeSize": [
+          1920,
+          1080
+        ],
+        "originalPngSHA256": "37ed36b3d8a2d6b8635168a8187139046f0a0c575248a2fdc7b147bba4410cb1",
+        "originalPngBytes": 2559432,
+        "actualCamera": {
+          "position": [
+            -131.8383,
+            12.542260386332723,
+            -974.5408
+          ],
+          "fov": 53,
+          "yaw": -1.5640863400778033,
+          "pitch": 0
+        },
+        "buildFingerprint": "a64347e14ae6b1b6d3bab8e2bdbe8015a86a5d123947c6257b535b05b61c0d71",
+        "profile": "low",
+        "drawCalls": 156,
+        "triangles": 342488,
+        "activeTiles": 14,
+        "status": "PASS",
+        "jsErrors": 0,
+        "failedRequests": 0
+      },
+      "deltaDrawCalls": 19,
+      "deltaTriangles": 13841
+    },
+    {
+      "category": "tower",
+      "frameId": "v58-tower-2149543639110114",
+      "sourceId": "2149543639110114",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=2149543639110114",
+      "technicalView": false,
+      "sameVirtualCamera": true,
+      "sourcePoseLimit": "Approximate source GPS/heading only, not calibrated photo registration; same camera within app.",
+      "before": {
+        "version": 5.7,
+        "nativeSize": [
+          1920,
+          1080
+        ],
+        "originalPngSHA256": "7f77da661b76a609d3058eaff862f54baad097b6b5f2c6b787b71569786e7b70",
+        "originalPngBytes": 2670279,
+        "actualCamera": {
+          "position": [
+            38.7691,
+            13.00785425398366,
+            -830.6995
+          ],
+          "fov": 53,
+          "yaw": -0.22808978457292445,
+          "pitch": 0
+        },
+        "buildFingerprint": "57aa7afd6f6c4f828eb58dd5849b1acf9996149a2b000b8db1ed8cb686aa738d",
+        "profile": "low",
+        "drawCalls": 153,
+        "triangles": 370471,
+        "activeTiles": 14,
+        "status": "PASS",
+        "jsErrors": 0,
+        "failedRequests": 0
+      },
+      "after": {
+        "version": 5.8,
+        "nativeSize": [
+          1920,
+          1080
+        ],
+        "originalPngSHA256": "3f07edd4d31f149620d428f284a75383dd604989cb05dde1dcf0d096f708d790",
+        "originalPngBytes": 2481489,
+        "actualCamera": {
+          "position": [
+            38.7691,
+            13.00785425398366,
+            -830.6995
+          ],
+          "fov": 53,
+          "yaw": -0.22808978457292445,
+          "pitch": 0
+        },
+        "buildFingerprint": "a64347e14ae6b1b6d3bab8e2bdbe8015a86a5d123947c6257b535b05b61c0d71",
+        "profile": "low",
+        "drawCalls": 165,
+        "triangles": 389668,
+        "activeTiles": 14,
+        "status": "PASS",
+        "jsErrors": 0,
+        "failedRequests": 0
+      },
+      "deltaDrawCalls": 12,
+      "deltaTriangles": 19197
+    }
+  ],
+  "comparisonSheets": [
+    {
+      "file": "v58-combined-street-final-comparison.jpg",
+      "size": [
+        1920,
+        2280
+      ],
+      "bytes": 965791,
+      "sha256": "b567edaa301980ac8d1ba7aa3c66deedc4951e371eabe5311495fda8133f8e38",
+      "panelsIndependentlyMatchedToNativeOriginals": [
+        {
+          "frameId": "v58-north-1321252600174149",
+          "panelMAE8BitBeforeAfter": [
+            0.317,
+            0.321
+          ]
+        },
+        {
+          "frameId": "v58-north-2190056618516515",
+          "panelMAE8BitBeforeAfter": [
+            0.306,
+            0.308
+          ]
+        },
+        {
+          "frameId": "v58-north-1337573655018803",
+          "panelMAE8BitBeforeAfter": [
+            0.302,
+            0.303
+          ]
+        },
+        {
+          "frameId": "v58-north-technical-lamp",
+          "panelMAE8BitBeforeAfter": [
+            0.276,
+            0.276
+          ]
+        }
+      ],
+      "publishedPathRelativeV58": "comparisons/street-final.jpg",
+      "gitBlobSHA": "a35977c512714a5e066e66e99a23d52da612b21e"
+    },
+    {
+      "file": "v58-combined-tower-final-comparison.jpg",
+      "size": [
+        1920,
+        1140
+      ],
+      "bytes": 446303,
+      "sha256": "c3e5cb4eaea3dd5205c427ac271ab12a84504322b8b827589d1926a5f7764bcc",
+      "panelsIndependentlyMatchedToNativeOriginals": [
+        {
+          "frameId": "v58-tower-1539194874283463",
+          "panelMAE8BitBeforeAfter": [
+            0.341,
+            0.342
+          ]
+        },
+        {
+          "frameId": "v58-tower-2149543639110114",
+          "panelMAE8BitBeforeAfter": [
+            0.299,
+            0.303
+          ]
+        }
+      ],
+      "publishedPathRelativeV58": "comparisons/tower-final.jpg",
+      "gitBlobSHA": "8c1ab18cfe7e96690944b79224ce6b8e11f79e59"
+    }
+  ],
+  "finalEntrypointSHA256": "af6f38e86713aad2feb7ed710e40c1ea1bf5f5d2d8251bdab0abdfef10597f65",
+  "renderer": "ANGLE SwiftShader (software CPU); no hardware/Android FPS claim",
+  "staticAssetsPreserved": 1220,
+  "newSourceDownloads": 0,
+  "physicalPhoneTested": false,
+  "publishedPathScope": "Relative to v5-progress/v58. Public images are comparative montage JPEGs; original PNGs independently checked locally, not individually redistributed."
+}

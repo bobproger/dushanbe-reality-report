@@ -1,0 +1,242 @@
+{
+  "pass": true,
+  "scope": "actual OSM source tile meshes, derived local fixtures; no GPU/mobile performance claim",
+  "inputs": [
+    "r00c05",
+    "r00c06",
+    "r00c07",
+    "r01c05",
+    "r01c06",
+    "r01c07"
+  ],
+  "sourceTileMutations": 0,
+  "onlyChangedTile": "r00c06",
+  "lampDimensionsM": [
+    1.8345120549201965,
+    9.417332649230957,
+    1.8799489736557007
+  ],
+  "lampParts": [
+    {
+      "name": "V58 light grey-green coated streetlight",
+      "triangles": 1270,
+      "vertices": 866
+    },
+    {
+      "name": "V58 dark grey aluminum petal housings",
+      "triangles": 1080,
+      "vertices": 550
+    },
+    {
+      "name": "V58 pale frosted inset petal lenses",
+      "triangles": 1080,
+      "vertices": 550
+    }
+  ],
+  "placementClearances": [
+    {
+      "id": "corner-petal-lamp",
+      "x": -74,
+      "z": -961,
+      "nearestRoadOrPathEdge": {
+        "id": 486304828,
+        "edge": 0.3832794619449784
+      }
+    },
+    {
+      "id": "further-petal-lamp",
+      "x": -56,
+      "z": -961,
+      "nearestRoadOrPathEdge": {
+        "id": 486304828,
+        "edge": 0.7695560134641055
+      }
+    },
+    {
+      "id": 58001,
+      "x": -62,
+      "z": -962.5,
+      "nearestRoadOrPathEdge": {
+        "id": 671977988,
+        "edge": 1.9840701073614602
+      }
+    }
+  ],
+  "returnCurbPieces": [
+    {
+      "a": [
+        -82.90621624775265,
+        -965.3293943294873
+      ],
+      "b": [
+        -82.9538685659395,
+        -963.9882406259278
+      ],
+      "color": "#e2b955"
+    },
+    {
+      "a": [
+        -82.95415263341006,
+        -963.980245670914
+      ],
+      "b": [
+        -83.00180495159691,
+        -962.6390919673545
+      ],
+      "color": "#e2b955"
+    },
+    {
+      "a": [
+        -83.00208901906747,
+        -962.6310970123407
+      ],
+      "b": [
+        -83.04974133725432,
+        -961.2899433087812
+      ],
+      "color": "#4b4e4c"
+    },
+    {
+      "a": [
+        -83.05002540472488,
+        -961.2819483537675
+      ],
+      "b": [
+        -83.05763003742496,
+        -961.067919284501
+      ],
+      "color": "#e2b955"
+    }
+  ],
+  "returnCurbLengthM": 4.240164126149795,
+  "paintProbeCount": 55,
+  "versionComparison": [
+    {
+      "tile": "r00c05",
+      "before": {
+        "tile": "r00c05",
+        "triangles": 9988,
+        "batches": 9,
+        "lampParts": 0,
+        "lampInstances": 0,
+        "curbBatches": 0,
+        "referenceTreeInstances": 0
+      },
+      "after": {
+        "tile": "r00c05",
+        "triangles": 9988,
+        "batches": 9,
+        "lampParts": 0,
+        "lampInstances": 0,
+        "curbBatches": 0,
+        "referenceTreeInstances": 0
+      }
+    },
+    {
+      "tile": "r00c06",
+      "before": {
+        "tile": "r00c06",
+        "triangles": 17813,
+        "batches": 9,
+        "lampParts": 0,
+        "lampInstances": 0,
+        "curbBatches": 0,
+        "referenceTreeInstances": 0
+      },
+      "after": {
+        "tile": "r00c06",
+        "triangles": 24721,
+        "batches": 13,
+        "lampParts": 3,
+        "lampInstances": 2,
+        "curbBatches": 1,
+        "referenceTreeInstances": 1
+      }
+    },
+    {
+      "tile": "r00c07",
+      "before": {
+        "tile": "r00c07",
+        "triangles": 15957,
+        "batches": 10,
+        "lampParts": 0,
+        "lampInstances": 0,
+        "curbBatches": 0,
+        "referenceTreeInstances": 0
+      },
+      "after": {
+        "tile": "r00c07",
+        "triangles": 15957,
+        "batches": 10,
+        "lampParts": 0,
+        "lampInstances": 0,
+        "curbBatches": 0,
+        "referenceTreeInstances": 0
+      }
+    },
+    {
+      "tile": "r01c05",
+      "before": {
+        "tile": "r01c05",
+        "triangles": 38876,
+        "batches": 8,
+        "lampParts": 0,
+        "lampInstances": 0,
+        "curbBatches": 0,
+        "referenceTreeInstances": 0
+      },
+      "after": {
+        "tile": "r01c05",
+        "triangles": 38876,
+        "batches": 8,
+        "lampParts": 0,
+        "lampInstances": 0,
+        "curbBatches": 0,
+        "referenceTreeInstances": 0
+      }
+    },
+    {
+      "tile": "r01c06",
+      "before": {
+        "tile": "r01c06",
+        "triangles": 13582,
+        "batches": 8,
+        "lampParts": 0,
+        "lampInstances": 0,
+        "curbBatches": 0,
+        "referenceTreeInstances": 0
+      },
+      "after": {
+        "tile": "r01c06",
+        "triangles": 13582,
+        "batches": 8,
+        "lampParts": 0,
+        "lampInstances": 0,
+        "curbBatches": 0,
+        "referenceTreeInstances": 0
+      }
+    },
+    {
+      "tile": "r01c07",
+      "before": {
+        "tile": "r01c07",
+        "triangles": 19014,
+        "batches": 9,
+        "lampParts": 0,
+        "lampInstances": 0,
+        "curbBatches": 0,
+        "referenceTreeInstances": 0
+      },
+      "after": {
+        "tile": "r01c07",
+        "triangles": 19014,
+        "batches": 9,
+        "lampParts": 0,
+        "lampInstances": 0,
+        "curbBatches": 0,
+        "referenceTreeInstances": 0
+      }
+    }
+  ],
+  "farFixtureMeshCount": 0
+}
