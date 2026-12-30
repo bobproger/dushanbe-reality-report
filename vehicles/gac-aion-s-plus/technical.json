@@ -1,0 +1,7957 @@
+{
+  "schema_version": "1.0",
+  "id": "gac-aion-s-plus",
+  "name": "GAC Aion S Plus Luxury • Jura • Dushanbe • 2026",
+  "asset_state": "reference-based visual prototype for integration tests",
+  "reference_index": "../../docs/sources.json",
+  "provenance": {
+    "MODEL": "Actual authored local geometry and control hierarchy. Not a physical vehicle measurement.",
+    "CALC": "Derived from the stated published dimensions and tyre notation. Static and unladen geometry.",
+    "estimate": "Must be replaced or verified before vehicle dynamics work.",
+    "unknown": "No defensible value available."
+  },
+  "configuration": {
+    "model_year": {
+      "value": 2026,
+      "status": "seller_report",
+      "source": "J16",
+      "note": "March 2026 reported. The 2026 model-year series was announced in July 2025."
+    },
+    "trim": {
+      "value": "S Plus Luxury 505 km, 100 kW",
+      "status": "inferred",
+      "source": [
+        "A26",
+        "A26T",
+        "J16"
+      ],
+      "note": "Inferred from the cockpit. No VIN or registration lookup."
+    },
+    "body": {
+      "value": "four-door saloon",
+      "status": "published_specification",
+      "source": "A26"
+    },
+    "drive_side": {
+      "value": "left-hand steering",
+      "status": "photographic_reference",
+      "source": "J16"
+    },
+    "finish": {
+      "value": "white body, green Jura taxi livery, two-row checker, Душанбе on left, 70-00 roof sign",
+      "status": "observed_pattern_estimated_colour",
+      "source": "J16"
+    },
+    "seats": {
+      "value": 5,
+      "status": "published_specification",
+      "source": "A26"
+    },
+    "plate": {
+      "value": "country, TX and region 10 only",
+      "status": "deliberately_anonymised",
+      "source": "MODEL"
+    }
+  },
+  "dimensions": {
+    "length": {
+      "value": 4.81,
+      "status": "published_specification",
+      "source": "A26",
+      "unit": "m"
+    },
+    "width": {
+      "value": 1.88,
+      "status": "published_specification",
+      "source": "A26",
+      "unit": "m",
+      "note": "Manufacturer body envelope excluding mirrors. See QA for actual trim envelope."
+    },
+    "height": {
+      "value": 1.545,
+      "status": "published_specification",
+      "source": "A26",
+      "unit": "m",
+      "note": "Excludes taxi sign. Roof-mounted fittings can extend past this value."
+    },
+    "wheelbase": {
+      "value": 2.75,
+      "status": "published_specification",
+      "source": "A26",
+      "unit": "m"
+    },
+    "front_track": {
+      "value": 1.6,
+      "status": "published_specification",
+      "source": "A26",
+      "unit": "m"
+    },
+    "rear_track": {
+      "value": 1.602,
+      "status": "published_specification",
+      "source": "A26",
+      "unit": "m"
+    },
+    "front_overhang": {
+      "value": 0.96,
+      "status": "related_variant_estimate",
+      "source": "A55",
+      "unit": "m",
+      "note": "Related 55.6 kWh body reference. Track and height taken only from A26."
+    },
+    "rear_overhang": {
+      "value": 1.1,
+      "status": "related_variant_estimate",
+      "source": "A55",
+      "unit": "m",
+      "note": "Related 55.6 kWh body reference. Track and height taken only from A26."
+    },
+    "ground_clearance_nominal": {
+      "value": null,
+      "status": "unknown",
+      "unit": "m"
+    },
+    "clearance_reference_for_layout": {
+      "value": 0.135,
+      "status": "estimate",
+      "unit": "m",
+      "note": "Static artwork target only. Verify loaded ride height independently."
+    }
+  },
+  "luggage_capacity": {
+    "value": 453,
+    "status": "published_specification",
+    "source": "A26",
+    "unit": "L"
+  },
+  "mass": {
+    "curb": {
+      "value": 1620,
+      "status": "published_specification",
+      "source": "A26",
+      "unit": "kg",
+      "note": "Catalogue curb mass. Excludes taxi-specific additions."
+    },
+    "max_laden": {
+      "value": 2135,
+      "status": "published_specification",
+      "source": "A26",
+      "unit": "kg"
+    },
+    "centre_of_mass": {
+      "value": {
+        "blender": [
+          0.0,
+          -0.082,
+          0.504
+        ],
+        "gltf": [
+          0.0,
+          0.504,
+          0.082
+        ]
+      },
+      "status": "estimate",
+      "source": "MODEL",
+      "unit": "m",
+      "note": "Provisional tuning marker. No measured weight distribution."
+    },
+    "inertia_tensor": {
+      "value": null,
+      "status": "unknown",
+      "unit": "kg m^2"
+    },
+    "front_static_load_fraction": {
+      "value": null,
+      "status": "unknown"
+    }
+  },
+  "powertrain": {
+    "driven_axle": {
+      "value": "front",
+      "status": "published_specification",
+      "source": "A26"
+    },
+    "peak_power": {
+      "value": 100,
+      "status": "published_specification",
+      "source": "A26",
+      "unit": "kW"
+    },
+    "peak_torque": {
+      "value": 225,
+      "status": "published_specification",
+      "source": "A26",
+      "unit": "N m"
+    },
+    "transmission": {
+      "value": "single-speed fixed reduction",
+      "status": "published_specification",
+      "source": "A26"
+    },
+    "gearing_ratios": {
+      "value": null,
+      "status": "unknown"
+    },
+    "max_speed": {
+      "value": 130,
+      "status": "published_specification",
+      "source": "A26",
+      "unit": "km/h"
+    },
+    "motor": {
+      "value": "one front permanent-magnet synchronous motor",
+      "status": "published_specification",
+      "source": "A26"
+    },
+    "battery_capacity_catalogue": {
+      "value": 55.6,
+      "status": "published_specification",
+      "source": "A26",
+      "unit": "kWh"
+    },
+    "battery_chemistry": {
+      "value": "LFP",
+      "status": "published_specification",
+      "source": "A26"
+    },
+    "range_CLTC": {
+      "value": 505,
+      "status": "published_specification",
+      "source": "A26",
+      "unit": "km"
+    },
+    "exhaust": {
+      "value": false,
+      "status": "pure_electric_architecture",
+      "source": "A26"
+    }
+  },
+  "wheels": {
+    "size": {
+      "value": "215/55 R17",
+      "status": "published_specification",
+      "source": "A26"
+    },
+    "section_width": {
+      "value": 0.215,
+      "status": "published_specification",
+      "source": "A26",
+      "unit": "m"
+    },
+    "aspect_ratio": {
+      "value": 55,
+      "status": "published_specification",
+      "source": "A26",
+      "unit": "%"
+    },
+    "rim_diameter": {
+      "value": 17,
+      "status": "published_specification",
+      "source": "A26",
+      "unit": "inch"
+    },
+    "free_radius": {
+      "value": 0.33415,
+      "status": "derived",
+      "source": [
+        "CALC",
+        "A26"
+      ],
+      "unit": "m",
+      "note": "rim diameter × 0.0127 + section width × aspect ratio / 100"
+    },
+    "rolling_radius_loaded": {
+      "value": null,
+      "status": "unknown",
+      "unit": "m"
+    },
+    "model_rotation_axis": {
+      "value": "+X",
+      "status": "local_axis",
+      "source": "MODEL"
+    },
+    "geometry": {
+      "value": "five groups of paired swept spokes",
+      "status": "photographic_reconstruction",
+      "source": "J16"
+    },
+    "tread": {
+      "value": "generic touring tyre, unbranded",
+      "status": "approximate_detail",
+      "source": "MODEL"
+    },
+    "corners": {
+      "FL": {
+        "hub": {
+          "value": {
+            "blender": [
+              0.8,
+              -1.375,
+              0.33415
+            ],
+            "gltf": [
+              0.8,
+              0.33415,
+              1.375
+            ]
+          },
+          "status": "derived",
+          "source": [
+            "CALC",
+            "A26"
+          ],
+          "unit": "m",
+          "note": "Longitudinal origin midway between axles. Radius is a free radius."
+        },
+        "static_contact": {
+          "value": {
+            "blender": [
+              0.8,
+              -1.375,
+              0.0
+            ],
+            "gltf": [
+              0.8,
+              0.0,
+              1.375
+            ]
+          },
+          "status": "derived",
+          "source": [
+            "CALC",
+            "A26"
+          ],
+          "unit": "m"
+        },
+        "suspension_upper": {
+          "value": {
+            "blender": [
+              0.548,
+              -1.33,
+              0.769
+            ],
+            "gltf": [
+              0.548,
+              0.769,
+              1.33
+            ]
+          },
+          "status": "estimate",
+          "source": "MODEL",
+          "unit": "m",
+          "note": "For scene setup only."
+        },
+        "disc_radius_visual": {
+          "value": 0.152,
+          "status": "estimate",
+          "source": "MODEL",
+          "unit": "m"
+        },
+        "suspension_pivot": "Suspension_FL",
+        "steering_pivot": "Steering_FL",
+        "spin_pivot": "Wheel_FL",
+        "caliper_parent": "Steering_FL",
+        "driven": true,
+        "steerable": true
+      },
+      "FR": {
+        "hub": {
+          "value": {
+            "blender": [
+              -0.8,
+              -1.375,
+              0.33415
+            ],
+            "gltf": [
+              -0.8,
+              0.33415,
+              1.375
+            ]
+          },
+          "status": "derived",
+          "source": [
+            "CALC",
+            "A26"
+          ],
+          "unit": "m",
+          "note": "Longitudinal origin midway between axles. Radius is a free radius."
+        },
+        "static_contact": {
+          "value": {
+            "blender": [
+              -0.8,
+              -1.375,
+              0.0
+            ],
+            "gltf": [
+              -0.8,
+              0.0,
+              1.375
+            ]
+          },
+          "status": "derived",
+          "source": [
+            "CALC",
+            "A26"
+          ],
+          "unit": "m"
+        },
+        "suspension_upper": {
+          "value": {
+            "blender": [
+              -0.548,
+              -1.33,
+              0.769
+            ],
+            "gltf": [
+              -0.548,
+              0.769,
+              1.33
+            ]
+          },
+          "status": "estimate",
+          "source": "MODEL",
+          "unit": "m",
+          "note": "For scene setup only."
+        },
+        "disc_radius_visual": {
+          "value": 0.152,
+          "status": "estimate",
+          "source": "MODEL",
+          "unit": "m"
+        },
+        "suspension_pivot": "Suspension_FR",
+        "steering_pivot": "Steering_FR",
+        "spin_pivot": "Wheel_FR",
+        "caliper_parent": "Steering_FR",
+        "driven": true,
+        "steerable": true
+      },
+      "RL": {
+        "hub": {
+          "value": {
+            "blender": [
+              0.801,
+              1.375,
+              0.33415
+            ],
+            "gltf": [
+              0.801,
+              0.33415,
+              -1.375
+            ]
+          },
+          "status": "derived",
+          "source": [
+            "CALC",
+            "A26"
+          ],
+          "unit": "m",
+          "note": "Longitudinal origin midway between axles. Radius is a free radius."
+        },
+        "static_contact": {
+          "value": {
+            "blender": [
+              0.801,
+              1.375,
+              0.0
+            ],
+            "gltf": [
+              0.801,
+              0.0,
+              -1.375
+            ]
+          },
+          "status": "derived",
+          "source": [
+            "CALC",
+            "A26"
+          ],
+          "unit": "m"
+        },
+        "suspension_upper": {
+          "value": {
+            "blender": [
+              0.604,
+              1.375,
+              0.695
+            ],
+            "gltf": [
+              0.604,
+              0.695,
+              -1.375
+            ]
+          },
+          "status": "estimate",
+          "source": "MODEL",
+          "unit": "m",
+          "note": "For scene setup only."
+        },
+        "disc_radius_visual": {
+          "value": 0.1435,
+          "status": "estimate",
+          "source": "MODEL",
+          "unit": "m"
+        },
+        "suspension_pivot": "Suspension_RL",
+        "steering_pivot": "Steering_RL",
+        "spin_pivot": "Wheel_RL",
+        "caliper_parent": "Steering_RL",
+        "driven": false,
+        "steerable": false
+      },
+      "RR": {
+        "hub": {
+          "value": {
+            "blender": [
+              -0.801,
+              1.375,
+              0.33415
+            ],
+            "gltf": [
+              -0.801,
+              0.33415,
+              -1.375
+            ]
+          },
+          "status": "derived",
+          "source": [
+            "CALC",
+            "A26"
+          ],
+          "unit": "m",
+          "note": "Longitudinal origin midway between axles. Radius is a free radius."
+        },
+        "static_contact": {
+          "value": {
+            "blender": [
+              -0.801,
+              1.375,
+              0.0
+            ],
+            "gltf": [
+              -0.801,
+              0.0,
+              -1.375
+            ]
+          },
+          "status": "derived",
+          "source": [
+            "CALC",
+            "A26"
+          ],
+          "unit": "m"
+        },
+        "suspension_upper": {
+          "value": {
+            "blender": [
+              -0.604,
+              1.375,
+              0.695
+            ],
+            "gltf": [
+              -0.604,
+              0.695,
+              -1.375
+            ]
+          },
+          "status": "estimate",
+          "source": "MODEL",
+          "unit": "m",
+          "note": "For scene setup only."
+        },
+        "disc_radius_visual": {
+          "value": 0.1435,
+          "status": "estimate",
+          "source": "MODEL",
+          "unit": "m"
+        },
+        "suspension_pivot": "Suspension_RR",
+        "steering_pivot": "Steering_RR",
+        "spin_pivot": "Wheel_RR",
+        "caliper_parent": "Steering_RR",
+        "driven": false,
+        "steerable": false
+      }
+    }
+  },
+  "suspension": {
+    "front": {
+      "value": "MacPherson independent",
+      "status": "published_specification",
+      "source": "A26"
+    },
+    "rear": {
+      "value": "torsion beam",
+      "status": "published_specification",
+      "source": "A26"
+    },
+    "springs_and_dampers": {
+      "value": null,
+      "status": "unknown",
+      "note": "Visual parts only. Set spring, damper, unsprung mass, travel, roll centres, compliance and steering geometry in the engine."
+    },
+    "preview_deflection": {
+      "value": 0.045,
+      "status": "estimate",
+      "source": "MODEL",
+      "unit": "m"
+    },
+    "preview_steer": {
+      "value": 30,
+      "status": "estimate",
+      "source": "MODEL",
+      "unit": "degree"
+    }
+  },
+  "scene": {
+    "source": "MODEL",
+    "units": "m",
+    "origin": "axle midpoint projected to road",
+    "blender": {
+      "left": "+X",
+      "up": "+Z",
+      "forward": "-Y",
+      "handedness": "right"
+    },
+    "gltf": {
+      "left": "+X",
+      "up": "+Y",
+      "forward": "+Z",
+      "handedness": "right",
+      "from_blender": "[x,z,-y]"
+    },
+    "fbx": {
+      "export_forward": "-Z",
+      "export_up": "Y",
+      "apply_scale_options": "FBX_SCALE_UNITS",
+      "check_units_in_importer": true
+    },
+    "root": "Vehicle_Root",
+    "root_scale": [
+      1,
+      1,
+      1
+    ],
+    "collision": "separate file with eight convex body solids and four wheel proxies",
+    "motion": "Steer the front Steering nodes. Rotate each Wheel about local X. Translate Suspension in the up direction. Calipers are siblings of the spin node.",
+    "runtime": "no physics, dashboard logic, or traffic"
+  },
+  "controls": {
+    "Vehicle_Root": {
+      "parent": null,
+      "position": {
+        "value": {
+          "blender": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gltf": [
+            0.0,
+            0.0,
+            -0.0
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "role": "ground datum, axle midpoint",
+        "vehicle": "GAC Aion S Plus Luxury • Jura • Dushanbe • 2026",
+        "units": "m",
+        "forward": "-Y",
+        "up": "+Z"
+      }
+    },
+    "Body": {
+      "parent": "Vehicle_Root",
+      "position": {
+        "value": {
+          "blender": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gltf": [
+            0.0,
+            0.0,
+            -0.0
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {}
+    },
+    "Cabin": {
+      "parent": "Body",
+      "position": {
+        "value": {
+          "blender": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gltf": [
+            0.0,
+            0.0,
+            -0.0
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {}
+    },
+    "Chassis": {
+      "parent": "Body",
+      "position": {
+        "value": {
+          "blender": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gltf": [
+            0.0,
+            0.0,
+            -0.0
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {}
+    },
+    "Interior": {
+      "parent": "Cabin",
+      "position": {
+        "value": {
+          "blender": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gltf": [
+            0.0,
+            0.0,
+            -0.0
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {}
+    },
+    "Exterior": {
+      "parent": "Body",
+      "position": {
+        "value": {
+          "blender": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gltf": [
+            0.0,
+            0.0,
+            -0.0
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {}
+    },
+    "Lights": {
+      "parent": "Body",
+      "position": {
+        "value": {
+          "blender": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gltf": [
+            0.0,
+            0.0,
+            -0.0
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {}
+    },
+    "Hardpoints": {
+      "parent": "Vehicle_Root",
+      "position": {
+        "value": {
+          "blender": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gltf": [
+            0.0,
+            0.0,
+            -0.0
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {}
+    },
+    "Collision": {
+      "parent": "Vehicle_Root",
+      "position": {
+        "value": {
+          "blender": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gltf": [
+            0.0,
+            0.0,
+            -0.0
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {}
+    },
+    "Hood": {
+      "parent": "Body",
+      "position": {
+        "value": {
+          "blender": [
+            0.0,
+            -0.957,
+            1.102
+          ],
+          "gltf": [
+            0.0,
+            1.102,
+            0.957
+          ]
+        },
+        "status": "estimate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "axis": "X",
+        "open_deg": -52.0,
+        "estimate": true
+      },
+      "limit_deg": {
+        "value": -52.0,
+        "status": "estimate",
+        "source": "MODEL",
+        "unit": "degree",
+        "note": "Preview angle only, real hinge travel unverified."
+      },
+      "local_axis_blender": "X",
+      "local_axis_gltf": "X"
+    },
+    "Trunk": {
+      "parent": "Body",
+      "position": {
+        "value": {
+          "blender": [
+            0.0,
+            1.969,
+            1.195
+          ],
+          "gltf": [
+            0.0,
+            1.195,
+            -1.969
+          ]
+        },
+        "status": "estimate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "axis": "X",
+        "open_deg": 63.0,
+        "estimate": true
+      },
+      "limit_deg": {
+        "value": 63.0,
+        "status": "estimate",
+        "source": "MODEL",
+        "unit": "degree",
+        "note": "Preview angle only, real hinge travel unverified."
+      },
+      "local_axis_blender": "X",
+      "local_axis_gltf": "X"
+    },
+    "Suspension_FL": {
+      "parent": "Vehicle_Root",
+      "position": {
+        "value": {
+          "blender": [
+            0.8,
+            -1.375,
+            0.33415
+          ],
+          "gltf": [
+            0.8,
+            0.33415,
+            1.375
+          ]
+        },
+        "status": "estimate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "axis": "Z",
+        "travel_preview_m": 0.045,
+        "estimate": true
+      },
+      "local_axis_blender": "Z",
+      "local_axis_gltf": "Y"
+    },
+    "Steering_FL": {
+      "parent": "Suspension_FL",
+      "position": {
+        "value": {
+          "blender": [
+            0.8,
+            -1.375,
+            0.33415
+          ],
+          "gltf": [
+            0.8,
+            0.33415,
+            1.375
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "axis": "Z",
+        "steerable": true
+      },
+      "local_axis_blender": "Z",
+      "local_axis_gltf": "Y"
+    },
+    "Wheel_FL": {
+      "parent": "Steering_FL",
+      "position": {
+        "value": {
+          "blender": [
+            0.8,
+            -1.375,
+            0.33415
+          ],
+          "gltf": [
+            0.8,
+            0.33415,
+            1.375
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "axis": "X",
+        "nominal_radius": 0.33414999999999995
+      },
+      "local_axis_blender": "X",
+      "local_axis_gltf": "X"
+    },
+    "Brake_Caliper_FL": {
+      "parent": "Steering_FL",
+      "position": {
+        "value": {
+          "blender": [
+            0.8,
+            -1.375,
+            0.33415
+          ],
+          "gltf": [
+            0.8,
+            0.33415,
+            1.375
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "role": "non-rotating brake"
+      }
+    },
+    "Contact_FL": {
+      "parent": "Hardpoints",
+      "position": {
+        "value": {
+          "blender": [
+            0.8,
+            -1.375,
+            0.0
+          ],
+          "gltf": [
+            0.8,
+            0.0,
+            1.375
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "role": "static contact datum"
+      }
+    },
+    "Mount_FL": {
+      "parent": "Hardpoints",
+      "position": {
+        "value": {
+          "blender": [
+            0.548,
+            -1.33,
+            0.769
+          ],
+          "gltf": [
+            0.548,
+            0.769,
+            1.33
+          ]
+        },
+        "status": "estimate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "estimate": true
+      }
+    },
+    "Door_FL": {
+      "parent": "Body",
+      "position": {
+        "value": {
+          "blender": [
+            0.893,
+            -1.027,
+            0.693
+          ],
+          "gltf": [
+            0.893,
+            0.693,
+            1.027
+          ]
+        },
+        "status": "estimate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "axis": "Z",
+        "open_deg": -59.0,
+        "estimate": true
+      },
+      "limit_deg": {
+        "value": -59.0,
+        "status": "estimate",
+        "source": "MODEL",
+        "unit": "degree",
+        "note": "Preview angle only, real hinge travel unverified."
+      },
+      "local_axis_blender": "Z",
+      "local_axis_gltf": "Y"
+    },
+    "Suspension_FR": {
+      "parent": "Vehicle_Root",
+      "position": {
+        "value": {
+          "blender": [
+            -0.8,
+            -1.375,
+            0.33415
+          ],
+          "gltf": [
+            -0.8,
+            0.33415,
+            1.375
+          ]
+        },
+        "status": "estimate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "axis": "Z",
+        "travel_preview_m": 0.045,
+        "estimate": true
+      },
+      "local_axis_blender": "Z",
+      "local_axis_gltf": "Y"
+    },
+    "Steering_FR": {
+      "parent": "Suspension_FR",
+      "position": {
+        "value": {
+          "blender": [
+            -0.8,
+            -1.375,
+            0.33415
+          ],
+          "gltf": [
+            -0.8,
+            0.33415,
+            1.375
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "axis": "Z",
+        "steerable": true
+      },
+      "local_axis_blender": "Z",
+      "local_axis_gltf": "Y"
+    },
+    "Wheel_FR": {
+      "parent": "Steering_FR",
+      "position": {
+        "value": {
+          "blender": [
+            -0.8,
+            -1.375,
+            0.33415
+          ],
+          "gltf": [
+            -0.8,
+            0.33415,
+            1.375
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "axis": "X",
+        "nominal_radius": 0.33414999999999995
+      },
+      "local_axis_blender": "X",
+      "local_axis_gltf": "X"
+    },
+    "Brake_Caliper_FR": {
+      "parent": "Steering_FR",
+      "position": {
+        "value": {
+          "blender": [
+            -0.8,
+            -1.375,
+            0.33415
+          ],
+          "gltf": [
+            -0.8,
+            0.33415,
+            1.375
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "role": "non-rotating brake"
+      }
+    },
+    "Contact_FR": {
+      "parent": "Hardpoints",
+      "position": {
+        "value": {
+          "blender": [
+            -0.8,
+            -1.375,
+            0.0
+          ],
+          "gltf": [
+            -0.8,
+            0.0,
+            1.375
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "role": "static contact datum"
+      }
+    },
+    "Mount_FR": {
+      "parent": "Hardpoints",
+      "position": {
+        "value": {
+          "blender": [
+            -0.548,
+            -1.33,
+            0.769
+          ],
+          "gltf": [
+            -0.548,
+            0.769,
+            1.33
+          ]
+        },
+        "status": "estimate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "estimate": true
+      }
+    },
+    "Door_FR": {
+      "parent": "Body",
+      "position": {
+        "value": {
+          "blender": [
+            -0.893,
+            -1.027,
+            0.693
+          ],
+          "gltf": [
+            -0.893,
+            0.693,
+            1.027
+          ]
+        },
+        "status": "estimate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "axis": "Z",
+        "open_deg": 59.0,
+        "estimate": true
+      },
+      "limit_deg": {
+        "value": 59.0,
+        "status": "estimate",
+        "source": "MODEL",
+        "unit": "degree",
+        "note": "Preview angle only, real hinge travel unverified."
+      },
+      "local_axis_blender": "Z",
+      "local_axis_gltf": "Y"
+    },
+    "Suspension_RL": {
+      "parent": "Vehicle_Root",
+      "position": {
+        "value": {
+          "blender": [
+            0.801,
+            1.375,
+            0.33415
+          ],
+          "gltf": [
+            0.801,
+            0.33415,
+            -1.375
+          ]
+        },
+        "status": "estimate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "axis": "Z",
+        "travel_preview_m": 0.045,
+        "estimate": true
+      },
+      "local_axis_blender": "Z",
+      "local_axis_gltf": "Y"
+    },
+    "Steering_RL": {
+      "parent": "Suspension_RL",
+      "position": {
+        "value": {
+          "blender": [
+            0.801,
+            1.375,
+            0.33415
+          ],
+          "gltf": [
+            0.801,
+            0.33415,
+            -1.375
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "axis": "Z",
+        "steerable": false
+      },
+      "local_axis_blender": "Z",
+      "local_axis_gltf": "Y"
+    },
+    "Wheel_RL": {
+      "parent": "Steering_RL",
+      "position": {
+        "value": {
+          "blender": [
+            0.801,
+            1.375,
+            0.33415
+          ],
+          "gltf": [
+            0.801,
+            0.33415,
+            -1.375
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "axis": "X",
+        "nominal_radius": 0.33414999999999995
+      },
+      "local_axis_blender": "X",
+      "local_axis_gltf": "X"
+    },
+    "Brake_Caliper_RL": {
+      "parent": "Steering_RL",
+      "position": {
+        "value": {
+          "blender": [
+            0.801,
+            1.375,
+            0.33415
+          ],
+          "gltf": [
+            0.801,
+            0.33415,
+            -1.375
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "role": "non-rotating brake"
+      }
+    },
+    "Contact_RL": {
+      "parent": "Hardpoints",
+      "position": {
+        "value": {
+          "blender": [
+            0.801,
+            1.375,
+            0.0
+          ],
+          "gltf": [
+            0.801,
+            0.0,
+            -1.375
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "role": "static contact datum"
+      }
+    },
+    "Mount_RL": {
+      "parent": "Hardpoints",
+      "position": {
+        "value": {
+          "blender": [
+            0.604,
+            1.375,
+            0.695
+          ],
+          "gltf": [
+            0.604,
+            0.695,
+            -1.375
+          ]
+        },
+        "status": "estimate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "estimate": true
+      }
+    },
+    "Door_RL": {
+      "parent": "Body",
+      "position": {
+        "value": {
+          "blender": [
+            0.893,
+            0.128,
+            0.693
+          ],
+          "gltf": [
+            0.893,
+            0.693,
+            -0.128
+          ]
+        },
+        "status": "estimate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "axis": "Z",
+        "open_deg": -54.0,
+        "estimate": true
+      },
+      "limit_deg": {
+        "value": -54.0,
+        "status": "estimate",
+        "source": "MODEL",
+        "unit": "degree",
+        "note": "Preview angle only, real hinge travel unverified."
+      },
+      "local_axis_blender": "Z",
+      "local_axis_gltf": "Y"
+    },
+    "Suspension_RR": {
+      "parent": "Vehicle_Root",
+      "position": {
+        "value": {
+          "blender": [
+            -0.801,
+            1.375,
+            0.33415
+          ],
+          "gltf": [
+            -0.801,
+            0.33415,
+            -1.375
+          ]
+        },
+        "status": "estimate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "axis": "Z",
+        "travel_preview_m": 0.045,
+        "estimate": true
+      },
+      "local_axis_blender": "Z",
+      "local_axis_gltf": "Y"
+    },
+    "Steering_RR": {
+      "parent": "Suspension_RR",
+      "position": {
+        "value": {
+          "blender": [
+            -0.801,
+            1.375,
+            0.33415
+          ],
+          "gltf": [
+            -0.801,
+            0.33415,
+            -1.375
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "axis": "Z",
+        "steerable": false
+      },
+      "local_axis_blender": "Z",
+      "local_axis_gltf": "Y"
+    },
+    "Wheel_RR": {
+      "parent": "Steering_RR",
+      "position": {
+        "value": {
+          "blender": [
+            -0.801,
+            1.375,
+            0.33415
+          ],
+          "gltf": [
+            -0.801,
+            0.33415,
+            -1.375
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "axis": "X",
+        "nominal_radius": 0.33414999999999995
+      },
+      "local_axis_blender": "X",
+      "local_axis_gltf": "X"
+    },
+    "Brake_Caliper_RR": {
+      "parent": "Steering_RR",
+      "position": {
+        "value": {
+          "blender": [
+            -0.801,
+            1.375,
+            0.33415
+          ],
+          "gltf": [
+            -0.801,
+            0.33415,
+            -1.375
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "role": "non-rotating brake"
+      }
+    },
+    "Contact_RR": {
+      "parent": "Hardpoints",
+      "position": {
+        "value": {
+          "blender": [
+            -0.801,
+            1.375,
+            0.0
+          ],
+          "gltf": [
+            -0.801,
+            0.0,
+            -1.375
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "role": "static contact datum"
+      }
+    },
+    "Mount_RR": {
+      "parent": "Hardpoints",
+      "position": {
+        "value": {
+          "blender": [
+            -0.604,
+            1.375,
+            0.695
+          ],
+          "gltf": [
+            -0.604,
+            0.695,
+            -1.375
+          ]
+        },
+        "status": "estimate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "estimate": true
+      }
+    },
+    "Door_RR": {
+      "parent": "Body",
+      "position": {
+        "value": {
+          "blender": [
+            -0.893,
+            0.128,
+            0.693
+          ],
+          "gltf": [
+            -0.893,
+            0.693,
+            -0.128
+          ]
+        },
+        "status": "estimate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "axis": "Z",
+        "open_deg": 54.0,
+        "estimate": true
+      },
+      "limit_deg": {
+        "value": 54.0,
+        "status": "estimate",
+        "source": "MODEL",
+        "unit": "degree",
+        "note": "Preview angle only, real hinge travel unverified."
+      },
+      "local_axis_blender": "Z",
+      "local_axis_gltf": "Y"
+    },
+    "Axle_Front": {
+      "parent": "Hardpoints",
+      "position": {
+        "value": {
+          "blender": [
+            0.0,
+            -1.375,
+            0.33415
+          ],
+          "gltf": [
+            0.0,
+            0.33415,
+            1.375
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {}
+    },
+    "Axle_Rear": {
+      "parent": "Hardpoints",
+      "position": {
+        "value": {
+          "blender": [
+            0.0,
+            1.375,
+            0.33415
+          ],
+          "gltf": [
+            0.0,
+            0.33415,
+            -1.375
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {}
+    },
+    "COM_Estimate": {
+      "parent": "Hardpoints",
+      "position": {
+        "value": {
+          "blender": [
+            0.0,
+            -0.082,
+            0.504
+          ],
+          "gltf": [
+            0.0,
+            0.504,
+            0.082
+          ]
+        },
+        "status": "estimate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "estimate": true
+      }
+    },
+    "Camera_Driver": {
+      "parent": "Hardpoints",
+      "position": {
+        "value": {
+          "blender": [
+            0.361,
+            -0.087,
+            1.169
+          ],
+          "gltf": [
+            0.361,
+            1.169,
+            0.087
+          ]
+        },
+        "status": "estimate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "forward": "-Y",
+        "estimate": true
+      }
+    },
+    "Camera_Passenger": {
+      "parent": "Hardpoints",
+      "position": {
+        "value": {
+          "blender": [
+            -0.361,
+            -0.11,
+            1.2
+          ],
+          "gltf": [
+            -0.361,
+            1.2,
+            0.11
+          ]
+        },
+        "status": "estimate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "forward": "-Y",
+        "estimate": true
+      }
+    },
+    "Camera_Rear_Left": {
+      "parent": "Hardpoints",
+      "position": {
+        "value": {
+          "blender": [
+            0.373,
+            0.851,
+            1.176
+          ],
+          "gltf": [
+            0.373,
+            1.176,
+            -0.851
+          ]
+        },
+        "status": "estimate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "forward": "-Y",
+        "estimate": true
+      }
+    },
+    "Camera_Rear_Right": {
+      "parent": "Hardpoints",
+      "position": {
+        "value": {
+          "blender": [
+            -0.373,
+            0.851,
+            1.176
+          ],
+          "gltf": [
+            -0.373,
+            1.176,
+            -0.851
+          ]
+        },
+        "status": "estimate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "forward": "-Y",
+        "estimate": true
+      }
+    },
+    "Headlamp_L": {
+      "parent": "Hardpoints",
+      "position": {
+        "value": {
+          "blender": [
+            0.613,
+            -2.12,
+            0.81
+          ],
+          "gltf": [
+            0.613,
+            0.81,
+            2.12
+          ]
+        },
+        "status": "estimate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "estimate": true
+      }
+    },
+    "Headlamp_R": {
+      "parent": "Hardpoints",
+      "position": {
+        "value": {
+          "blender": [
+            -0.613,
+            -2.12,
+            0.81
+          ],
+          "gltf": [
+            -0.613,
+            0.81,
+            2.12
+          ]
+        },
+        "status": "estimate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "estimate": true
+      }
+    },
+    "Taxi_Equipment": {
+      "parent": "Body",
+      "position": {
+        "value": {
+          "blender": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "gltf": [
+            0.0,
+            0.0,
+            -0.0
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {}
+    },
+    "Air_Shutter": {
+      "parent": "Body",
+      "position": {
+        "value": {
+          "blender": [
+            0.0,
+            -2.252,
+            0.337
+          ],
+          "gltf": [
+            0.0,
+            0.337,
+            2.252
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "axis": "X",
+        "role": "front intake control"
+      },
+      "local_axis_blender": "X",
+      "local_axis_gltf": "X"
+    },
+    "Mirror_R": {
+      "parent": "Door_FR",
+      "position": {
+        "value": {
+          "blender": [
+            -0.856,
+            -0.698,
+            1.011
+          ],
+          "gltf": [
+            -0.856,
+            1.011,
+            0.698
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "axis": "Z",
+        "fold_preview_deg": -56.0
+      },
+      "local_axis_blender": "Z",
+      "local_axis_gltf": "Y"
+    },
+    "Mirror_L": {
+      "parent": "Door_FL",
+      "position": {
+        "value": {
+          "blender": [
+            0.856,
+            -0.698,
+            1.011
+          ],
+          "gltf": [
+            0.856,
+            1.011,
+            0.698
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "axis": "Z",
+        "fold_preview_deg": 56.0
+      },
+      "local_axis_blender": "Z",
+      "local_axis_gltf": "Y"
+    },
+    "Wiper_R": {
+      "parent": "Body",
+      "position": {
+        "value": {
+          "blender": [
+            -0.491504,
+            -0.963489,
+            1.047697
+          ],
+          "gltf": [
+            -0.491504,
+            1.047697,
+            0.963489
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "estimate": true
+      }
+    },
+    "Wiper_L": {
+      "parent": "Body",
+      "position": {
+        "value": {
+          "blender": [
+            0.193072,
+            -0.948082,
+            1.070505
+          ],
+          "gltf": [
+            0.193072,
+            1.070505,
+            0.948082
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "estimate": true
+      }
+    },
+    "Jura_Roof_Light": {
+      "parent": "Taxi_Equipment",
+      "position": {
+        "value": {
+          "blender": [
+            0.32942,
+            0.716885,
+            1.549905
+          ],
+          "gltf": [
+            0.32942,
+            1.549905,
+            -0.716885
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "role": "roof light, approximate location"
+      }
+    },
+    "Luggage": {
+      "parent": "Cabin",
+      "position": {
+        "value": {
+          "blender": [
+            0.0,
+            1.982,
+            0.581
+          ],
+          "gltf": [
+            0.0,
+            0.581,
+            -1.982
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {}
+    },
+    "Seat_FR": {
+      "parent": "Interior",
+      "position": {
+        "value": {
+          "blender": [
+            -0.388,
+            -0.25,
+            0.305
+          ],
+          "gltf": [
+            -0.388,
+            0.305,
+            0.25
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "role": "seat track"
+      }
+    },
+    "Seat_FL": {
+      "parent": "Interior",
+      "position": {
+        "value": {
+          "blender": [
+            0.388,
+            -0.25,
+            0.305
+          ],
+          "gltf": [
+            0.388,
+            0.305,
+            0.25
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "role": "seat track"
+      }
+    },
+    "Seat_Rear": {
+      "parent": "Interior",
+      "position": {
+        "value": {
+          "blender": [
+            0.0,
+            0.747,
+            0.35
+          ],
+          "gltf": [
+            0.0,
+            0.35,
+            -0.747
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {}
+    },
+    "Door_Card_FR": {
+      "parent": "Door_FR",
+      "position": {
+        "value": {
+          "blender": [
+            -0.893,
+            -1.027,
+            0.693
+          ],
+          "gltf": [
+            -0.893,
+            0.693,
+            1.027
+          ]
+        },
+        "status": "estimate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "role": "interior"
+      }
+    },
+    "Door_Card_RR": {
+      "parent": "Door_RR",
+      "position": {
+        "value": {
+          "blender": [
+            -0.893,
+            0.128,
+            0.693
+          ],
+          "gltf": [
+            -0.893,
+            0.693,
+            -0.128
+          ]
+        },
+        "status": "estimate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "role": "interior"
+      }
+    },
+    "Door_Card_FL": {
+      "parent": "Door_FL",
+      "position": {
+        "value": {
+          "blender": [
+            0.893,
+            -1.027,
+            0.693
+          ],
+          "gltf": [
+            0.893,
+            0.693,
+            1.027
+          ]
+        },
+        "status": "estimate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "role": "interior"
+      }
+    },
+    "Door_Card_RL": {
+      "parent": "Door_RL",
+      "position": {
+        "value": {
+          "blender": [
+            0.893,
+            0.128,
+            0.693
+          ],
+          "gltf": [
+            0.893,
+            0.693,
+            -0.128
+          ]
+        },
+        "status": "estimate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "role": "interior"
+      }
+    },
+    "Dash": {
+      "parent": "Interior",
+      "position": {
+        "value": {
+          "blender": [
+            0.0,
+            -0.639,
+            0.74
+          ],
+          "gltf": [
+            0.0,
+            0.74,
+            0.639
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {}
+    },
+    "Instrument_Panel": {
+      "parent": "Dash",
+      "position": {
+        "value": {
+          "blender": [
+            0.37,
+            -0.625,
+            0.899
+          ],
+          "gltf": [
+            0.37,
+            0.899,
+            0.625
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {}
+    },
+    "Steering_Wheel": {
+      "parent": "Interior",
+      "position": {
+        "value": {
+          "blender": [
+            0.372,
+            -0.442,
+            0.865
+          ],
+          "gltf": [
+            0.372,
+            0.865,
+            0.442
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "axis": "Z",
+        "axis_vector": [
+          -0.0,
+          0.9275476968496869,
+          0.37370478999986273
+        ],
+        "role": "steering rotation"
+      },
+      "local_axis_blender": "Z",
+      "local_axis_gltf": "Y"
+    },
+    "Console": {
+      "parent": "Interior",
+      "position": {
+        "value": {
+          "blender": [
+            0.0,
+            -0.612,
+            0.36
+          ],
+          "gltf": [
+            0.0,
+            0.36,
+            0.612
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {}
+    },
+    "Gear_Selector": {
+      "parent": "Console",
+      "position": {
+        "value": {
+          "blender": [
+            0.068,
+            -0.453,
+            0.593321
+          ],
+          "gltf": [
+            0.068,
+            0.593321,
+            0.453
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "role": "rotary drive selector",
+        "axis": "Z"
+      },
+      "local_axis_blender": "Z",
+      "local_axis_gltf": "Y"
+    },
+    "Pedal_Brake": {
+      "parent": "Interior",
+      "position": {
+        "value": {
+          "blender": [
+            0.37,
+            -0.887,
+            0.565
+          ],
+          "gltf": [
+            0.37,
+            0.565,
+            0.887
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "axis": "X",
+        "estimate": true
+      },
+      "local_axis_blender": "X",
+      "local_axis_gltf": "X"
+    },
+    "Pedal_Accelerator": {
+      "parent": "Interior",
+      "position": {
+        "value": {
+          "blender": [
+            0.227,
+            -0.887,
+            0.565
+          ],
+          "gltf": [
+            0.227,
+            0.565,
+            0.887
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "axis": "X",
+        "estimate": true
+      },
+      "local_axis_blender": "X",
+      "local_axis_gltf": "X"
+    },
+    "Front_Compartment": {
+      "parent": "Chassis",
+      "position": {
+        "value": {
+          "blender": [
+            0.0,
+            -1.375,
+            0.45
+          ],
+          "gltf": [
+            0.0,
+            0.45,
+            1.375
+          ]
+        },
+        "status": "model_coordinate",
+        "source": "MODEL",
+        "unit": "m"
+      },
+      "metadata": {
+        "estimate": true
+      }
+    }
+  },
+  "hardpoints": {
+    "Contact_FL": {
+      "value": {
+        "blender": [
+          0.8,
+          -1.375,
+          0.0
+        ],
+        "gltf": [
+          0.8,
+          0.0,
+          1.375
+        ]
+      },
+      "status": "model_coordinate",
+      "source": "MODEL",
+      "unit": "m"
+    },
+    "Mount_FL": {
+      "value": {
+        "blender": [
+          0.548,
+          -1.33,
+          0.769
+        ],
+        "gltf": [
+          0.548,
+          0.769,
+          1.33
+        ]
+      },
+      "status": "estimate",
+      "source": "MODEL",
+      "unit": "m"
+    },
+    "Contact_FR": {
+      "value": {
+        "blender": [
+          -0.8,
+          -1.375,
+          0.0
+        ],
+        "gltf": [
+          -0.8,
+          0.0,
+          1.375
+        ]
+      },
+      "status": "model_coordinate",
+      "source": "MODEL",
+      "unit": "m"
+    },
+    "Mount_FR": {
+      "value": {
+        "blender": [
+          -0.548,
+          -1.33,
+          0.769
+        ],
+        "gltf": [
+          -0.548,
+          0.769,
+          1.33
+        ]
+      },
+      "status": "estimate",
+      "source": "MODEL",
+      "unit": "m"
+    },
+    "Contact_RL": {
+      "value": {
+        "blender": [
+          0.801,
+          1.375,
+          0.0
+        ],
+        "gltf": [
+          0.801,
+          0.0,
+          -1.375
+        ]
+      },
+      "status": "model_coordinate",
+      "source": "MODEL",
+      "unit": "m"
+    },
+    "Mount_RL": {
+      "value": {
+        "blender": [
+          0.604,
+          1.375,
+          0.695
+        ],
+        "gltf": [
+          0.604,
+          0.695,
+          -1.375
+        ]
+      },
+      "status": "estimate",
+      "source": "MODEL",
+      "unit": "m"
+    },
+    "Contact_RR": {
+      "value": {
+        "blender": [
+          -0.801,
+          1.375,
+          0.0
+        ],
+        "gltf": [
+          -0.801,
+          0.0,
+          -1.375
+        ]
+      },
+      "status": "model_coordinate",
+      "source": "MODEL",
+      "unit": "m"
+    },
+    "Mount_RR": {
+      "value": {
+        "blender": [
+          -0.604,
+          1.375,
+          0.695
+        ],
+        "gltf": [
+          -0.604,
+          0.695,
+          -1.375
+        ]
+      },
+      "status": "estimate",
+      "source": "MODEL",
+      "unit": "m"
+    },
+    "Axle_Front": {
+      "value": {
+        "blender": [
+          0.0,
+          -1.375,
+          0.33415
+        ],
+        "gltf": [
+          0.0,
+          0.33415,
+          1.375
+        ]
+      },
+      "status": "model_coordinate",
+      "source": "MODEL",
+      "unit": "m"
+    },
+    "Axle_Rear": {
+      "value": {
+        "blender": [
+          0.0,
+          1.375,
+          0.33415
+        ],
+        "gltf": [
+          0.0,
+          0.33415,
+          -1.375
+        ]
+      },
+      "status": "model_coordinate",
+      "source": "MODEL",
+      "unit": "m"
+    },
+    "COM_Estimate": {
+      "value": {
+        "blender": [
+          0.0,
+          -0.082,
+          0.504
+        ],
+        "gltf": [
+          0.0,
+          0.504,
+          0.082
+        ]
+      },
+      "status": "estimate",
+      "source": "MODEL",
+      "unit": "m"
+    },
+    "Camera_Driver": {
+      "value": {
+        "blender": [
+          0.361,
+          -0.087,
+          1.169
+        ],
+        "gltf": [
+          0.361,
+          1.169,
+          0.087
+        ]
+      },
+      "status": "estimate",
+      "source": "MODEL",
+      "unit": "m"
+    },
+    "Camera_Passenger": {
+      "value": {
+        "blender": [
+          -0.361,
+          -0.11,
+          1.2
+        ],
+        "gltf": [
+          -0.361,
+          1.2,
+          0.11
+        ]
+      },
+      "status": "estimate",
+      "source": "MODEL",
+      "unit": "m"
+    },
+    "Camera_Rear_Left": {
+      "value": {
+        "blender": [
+          0.373,
+          0.851,
+          1.176
+        ],
+        "gltf": [
+          0.373,
+          1.176,
+          -0.851
+        ]
+      },
+      "status": "estimate",
+      "source": "MODEL",
+      "unit": "m"
+    },
+    "Camera_Rear_Right": {
+      "value": {
+        "blender": [
+          -0.373,
+          0.851,
+          1.176
+        ],
+        "gltf": [
+          -0.373,
+          1.176,
+          -0.851
+        ]
+      },
+      "status": "estimate",
+      "source": "MODEL",
+      "unit": "m"
+    },
+    "Headlamp_L": {
+      "value": {
+        "blender": [
+          0.613,
+          -2.12,
+          0.81
+        ],
+        "gltf": [
+          0.613,
+          0.81,
+          2.12
+        ]
+      },
+      "status": "estimate",
+      "source": "MODEL",
+      "unit": "m"
+    },
+    "Headlamp_R": {
+      "value": {
+        "blender": [
+          -0.613,
+          -2.12,
+          0.81
+        ],
+        "gltf": [
+          -0.613,
+          0.81,
+          2.12
+        ]
+      },
+      "status": "estimate",
+      "source": "MODEL",
+      "unit": "m"
+    }
+  },
+  "master_meshes": {
+    "source": "MODEL",
+    "items": [
+      {
+        "name": "Panel_FR",
+        "parent": "Door_FR",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Panel_FR_Wrap",
+        "parent": "Door_FR",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "Door_Returns_FR",
+        "parent": "Door_FR",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Inner_Door_Skin_FR",
+        "parent": "Door_FR",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Door_Aperture_Seal_FR",
+        "parent": "Body",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Hinge_Pin_FR",
+        "parent": "Body",
+        "material": "Steel",
+        "type": "visual"
+      },
+      {
+        "name": "Hinge_Leaf_FR",
+        "parent": "Door_FR",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Seam_Liner_FR",
+        "parent": "Body",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Panel_RR",
+        "parent": "Door_RR",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Panel_RR_Wrap",
+        "parent": "Door_RR",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "Door_Returns_RR",
+        "parent": "Door_RR",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Inner_Door_Skin_RR",
+        "parent": "Door_RR",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Door_Aperture_Seal_RR",
+        "parent": "Body",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Hinge_Pin_RR",
+        "parent": "Body",
+        "material": "Steel",
+        "type": "visual"
+      },
+      {
+        "name": "Hinge_Leaf_RR",
+        "parent": "Door_RR",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Seam_Liner_RR",
+        "parent": "Body",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Rocker_R",
+        "parent": "Body",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Sill_Step_R",
+        "parent": "Body",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "B_Pillar_Lower_R",
+        "parent": "Body",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "B_Pillar_Jamb_R",
+        "parent": "Body",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Bumper_F_R",
+        "parent": "Exterior",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Bumper_F_R_Edge",
+        "parent": "Exterior",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Bumper_Joint_FR",
+        "parent": "Body",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Wing_R",
+        "parent": "Body",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Wing_R_Jade",
+        "parent": "Body",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "Wing_R_Return",
+        "parent": "Body",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Rolled_Lip_FR",
+        "parent": "Body",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Wheel_Liner_FR",
+        "parent": "Chassis",
+        "material": "Felt",
+        "type": "visual"
+      },
+      {
+        "name": "Arch_Hem_FR",
+        "parent": "Body",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Liner_Fasteners_FR",
+        "parent": "Chassis",
+        "material": "Bolt",
+        "type": "visual"
+      },
+      {
+        "name": "Bumper_R_R",
+        "parent": "Exterior",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Bumper_R_R_Edge",
+        "parent": "Exterior",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Bumper_Joint_RR",
+        "parent": "Body",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Quarter_R",
+        "parent": "Body",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Quarter_R_Jade",
+        "parent": "Body",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "Quarter_R_Return",
+        "parent": "Body",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Rolled_Lip_RR",
+        "parent": "Body",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Wheel_Liner_RR",
+        "parent": "Chassis",
+        "material": "Felt",
+        "type": "visual"
+      },
+      {
+        "name": "Arch_Hem_RR",
+        "parent": "Body",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Liner_Fasteners_RR",
+        "parent": "Chassis",
+        "material": "Bolt",
+        "type": "visual"
+      },
+      {
+        "name": "A_Pillar_R",
+        "parent": "Body",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "A_Pillar_Trim_R",
+        "parent": "Cabin",
+        "material": "Headliner",
+        "type": "visual"
+      },
+      {
+        "name": "Roof_Rail_R",
+        "parent": "Body",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "Roof_Rail_Trim_R",
+        "parent": "Cabin",
+        "material": "Headliner",
+        "type": "visual"
+      },
+      {
+        "name": "C_Pillar_R",
+        "parent": "Body",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "C_Pillar_Trim_R",
+        "parent": "Cabin",
+        "material": "Headliner",
+        "type": "visual"
+      },
+      {
+        "name": "Mirror_Sail_R",
+        "parent": "Door_FR",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Sash_Door_FR_R",
+        "parent": "Door_FR",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Window_Trim_Upper_Door_FR_R",
+        "parent": "Door_FR",
+        "material": "Bright",
+        "type": "visual"
+      },
+      {
+        "name": "Window_Trim_Lower_Door_FR_R",
+        "parent": "Door_FR",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Glass_Front_R",
+        "parent": "Door_FR",
+        "material": "Glass",
+        "type": "visual"
+      },
+      {
+        "name": "Glass_Channel_Glass_Front_R",
+        "parent": "Door_FR",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Rain_Deflector_Glass_Front_R",
+        "parent": "Door_FR",
+        "material": "Visor",
+        "type": "visual"
+      },
+      {
+        "name": "B_Post_F_R",
+        "parent": "Door_FR",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "B_Post_R_R",
+        "parent": "Door_RR",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Sash_Door_RR_R",
+        "parent": "Door_RR",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Window_Trim_Upper_Door_RR_R",
+        "parent": "Door_RR",
+        "material": "Bright",
+        "type": "visual"
+      },
+      {
+        "name": "Window_Trim_Lower_Door_RR_R",
+        "parent": "Door_RR",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Glass_Rear_R",
+        "parent": "Door_RR",
+        "material": "Glass",
+        "type": "visual"
+      },
+      {
+        "name": "Glass_Channel_Glass_Rear_R",
+        "parent": "Door_RR",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Rain_Deflector_Glass_Rear_R",
+        "parent": "Door_RR",
+        "material": "Visor",
+        "type": "visual"
+      },
+      {
+        "name": "Rear_Guide_R",
+        "parent": "Door_RR",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Glass_Quarter_R",
+        "parent": "Body",
+        "material": "QuarterGlass",
+        "type": "visual"
+      },
+      {
+        "name": "Glass_Channel_Glass_Quarter_R",
+        "parent": "Body",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Sash_Body_R",
+        "parent": "Body",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Window_Trim_Upper_Body_R",
+        "parent": "Body",
+        "material": "Bright",
+        "type": "visual"
+      },
+      {
+        "name": "Window_Trim_Lower_Body_R",
+        "parent": "Body",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "B_Pillar_Upper_R",
+        "parent": "Body",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "B_Pillar_Cover_R",
+        "parent": "Cabin",
+        "material": "Headliner",
+        "type": "visual"
+      },
+      {
+        "name": "Roof_Gasket_R",
+        "parent": "Body",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Panel_FL",
+        "parent": "Door_FL",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Panel_FL_Wrap",
+        "parent": "Door_FL",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "Door_Returns_FL",
+        "parent": "Door_FL",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Inner_Door_Skin_FL",
+        "parent": "Door_FL",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Door_Aperture_Seal_FL",
+        "parent": "Body",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Hinge_Pin_FL",
+        "parent": "Body",
+        "material": "Steel",
+        "type": "visual"
+      },
+      {
+        "name": "Hinge_Leaf_FL",
+        "parent": "Door_FL",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Seam_Liner_FL",
+        "parent": "Body",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Panel_RL",
+        "parent": "Door_RL",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Panel_RL_Wrap",
+        "parent": "Door_RL",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "Door_Returns_RL",
+        "parent": "Door_RL",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Inner_Door_Skin_RL",
+        "parent": "Door_RL",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Door_Aperture_Seal_RL",
+        "parent": "Body",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Hinge_Pin_RL",
+        "parent": "Body",
+        "material": "Steel",
+        "type": "visual"
+      },
+      {
+        "name": "Hinge_Leaf_RL",
+        "parent": "Door_RL",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Seam_Liner_RL",
+        "parent": "Body",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Rocker_L",
+        "parent": "Body",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Sill_Step_L",
+        "parent": "Body",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "B_Pillar_Lower_L",
+        "parent": "Body",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "B_Pillar_Jamb_L",
+        "parent": "Body",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Bumper_F_L",
+        "parent": "Exterior",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Bumper_F_L_Edge",
+        "parent": "Exterior",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Bumper_Joint_FL",
+        "parent": "Body",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Wing_L",
+        "parent": "Body",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Wing_L_Jade",
+        "parent": "Body",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "Wing_L_Return",
+        "parent": "Body",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Rolled_Lip_FL",
+        "parent": "Body",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Wheel_Liner_FL",
+        "parent": "Chassis",
+        "material": "Felt",
+        "type": "visual"
+      },
+      {
+        "name": "Arch_Hem_FL",
+        "parent": "Body",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Liner_Fasteners_FL",
+        "parent": "Chassis",
+        "material": "Bolt",
+        "type": "visual"
+      },
+      {
+        "name": "Bumper_R_L",
+        "parent": "Exterior",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Bumper_R_L_Edge",
+        "parent": "Exterior",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Bumper_Joint_RL",
+        "parent": "Body",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Quarter_L",
+        "parent": "Body",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Quarter_L_Jade",
+        "parent": "Body",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "Quarter_L_Return",
+        "parent": "Body",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Rolled_Lip_RL",
+        "parent": "Body",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Wheel_Liner_RL",
+        "parent": "Chassis",
+        "material": "Felt",
+        "type": "visual"
+      },
+      {
+        "name": "Arch_Hem_RL",
+        "parent": "Body",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Liner_Fasteners_RL",
+        "parent": "Chassis",
+        "material": "Bolt",
+        "type": "visual"
+      },
+      {
+        "name": "A_Pillar_L",
+        "parent": "Body",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "A_Pillar_Trim_L",
+        "parent": "Cabin",
+        "material": "Headliner",
+        "type": "visual"
+      },
+      {
+        "name": "Roof_Rail_L",
+        "parent": "Body",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "Roof_Rail_Trim_L",
+        "parent": "Cabin",
+        "material": "Headliner",
+        "type": "visual"
+      },
+      {
+        "name": "C_Pillar_L",
+        "parent": "Body",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "C_Pillar_Trim_L",
+        "parent": "Cabin",
+        "material": "Headliner",
+        "type": "visual"
+      },
+      {
+        "name": "Mirror_Sail_L",
+        "parent": "Door_FL",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Sash_Door_FL_L",
+        "parent": "Door_FL",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Window_Trim_Upper_Door_FL_L",
+        "parent": "Door_FL",
+        "material": "Bright",
+        "type": "visual"
+      },
+      {
+        "name": "Window_Trim_Lower_Door_FL_L",
+        "parent": "Door_FL",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Glass_Front_L",
+        "parent": "Door_FL",
+        "material": "Glass",
+        "type": "visual"
+      },
+      {
+        "name": "Glass_Channel_Glass_Front_L",
+        "parent": "Door_FL",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Rain_Deflector_Glass_Front_L",
+        "parent": "Door_FL",
+        "material": "Visor",
+        "type": "visual"
+      },
+      {
+        "name": "B_Post_F_L",
+        "parent": "Door_FL",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "B_Post_R_L",
+        "parent": "Door_RL",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Sash_Door_RL_L",
+        "parent": "Door_RL",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Window_Trim_Upper_Door_RL_L",
+        "parent": "Door_RL",
+        "material": "Bright",
+        "type": "visual"
+      },
+      {
+        "name": "Window_Trim_Lower_Door_RL_L",
+        "parent": "Door_RL",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Glass_Rear_L",
+        "parent": "Door_RL",
+        "material": "Glass",
+        "type": "visual"
+      },
+      {
+        "name": "Glass_Channel_Glass_Rear_L",
+        "parent": "Door_RL",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Rain_Deflector_Glass_Rear_L",
+        "parent": "Door_RL",
+        "material": "Visor",
+        "type": "visual"
+      },
+      {
+        "name": "Rear_Guide_L",
+        "parent": "Door_RL",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Glass_Quarter_L",
+        "parent": "Body",
+        "material": "QuarterGlass",
+        "type": "visual"
+      },
+      {
+        "name": "Glass_Channel_Glass_Quarter_L",
+        "parent": "Body",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Sash_Body_L",
+        "parent": "Body",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Window_Trim_Upper_Body_L",
+        "parent": "Body",
+        "material": "Bright",
+        "type": "visual"
+      },
+      {
+        "name": "Window_Trim_Lower_Body_L",
+        "parent": "Body",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "B_Pillar_Upper_L",
+        "parent": "Body",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "B_Pillar_Cover_L",
+        "parent": "Cabin",
+        "material": "Headliner",
+        "type": "visual"
+      },
+      {
+        "name": "Roof_Gasket_L",
+        "parent": "Body",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Bonnet_Outer",
+        "parent": "Hood",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "Bonnet_Inner",
+        "parent": "Hood",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "Bonnet_Insulator",
+        "parent": "Hood",
+        "material": "Felt",
+        "type": "visual"
+      },
+      {
+        "name": "Bonnet_Flange",
+        "parent": "Hood",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "Bonnet_Shoulder_R",
+        "parent": "Body",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "Bonnet_Channel_R",
+        "parent": "Body",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "Bonnet_Weatherstrip_R",
+        "parent": "Body",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Scuttle_Roll_BonnetR",
+        "parent": "Body",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "Bonnet_Shoulder_L",
+        "parent": "Body",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "Bonnet_Channel_L",
+        "parent": "Body",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "Bonnet_Weatherstrip_L",
+        "parent": "Body",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Scuttle_Roll_BonnetL",
+        "parent": "Body",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "Deck_Outer",
+        "parent": "Trunk",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "Deck_Inner",
+        "parent": "Trunk",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "Deck_Insulator",
+        "parent": "Trunk",
+        "material": "Felt",
+        "type": "visual"
+      },
+      {
+        "name": "Deck_Flange",
+        "parent": "Trunk",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "Deck_Shoulder_R",
+        "parent": "Body",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "Deck_Channel_R",
+        "parent": "Body",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "Deck_Weatherstrip_R",
+        "parent": "Body",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Scuttle_Roll_DeckR",
+        "parent": "Body",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "Deck_Shoulder_L",
+        "parent": "Body",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "Deck_Channel_L",
+        "parent": "Body",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "Deck_Weatherstrip_L",
+        "parent": "Body",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Scuttle_Roll_DeckL",
+        "parent": "Body",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "Windshield",
+        "parent": "Body",
+        "material": "Windshield",
+        "type": "visual"
+      },
+      {
+        "name": "Windshield_Frit",
+        "parent": "Body",
+        "material": "Frit",
+        "type": "visual"
+      },
+      {
+        "name": "Windshield_Seal",
+        "parent": "Body",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Backlight",
+        "parent": "Body",
+        "material": "RearGlass",
+        "type": "visual"
+      },
+      {
+        "name": "Backlight_Frit",
+        "parent": "Body",
+        "material": "Frit",
+        "type": "visual"
+      },
+      {
+        "name": "Backlight_Seal",
+        "parent": "Body",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Rear_Defroster",
+        "parent": "Body",
+        "material": "Heating",
+        "type": "visual"
+      },
+      {
+        "name": "Roof_Rail_Top_R",
+        "parent": "Body",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "Headliner_Rail_R",
+        "parent": "Cabin",
+        "material": "Headliner",
+        "type": "visual"
+      },
+      {
+        "name": "Roof_Rail_Top_L",
+        "parent": "Body",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "Headliner_Rail_L",
+        "parent": "Cabin",
+        "material": "Headliner",
+        "type": "visual"
+      },
+      {
+        "name": "Header",
+        "parent": "Body",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "Header_Liner",
+        "parent": "Cabin",
+        "material": "Headliner",
+        "type": "visual"
+      },
+      {
+        "name": "Panorama_Opening",
+        "parent": "Body",
+        "material": "Panorama",
+        "type": "visual"
+      },
+      {
+        "name": "Sunroof_Seals",
+        "parent": "Body",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Divider",
+        "parent": "Body",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Divider_Liner",
+        "parent": "Cabin",
+        "material": "Headliner",
+        "type": "visual"
+      },
+      {
+        "name": "Panorama_Rear",
+        "parent": "Body",
+        "material": "Panorama",
+        "type": "visual"
+      },
+      {
+        "name": "Roof_End",
+        "parent": "Body",
+        "material": "Jade",
+        "type": "visual"
+      },
+      {
+        "name": "Roof_End_Liner",
+        "parent": "Cabin",
+        "material": "Headliner",
+        "type": "visual"
+      },
+      {
+        "name": "Drip_Rail_R",
+        "parent": "Body",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Drip_Rail_L",
+        "parent": "Body",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Front_Bumper",
+        "parent": "Exterior",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Front_Bumper_Underside",
+        "parent": "Exterior",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Front_Bumper_Hem",
+        "parent": "Exterior",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Front_Bumper_Shadow",
+        "parent": "Body",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Front_Nose",
+        "parent": "Body",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Rear_Bumper",
+        "parent": "Exterior",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Rear_Bumper_Underside",
+        "parent": "Exterior",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Rear_Bumper_Hem",
+        "parent": "Exterior",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Rear_Bumper_Shadow",
+        "parent": "Body",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Boot_Lid",
+        "parent": "Trunk",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Boot_Lid_Liner",
+        "parent": "Trunk",
+        "material": "Felt",
+        "type": "visual"
+      },
+      {
+        "name": "Tail_Return",
+        "parent": "Trunk",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Tail_Corner_R",
+        "parent": "Body",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Tail_Gutter_R",
+        "parent": "Body",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Tail_Corner_L",
+        "parent": "Body",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Tail_Gutter_L",
+        "parent": "Body",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Rear_Bumper_Top",
+        "parent": "Exterior",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Tyre_FL",
+        "parent": "Wheel_FL",
+        "material": "Rubber",
+        "type": "visual"
+      },
+      {
+        "name": "Tread_Blocks_FL",
+        "parent": "Wheel_FL",
+        "material": "Rubber",
+        "type": "visual"
+      },
+      {
+        "name": "Rim_FL",
+        "parent": "Wheel_FL",
+        "material": "AlloyDark",
+        "type": "visual"
+      },
+      {
+        "name": "Machined_Spoke_FL",
+        "parent": "Wheel_FL",
+        "material": "AlloyCut",
+        "type": "visual"
+      },
+      {
+        "name": "Barrel_FL",
+        "parent": "Wheel_FL",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Hub_Recess_FL",
+        "parent": "Wheel_FL",
+        "material": "Hub",
+        "type": "visual"
+      },
+      {
+        "name": "Centre_Cap_FL",
+        "parent": "Wheel_FL",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Lug_Bolts_FL",
+        "parent": "Wheel_FL",
+        "material": "Bolt",
+        "type": "visual"
+      },
+      {
+        "name": "Wheel_Badge_FL",
+        "parent": "Wheel_FL",
+        "material": "Bright",
+        "type": "visual"
+      },
+      {
+        "name": "Valve_FL",
+        "parent": "Wheel_FL",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Brake_Disc_FL",
+        "parent": "Wheel_FL",
+        "material": "Rotor",
+        "type": "visual"
+      },
+      {
+        "name": "Hub_FL",
+        "parent": "Wheel_FL",
+        "material": "Brake",
+        "type": "visual"
+      },
+      {
+        "name": "Spindle_FL",
+        "parent": "Wheel_FL",
+        "material": "Steel",
+        "type": "visual"
+      },
+      {
+        "name": "Rotor_Mounts_FL",
+        "parent": "Wheel_FL",
+        "material": "Hub",
+        "type": "visual"
+      },
+      {
+        "name": "Caliper_Body_FL",
+        "parent": "Brake_Caliper_FL",
+        "material": "Caliper",
+        "type": "visual"
+      },
+      {
+        "name": "Pad_Bridge_FL",
+        "parent": "Brake_Caliper_FL",
+        "material": "Bolt",
+        "type": "visual"
+      },
+      {
+        "name": "Retainer_FL",
+        "parent": "Brake_Caliper_FL",
+        "material": "Satin",
+        "type": "visual"
+      },
+      {
+        "name": "Dust_Shield_FL",
+        "parent": "Brake_Caliper_FL",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Tyre_FR",
+        "parent": "Wheel_FR",
+        "material": "Rubber",
+        "type": "visual"
+      },
+      {
+        "name": "Tread_Blocks_FR",
+        "parent": "Wheel_FR",
+        "material": "Rubber",
+        "type": "visual"
+      },
+      {
+        "name": "Rim_FR",
+        "parent": "Wheel_FR",
+        "material": "AlloyDark",
+        "type": "visual"
+      },
+      {
+        "name": "Machined_Spoke_FR",
+        "parent": "Wheel_FR",
+        "material": "AlloyCut",
+        "type": "visual"
+      },
+      {
+        "name": "Barrel_FR",
+        "parent": "Wheel_FR",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Hub_Recess_FR",
+        "parent": "Wheel_FR",
+        "material": "Hub",
+        "type": "visual"
+      },
+      {
+        "name": "Centre_Cap_FR",
+        "parent": "Wheel_FR",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Lug_Bolts_FR",
+        "parent": "Wheel_FR",
+        "material": "Bolt",
+        "type": "visual"
+      },
+      {
+        "name": "Wheel_Badge_FR",
+        "parent": "Wheel_FR",
+        "material": "Bright",
+        "type": "visual"
+      },
+      {
+        "name": "Valve_FR",
+        "parent": "Wheel_FR",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Brake_Disc_FR",
+        "parent": "Wheel_FR",
+        "material": "Rotor",
+        "type": "visual"
+      },
+      {
+        "name": "Hub_FR",
+        "parent": "Wheel_FR",
+        "material": "Brake",
+        "type": "visual"
+      },
+      {
+        "name": "Spindle_FR",
+        "parent": "Wheel_FR",
+        "material": "Steel",
+        "type": "visual"
+      },
+      {
+        "name": "Rotor_Mounts_FR",
+        "parent": "Wheel_FR",
+        "material": "Hub",
+        "type": "visual"
+      },
+      {
+        "name": "Caliper_Body_FR",
+        "parent": "Brake_Caliper_FR",
+        "material": "Caliper",
+        "type": "visual"
+      },
+      {
+        "name": "Pad_Bridge_FR",
+        "parent": "Brake_Caliper_FR",
+        "material": "Bolt",
+        "type": "visual"
+      },
+      {
+        "name": "Retainer_FR",
+        "parent": "Brake_Caliper_FR",
+        "material": "Satin",
+        "type": "visual"
+      },
+      {
+        "name": "Dust_Shield_FR",
+        "parent": "Brake_Caliper_FR",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Tyre_RL",
+        "parent": "Wheel_RL",
+        "material": "Rubber",
+        "type": "visual"
+      },
+      {
+        "name": "Tread_Blocks_RL",
+        "parent": "Wheel_RL",
+        "material": "Rubber",
+        "type": "visual"
+      },
+      {
+        "name": "Rim_RL",
+        "parent": "Wheel_RL",
+        "material": "AlloyDark",
+        "type": "visual"
+      },
+      {
+        "name": "Machined_Spoke_RL",
+        "parent": "Wheel_RL",
+        "material": "AlloyCut",
+        "type": "visual"
+      },
+      {
+        "name": "Barrel_RL",
+        "parent": "Wheel_RL",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Hub_Recess_RL",
+        "parent": "Wheel_RL",
+        "material": "Hub",
+        "type": "visual"
+      },
+      {
+        "name": "Centre_Cap_RL",
+        "parent": "Wheel_RL",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Lug_Bolts_RL",
+        "parent": "Wheel_RL",
+        "material": "Bolt",
+        "type": "visual"
+      },
+      {
+        "name": "Wheel_Badge_RL",
+        "parent": "Wheel_RL",
+        "material": "Bright",
+        "type": "visual"
+      },
+      {
+        "name": "Valve_RL",
+        "parent": "Wheel_RL",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Brake_Disc_RL",
+        "parent": "Wheel_RL",
+        "material": "Rotor",
+        "type": "visual"
+      },
+      {
+        "name": "Hub_RL",
+        "parent": "Wheel_RL",
+        "material": "Brake",
+        "type": "visual"
+      },
+      {
+        "name": "Spindle_RL",
+        "parent": "Wheel_RL",
+        "material": "Steel",
+        "type": "visual"
+      },
+      {
+        "name": "Rotor_Mounts_RL",
+        "parent": "Wheel_RL",
+        "material": "Hub",
+        "type": "visual"
+      },
+      {
+        "name": "Caliper_Body_RL",
+        "parent": "Brake_Caliper_RL",
+        "material": "Caliper",
+        "type": "visual"
+      },
+      {
+        "name": "Pad_Bridge_RL",
+        "parent": "Brake_Caliper_RL",
+        "material": "Bolt",
+        "type": "visual"
+      },
+      {
+        "name": "Retainer_RL",
+        "parent": "Brake_Caliper_RL",
+        "material": "Satin",
+        "type": "visual"
+      },
+      {
+        "name": "Dust_Shield_RL",
+        "parent": "Brake_Caliper_RL",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Tyre_RR",
+        "parent": "Wheel_RR",
+        "material": "Rubber",
+        "type": "visual"
+      },
+      {
+        "name": "Tread_Blocks_RR",
+        "parent": "Wheel_RR",
+        "material": "Rubber",
+        "type": "visual"
+      },
+      {
+        "name": "Rim_RR",
+        "parent": "Wheel_RR",
+        "material": "AlloyDark",
+        "type": "visual"
+      },
+      {
+        "name": "Machined_Spoke_RR",
+        "parent": "Wheel_RR",
+        "material": "AlloyCut",
+        "type": "visual"
+      },
+      {
+        "name": "Barrel_RR",
+        "parent": "Wheel_RR",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Hub_Recess_RR",
+        "parent": "Wheel_RR",
+        "material": "Hub",
+        "type": "visual"
+      },
+      {
+        "name": "Centre_Cap_RR",
+        "parent": "Wheel_RR",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Lug_Bolts_RR",
+        "parent": "Wheel_RR",
+        "material": "Bolt",
+        "type": "visual"
+      },
+      {
+        "name": "Wheel_Badge_RR",
+        "parent": "Wheel_RR",
+        "material": "Bright",
+        "type": "visual"
+      },
+      {
+        "name": "Valve_RR",
+        "parent": "Wheel_RR",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Brake_Disc_RR",
+        "parent": "Wheel_RR",
+        "material": "Rotor",
+        "type": "visual"
+      },
+      {
+        "name": "Hub_RR",
+        "parent": "Wheel_RR",
+        "material": "Brake",
+        "type": "visual"
+      },
+      {
+        "name": "Spindle_RR",
+        "parent": "Wheel_RR",
+        "material": "Steel",
+        "type": "visual"
+      },
+      {
+        "name": "Rotor_Mounts_RR",
+        "parent": "Wheel_RR",
+        "material": "Hub",
+        "type": "visual"
+      },
+      {
+        "name": "Caliper_Body_RR",
+        "parent": "Brake_Caliper_RR",
+        "material": "Caliper",
+        "type": "visual"
+      },
+      {
+        "name": "Pad_Bridge_RR",
+        "parent": "Brake_Caliper_RR",
+        "material": "Bolt",
+        "type": "visual"
+      },
+      {
+        "name": "Retainer_RR",
+        "parent": "Brake_Caliper_RR",
+        "material": "Satin",
+        "type": "visual"
+      },
+      {
+        "name": "Dust_Shield_RR",
+        "parent": "Brake_Caliper_RR",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "EV_Grille_Cavity",
+        "parent": "Exterior",
+        "material": "Intake",
+        "type": "visual"
+      },
+      {
+        "name": "Gloss_Intake_Lip",
+        "parent": "Exterior",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Cooling_Shutter",
+        "parent": "Air_Shutter",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Shutter_Front_Edges",
+        "parent": "Air_Shutter",
+        "material": "Satin",
+        "type": "visual"
+      },
+      {
+        "name": "Forward_Sensor_Bracket",
+        "parent": "Exterior",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Front_Air_Dam",
+        "parent": "Exterior",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "GAC_Bonnet_Badge",
+        "parent": "Body",
+        "material": "Bright",
+        "type": "visual"
+      },
+      {
+        "name": "GAC_Enamel",
+        "parent": "Body",
+        "material": "Satin",
+        "type": "visual"
+      },
+      {
+        "name": "Blade_Housing_R",
+        "parent": "Lights",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Blade_Cover_R",
+        "parent": "Lights",
+        "material": "DarkCover",
+        "type": "visual"
+      },
+      {
+        "name": "Blade_Bowl_R",
+        "parent": "Lights",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Lamp_DRL_R",
+        "parent": "Lights",
+        "material": "Lamp_DRL_R",
+        "type": "visual"
+      },
+      {
+        "name": "Lamp_Position_R",
+        "parent": "Lights",
+        "material": "Lamp_Position_R",
+        "type": "visual"
+      },
+      {
+        "name": "Lamp_Indicator_R",
+        "parent": "Lights",
+        "material": "Lamp_Indicator_R",
+        "type": "visual"
+      },
+      {
+        "name": "LED_Bezel_R",
+        "parent": "Lights",
+        "material": "Optic",
+        "type": "visual"
+      },
+      {
+        "name": "Lamp_HighBeam_R",
+        "parent": "Lights",
+        "material": "Lamp_HighBeam_R",
+        "type": "visual"
+      },
+      {
+        "name": "LED_Prism_R",
+        "parent": "Lights",
+        "material": "Lens",
+        "type": "visual"
+      },
+      {
+        "name": "Lamp_LowBeam_R",
+        "parent": "Lights",
+        "material": "Lamp_LowBeam_R",
+        "type": "visual"
+      },
+      {
+        "name": "Headlamp_Upper_Edge_R",
+        "parent": "Lights",
+        "material": "Satin",
+        "type": "visual"
+      },
+      {
+        "name": "Blade_Housing_L",
+        "parent": "Lights",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Blade_Cover_L",
+        "parent": "Lights",
+        "material": "DarkCover",
+        "type": "visual"
+      },
+      {
+        "name": "Blade_Bowl_L",
+        "parent": "Lights",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Lamp_DRL_L",
+        "parent": "Lights",
+        "material": "Lamp_DRL_L",
+        "type": "visual"
+      },
+      {
+        "name": "Lamp_Position_L",
+        "parent": "Lights",
+        "material": "Lamp_Position_L",
+        "type": "visual"
+      },
+      {
+        "name": "Lamp_Indicator_L",
+        "parent": "Lights",
+        "material": "Lamp_Indicator_L",
+        "type": "visual"
+      },
+      {
+        "name": "LED_Bezel_L",
+        "parent": "Lights",
+        "material": "Optic",
+        "type": "visual"
+      },
+      {
+        "name": "Lamp_HighBeam_L",
+        "parent": "Lights",
+        "material": "Lamp_HighBeam_L",
+        "type": "visual"
+      },
+      {
+        "name": "LED_Prism_L",
+        "parent": "Lights",
+        "material": "Lens",
+        "type": "visual"
+      },
+      {
+        "name": "Lamp_LowBeam_L",
+        "parent": "Lights",
+        "material": "Lamp_LowBeam_L",
+        "type": "visual"
+      },
+      {
+        "name": "Headlamp_Upper_Edge_L",
+        "parent": "Lights",
+        "material": "Satin",
+        "type": "visual"
+      },
+      {
+        "name": "Ribbon_Socket_Gate_R",
+        "parent": "Trunk",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Ribbon_Filter_Gate_R",
+        "parent": "Trunk",
+        "material": "DeepRed",
+        "type": "visual"
+      },
+      {
+        "name": "Lamp_Tail_R_Gate",
+        "parent": "Trunk",
+        "material": "Lamp_Tail_R",
+        "type": "visual"
+      },
+      {
+        "name": "Lamp_Stop_R_Gate",
+        "parent": "Trunk",
+        "material": "Lamp_Stop_R",
+        "type": "visual"
+      },
+      {
+        "name": "Lamp_Reverse_R_Gate",
+        "parent": "Trunk",
+        "material": "Lamp_Reverse_R",
+        "type": "visual"
+      },
+      {
+        "name": "Ribbon_Cover_Gate_R",
+        "parent": "Trunk",
+        "material": "Cover",
+        "type": "visual"
+      },
+      {
+        "name": "Ribbon_Reflector_Gate_R",
+        "parent": "Trunk",
+        "material": "Red",
+        "type": "visual"
+      },
+      {
+        "name": "Ribbon_Socket_End_R",
+        "parent": "Lights",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Ribbon_Filter_End_R",
+        "parent": "Lights",
+        "material": "DeepRed",
+        "type": "visual"
+      },
+      {
+        "name": "Lamp_Tail_R_End",
+        "parent": "Lights",
+        "material": "Lamp_Tail_R",
+        "type": "visual"
+      },
+      {
+        "name": "Lamp_Stop_R_End",
+        "parent": "Lights",
+        "material": "Lamp_Stop_R",
+        "type": "visual"
+      },
+      {
+        "name": "Lamp_Indicator_R_End",
+        "parent": "Lights",
+        "material": "Lamp_Indicator_R",
+        "type": "visual"
+      },
+      {
+        "name": "Ribbon_Cover_End_R",
+        "parent": "Lights",
+        "material": "Cover",
+        "type": "visual"
+      },
+      {
+        "name": "Ribbon_Reflector_End_R",
+        "parent": "Lights",
+        "material": "Red",
+        "type": "visual"
+      },
+      {
+        "name": "RH_Reflector",
+        "parent": "Lights",
+        "material": "Red",
+        "type": "visual"
+      },
+      {
+        "name": "Rear_Reflector_Seal_R",
+        "parent": "Lights",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Ribbon_Socket_Gate_L",
+        "parent": "Trunk",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Ribbon_Filter_Gate_L",
+        "parent": "Trunk",
+        "material": "DeepRed",
+        "type": "visual"
+      },
+      {
+        "name": "Lamp_Tail_L_Gate",
+        "parent": "Trunk",
+        "material": "Lamp_Tail_L",
+        "type": "visual"
+      },
+      {
+        "name": "Lamp_Stop_L_Gate",
+        "parent": "Trunk",
+        "material": "Lamp_Stop_L",
+        "type": "visual"
+      },
+      {
+        "name": "Lamp_Reverse_L_Gate",
+        "parent": "Trunk",
+        "material": "Lamp_Reverse_L",
+        "type": "visual"
+      },
+      {
+        "name": "Ribbon_Cover_Gate_L",
+        "parent": "Trunk",
+        "material": "Cover",
+        "type": "visual"
+      },
+      {
+        "name": "Ribbon_Reflector_Gate_L",
+        "parent": "Trunk",
+        "material": "Red",
+        "type": "visual"
+      },
+      {
+        "name": "Ribbon_Socket_End_L",
+        "parent": "Lights",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Ribbon_Filter_End_L",
+        "parent": "Lights",
+        "material": "DeepRed",
+        "type": "visual"
+      },
+      {
+        "name": "Lamp_Tail_L_End",
+        "parent": "Lights",
+        "material": "Lamp_Tail_L",
+        "type": "visual"
+      },
+      {
+        "name": "Lamp_Stop_L_End",
+        "parent": "Lights",
+        "material": "Lamp_Stop_L",
+        "type": "visual"
+      },
+      {
+        "name": "Lamp_Indicator_L_End",
+        "parent": "Lights",
+        "material": "Lamp_Indicator_L",
+        "type": "visual"
+      },
+      {
+        "name": "Ribbon_Cover_End_L",
+        "parent": "Lights",
+        "material": "Cover",
+        "type": "visual"
+      },
+      {
+        "name": "Ribbon_Reflector_End_L",
+        "parent": "Lights",
+        "material": "Red",
+        "type": "visual"
+      },
+      {
+        "name": "Lamp_FogRear_L",
+        "parent": "Lights",
+        "material": "Lamp_FogRear_L",
+        "type": "visual"
+      },
+      {
+        "name": "Rear_Reflector_Seal_L",
+        "parent": "Lights",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Deck_Lip",
+        "parent": "Trunk",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Tailgate_Handle",
+        "parent": "Trunk",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "AION_Letters",
+        "parent": "Trunk",
+        "material": "Bright",
+        "type": "visual"
+      },
+      {
+        "name": "Aion_Chinese_Name",
+        "parent": "Trunk",
+        "material": "Bright",
+        "type": "visual"
+      },
+      {
+        "name": "S_Plus_Emblem",
+        "parent": "Trunk",
+        "material": "Bright",
+        "type": "visual"
+      },
+      {
+        "name": "S_Plus_Word",
+        "parent": "Trunk",
+        "material": "Bright",
+        "type": "visual"
+      },
+      {
+        "name": "Lamp_Stop_Third",
+        "parent": "Trunk",
+        "material": "Lamp_Stop",
+        "type": "visual"
+      },
+      {
+        "name": "Front_Plate_Mount",
+        "parent": "Exterior",
+        "material": "Plate",
+        "type": "visual"
+      },
+      {
+        "name": "Front_Number_Plate",
+        "parent": "Exterior",
+        "material": "EVPlate",
+        "type": "visual"
+      },
+      {
+        "name": "Front_Plate_Trim",
+        "parent": "Exterior",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Front_Plate_Flag_TaxiRed",
+        "parent": "Exterior",
+        "material": "TaxiRed",
+        "type": "visual"
+      },
+      {
+        "name": "Front_Plate_Flag_TaxiWhite",
+        "parent": "Exterior",
+        "material": "TaxiWhite",
+        "type": "visual"
+      },
+      {
+        "name": "Front_Plate_Flag_TaxiGreen",
+        "parent": "Exterior",
+        "material": "TaxiGreen",
+        "type": "visual"
+      },
+      {
+        "name": "Front_Plate_Screws",
+        "parent": "Exterior",
+        "material": "Bolt",
+        "type": "visual"
+      },
+      {
+        "name": "Rear_Plate_Mount",
+        "parent": "Exterior",
+        "material": "Plate",
+        "type": "visual"
+      },
+      {
+        "name": "Rear_Number_Plate",
+        "parent": "Exterior",
+        "material": "EVPlate",
+        "type": "visual"
+      },
+      {
+        "name": "Rear_Plate_Trim",
+        "parent": "Exterior",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Rear_Plate_Flag_TaxiRed",
+        "parent": "Exterior",
+        "material": "TaxiRed",
+        "type": "visual"
+      },
+      {
+        "name": "Rear_Plate_Flag_TaxiWhite",
+        "parent": "Exterior",
+        "material": "TaxiWhite",
+        "type": "visual"
+      },
+      {
+        "name": "Rear_Plate_Flag_TaxiGreen",
+        "parent": "Exterior",
+        "material": "TaxiGreen",
+        "type": "visual"
+      },
+      {
+        "name": "Rear_Plate_Screws",
+        "parent": "Exterior",
+        "material": "Bolt",
+        "type": "visual"
+      },
+      {
+        "name": "Lamp_PlateLamp",
+        "parent": "Exterior",
+        "material": "Lamp_PlateLamp",
+        "type": "visual"
+      },
+      {
+        "name": "Charge_Door_Seal_R",
+        "parent": "Body",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Charge_Door_Hem_R",
+        "parent": "Body",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Quarter_Applique_R",
+        "parent": "Body",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Rear_Skirt_R",
+        "parent": "Exterior",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Handle_Cup_FR",
+        "parent": "Door_FR",
+        "material": "CabinLight",
+        "type": "visual"
+      },
+      {
+        "name": "Handle_Scallop_FR",
+        "parent": "Door_FR",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Door_Handle_FR",
+        "parent": "Door_FR",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Handle_Cup_RR",
+        "parent": "Door_RR",
+        "material": "CabinLight",
+        "type": "visual"
+      },
+      {
+        "name": "Handle_Scallop_RR",
+        "parent": "Door_RR",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Door_Handle_RR",
+        "parent": "Door_RR",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Mirror_Shell_R",
+        "parent": "Mirror_R",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Mirror_Bezel_R",
+        "parent": "Mirror_R",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Mirror_Base_R",
+        "parent": "Door_FR",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Mirror_Glass_R",
+        "parent": "Mirror_R",
+        "material": "Polish",
+        "type": "visual"
+      },
+      {
+        "name": "Mirror_Split_R",
+        "parent": "Mirror_R",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Charge_Door_Seal_L",
+        "parent": "Body",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Charge_Door_Hem_L",
+        "parent": "Body",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Quarter_Applique_L",
+        "parent": "Body",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Rear_Skirt_L",
+        "parent": "Exterior",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Handle_Cup_FL",
+        "parent": "Door_FL",
+        "material": "CabinLight",
+        "type": "visual"
+      },
+      {
+        "name": "Handle_Scallop_FL",
+        "parent": "Door_FL",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Door_Handle_FL",
+        "parent": "Door_FL",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Driver_Key_Cylinder",
+        "parent": "Door_FL",
+        "material": "Satin",
+        "type": "visual"
+      },
+      {
+        "name": "Key_Slot",
+        "parent": "Door_FL",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Handle_Cup_RL",
+        "parent": "Door_RL",
+        "material": "CabinLight",
+        "type": "visual"
+      },
+      {
+        "name": "Handle_Scallop_RL",
+        "parent": "Door_RL",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Door_Handle_RL",
+        "parent": "Door_RL",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Mirror_Shell_L",
+        "parent": "Mirror_L",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Mirror_Bezel_L",
+        "parent": "Mirror_L",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Mirror_Base_L",
+        "parent": "Door_FL",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Mirror_Glass_L",
+        "parent": "Mirror_L",
+        "material": "Polish",
+        "type": "visual"
+      },
+      {
+        "name": "Mirror_Split_L",
+        "parent": "Mirror_L",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Blade_R",
+        "parent": "Wiper_R",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Wiper_Arm_R",
+        "parent": "Wiper_R",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Blade_L",
+        "parent": "Wiper_L",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Wiper_Arm_L",
+        "parent": "Wiper_L",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Antenna_Fin",
+        "parent": "Body",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Jura_Wordmark_L",
+        "parent": "Door_FL",
+        "material": "Jura",
+        "type": "visual"
+      },
+      {
+        "name": "Dushanbe_Caption",
+        "parent": "Body",
+        "material": "Checker",
+        "type": "visual"
+      },
+      {
+        "name": "Checks_Body_L",
+        "parent": "Body",
+        "material": "Checker",
+        "type": "visual"
+      },
+      {
+        "name": "Checks_Door_FL_L",
+        "parent": "Door_FL",
+        "material": "Checker",
+        "type": "visual"
+      },
+      {
+        "name": "Checks_Door_RL_L",
+        "parent": "Door_RL",
+        "material": "Checker",
+        "type": "visual"
+      },
+      {
+        "name": "Backlight_Garnish_L",
+        "parent": "Body",
+        "material": "Frit",
+        "type": "visual"
+      },
+      {
+        "name": "Jura_Wordmark_R",
+        "parent": "Door_FR",
+        "material": "Jura",
+        "type": "visual"
+      },
+      {
+        "name": "Checks_Body_R",
+        "parent": "Body",
+        "material": "Checker",
+        "type": "visual"
+      },
+      {
+        "name": "Checks_Door_FR_R",
+        "parent": "Door_FR",
+        "material": "Checker",
+        "type": "visual"
+      },
+      {
+        "name": "Checks_Door_RR_R",
+        "parent": "Door_RR",
+        "material": "Checker",
+        "type": "visual"
+      },
+      {
+        "name": "Backlight_Garnish_R",
+        "parent": "Body",
+        "material": "Frit",
+        "type": "visual"
+      },
+      {
+        "name": "Sign_Foot",
+        "parent": "Jura_Roof_Light",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Sign_Case",
+        "parent": "Jura_Roof_Light",
+        "material": "TaxiWhite",
+        "type": "visual"
+      },
+      {
+        "name": "Sign_End_R",
+        "parent": "Jura_Roof_Light",
+        "material": "TaxiRed",
+        "type": "visual"
+      },
+      {
+        "name": "Sign_End_L",
+        "parent": "Jura_Roof_Light",
+        "material": "TaxiGreen",
+        "type": "visual"
+      },
+      {
+        "name": "Sign_Rear_Jura",
+        "parent": "Jura_Roof_Light",
+        "material": "Jura",
+        "type": "visual"
+      },
+      {
+        "name": "Sign_Phone",
+        "parent": "Jura_Roof_Light",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Rear_Valance",
+        "parent": "Exterior",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Footwells",
+        "parent": "Cabin",
+        "material": "Carpet",
+        "type": "visual"
+      },
+      {
+        "name": "Bulkhead",
+        "parent": "Cabin",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Rear_Bulkhead",
+        "parent": "Cabin",
+        "material": "Carpet",
+        "type": "visual"
+      },
+      {
+        "name": "Parcel_Shelf",
+        "parent": "Cabin",
+        "material": "Carpet",
+        "type": "visual"
+      },
+      {
+        "name": "Floor_Mat_0R",
+        "parent": "Interior",
+        "material": "Rubber",
+        "type": "visual"
+      },
+      {
+        "name": "Floor_Edging_R",
+        "parent": "Interior",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Mat_Stitch_R",
+        "parent": "Interior",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Floor_Mat_1R",
+        "parent": "Interior",
+        "material": "Rubber",
+        "type": "visual"
+      },
+      {
+        "name": "Pillar_Liner_AR",
+        "parent": "Cabin",
+        "material": "Headliner",
+        "type": "visual"
+      },
+      {
+        "name": "Aperture_Liner_R",
+        "parent": "Cabin",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Pillar_Liner_CR",
+        "parent": "Cabin",
+        "material": "Headliner",
+        "type": "visual"
+      },
+      {
+        "name": "Visor_R",
+        "parent": "Interior",
+        "material": "Headliner",
+        "type": "visual"
+      },
+      {
+        "name": "Vanity_Shade_R",
+        "parent": "Interior",
+        "material": "CabinLight",
+        "type": "visual"
+      },
+      {
+        "name": "Visor_Clip_R",
+        "parent": "Interior",
+        "material": "Headliner",
+        "type": "visual"
+      },
+      {
+        "name": "Assist_Handle_R",
+        "parent": "Interior",
+        "material": "Headliner",
+        "type": "visual"
+      },
+      {
+        "name": "Floor_Mat_0L",
+        "parent": "Interior",
+        "material": "Rubber",
+        "type": "visual"
+      },
+      {
+        "name": "Floor_Edging_L",
+        "parent": "Interior",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Mat_Stitch_L",
+        "parent": "Interior",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Floor_Mat_1L",
+        "parent": "Interior",
+        "material": "Rubber",
+        "type": "visual"
+      },
+      {
+        "name": "Pillar_Liner_AL",
+        "parent": "Cabin",
+        "material": "Headliner",
+        "type": "visual"
+      },
+      {
+        "name": "Aperture_Liner_L",
+        "parent": "Cabin",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Pillar_Liner_CL",
+        "parent": "Cabin",
+        "material": "Headliner",
+        "type": "visual"
+      },
+      {
+        "name": "Visor_L",
+        "parent": "Interior",
+        "material": "Headliner",
+        "type": "visual"
+      },
+      {
+        "name": "Vanity_Shade_L",
+        "parent": "Interior",
+        "material": "CabinLight",
+        "type": "visual"
+      },
+      {
+        "name": "Visor_Clip_L",
+        "parent": "Interior",
+        "material": "Headliner",
+        "type": "visual"
+      },
+      {
+        "name": "Assist_Handle_L",
+        "parent": "Interior",
+        "material": "Headliner",
+        "type": "visual"
+      },
+      {
+        "name": "Interior_Mirror_Housing",
+        "parent": "Interior",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Rear_View_Mirror",
+        "parent": "Interior",
+        "material": "Polish",
+        "type": "visual"
+      },
+      {
+        "name": "Overhead_Console",
+        "parent": "Interior",
+        "material": "Headliner",
+        "type": "visual"
+      },
+      {
+        "name": "Dome_Lamp",
+        "parent": "Interior",
+        "material": "Diffuser",
+        "type": "visual"
+      },
+      {
+        "name": "Dome_Switch",
+        "parent": "Interior",
+        "material": "CabinLight",
+        "type": "visual"
+      },
+      {
+        "name": "Boot_Carpet",
+        "parent": "Luggage",
+        "material": "Carpet",
+        "type": "visual"
+      },
+      {
+        "name": "Boot_Seal_R",
+        "parent": "Body",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Boot_Rain_Gutter_R",
+        "parent": "Body",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Lid_Hinge_R",
+        "parent": "Trunk",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Boot_Seal_L",
+        "parent": "Body",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Boot_Rain_Gutter_L",
+        "parent": "Body",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Lid_Hinge_L",
+        "parent": "Trunk",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Boot_Sill",
+        "parent": "Luggage",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Boot_Striker",
+        "parent": "Luggage",
+        "material": "Satin",
+        "type": "visual"
+      },
+      {
+        "name": "Boot_Pull",
+        "parent": "Trunk",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Seat_Rail_FR",
+        "parent": "Seat_FR",
+        "material": "Bolt",
+        "type": "visual"
+      },
+      {
+        "name": "Seat_Pedestal_FR",
+        "parent": "Seat_FR",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Seat_Recline_FR",
+        "parent": "Seat_FR",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Height_Lever_FR",
+        "parent": "Seat_FR",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Cushion_FR_Leather",
+        "parent": "Seat_FR",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Cushion_FR_Insert",
+        "parent": "Seat_FR",
+        "material": "Insert",
+        "type": "visual"
+      },
+      {
+        "name": "Cushion_FR_Piping",
+        "parent": "Seat_FR",
+        "material": "Seam",
+        "type": "visual"
+      },
+      {
+        "name": "Cushion_FR_Back",
+        "parent": "Seat_FR",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Cushion_FR_Welt",
+        "parent": "Seat_FR",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Backrest_FR_Leather",
+        "parent": "Seat_FR",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Backrest_FR_Insert",
+        "parent": "Seat_FR",
+        "material": "Insert",
+        "type": "visual"
+      },
+      {
+        "name": "Backrest_FR_Piping",
+        "parent": "Seat_FR",
+        "material": "Seam",
+        "type": "visual"
+      },
+      {
+        "name": "Backrest_FR_Back",
+        "parent": "Seat_FR",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Backrest_FR_Welt",
+        "parent": "Seat_FR",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Head_Stay_FR",
+        "parent": "Seat_FR",
+        "material": "Bright",
+        "type": "visual"
+      },
+      {
+        "name": "Head_Grommet_FR",
+        "parent": "Seat_FR",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Headrest_FR",
+        "parent": "Seat_FR",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Head_Seam_FR",
+        "parent": "Seat_FR",
+        "material": "Seam",
+        "type": "visual"
+      },
+      {
+        "name": "Map_Pocket_FR",
+        "parent": "Seat_FR",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Seat_Belt_FR",
+        "parent": "Interior",
+        "material": "Webbing",
+        "type": "visual"
+      },
+      {
+        "name": "Belt_Slider_FR",
+        "parent": "Seat_FR",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Belt_Guide_FR",
+        "parent": "Seat_FR",
+        "material": "Bolt",
+        "type": "visual"
+      },
+      {
+        "name": "Latch_Plate_FR",
+        "parent": "Seat_FR",
+        "material": "Satin",
+        "type": "visual"
+      },
+      {
+        "name": "Buckle_FR",
+        "parent": "Seat_FR",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Buckle_Tab_FR",
+        "parent": "Seat_FR",
+        "material": "Buckle",
+        "type": "visual"
+      },
+      {
+        "name": "Seat_Rail_FL",
+        "parent": "Seat_FL",
+        "material": "Bolt",
+        "type": "visual"
+      },
+      {
+        "name": "Seat_Pedestal_FL",
+        "parent": "Seat_FL",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Seat_Recline_FL",
+        "parent": "Seat_FL",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Height_Lever_FL",
+        "parent": "Seat_FL",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Cushion_FL_Leather",
+        "parent": "Seat_FL",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Cushion_FL_Insert",
+        "parent": "Seat_FL",
+        "material": "Insert",
+        "type": "visual"
+      },
+      {
+        "name": "Cushion_FL_Piping",
+        "parent": "Seat_FL",
+        "material": "Seam",
+        "type": "visual"
+      },
+      {
+        "name": "Cushion_FL_Back",
+        "parent": "Seat_FL",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Cushion_FL_Welt",
+        "parent": "Seat_FL",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Backrest_FL_Leather",
+        "parent": "Seat_FL",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Backrest_FL_Insert",
+        "parent": "Seat_FL",
+        "material": "Insert",
+        "type": "visual"
+      },
+      {
+        "name": "Backrest_FL_Piping",
+        "parent": "Seat_FL",
+        "material": "Seam",
+        "type": "visual"
+      },
+      {
+        "name": "Backrest_FL_Back",
+        "parent": "Seat_FL",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Backrest_FL_Welt",
+        "parent": "Seat_FL",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Head_Stay_FL",
+        "parent": "Seat_FL",
+        "material": "Bright",
+        "type": "visual"
+      },
+      {
+        "name": "Head_Grommet_FL",
+        "parent": "Seat_FL",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Headrest_FL",
+        "parent": "Seat_FL",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Head_Seam_FL",
+        "parent": "Seat_FL",
+        "material": "Seam",
+        "type": "visual"
+      },
+      {
+        "name": "Map_Pocket_FL",
+        "parent": "Seat_FL",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Seat_Belt_FL",
+        "parent": "Interior",
+        "material": "Webbing",
+        "type": "visual"
+      },
+      {
+        "name": "Belt_Slider_FL",
+        "parent": "Seat_FL",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Belt_Guide_FL",
+        "parent": "Seat_FL",
+        "material": "Bolt",
+        "type": "visual"
+      },
+      {
+        "name": "Latch_Plate_FL",
+        "parent": "Seat_FL",
+        "material": "Satin",
+        "type": "visual"
+      },
+      {
+        "name": "Buckle_FL",
+        "parent": "Seat_FL",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Buckle_Tab_FL",
+        "parent": "Seat_FL",
+        "material": "Buckle",
+        "type": "visual"
+      },
+      {
+        "name": "Rear_Pedestal",
+        "parent": "Seat_Rear",
+        "material": "Carpet",
+        "type": "visual"
+      },
+      {
+        "name": "Bench_RR_Leather",
+        "parent": "Seat_Rear",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Bench_RR_Insert",
+        "parent": "Seat_Rear",
+        "material": "Insert",
+        "type": "visual"
+      },
+      {
+        "name": "Bench_RR_Piping",
+        "parent": "Seat_Rear",
+        "material": "Seam",
+        "type": "visual"
+      },
+      {
+        "name": "Bench_RR_Back",
+        "parent": "Seat_Rear",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Bench_RR_Welt",
+        "parent": "Seat_Rear",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Bench_Back_RR_Leather",
+        "parent": "Seat_Rear",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Bench_Back_RR_Insert",
+        "parent": "Seat_Rear",
+        "material": "Insert",
+        "type": "visual"
+      },
+      {
+        "name": "Bench_Back_RR_Piping",
+        "parent": "Seat_Rear",
+        "material": "Seam",
+        "type": "visual"
+      },
+      {
+        "name": "Bench_Back_RR_Back",
+        "parent": "Seat_Rear",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Bench_Back_RR_Welt",
+        "parent": "Seat_Rear",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Head_Stay_RR",
+        "parent": "Seat_Rear",
+        "material": "Bright",
+        "type": "visual"
+      },
+      {
+        "name": "Head_Grommet_RR",
+        "parent": "Seat_Rear",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Headrest_RR",
+        "parent": "Seat_Rear",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Head_Seam_RR",
+        "parent": "Seat_Rear",
+        "material": "Seam",
+        "type": "visual"
+      },
+      {
+        "name": "Seat_Belt_RR",
+        "parent": "Interior",
+        "material": "Webbing",
+        "type": "visual"
+      },
+      {
+        "name": "Belt_Slider_RR",
+        "parent": "Seat_Rear",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Belt_Guide_RR",
+        "parent": "Seat_Rear",
+        "material": "Bolt",
+        "type": "visual"
+      },
+      {
+        "name": "Latch_Plate_RR",
+        "parent": "Seat_Rear",
+        "material": "Satin",
+        "type": "visual"
+      },
+      {
+        "name": "Buckle_RR",
+        "parent": "Seat_Rear",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Buckle_Tab_RR",
+        "parent": "Seat_Rear",
+        "material": "Buckle",
+        "type": "visual"
+      },
+      {
+        "name": "Bench_RL_Leather",
+        "parent": "Seat_Rear",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Bench_RL_Insert",
+        "parent": "Seat_Rear",
+        "material": "Insert",
+        "type": "visual"
+      },
+      {
+        "name": "Bench_RL_Piping",
+        "parent": "Seat_Rear",
+        "material": "Seam",
+        "type": "visual"
+      },
+      {
+        "name": "Bench_RL_Back",
+        "parent": "Seat_Rear",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Bench_RL_Welt",
+        "parent": "Seat_Rear",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Bench_Back_RL_Leather",
+        "parent": "Seat_Rear",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Bench_Back_RL_Insert",
+        "parent": "Seat_Rear",
+        "material": "Insert",
+        "type": "visual"
+      },
+      {
+        "name": "Bench_Back_RL_Piping",
+        "parent": "Seat_Rear",
+        "material": "Seam",
+        "type": "visual"
+      },
+      {
+        "name": "Bench_Back_RL_Back",
+        "parent": "Seat_Rear",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Bench_Back_RL_Welt",
+        "parent": "Seat_Rear",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Head_Stay_RL",
+        "parent": "Seat_Rear",
+        "material": "Bright",
+        "type": "visual"
+      },
+      {
+        "name": "Head_Grommet_RL",
+        "parent": "Seat_Rear",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Headrest_RL",
+        "parent": "Seat_Rear",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Head_Seam_RL",
+        "parent": "Seat_Rear",
+        "material": "Seam",
+        "type": "visual"
+      },
+      {
+        "name": "Seat_Belt_RL",
+        "parent": "Interior",
+        "material": "Webbing",
+        "type": "visual"
+      },
+      {
+        "name": "Belt_Slider_RL",
+        "parent": "Seat_Rear",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Belt_Guide_RL",
+        "parent": "Seat_Rear",
+        "material": "Bolt",
+        "type": "visual"
+      },
+      {
+        "name": "Latch_Plate_RL",
+        "parent": "Seat_Rear",
+        "material": "Satin",
+        "type": "visual"
+      },
+      {
+        "name": "Buckle_RL",
+        "parent": "Seat_Rear",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Buckle_Tab_RL",
+        "parent": "Seat_Rear",
+        "material": "Buckle",
+        "type": "visual"
+      },
+      {
+        "name": "Bench_C_Leather",
+        "parent": "Seat_Rear",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Bench_C_Insert",
+        "parent": "Seat_Rear",
+        "material": "Insert",
+        "type": "visual"
+      },
+      {
+        "name": "Bench_C_Piping",
+        "parent": "Seat_Rear",
+        "material": "Seam",
+        "type": "visual"
+      },
+      {
+        "name": "Bench_C_Back",
+        "parent": "Seat_Rear",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Bench_C_Welt",
+        "parent": "Seat_Rear",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Bench_Back_C_Leather",
+        "parent": "Seat_Rear",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Bench_Back_C_Insert",
+        "parent": "Seat_Rear",
+        "material": "Insert",
+        "type": "visual"
+      },
+      {
+        "name": "Bench_Back_C_Piping",
+        "parent": "Seat_Rear",
+        "material": "Seam",
+        "type": "visual"
+      },
+      {
+        "name": "Bench_Back_C_Back",
+        "parent": "Seat_Rear",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Bench_Back_C_Welt",
+        "parent": "Seat_Rear",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Head_Stay_C",
+        "parent": "Seat_Rear",
+        "material": "Bright",
+        "type": "visual"
+      },
+      {
+        "name": "Head_Grommet_C",
+        "parent": "Seat_Rear",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Headrest_C",
+        "parent": "Seat_Rear",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Head_Seam_C",
+        "parent": "Seat_Rear",
+        "material": "Seam",
+        "type": "visual"
+      },
+      {
+        "name": "Rear_Armrest_Latch",
+        "parent": "Seat_Rear",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Belt_Rear_Centre",
+        "parent": "Seat_Rear",
+        "material": "Webbing",
+        "type": "visual"
+      },
+      {
+        "name": "Door_Panel_FR",
+        "parent": "Door_Card_FR",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Door_Decor_FR",
+        "parent": "Door_Card_FR",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Card_Highlight_FR",
+        "parent": "Door_Card_FR",
+        "material": "Satin",
+        "type": "visual"
+      },
+      {
+        "name": "Arm_Rest_FR",
+        "parent": "Door_Card_FR",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Door_Pocket_FR",
+        "parent": "Door_Card_FR",
+        "material": "Carpet",
+        "type": "visual"
+      },
+      {
+        "name": "Inner_Pull_Housing_FR",
+        "parent": "Door_Card_FR",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Inner_Pull_FR",
+        "parent": "Door_Card_FR",
+        "material": "Bright",
+        "type": "visual"
+      },
+      {
+        "name": "Switch_Cluster_FR",
+        "parent": "Door_Card_FR",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Window_Button_FR",
+        "parent": "Door_Card_FR",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Door_Speaker_FR",
+        "parent": "Door_Card_FR",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Speaker_Grille_FR",
+        "parent": "Door_Card_FR",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Door_Panel_RR",
+        "parent": "Door_Card_RR",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Door_Decor_RR",
+        "parent": "Door_Card_RR",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Card_Highlight_RR",
+        "parent": "Door_Card_RR",
+        "material": "Satin",
+        "type": "visual"
+      },
+      {
+        "name": "Arm_Rest_RR",
+        "parent": "Door_Card_RR",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Door_Pocket_RR",
+        "parent": "Door_Card_RR",
+        "material": "Carpet",
+        "type": "visual"
+      },
+      {
+        "name": "Inner_Pull_Housing_RR",
+        "parent": "Door_Card_RR",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Inner_Pull_RR",
+        "parent": "Door_Card_RR",
+        "material": "Bright",
+        "type": "visual"
+      },
+      {
+        "name": "Switch_Cluster_RR",
+        "parent": "Door_Card_RR",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Window_Button_RR",
+        "parent": "Door_Card_RR",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Door_Speaker_RR",
+        "parent": "Door_Card_RR",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Speaker_Grille_RR",
+        "parent": "Door_Card_RR",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Door_Panel_FL",
+        "parent": "Door_Card_FL",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Door_Decor_FL",
+        "parent": "Door_Card_FL",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Card_Highlight_FL",
+        "parent": "Door_Card_FL",
+        "material": "Satin",
+        "type": "visual"
+      },
+      {
+        "name": "Arm_Rest_FL",
+        "parent": "Door_Card_FL",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Door_Pocket_FL",
+        "parent": "Door_Card_FL",
+        "material": "Carpet",
+        "type": "visual"
+      },
+      {
+        "name": "Inner_Pull_Housing_FL",
+        "parent": "Door_Card_FL",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Inner_Pull_FL",
+        "parent": "Door_Card_FL",
+        "material": "Bright",
+        "type": "visual"
+      },
+      {
+        "name": "Switch_Cluster_FL",
+        "parent": "Door_Card_FL",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Window_Button_FL",
+        "parent": "Door_Card_FL",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Door_Speaker_FL",
+        "parent": "Door_Card_FL",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Speaker_Grille_FL",
+        "parent": "Door_Card_FL",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Door_Panel_RL",
+        "parent": "Door_Card_RL",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Door_Decor_RL",
+        "parent": "Door_Card_RL",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Card_Highlight_RL",
+        "parent": "Door_Card_RL",
+        "material": "Satin",
+        "type": "visual"
+      },
+      {
+        "name": "Arm_Rest_RL",
+        "parent": "Door_Card_RL",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Door_Pocket_RL",
+        "parent": "Door_Card_RL",
+        "material": "Carpet",
+        "type": "visual"
+      },
+      {
+        "name": "Inner_Pull_Housing_RL",
+        "parent": "Door_Card_RL",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Inner_Pull_RL",
+        "parent": "Door_Card_RL",
+        "material": "Bright",
+        "type": "visual"
+      },
+      {
+        "name": "Switch_Cluster_RL",
+        "parent": "Door_Card_RL",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Window_Button_RL",
+        "parent": "Door_Card_RL",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Door_Speaker_RL",
+        "parent": "Door_Card_RL",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Speaker_Grille_RL",
+        "parent": "Door_Card_RL",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Dashboard_Pad",
+        "parent": "Dash",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Dashboard_End",
+        "parent": "Dash",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Scuttle_Top",
+        "parent": "Dash",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Glass_Lower_Reveal",
+        "parent": "Dash",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Glovebox",
+        "parent": "Dash",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Glovebox_Catch",
+        "parent": "Dash",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Defroster_Grille",
+        "parent": "Dash",
+        "material": "Intake",
+        "type": "visual"
+      },
+      {
+        "name": "Defroster_Rib",
+        "parent": "Dash",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Gauge_Pod",
+        "parent": "Instrument_Panel",
+        "material": "Dials",
+        "type": "visual"
+      },
+      {
+        "name": "Instrument_Hood",
+        "parent": "Instrument_Panel",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Binnacle_Edge",
+        "parent": "Instrument_Panel",
+        "material": "Seam",
+        "type": "visual"
+      },
+      {
+        "name": "Cluster_Bezel",
+        "parent": "Instrument_Panel",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Digital_Speed",
+        "parent": "Instrument_Panel",
+        "material": "Display_Speed",
+        "type": "visual"
+      },
+      {
+        "name": "Battery_Display",
+        "parent": "Instrument_Panel",
+        "material": "Display_SOC",
+        "type": "visual"
+      },
+      {
+        "name": "Cluster_Glass",
+        "parent": "Instrument_Panel",
+        "material": "Cover",
+        "type": "visual"
+      },
+      {
+        "name": "Aion_Fascia_Piano",
+        "parent": "Dash",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Aion_Fascia_Satin",
+        "parent": "Dash",
+        "material": "Satin",
+        "type": "visual"
+      },
+      {
+        "name": "Aion_Fascia_Leather",
+        "parent": "Dash",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Vent_Side_R",
+        "parent": "Dash",
+        "material": "Intake",
+        "type": "visual"
+      },
+      {
+        "name": "HVAC_Slats",
+        "parent": "Dash",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Vent_Tabs",
+        "parent": "Dash",
+        "material": "Satin",
+        "type": "visual"
+      },
+      {
+        "name": "Vent_Passenger",
+        "parent": "Dash",
+        "material": "Intake",
+        "type": "visual"
+      },
+      {
+        "name": "Vent_Centre",
+        "parent": "Dash",
+        "material": "Intake",
+        "type": "visual"
+      },
+      {
+        "name": "Vent_Side_L",
+        "parent": "Dash",
+        "material": "Intake",
+        "type": "visual"
+      },
+      {
+        "name": "Dash_Stitch",
+        "parent": "Dash",
+        "material": "Seam",
+        "type": "visual"
+      },
+      {
+        "name": "Power_Button_Knurl",
+        "parent": "Dash",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Power_Button_Ring",
+        "parent": "Dash",
+        "material": "Bright",
+        "type": "visual"
+      },
+      {
+        "name": "Power_Button_Face",
+        "parent": "Dash",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Power_Button_Mark",
+        "parent": "Dash",
+        "material": "Label",
+        "type": "visual"
+      },
+      {
+        "name": "Hazard_Key",
+        "parent": "Dash",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Hazard_Legend",
+        "parent": "Dash",
+        "material": "MarkRed",
+        "type": "visual"
+      },
+      {
+        "name": "Screen_Stand",
+        "parent": "Dash",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Tablet_Case",
+        "parent": "Dash",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Tablet_Bezel",
+        "parent": "Dash",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Main_Screen",
+        "parent": "Dash",
+        "material": "Infotainment",
+        "type": "visual"
+      },
+      {
+        "name": "Screen_Lens",
+        "parent": "Dash",
+        "material": "Cover",
+        "type": "visual"
+      },
+      {
+        "name": "Ambient_Sensor",
+        "parent": "Dash",
+        "material": "Dials",
+        "type": "visual"
+      },
+      {
+        "name": "Steering_Column",
+        "parent": "Dash",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Stalks",
+        "parent": "Dash",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Stalk_Switches",
+        "parent": "Dash",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Stalk_Ring",
+        "parent": "Dash",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Steering_Rim",
+        "parent": "Steering_Wheel",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Steering_Welt",
+        "parent": "Steering_Wheel",
+        "material": "Seam",
+        "type": "visual"
+      },
+      {
+        "name": "Airbag",
+        "parent": "Steering_Wheel",
+        "material": "Leather",
+        "type": "visual"
+      },
+      {
+        "name": "Steering_AION",
+        "parent": "Steering_Wheel",
+        "material": "Satin",
+        "type": "visual"
+      },
+      {
+        "name": "Wheel_Pad_R",
+        "parent": "Steering_Wheel",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Spoke_Trim",
+        "parent": "Steering_Wheel",
+        "material": "Satin",
+        "type": "visual"
+      },
+      {
+        "name": "Switch_Bezel",
+        "parent": "Steering_Wheel",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Steering_Buttons",
+        "parent": "Steering_Wheel",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Button_Symbols",
+        "parent": "Steering_Wheel",
+        "material": "Label",
+        "type": "visual"
+      },
+      {
+        "name": "Wheel_Pad_L",
+        "parent": "Steering_Wheel",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "SRS_Stamp",
+        "parent": "Steering_Wheel",
+        "material": "CabinLight",
+        "type": "visual"
+      },
+      {
+        "name": "Tunnel",
+        "parent": "Console",
+        "material": "Cabin",
+        "type": "visual"
+      },
+      {
+        "name": "Tunnel_Finish",
+        "parent": "Console",
+        "material": "Carbon",
+        "type": "visual"
+      },
+      {
+        "name": "Console_Border",
+        "parent": "Console",
+        "material": "Satin",
+        "type": "visual"
+      },
+      {
+        "name": "Selector_Housing",
+        "parent": "Console",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Selector_Barrel",
+        "parent": "Gear_Selector",
+        "material": "Satin",
+        "type": "visual"
+      },
+      {
+        "name": "Drive_Dial",
+        "parent": "Gear_Selector",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Selector_Knurl",
+        "parent": "Gear_Selector",
+        "material": "Bright",
+        "type": "visual"
+      },
+      {
+        "name": "Cupholder",
+        "parent": "Console",
+        "material": "Intake",
+        "type": "visual"
+      },
+      {
+        "name": "Cupholder_Lip",
+        "parent": "Console",
+        "material": "Bright",
+        "type": "visual"
+      },
+      {
+        "name": "Cup_Divider",
+        "parent": "Console",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Charge_Tray",
+        "parent": "Console",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Tray_Insert",
+        "parent": "Console",
+        "material": "Carbon",
+        "type": "visual"
+      },
+      {
+        "name": "Console_Pull",
+        "parent": "Console",
+        "material": "Bright",
+        "type": "visual"
+      },
+      {
+        "name": "Armrest_Covers",
+        "parent": "Console",
+        "material": "Carbon",
+        "type": "visual"
+      },
+      {
+        "name": "Rear_HVAC_Vanes",
+        "parent": "Console",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Rear_HVAC_Edge",
+        "parent": "Console",
+        "material": "Piano",
+        "type": "visual"
+      },
+      {
+        "name": "Rear_HVAC_Recess",
+        "parent": "Console",
+        "material": "Intake",
+        "type": "visual"
+      },
+      {
+        "name": "Rear_HVAC_Slider",
+        "parent": "Console",
+        "material": "Satin",
+        "type": "visual"
+      },
+      {
+        "name": "Accessory_Outlet",
+        "parent": "Console",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Brake_Lever",
+        "parent": "Pedal_Brake",
+        "material": "Bolt",
+        "type": "visual"
+      },
+      {
+        "name": "Brake_Pad",
+        "parent": "Pedal_Brake",
+        "material": "Rubber",
+        "type": "visual"
+      },
+      {
+        "name": "Brake_Ribs",
+        "parent": "Pedal_Brake",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Accelerator_Lever",
+        "parent": "Pedal_Accelerator",
+        "material": "Bolt",
+        "type": "visual"
+      },
+      {
+        "name": "Accelerator_Pad",
+        "parent": "Pedal_Accelerator",
+        "material": "Rubber",
+        "type": "visual"
+      },
+      {
+        "name": "Accelerator_Ribs",
+        "parent": "Pedal_Accelerator",
+        "material": "Seal",
+        "type": "visual"
+      },
+      {
+        "name": "Underbody",
+        "parent": "Chassis",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Absorber",
+        "parent": "Chassis",
+        "material": "Engine",
+        "type": "visual"
+      },
+      {
+        "name": "Longeron_R",
+        "parent": "Chassis",
+        "material": "Steel",
+        "type": "visual"
+      },
+      {
+        "name": "Pinch_Weld_R",
+        "parent": "Chassis",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Lift_Pads",
+        "parent": "Chassis",
+        "material": "Rubber",
+        "type": "visual"
+      },
+      {
+        "name": "Longeron_L",
+        "parent": "Chassis",
+        "material": "Steel",
+        "type": "visual"
+      },
+      {
+        "name": "Pinch_Weld_L",
+        "parent": "Chassis",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Front_Splash_Shield",
+        "parent": "Chassis",
+        "material": "Engine",
+        "type": "visual"
+      },
+      {
+        "name": "Hardware_Chassis_Bolt",
+        "parent": "Chassis",
+        "material": "Bolt",
+        "type": "visual"
+      },
+      {
+        "name": "Traction_Battery_Enclosure",
+        "parent": "Chassis",
+        "material": "Cast",
+        "type": "visual"
+      },
+      {
+        "name": "Battery_Skid_Plate",
+        "parent": "Chassis",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Rear_Floor_Pressings",
+        "parent": "Chassis",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Rear_Floor_Channel",
+        "parent": "Chassis",
+        "material": "Cast",
+        "type": "visual"
+      },
+      {
+        "name": "Battery_Coolant_Lines",
+        "parent": "Chassis",
+        "material": "Steel",
+        "type": "visual"
+      },
+      {
+        "name": "Electric_Drive",
+        "parent": "Chassis",
+        "material": "Cast",
+        "type": "visual"
+      },
+      {
+        "name": "Reduction_Gear",
+        "parent": "Chassis",
+        "material": "Cast",
+        "type": "visual"
+      },
+      {
+        "name": "Half_Shafts",
+        "parent": "Chassis",
+        "material": "Steel",
+        "type": "visual"
+      },
+      {
+        "name": "CV_Boots",
+        "parent": "Chassis",
+        "material": "Rubber",
+        "type": "visual"
+      },
+      {
+        "name": "Front_Subframe",
+        "parent": "Chassis",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Steering_Rack",
+        "parent": "Chassis",
+        "material": "Cast",
+        "type": "visual"
+      },
+      {
+        "name": "Torsion_Beam",
+        "parent": "Chassis",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Beam_Return",
+        "parent": "Chassis",
+        "material": "Engine",
+        "type": "visual"
+      },
+      {
+        "name": "Knuckle_FL",
+        "parent": "Steering_FL",
+        "material": "Cast",
+        "type": "visual"
+      },
+      {
+        "name": "Control_Arms_FL",
+        "parent": "Suspension_FL",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Damper_FL",
+        "parent": "Suspension_FL",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Piston_FL",
+        "parent": "Suspension_FL",
+        "material": "Bright",
+        "type": "visual"
+      },
+      {
+        "name": "Coil_FL",
+        "parent": "Suspension_FL",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Brake_Line_FL",
+        "parent": "Suspension_FL",
+        "material": "Rubber",
+        "type": "visual"
+      },
+      {
+        "name": "Knuckle_FR",
+        "parent": "Steering_FR",
+        "material": "Cast",
+        "type": "visual"
+      },
+      {
+        "name": "Control_Arms_FR",
+        "parent": "Suspension_FR",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Damper_FR",
+        "parent": "Suspension_FR",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Piston_FR",
+        "parent": "Suspension_FR",
+        "material": "Bright",
+        "type": "visual"
+      },
+      {
+        "name": "Coil_FR",
+        "parent": "Suspension_FR",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Brake_Line_FR",
+        "parent": "Suspension_FR",
+        "material": "Rubber",
+        "type": "visual"
+      },
+      {
+        "name": "Knuckle_RL",
+        "parent": "Steering_RL",
+        "material": "Cast",
+        "type": "visual"
+      },
+      {
+        "name": "Control_Arms_RL",
+        "parent": "Suspension_RL",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Damper_RL",
+        "parent": "Suspension_RL",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Piston_RL",
+        "parent": "Suspension_RL",
+        "material": "Bright",
+        "type": "visual"
+      },
+      {
+        "name": "Coil_RL",
+        "parent": "Suspension_RL",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Brake_Line_RL",
+        "parent": "Suspension_RL",
+        "material": "Rubber",
+        "type": "visual"
+      },
+      {
+        "name": "Knuckle_RR",
+        "parent": "Steering_RR",
+        "material": "Cast",
+        "type": "visual"
+      },
+      {
+        "name": "Control_Arms_RR",
+        "parent": "Suspension_RR",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Damper_RR",
+        "parent": "Suspension_RR",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Piston_RR",
+        "parent": "Suspension_RR",
+        "material": "Bright",
+        "type": "visual"
+      },
+      {
+        "name": "Coil_RR",
+        "parent": "Suspension_RR",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Brake_Line_RR",
+        "parent": "Suspension_RR",
+        "material": "Rubber",
+        "type": "visual"
+      },
+      {
+        "name": "Firewall_Insulation",
+        "parent": "Front_Compartment",
+        "material": "Engine",
+        "type": "visual"
+      },
+      {
+        "name": "Cooling_Module",
+        "parent": "Front_Compartment",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Condenser",
+        "parent": "Front_Compartment",
+        "material": "Intake",
+        "type": "visual"
+      },
+      {
+        "name": "Cowl_Trim",
+        "parent": "Front_Compartment",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Cowl_Weatherstrip",
+        "parent": "Front_Compartment",
+        "material": "Rubber",
+        "type": "visual"
+      },
+      {
+        "name": "Cowl_Fasteners",
+        "parent": "Front_Compartment",
+        "material": "Engine",
+        "type": "visual"
+      },
+      {
+        "name": "Spring_Tower",
+        "parent": "Front_Compartment",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Strut_Top_Apron",
+        "parent": "Front_Compartment",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Dust_Cover",
+        "parent": "Front_Compartment",
+        "material": "Engine",
+        "type": "visual"
+      },
+      {
+        "name": "Hardware_Front_Compartment_Bolt",
+        "parent": "Front_Compartment",
+        "material": "Bolt",
+        "type": "visual"
+      },
+      {
+        "name": "Apron_Reinforcement",
+        "parent": "Front_Compartment",
+        "material": "Paint",
+        "type": "visual"
+      },
+      {
+        "name": "Headlamp_Rear",
+        "parent": "Front_Compartment",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Side_Rail",
+        "parent": "Front_Compartment",
+        "material": "Steel",
+        "type": "visual"
+      },
+      {
+        "name": "Hood_Brackets",
+        "parent": "Front_Compartment",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Bonnet_Hinge",
+        "parent": "Hood",
+        "material": "Graphite",
+        "type": "visual"
+      },
+      {
+        "name": "Hood_Hinge_Pins",
+        "parent": "Front_Compartment",
+        "material": "Bolt",
+        "type": "visual"
+      },
+      {
+        "name": "Scuttle_Vents",
+        "parent": "Front_Compartment",
+        "material": "Intake",
+        "type": "visual"
+      },
+      {
+        "name": "Inverter_Body",
+        "parent": "Front_Compartment",
+        "material": "Cast",
+        "type": "visual"
+      },
+      {
+        "name": "Inverter_Cover",
+        "parent": "Front_Compartment",
+        "material": "Satin",
+        "type": "visual"
+      },
+      {
+        "name": "Cover_Rib",
+        "parent": "Front_Compartment",
+        "material": "Cast",
+        "type": "visual"
+      },
+      {
+        "name": "Cooling_Block",
+        "parent": "Front_Compartment",
+        "material": "Cast",
+        "type": "visual"
+      },
+      {
+        "name": "Inverter_Sockets",
+        "parent": "Front_Compartment",
+        "material": "Engine",
+        "type": "visual"
+      },
+      {
+        "name": "Insulated_Cables",
+        "parent": "Front_Compartment",
+        "material": "Orange",
+        "type": "visual"
+      },
+      {
+        "name": "Insulated_Cables_Clips",
+        "parent": "Front_Compartment",
+        "material": "Steel",
+        "type": "visual"
+      },
+      {
+        "name": "Aux_Battery",
+        "parent": "Front_Compartment",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Aux_Battery_Cover",
+        "parent": "Front_Compartment",
+        "material": "Engine",
+        "type": "visual"
+      },
+      {
+        "name": "Battery_Clip",
+        "parent": "Front_Compartment",
+        "material": "Bolt",
+        "type": "visual"
+      },
+      {
+        "name": "Power_Distribution",
+        "parent": "Front_Compartment",
+        "material": "Engine",
+        "type": "visual"
+      },
+      {
+        "name": "Fuse_Lid",
+        "parent": "Front_Compartment",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Posts",
+        "parent": "Front_Compartment",
+        "material": "Steel",
+        "type": "visual"
+      },
+      {
+        "name": "Battery_Cables",
+        "parent": "Front_Compartment",
+        "material": "Rubber",
+        "type": "visual"
+      },
+      {
+        "name": "Battery_Cables_Clips",
+        "parent": "Front_Compartment",
+        "material": "Steel",
+        "type": "visual"
+      },
+      {
+        "name": "Terminal_Cover",
+        "parent": "Front_Compartment",
+        "material": "Engine",
+        "type": "visual"
+      },
+      {
+        "name": "Servo",
+        "parent": "Front_Compartment",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Brake_Reservoir",
+        "parent": "Front_Compartment",
+        "material": "Reservoir",
+        "type": "visual"
+      },
+      {
+        "name": "Brake_Cap",
+        "parent": "Front_Compartment",
+        "material": "CapYellow",
+        "type": "visual"
+      },
+      {
+        "name": "Cooling_Tank",
+        "parent": "Front_Compartment",
+        "material": "Reservoir",
+        "type": "visual"
+      },
+      {
+        "name": "Cooling_Plug",
+        "parent": "Front_Compartment",
+        "material": "Engine",
+        "type": "visual"
+      },
+      {
+        "name": "Aluminium_Pipes",
+        "parent": "Front_Compartment",
+        "material": "Satin",
+        "type": "visual"
+      },
+      {
+        "name": "Thermal_Loop",
+        "parent": "Front_Compartment",
+        "material": "Rubber",
+        "type": "visual"
+      },
+      {
+        "name": "Thermal_Loop_Clips",
+        "parent": "Front_Compartment",
+        "material": "Steel",
+        "type": "visual"
+      },
+      {
+        "name": "Radiator_Support",
+        "parent": "Front_Compartment",
+        "material": "Skirt",
+        "type": "visual"
+      },
+      {
+        "name": "Edge_Gasket",
+        "parent": "Front_Compartment",
+        "material": "Rubber",
+        "type": "visual"
+      },
+      {
+        "name": "Latch_Receiver",
+        "parent": "Front_Compartment",
+        "material": "Intake",
+        "type": "visual"
+      },
+      {
+        "name": "Latch_Catch",
+        "parent": "Front_Compartment",
+        "material": "Steel",
+        "type": "visual"
+      },
+      {
+        "name": "UCX_Body_00",
+        "parent": "Collision",
+        "material": "Collider",
+        "type": "collision"
+      },
+      {
+        "name": "UCX_Body_01",
+        "parent": "Collision",
+        "material": "Collider",
+        "type": "collision"
+      },
+      {
+        "name": "UCX_Body_02",
+        "parent": "Collision",
+        "material": "Collider",
+        "type": "collision"
+      },
+      {
+        "name": "UCX_Body_03",
+        "parent": "Collision",
+        "material": "Collider",
+        "type": "collision"
+      },
+      {
+        "name": "UCX_Body_04",
+        "parent": "Collision",
+        "material": "Collider",
+        "type": "collision"
+      },
+      {
+        "name": "UCX_Body_05",
+        "parent": "Collision",
+        "material": "Collider",
+        "type": "collision"
+      },
+      {
+        "name": "UCX_Body_06",
+        "parent": "Collision",
+        "material": "Collider",
+        "type": "collision"
+      },
+      {
+        "name": "UCX_Body_07",
+        "parent": "Collision",
+        "material": "Collider",
+        "type": "collision"
+      },
+      {
+        "name": "UCX_Wheel_FL_00",
+        "parent": "Wheel_FL",
+        "material": "Collider",
+        "type": "collision"
+      },
+      {
+        "name": "UCX_Wheel_FR_00",
+        "parent": "Wheel_FR",
+        "material": "Collider",
+        "type": "collision"
+      },
+      {
+        "name": "UCX_Wheel_RL_00",
+        "parent": "Wheel_RL",
+        "material": "Collider",
+        "type": "collision"
+      },
+      {
+        "name": "UCX_Wheel_RR_00",
+        "parent": "Wheel_RR",
+        "material": "Collider",
+        "type": "collision"
+      }
+    ]
+  },
+  "lamp_materials": {
+    "Lamp_DRL_L": {
+      "source": "MODEL",
+      "status": "integration_preset",
+      "default_emission": 0,
+      "circuit": "DRL",
+      "on_colour_srgb": "#e5f4ff",
+      "blender_on_strength": 7.0,
+      "gltf": "Use white emissiveFactor with the embedded emissiveTexture. Set intensity per renderer."
+    },
+    "Lamp_DRL_R": {
+      "source": "MODEL",
+      "status": "integration_preset",
+      "default_emission": 0,
+      "circuit": "DRL",
+      "on_colour_srgb": "#e5f4ff",
+      "blender_on_strength": 7.0,
+      "gltf": "Use white emissiveFactor with the embedded emissiveTexture. Set intensity per renderer."
+    },
+    "Lamp_FogRear_L": {
+      "source": "MODEL",
+      "status": "integration_preset",
+      "default_emission": 0,
+      "circuit": "FogRear",
+      "on_colour_srgb": "#ff0715",
+      "blender_on_strength": 10.0,
+      "gltf": "Use white emissiveFactor with the embedded emissiveTexture. Set intensity per renderer."
+    },
+    "Lamp_HighBeam_L": {
+      "source": "MODEL",
+      "status": "integration_preset",
+      "default_emission": 0,
+      "circuit": "HighBeam",
+      "on_colour_srgb": "#e4f3ff",
+      "blender_on_strength": 35.0,
+      "gltf": "Use white emissiveFactor with the embedded emissiveTexture. Set intensity per renderer."
+    },
+    "Lamp_HighBeam_R": {
+      "source": "MODEL",
+      "status": "integration_preset",
+      "default_emission": 0,
+      "circuit": "HighBeam",
+      "on_colour_srgb": "#e4f3ff",
+      "blender_on_strength": 35.0,
+      "gltf": "Use white emissiveFactor with the embedded emissiveTexture. Set intensity per renderer."
+    },
+    "Lamp_Indicator_L": {
+      "source": "MODEL",
+      "status": "integration_preset",
+      "default_emission": 0,
+      "circuit": "Indicator",
+      "on_colour_srgb": "#ff7604",
+      "blender_on_strength": 14.0,
+      "gltf": "Use white emissiveFactor with the embedded emissiveTexture. Set intensity per renderer."
+    },
+    "Lamp_Indicator_R": {
+      "source": "MODEL",
+      "status": "integration_preset",
+      "default_emission": 0,
+      "circuit": "Indicator",
+      "on_colour_srgb": "#ff7604",
+      "blender_on_strength": 14.0,
+      "gltf": "Use white emissiveFactor with the embedded emissiveTexture. Set intensity per renderer."
+    },
+    "Lamp_LowBeam_L": {
+      "source": "MODEL",
+      "status": "integration_preset",
+      "default_emission": 0,
+      "circuit": "LowBeam",
+      "on_colour_srgb": "#e4f3ff",
+      "blender_on_strength": 21.0,
+      "gltf": "Use white emissiveFactor with the embedded emissiveTexture. Set intensity per renderer."
+    },
+    "Lamp_LowBeam_R": {
+      "source": "MODEL",
+      "status": "integration_preset",
+      "default_emission": 0,
+      "circuit": "LowBeam",
+      "on_colour_srgb": "#e4f3ff",
+      "blender_on_strength": 21.0,
+      "gltf": "Use white emissiveFactor with the embedded emissiveTexture. Set intensity per renderer."
+    },
+    "Lamp_PlateLamp": {
+      "source": "MODEL",
+      "status": "integration_preset",
+      "default_emission": 0,
+      "circuit": "PlateLamp",
+      "on_colour_srgb": "#fff3e1",
+      "blender_on_strength": 3.0,
+      "gltf": "Use white emissiveFactor with the embedded emissiveTexture. Set intensity per renderer."
+    },
+    "Lamp_Position_L": {
+      "source": "MODEL",
+      "status": "integration_preset",
+      "default_emission": 0,
+      "circuit": "Position",
+      "on_colour_srgb": "#e4f3ff",
+      "blender_on_strength": 5.4,
+      "gltf": "Use white emissiveFactor with the embedded emissiveTexture. Set intensity per renderer."
+    },
+    "Lamp_Position_R": {
+      "source": "MODEL",
+      "status": "integration_preset",
+      "default_emission": 0,
+      "circuit": "Position",
+      "on_colour_srgb": "#e4f3ff",
+      "blender_on_strength": 5.4,
+      "gltf": "Use white emissiveFactor with the embedded emissiveTexture. Set intensity per renderer."
+    },
+    "Lamp_Reverse_L": {
+      "source": "MODEL",
+      "status": "integration_preset",
+      "default_emission": 0,
+      "circuit": "Reverse",
+      "on_colour_srgb": "#fff2e0",
+      "blender_on_strength": 8.3,
+      "gltf": "Use white emissiveFactor with the embedded emissiveTexture. Set intensity per renderer."
+    },
+    "Lamp_Reverse_R": {
+      "source": "MODEL",
+      "status": "integration_preset",
+      "default_emission": 0,
+      "circuit": "Reverse",
+      "on_colour_srgb": "#fff2e0",
+      "blender_on_strength": 8.3,
+      "gltf": "Use white emissiveFactor with the embedded emissiveTexture. Set intensity per renderer."
+    },
+    "Lamp_Stop": {
+      "source": "MODEL",
+      "status": "integration_preset",
+      "default_emission": 0,
+      "circuit": "Stop",
+      "on_colour_srgb": "#ff0910",
+      "blender_on_strength": 12.0,
+      "gltf": "Use white emissiveFactor with the embedded emissiveTexture. Set intensity per renderer."
+    },
+    "Lamp_Stop_L": {
+      "source": "MODEL",
+      "status": "integration_preset",
+      "default_emission": 0,
+      "circuit": "Stop",
+      "on_colour_srgb": "#ff0910",
+      "blender_on_strength": 12.0,
+      "gltf": "Use white emissiveFactor with the embedded emissiveTexture. Set intensity per renderer."
+    },
+    "Lamp_Stop_R": {
+      "source": "MODEL",
+      "status": "integration_preset",
+      "default_emission": 0,
+      "circuit": "Stop",
+      "on_colour_srgb": "#ff0910",
+      "blender_on_strength": 12.0,
+      "gltf": "Use white emissiveFactor with the embedded emissiveTexture. Set intensity per renderer."
+    },
+    "Lamp_Tail_L": {
+      "source": "MODEL",
+      "status": "integration_preset",
+      "default_emission": 0,
+      "circuit": "Tail",
+      "on_colour_srgb": "#ff0715",
+      "blender_on_strength": 4.3,
+      "gltf": "Use white emissiveFactor with the embedded emissiveTexture. Set intensity per renderer."
+    },
+    "Lamp_Tail_R": {
+      "source": "MODEL",
+      "status": "integration_preset",
+      "default_emission": 0,
+      "circuit": "Tail",
+      "on_colour_srgb": "#ff0715",
+      "blender_on_strength": 4.3,
+      "gltf": "Use white emissiveFactor with the embedded emissiveTexture. Set intensity per renderer."
+    }
+  },
+  "lod": {
+    "MASTER": {
+      "source": "MODEL",
+      "design_triangles_before_modifiers": 494622
+    },
+    "ULTRA": {
+      "source": "MODEL",
+      "design_triangles_before_modifiers": 344722,
+      "desktop": {
+        "triangles": 231210,
+        "vertices": 213304,
+        "nodes": 845,
+        "mesh_count": 774,
+        "materials": 36,
+        "primitives": 774,
+        "images": 4,
+        "path": "models/gac-aion-s-plus_ULTRA.glb",
+        "bytes": 21880960,
+        "sha256": "59beafcaf5013d37933c304d24738d8427543ca07df309f13af226ab07b1d855",
+        "extensions": [
+          "KHR_materials_clearcoat"
+        ]
+      },
+      "mobile": {
+        "triangles": 231210,
+        "vertices": 212091,
+        "nodes": 265,
+        "mesh_count": 194,
+        "materials": 36,
+        "primitives": 194,
+        "images": 4,
+        "path": "mobile/gac-aion-s-plus_ULTRA_meshopt.glb",
+        "bytes": 5714616,
+        "sha256": "7b3059bf9e7ef8d28c3920df39f52fb298efe421f0f2fac458724f2dd374cfcc",
+        "extensions": [
+          "KHR_mesh_quantization",
+          "EXT_meshopt_compression",
+          "KHR_texture_transform",
+          "KHR_materials_clearcoat",
+          "KHR_texture_basisu"
+        ]
+      }
+    },
+    "HIGH": {
+      "source": "MODEL",
+      "design_triangles_before_modifiers": 188124,
+      "desktop": {
+        "triangles": 93042,
+        "vertices": 96205,
+        "nodes": 814,
+        "mesh_count": 743,
+        "materials": 36,
+        "primitives": 743,
+        "images": 4,
+        "path": "models/gac-aion-s-plus_HIGH.glb",
+        "bytes": 8602584,
+        "sha256": "20e7093315d6c99c2d3217272273f246bdcf52aa758b938fa2eab335bf40742f",
+        "extensions": [
+          "KHR_materials_clearcoat"
+        ]
+      },
+      "mobile": {
+        "triangles": 93042,
+        "vertices": 96126,
+        "nodes": 265,
+        "mesh_count": 194,
+        "materials": 36,
+        "primitives": 194,
+        "images": 4,
+        "path": "mobile/gac-aion-s-plus_HIGH_meshopt.glb",
+        "bytes": 2203784,
+        "sha256": "f5e3e759b2fc62d4d26fb48f150c35681d924ad3fcb2a845784301aa7a79bec5",
+        "extensions": [
+          "KHR_mesh_quantization",
+          "EXT_meshopt_compression",
+          "KHR_texture_transform",
+          "KHR_materials_clearcoat",
+          "KHR_texture_basisu"
+        ]
+      }
+    },
+    "MEDIUM": {
+      "source": "MODEL",
+      "design_triangles_before_modifiers": 62474,
+      "desktop": {
+        "triangles": 41032,
+        "vertices": 44854,
+        "nodes": 621,
+        "mesh_count": 550,
+        "materials": 35,
+        "primitives": 550,
+        "images": 4,
+        "path": "models/gac-aion-s-plus_MEDIUM.glb",
+        "bytes": 5205176,
+        "sha256": "1e4020a990e9f9189f2f35b66086517cb748a68a8c5976489219bf7e38ca10b9",
+        "extensions": [
+          "KHR_materials_clearcoat"
+        ]
+      },
+      "mobile": {
+        "triangles": 41032,
+        "vertices": 44852,
+        "nodes": 250,
+        "mesh_count": 179,
+        "materials": 35,
+        "primitives": 179,
+        "images": 4,
+        "path": "mobile/gac-aion-s-plus_MEDIUM_meshopt.glb",
+        "bytes": 1552952,
+        "sha256": "b1dee8e62334bbcd6c305fc4da2a6a1b90406d118227064663e02c456db1a3b7",
+        "extensions": [
+          "KHR_mesh_quantization",
+          "EXT_meshopt_compression",
+          "KHR_texture_transform",
+          "KHR_materials_clearcoat",
+          "KHR_texture_basisu"
+        ]
+      }
+    },
+    "LOW": {
+      "source": "MODEL",
+      "design_triangles_before_modifiers": 17056,
+      "desktop": {
+        "triangles": 15870,
+        "vertices": 16847,
+        "nodes": 309,
+        "mesh_count": 253,
+        "materials": 29,
+        "primitives": 253,
+        "images": 4,
+        "path": "models/gac-aion-s-plus_LOW.glb",
+        "bytes": 1028524,
+        "sha256": "b9cfbbb2ba25fee981c44fa2ed56b3a757f517bc2dbd8204cb8da5963b25246c",
+        "extensions": [
+          "KHR_materials_clearcoat"
+        ]
+      },
+      "mobile": {
+        "triangles": 15870,
+        "vertices": 16847,
+        "nodes": 160,
+        "mesh_count": 104,
+        "materials": 29,
+        "primitives": 104,
+        "images": 4,
+        "path": "mobile/gac-aion-s-plus_LOW_meshopt.glb",
+        "bytes": 326520,
+        "sha256": "59a30f0a78285a13f3cf9d19ffe936e149c2724e717c2305e60c359701a07944",
+        "extensions": [
+          "KHR_mesh_quantization",
+          "EXT_meshopt_compression",
+          "KHR_texture_transform",
+          "KHR_materials_clearcoat",
+          "KHR_texture_basisu"
+        ]
+      }
+    },
+    "FAR": {
+      "source": "MODEL",
+      "design_triangles_before_modifiers": 6268,
+      "desktop": {
+        "triangles": 3186,
+        "vertices": 3655,
+        "nodes": 194,
+        "mesh_count": 142,
+        "materials": 28,
+        "primitives": 142,
+        "images": 4,
+        "path": "models/gac-aion-s-plus_FAR.glb",
+        "bytes": 294044,
+        "sha256": "2dba8cee0bea518e02e21b12b800235c530b2dcac72411de5b2db7bb34e91edc",
+        "extensions": [
+          "KHR_materials_clearcoat"
+        ]
+      },
+      "mobile": {
+        "triangles": 3186,
+        "vertices": 3655,
+        "nodes": 124,
+        "mesh_count": 72,
+        "materials": 28,
+        "primitives": 72,
+        "images": 4,
+        "path": "mobile/gac-aion-s-plus_FAR_meshopt.glb",
+        "bytes": 131136,
+        "sha256": "16c332500ad51352a9deb05661b0873faea61e1cbf7d51ca6852d0ed66d00c98",
+        "extensions": [
+          "KHR_mesh_quantization",
+          "EXT_meshopt_compression",
+          "KHR_texture_transform",
+          "KHR_materials_clearcoat",
+          "KHR_texture_basisu"
+        ]
+      }
+    }
+  },
+  "textures": {
+    "MASTER": {
+      "atlas_size": 4096,
+      "padding_px": 8,
+      "geometry_uv": "Surface",
+      "per_mesh_uv": "Bake",
+      "detail_density_px_m": 250.27,
+      "box_coverage": 0.88689,
+      "inter_mesh_box_overlaps": 0,
+      "uv_area": 0.4683,
+      "map_channels": "ORM = occlusion, roughness, metalness. BaseColor and Emissive sRGB. Normal +Y.",
+      "ao": {
+        "rays": 4224304,
+        "samples": 14,
+        "baked_components": 682,
+        "source": "BVH in Blender, cosine hemisphere per vertex",
+        "radius_m": [
+          0.038,
+          0.075
+        ],
+        "offset_m": 0.00135
+      },
+      "files": [
+        "BaseColor.png",
+        "Normal.png",
+        "ORM.png",
+        "Emissive.png",
+        "AO.png",
+        "Roughness.png",
+        "Metallic.png"
+      ]
+    },
+    "ULTRA": {
+      "atlas_size": 2048,
+      "padding_px": 5,
+      "geometry_uv": "Surface",
+      "per_mesh_uv": "Bake",
+      "detail_density_px_m": 119.75,
+      "box_coverage": 0.88272,
+      "inter_mesh_box_overlaps": 0,
+      "uv_area": 0.42151,
+      "map_channels": "ORM = occlusion, roughness, metalness. BaseColor and Emissive sRGB. Normal +Y.",
+      "ao": {
+        "rays": 2087800,
+        "samples": 10,
+        "baked_components": 682,
+        "source": "BVH in Blender, cosine hemisphere per vertex",
+        "radius_m": [
+          0.038,
+          0.075
+        ],
+        "offset_m": 0.00135
+      },
+      "files": [
+        "BaseColor.png",
+        "Normal.png",
+        "ORM.png",
+        "Emissive.png",
+        "AO.png",
+        "Roughness.png",
+        "Metallic.png"
+      ]
+    },
+    "HIGH": {
+      "atlas_size": 1024,
+      "padding_px": 3,
+      "geometry_uv": "Surface",
+      "per_mesh_uv": "Bake",
+      "detail_density_px_m": 58.36,
+      "box_coverage": 0.88469,
+      "inter_mesh_box_overlaps": 0,
+      "uv_area": 0.38321,
+      "map_channels": "ORM = occlusion, roughness, metalness. BaseColor and Emissive sRGB. Normal +Y.",
+      "ao": {
+        "rays": 934632,
+        "samples": 8,
+        "baked_components": 656,
+        "source": "BVH in Blender, cosine hemisphere per vertex",
+        "radius_m": [
+          0.038,
+          0.075
+        ],
+        "offset_m": 0.00135
+      },
+      "files": [
+        "BaseColor.png",
+        "Normal.png",
+        "ORM.png",
+        "Emissive.png"
+      ]
+    },
+    "MEDIUM": {
+      "atlas_size": 1024,
+      "padding_px": 3,
+      "geometry_uv": "Surface",
+      "per_mesh_uv": "Bake",
+      "detail_density_px_m": 64.27,
+      "box_coverage": 0.87751,
+      "inter_mesh_box_overlaps": 0,
+      "uv_area": 0.40947,
+      "map_channels": "ORM = occlusion, roughness, metalness. BaseColor and Emissive sRGB. Normal +Y.",
+      "ao": {
+        "rays": 247686,
+        "samples": 6,
+        "baked_components": 470,
+        "source": "BVH in Blender, cosine hemisphere per vertex",
+        "radius_m": [
+          0.038,
+          0.075
+        ],
+        "offset_m": 0.00135
+      },
+      "files": [
+        "BaseColor.png",
+        "Normal.png",
+        "ORM.png",
+        "Emissive.png"
+      ]
+    },
+    "LOW": {
+      "atlas_size": 512,
+      "padding_px": 2,
+      "geometry_uv": "Surface",
+      "per_mesh_uv": "Bake",
+      "detail_density_px_m": 47.78,
+      "box_coverage": 0.86794,
+      "inter_mesh_box_overlaps": 0,
+      "uv_area": 0.45631,
+      "map_channels": "ORM = occlusion, roughness, metalness. BaseColor and Emissive sRGB. Normal +Y.",
+      "ao": {
+        "rays": 52715,
+        "samples": 5,
+        "baked_components": 194,
+        "source": "BVH in Blender, cosine hemisphere per vertex",
+        "radius_m": [
+          0.038,
+          0.075
+        ],
+        "offset_m": 0.00135
+      },
+      "files": [
+        "BaseColor.png",
+        "Normal.png",
+        "ORM.png",
+        "Emissive.png"
+      ]
+    },
+    "FAR": {
+      "atlas_size": 256,
+      "padding_px": 2,
+      "geometry_uv": "Surface",
+      "per_mesh_uv": "Bake",
+      "detail_density_px_m": 29.22,
+      "box_coverage": 0.85416,
+      "inter_mesh_box_overlaps": 0,
+      "uv_area": 0.38463,
+      "map_channels": "ORM = occlusion, roughness, metalness. BaseColor and Emissive sRGB. Normal +Y.",
+      "ao": {
+        "rays": 13468,
+        "samples": 4,
+        "baked_components": 93,
+        "source": "BVH in Blender, cosine hemisphere per vertex",
+        "radius_m": [
+          0.038,
+          0.075
+        ],
+        "offset_m": 0.00135
+      },
+      "files": [
+        "BaseColor.png",
+        "Normal.png",
+        "ORM.png",
+        "Emissive.png"
+      ]
+    }
+  },
+  "source_urls": {
+    "JURA": "https://jura.tj/",
+    "J16": "https://somon.tj/adv/17208159_gac-aion-s-plus-2026/",
+    "A26": "https://data.carnewschina.com/database/aion/aion-s/2026/505km-100kw-106800-28345",
+    "A26T": "https://data.carnewschina.com/database/aion/aion-s/2026/params",
+    "A55": "https://www.auto-data.net/en/aion-s-plus-55.6-kwh-136hp-55066",
+    "AS": "https://russian.alibaba.com/product-detail/High-quality-and-Affordable-GAC-Aion-1601565475624.html",
+    "AS2": "https://gogetcar.ru/catalog/legkovye/gac/aion_s_plus/",
+    "AE": "https://www.alibaba.com/product-detail/2026-GAC-Aion-S-Plus-Luxury_1601892232200.html",
+    "AB": "https://www.alibaba.com/product-detail/Hot-Sale-2026-Aion-S-Plus_1601870578406.html",
+    "AU": "https://www.alibaba.com/product-detail/2026-GAC-AION-S-Plus-Comfort_1601681958141.html",
+    "AD": "https://russian.alibaba.com/product-detail/AION-S-PLUS-2026-Comfort-Edition-1601626614254.html",
+    "AD2": "https://www.alibaba.com/product-detail/Hot-Sale-2026-Aion-S-Plus_1601870578406.html",
+    "AD3": "https://gogetcar.ru/catalog/legkovye/gac/aion_s_plus/",
+    "AR": "https://ridever.en.made-in-china.com/product/rgWpLuKwgAVP/China-2026-New-Model-GAC-Aion-S-Plus-Electric-Sedan-Long-Driving-Range-Safe-Lithium-Battery-EV-Vehicle-Ready-for-Shipment.html"
+  }
+}

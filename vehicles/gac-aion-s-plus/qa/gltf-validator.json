@@ -1,0 +1,346 @@
+[
+  {
+    "file": "models/gac-aion-s-plus_FAR.glb",
+    "validator": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 158,
+    "truncated": false,
+    "codes": {
+      "UNUSED_OBJECT": {
+        "n": 154,
+        "level": 2,
+        "first": "/meshes/0/primitives/0/attributes/TEXCOORD_1",
+        "info": "This object may be unused."
+      },
+      "NODE_EMPTY": {
+        "n": 4,
+        "level": 2,
+        "first": "/nodes/8",
+        "info": "Empty node encountered."
+      }
+    }
+  },
+  {
+    "file": "models/gac-aion-s-plus_HIGH.glb",
+    "validator": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 794,
+    "truncated": false,
+    "codes": {
+      "UNUSED_OBJECT": {
+        "n": 767,
+        "level": 2,
+        "first": "/meshes/0/primitives/0/attributes/TEXCOORD_1",
+        "info": "This object may be unused."
+      },
+      "UNUSED_MESH_TANGENT": {
+        "n": 24,
+        "level": 2,
+        "first": "/meshes/15/primitives/0/attributes/TANGENT",
+        "info": "Tangents are not used because the material has no normal texture."
+      },
+      "NODE_EMPTY": {
+        "n": 3,
+        "level": 2,
+        "first": "/nodes/686",
+        "info": "Empty node encountered."
+      }
+    }
+  },
+  {
+    "file": "models/gac-aion-s-plus_LOW.glb",
+    "validator": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 267,
+    "truncated": false,
+    "codes": {
+      "UNUSED_OBJECT": {
+        "n": 264,
+        "level": 2,
+        "first": "/meshes/0/primitives/0/attributes/TEXCOORD_1",
+        "info": "This object may be unused."
+      },
+      "NODE_EMPTY": {
+        "n": 3,
+        "level": 2,
+        "first": "/nodes/253",
+        "info": "Empty node encountered."
+      }
+    }
+  },
+  {
+    "file": "models/gac-aion-s-plus_MEDIUM.glb",
+    "validator": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 593,
+    "truncated": false,
+    "codes": {
+      "UNUSED_OBJECT": {
+        "n": 570,
+        "level": 2,
+        "first": "/meshes/0/primitives/0/attributes/TEXCOORD_1",
+        "info": "This object may be unused."
+      },
+      "UNUSED_MESH_TANGENT": {
+        "n": 20,
+        "level": 2,
+        "first": "/meshes/11/primitives/0/attributes/TANGENT",
+        "info": "Tangents are not used because the material has no normal texture."
+      },
+      "NODE_EMPTY": {
+        "n": 3,
+        "level": 2,
+        "first": "/nodes/529",
+        "info": "Empty node encountered."
+      }
+    }
+  },
+  {
+    "file": "models/gac-aion-s-plus_ULTRA.glb",
+    "validator": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 825,
+    "truncated": false,
+    "codes": {
+      "UNUSED_OBJECT": {
+        "n": 798,
+        "level": 2,
+        "first": "/meshes/0/primitives/0/attributes/TEXCOORD_1",
+        "info": "This object may be unused."
+      },
+      "UNUSED_MESH_TANGENT": {
+        "n": 24,
+        "level": 2,
+        "first": "/meshes/15/primitives/0/attributes/TANGENT",
+        "info": "Tangents are not used because the material has no normal texture."
+      },
+      "NODE_EMPTY": {
+        "n": 3,
+        "level": 2,
+        "first": "/nodes/713",
+        "info": "Empty node encountered."
+      }
+    }
+  },
+  {
+    "file": "collision/gac-aion-s-plus_UCX.glb",
+    "validator": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 24,
+    "truncated": false,
+    "codes": {
+      "UNUSED_OBJECT": {
+        "n": 24,
+        "level": 2,
+        "first": "/meshes/0/primitives/0/attributes/TEXCOORD_0",
+        "info": "This object may be unused."
+      }
+    }
+  },
+  {
+    "file": "mobile/gac-aion-s-plus_FAR_meshopt.glb",
+    "validator": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 8,
+    "infos": 11,
+    "truncated": false,
+    "codes": {
+      "UNSUPPORTED_EXTENSION": {
+        "n": 2,
+        "level": 2,
+        "first": "/extensionsUsed/1",
+        "info": "Cannot validate an extension as it is not supported by the validator: 'EXT_meshopt_compression'."
+      },
+      "VALUE_NOT_IN_LIST": {
+        "n": 4,
+        "level": 1,
+        "first": "/images/0/mimeType",
+        "info": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png')."
+      },
+      "NODE_EMPTY": {
+        "n": 4,
+        "level": 2,
+        "first": "/nodes/3",
+        "info": "Empty node encountered."
+      },
+      "UNUSED_OBJECT": {
+        "n": 5,
+        "level": 2,
+        "first": "/images/0",
+        "info": "This object may be unused."
+      },
+      "IMAGE_UNRECOGNIZED_FORMAT": {
+        "n": 4,
+        "level": 1,
+        "first": "/images/0",
+        "info": "Image format not recognized."
+      }
+    }
+  },
+  {
+    "file": "mobile/gac-aion-s-plus_HIGH_meshopt.glb",
+    "validator": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 8,
+    "infos": 9,
+    "truncated": false,
+    "codes": {
+      "UNSUPPORTED_EXTENSION": {
+        "n": 2,
+        "level": 2,
+        "first": "/extensionsUsed/1",
+        "info": "Cannot validate an extension as it is not supported by the validator: 'EXT_meshopt_compression'."
+      },
+      "VALUE_NOT_IN_LIST": {
+        "n": 4,
+        "level": 1,
+        "first": "/images/0/mimeType",
+        "info": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png')."
+      },
+      "NODE_EMPTY": {
+        "n": 3,
+        "level": 2,
+        "first": "/nodes/181",
+        "info": "Empty node encountered."
+      },
+      "UNUSED_OBJECT": {
+        "n": 4,
+        "level": 2,
+        "first": "/images/0",
+        "info": "This object may be unused."
+      },
+      "IMAGE_UNRECOGNIZED_FORMAT": {
+        "n": 4,
+        "level": 1,
+        "first": "/images/0",
+        "info": "Image format not recognized."
+      }
+    }
+  },
+  {
+    "file": "mobile/gac-aion-s-plus_LOW_meshopt.glb",
+    "validator": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 8,
+    "infos": 9,
+    "truncated": false,
+    "codes": {
+      "UNSUPPORTED_EXTENSION": {
+        "n": 2,
+        "level": 2,
+        "first": "/extensionsUsed/1",
+        "info": "Cannot validate an extension as it is not supported by the validator: 'EXT_meshopt_compression'."
+      },
+      "VALUE_NOT_IN_LIST": {
+        "n": 4,
+        "level": 1,
+        "first": "/images/0/mimeType",
+        "info": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png')."
+      },
+      "NODE_EMPTY": {
+        "n": 3,
+        "level": 2,
+        "first": "/nodes/108",
+        "info": "Empty node encountered."
+      },
+      "UNUSED_OBJECT": {
+        "n": 4,
+        "level": 2,
+        "first": "/images/0",
+        "info": "This object may be unused."
+      },
+      "IMAGE_UNRECOGNIZED_FORMAT": {
+        "n": 4,
+        "level": 1,
+        "first": "/images/0",
+        "info": "Image format not recognized."
+      }
+    }
+  },
+  {
+    "file": "mobile/gac-aion-s-plus_MEDIUM_meshopt.glb",
+    "validator": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 8,
+    "infos": 9,
+    "truncated": false,
+    "codes": {
+      "UNSUPPORTED_EXTENSION": {
+        "n": 2,
+        "level": 2,
+        "first": "/extensionsUsed/1",
+        "info": "Cannot validate an extension as it is not supported by the validator: 'EXT_meshopt_compression'."
+      },
+      "VALUE_NOT_IN_LIST": {
+        "n": 4,
+        "level": 1,
+        "first": "/images/0/mimeType",
+        "info": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png')."
+      },
+      "NODE_EMPTY": {
+        "n": 3,
+        "level": 2,
+        "first": "/nodes/174",
+        "info": "Empty node encountered."
+      },
+      "UNUSED_OBJECT": {
+        "n": 4,
+        "level": 2,
+        "first": "/images/0",
+        "info": "This object may be unused."
+      },
+      "IMAGE_UNRECOGNIZED_FORMAT": {
+        "n": 4,
+        "level": 1,
+        "first": "/images/0",
+        "info": "Image format not recognized."
+      }
+    }
+  },
+  {
+    "file": "mobile/gac-aion-s-plus_ULTRA_meshopt.glb",
+    "validator": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 8,
+    "infos": 9,
+    "truncated": false,
+    "codes": {
+      "UNSUPPORTED_EXTENSION": {
+        "n": 2,
+        "level": 2,
+        "first": "/extensionsUsed/1",
+        "info": "Cannot validate an extension as it is not supported by the validator: 'EXT_meshopt_compression'."
+      },
+      "VALUE_NOT_IN_LIST": {
+        "n": 4,
+        "level": 1,
+        "first": "/images/0/mimeType",
+        "info": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png')."
+      },
+      "NODE_EMPTY": {
+        "n": 3,
+        "level": 2,
+        "first": "/nodes/181",
+        "info": "Empty node encountered."
+      },
+      "UNUSED_OBJECT": {
+        "n": 4,
+        "level": 2,
+        "first": "/images/0",
+        "info": "This object may be unused."
+      },
+      "IMAGE_UNRECOGNIZED_FORMAT": {
+        "n": 4,
+        "level": 1,
+        "first": "/images/0",
+        "info": "Image format not recognized."
+      }
+    }
+  }
+]

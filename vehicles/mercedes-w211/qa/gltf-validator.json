@@ -1,0 +1,346 @@
+[
+  {
+    "file": "models/mercedes-w211_FAR.glb",
+    "validator": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 150,
+    "truncated": false,
+    "codes": {
+      "UNUSED_OBJECT": {
+        "n": 146,
+        "level": 2,
+        "first": "/meshes/0/primitives/0/attributes/TEXCOORD_1",
+        "info": "This object may be unused."
+      },
+      "NODE_EMPTY": {
+        "n": 4,
+        "level": 2,
+        "first": "/nodes/7",
+        "info": "Empty node encountered."
+      }
+    }
+  },
+  {
+    "file": "models/mercedes-w211_HIGH.glb",
+    "validator": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 828,
+    "truncated": false,
+    "codes": {
+      "UNUSED_OBJECT": {
+        "n": 805,
+        "level": 2,
+        "first": "/meshes/0/primitives/0/attributes/TEXCOORD_1",
+        "info": "This object may be unused."
+      },
+      "UNUSED_MESH_TANGENT": {
+        "n": 20,
+        "level": 2,
+        "first": "/meshes/12/primitives/0/attributes/TANGENT",
+        "info": "Tangents are not used because the material has no normal texture."
+      },
+      "NODE_EMPTY": {
+        "n": 3,
+        "level": 2,
+        "first": "/nodes/734",
+        "info": "Empty node encountered."
+      }
+    }
+  },
+  {
+    "file": "models/mercedes-w211_LOW.glb",
+    "validator": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 239,
+    "truncated": false,
+    "codes": {
+      "UNUSED_OBJECT": {
+        "n": 236,
+        "level": 2,
+        "first": "/meshes/0/primitives/0/attributes/TEXCOORD_1",
+        "info": "This object may be unused."
+      },
+      "NODE_EMPTY": {
+        "n": 3,
+        "level": 2,
+        "first": "/nodes/228",
+        "info": "Empty node encountered."
+      }
+    }
+  },
+  {
+    "file": "models/mercedes-w211_MEDIUM.glb",
+    "validator": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 593,
+    "truncated": false,
+    "codes": {
+      "UNUSED_OBJECT": {
+        "n": 574,
+        "level": 2,
+        "first": "/meshes/0/primitives/0/attributes/TEXCOORD_1",
+        "info": "This object may be unused."
+      },
+      "UNUSED_MESH_TANGENT": {
+        "n": 16,
+        "level": 2,
+        "first": "/meshes/8/primitives/0/attributes/TANGENT",
+        "info": "Tangents are not used because the material has no normal texture."
+      },
+      "NODE_EMPTY": {
+        "n": 3,
+        "level": 2,
+        "first": "/nodes/543",
+        "info": "Empty node encountered."
+      }
+    }
+  },
+  {
+    "file": "models/mercedes-w211_ULTRA.glb",
+    "validator": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 878,
+    "truncated": false,
+    "codes": {
+      "UNUSED_OBJECT": {
+        "n": 854,
+        "level": 2,
+        "first": "/meshes/0/primitives/0/attributes/TEXCOORD_1",
+        "info": "This object may be unused."
+      },
+      "UNUSED_MESH_TANGENT": {
+        "n": 21,
+        "level": 2,
+        "first": "/meshes/12/primitives/0/attributes/TANGENT",
+        "info": "Tangents are not used because the material has no normal texture."
+      },
+      "NODE_EMPTY": {
+        "n": 3,
+        "level": 2,
+        "first": "/nodes/778",
+        "info": "Empty node encountered."
+      }
+    }
+  },
+  {
+    "file": "collision/mercedes-w211_UCX.glb",
+    "validator": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 0,
+    "infos": 24,
+    "truncated": false,
+    "codes": {
+      "UNUSED_OBJECT": {
+        "n": 24,
+        "level": 2,
+        "first": "/meshes/0/primitives/0/attributes/TEXCOORD_0",
+        "info": "This object may be unused."
+      }
+    }
+  },
+  {
+    "file": "mobile/mercedes-w211_FAR_meshopt.glb",
+    "validator": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 8,
+    "infos": 11,
+    "truncated": false,
+    "codes": {
+      "UNSUPPORTED_EXTENSION": {
+        "n": 2,
+        "level": 2,
+        "first": "/extensionsUsed/1",
+        "info": "Cannot validate an extension as it is not supported by the validator: 'EXT_meshopt_compression'."
+      },
+      "VALUE_NOT_IN_LIST": {
+        "n": 4,
+        "level": 1,
+        "first": "/images/0/mimeType",
+        "info": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png')."
+      },
+      "NODE_EMPTY": {
+        "n": 4,
+        "level": 2,
+        "first": "/nodes/2",
+        "info": "Empty node encountered."
+      },
+      "UNUSED_OBJECT": {
+        "n": 5,
+        "level": 2,
+        "first": "/images/0",
+        "info": "This object may be unused."
+      },
+      "IMAGE_UNRECOGNIZED_FORMAT": {
+        "n": 4,
+        "level": 1,
+        "first": "/images/0",
+        "info": "Image format not recognized."
+      }
+    }
+  },
+  {
+    "file": "mobile/mercedes-w211_HIGH_meshopt.glb",
+    "validator": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 8,
+    "infos": 9,
+    "truncated": false,
+    "codes": {
+      "UNSUPPORTED_EXTENSION": {
+        "n": 2,
+        "level": 2,
+        "first": "/extensionsUsed/1",
+        "info": "Cannot validate an extension as it is not supported by the validator: 'EXT_meshopt_compression'."
+      },
+      "VALUE_NOT_IN_LIST": {
+        "n": 4,
+        "level": 1,
+        "first": "/images/0/mimeType",
+        "info": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png')."
+      },
+      "NODE_EMPTY": {
+        "n": 3,
+        "level": 2,
+        "first": "/nodes/169",
+        "info": "Empty node encountered."
+      },
+      "UNUSED_OBJECT": {
+        "n": 4,
+        "level": 2,
+        "first": "/images/0",
+        "info": "This object may be unused."
+      },
+      "IMAGE_UNRECOGNIZED_FORMAT": {
+        "n": 4,
+        "level": 1,
+        "first": "/images/0",
+        "info": "Image format not recognized."
+      }
+    }
+  },
+  {
+    "file": "mobile/mercedes-w211_LOW_meshopt.glb",
+    "validator": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 8,
+    "infos": 9,
+    "truncated": false,
+    "codes": {
+      "UNSUPPORTED_EXTENSION": {
+        "n": 2,
+        "level": 2,
+        "first": "/extensionsUsed/1",
+        "info": "Cannot validate an extension as it is not supported by the validator: 'EXT_meshopt_compression'."
+      },
+      "VALUE_NOT_IN_LIST": {
+        "n": 4,
+        "level": 1,
+        "first": "/images/0/mimeType",
+        "info": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png')."
+      },
+      "NODE_EMPTY": {
+        "n": 3,
+        "level": 2,
+        "first": "/nodes/91",
+        "info": "Empty node encountered."
+      },
+      "UNUSED_OBJECT": {
+        "n": 4,
+        "level": 2,
+        "first": "/images/0",
+        "info": "This object may be unused."
+      },
+      "IMAGE_UNRECOGNIZED_FORMAT": {
+        "n": 4,
+        "level": 1,
+        "first": "/images/0",
+        "info": "Image format not recognized."
+      }
+    }
+  },
+  {
+    "file": "mobile/mercedes-w211_MEDIUM_meshopt.glb",
+    "validator": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 8,
+    "infos": 9,
+    "truncated": false,
+    "codes": {
+      "UNSUPPORTED_EXTENSION": {
+        "n": 2,
+        "level": 2,
+        "first": "/extensionsUsed/1",
+        "info": "Cannot validate an extension as it is not supported by the validator: 'EXT_meshopt_compression'."
+      },
+      "VALUE_NOT_IN_LIST": {
+        "n": 4,
+        "level": 1,
+        "first": "/images/0/mimeType",
+        "info": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png')."
+      },
+      "NODE_EMPTY": {
+        "n": 3,
+        "level": 2,
+        "first": "/nodes/166",
+        "info": "Empty node encountered."
+      },
+      "UNUSED_OBJECT": {
+        "n": 4,
+        "level": 2,
+        "first": "/images/0",
+        "info": "This object may be unused."
+      },
+      "IMAGE_UNRECOGNIZED_FORMAT": {
+        "n": 4,
+        "level": 1,
+        "first": "/images/0",
+        "info": "Image format not recognized."
+      }
+    }
+  },
+  {
+    "file": "mobile/mercedes-w211_ULTRA_meshopt.glb",
+    "validator": "2.0.0-dev.3.10",
+    "errors": 0,
+    "warnings": 8,
+    "infos": 9,
+    "truncated": false,
+    "codes": {
+      "UNSUPPORTED_EXTENSION": {
+        "n": 2,
+        "level": 2,
+        "first": "/extensionsUsed/1",
+        "info": "Cannot validate an extension as it is not supported by the validator: 'EXT_meshopt_compression'."
+      },
+      "VALUE_NOT_IN_LIST": {
+        "n": 4,
+        "level": 1,
+        "first": "/images/0/mimeType",
+        "info": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png')."
+      },
+      "NODE_EMPTY": {
+        "n": 3,
+        "level": 2,
+        "first": "/nodes/170",
+        "info": "Empty node encountered."
+      },
+      "UNUSED_OBJECT": {
+        "n": 4,
+        "level": 2,
+        "first": "/images/0",
+        "info": "This object may be unused."
+      },
+      "IMAGE_UNRECOGNIZED_FORMAT": {
+        "n": 4,
+        "level": 1,
+        "first": "/images/0",
+        "info": "Image format not recognized."
+      }
+    }
+  }
+]
