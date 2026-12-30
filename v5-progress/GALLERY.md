@@ -33,3 +33,7 @@
 ## V5.9
 
 [7 пар V5.8 → V5.9 из окончательного объединённого билда; 22 независимых исходных вида V5.8](v59/GALLERY.md) · [отчёт](v59/README.md) · [позы и SHA](v59/audits/pose-hash-verification.json).
+
+## V5.10
+
+[6 финальных пар V5.9→V5.10, 2 изолированных LOW A/B и 21 исходный V5.9 диагностический кадр](v510/GALLERY.md) · [отчёт](v510/README.md) · [позы и SHA](v510/audits/pose-hash-verification.json).

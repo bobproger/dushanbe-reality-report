@@ -1,0 +1,457 @@
+{
+  "schema": "v510-photo-led-civic-envelope/1",
+  "osmWay": 1092558959,
+  "osmTags": {
+    "building": "yes",
+    "building:levels": "12"
+  },
+  "retainedMappedHeightEstimateM": 44.15,
+  "sourceStreetWay": 26325337,
+  "boundsXZ": [
+    119.30452,
+    -839.21716,
+    144.26788,
+    -801.5638
+  ],
+  "basisXZ": [
+    131.78623,
+    -820.39048
+  ],
+  "sourceFrontageEndpointsXZ": [
+    [
+      119.87905,
+      -839.21716
+    ],
+    [
+      119.30452,
+      -801.94083
+    ]
+  ],
+  "rejectedCandidates": [
+    {
+      "id": 1584878917,
+      "reason": "separate much lower OSM 8.5m structure east of selected tower; not included"
+    },
+    {
+      "id": 1375028829,
+      "reason": "8.5m building south of source road, opposite side from landmark"
+    },
+    {
+      "id": 1375041549,
+      "reason": "distinct northern taller complex reconstructed V5.8, not same tower"
+    }
+  ],
+  "confidence": "High mapped location/distinctive public tower across two dates. Width/height and sculpted exterior details are OSM estimate and photo-based approximations; source perspective does not establish a calibrated survey. Doors, signage, private interiors not inferred.",
+  "newlyIndividuallyReviewedThisRun": [
+    "27348638734722362",
+    "1672952907179662",
+    "3602199619918545",
+    "1589787156046876",
+    "1027983596345586",
+    "1319578610329835",
+    "1054293747162952",
+    "824219483634224",
+    "1236917498656998",
+    "2001675930417589",
+    "2000920627463112",
+    "980505441150584",
+    "1381032770451853",
+    "1704469393938539",
+    "1317247586702886",
+    "1913016815992804",
+    "1677066333559413",
+    "865773459460278",
+    "1770411713968517"
+  ],
+  "previousIndividualReviewReuse": [
+    "1603188117648385",
+    "1578496010298741",
+    "1295049055944637"
+  ],
+  "positivePrimaryPhotoIds": [
+    "27348638734722362",
+    "1672952907179662",
+    "3602199619918545",
+    "1589787156046876",
+    "1027983596345586",
+    "1319578610329835"
+  ],
+  "sourceDownloadsThisRun": 0,
+  "sourcePhotoPixelsUsedAsAssets": false,
+  "sourceRecords": [
+    {
+      "sourceId": "27348638734722362",
+      "cameraGPS": [
+        38.5811129619,
+        68.7866663933
+      ],
+      "localXZ": [
+        40.6391,
+        -767.3903
+      ],
+      "cameraHeadingDeg": 85.94580007821605,
+      "captured": "2026-04-23T09:50:49.091000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "primary",
+      "visualFinding": "2026-04-23 approach at SW, full pale tower and front portico visible, taller neighbor separate; raised centre crown, three tall arched glazed fields, lower colonnade.",
+      "primarySource": "https://www.mapillary.com/app/?pKey=27348638734722362"
+    },
+    {
+      "sourceId": "1672952907179662",
+      "cameraGPS": [
+        38.5811171554,
+        68.7867897749
+      ],
+      "localXZ": [
+        51.3899,
+        -767.8558
+      ],
+      "cameraHeadingDeg": 85.50810757499914,
+      "captured": "2026-04-23T09:50:50.090000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "primary",
+      "visualFinding": "2026-04-23 closer SW approach; clear giant-order west facade and layered attic, outer narrow windows and spacious pale columns.",
+      "primarySource": "https://www.mapillary.com/app/?pKey=1672952907179662"
+    },
+    {
+      "sourceId": "3602199619918545",
+      "cameraGPS": [
+        38.5811297359,
+        68.7872511148
+      ],
+      "localXZ": [
+        91.5887,
+        -769.2527
+      ],
+      "cameraHeadingDeg": 85.05695999257694,
+      "captured": "2026-04-23T09:50:54.093000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "primary",
+      "visualFinding": "2026-04-23 very close south corner; tall pointed arched windows in lower side elevation, pale volumes and external fence visible.",
+      "primarySource": "https://www.mapillary.com/app/?pKey=3602199619918545"
+    },
+    {
+      "sourceId": "1589787156046876",
+      "cameraGPS": [
+        38.5813436043,
+        68.7863230705
+      ],
+      "localXZ": [
+        10.7237,
+        -792.9932
+      ],
+      "cameraHeadingDeg": 80.49504111552449,
+      "captured": "2026-06-19T12:48:14.090000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "primary",
+      "visualFinding": "2026-06-19 west facing nearly axial, directly corroborates giant arched three-bay facade, central raised crown and portico, main silhouette.",
+      "primarySource": "https://www.mapillary.com/app/?pKey=1589787156046876"
+    },
+    {
+      "sourceId": "1027983596345586",
+      "cameraGPS": [
+        38.5809619955,
+        68.7861782312
+      ],
+      "localXZ": [
+        -1.8968,
+        -750.6318
+      ],
+      "cameraHeadingDeg": 76.34163983837766,
+      "captured": "2026-06-19T12:47:55.090000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "partial",
+      "visualFinding": "2026-06-19 partly occluded west approach, portico and tower at same position.",
+      "primarySource": "https://www.mapillary.com/app/?pKey=1027983596345586"
+    },
+    {
+      "sourceId": "1319578610329835",
+      "cameraGPS": [
+        38.580957802,
+        68.7861406803
+      ],
+      "localXZ": [
+        -5.1688,
+        -750.1663
+      ],
+      "cameraHeadingDeg": 74.0562579015525,
+      "captured": "2026-06-19T12:47:54.095000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "partial",
+      "visualFinding": "2026-06-19 partly occluded preceding pose, columns/crown at same tower.",
+      "primarySource": "https://www.mapillary.com/app/?pKey=1319578610329835"
+    },
+    {
+      "sourceId": "1603188117648385",
+      "cameraGPS": [
+        38.5811297359,
+        68.7875515223
+      ],
+      "localXZ": [
+        117.7647,
+        -769.2531
+      ],
+      "cameraHeadingDeg": 86.8057252954535,
+      "captured": "2026-04-23T09:50:57.089000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "context-reused",
+      "visualFinding": "After eastward approach, left pale side/base and lower neighboring mass partially shown; not all visible facade belongs to selected ID.",
+      "primarySource": "https://www.mapillary.com/app/?pKey=1603188117648385"
+    },
+    {
+      "sourceId": "1054293747162952",
+      "cameraGPS": [
+        38.581452635,
+        68.7865644693
+      ],
+      "localXZ": [
+        31.7578,
+        -805.0965
+      ],
+      "cameraHeadingDeg": 24.509291479004673,
+      "captured": "2026-06-19T12:48:19.477000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "partial-context",
+      "visualFinding": "June northbound source; distant V5.8 tower central, near V5.10 candidate partly cropped on right, not same tower.",
+      "primarySource": "https://www.mapillary.com/app/?pKey=1054293747162952"
+    },
+    {
+      "sourceId": "824219483634224",
+      "cameraGPS": [
+        38.5810165112,
+        68.7866449356
+      ],
+      "localXZ": [
+        38.7694,
+        -756.6835
+      ],
+      "cameraHeadingDeg": 358.73670100314763,
+      "captured": "2026-04-23T09:46:35.101000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "partial-context",
+      "visualFinding": "April northbound source; same near tower at right edge, larger separate pale tower farther north.",
+      "primarySource": "https://www.mapillary.com/app/?pKey=824219483634224"
+    },
+    {
+      "sourceId": "1236917498656998",
+      "cameraGPS": [
+        38.5809284474,
+        68.7866449356
+      ],
+      "localXZ": [
+        38.7695,
+        -746.9078
+      ],
+      "cameraHeadingDeg": 358.58984080013926,
+      "captured": "2026-04-23T09:46:34.100000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "partial-context",
+      "visualFinding": "April northbound source; near pale classical tower right edge distinct from northern building.",
+      "primarySource": "https://www.mapillary.com/app/?pKey=1236917498656998"
+    },
+    {
+      "sourceId": "2001675930417589",
+      "cameraGPS": [
+        38.5807607066,
+        68.7866395712
+      ],
+      "localXZ": [
+        38.3022,
+        -728.2873
+      ],
+      "cameraHeadingDeg": 358.65461336294294,
+      "captured": "2026-04-23T09:46:32.093000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "partial-context",
+      "visualFinding": "April northbound source; near pale classical tower across intersection on right, V5.8 tower separate in distance.",
+      "primarySource": "https://www.mapillary.com/app/?pKey=2001675930417589"
+    },
+    {
+      "sourceId": "2000920627463112",
+      "cameraGPS": [
+        38.5811297359,
+        68.7878358364
+      ],
+      "localXZ": [
+        142.5383,
+        -769.2535
+      ],
+      "cameraHeadingDeg": 86.30164316653548,
+      "captured": "2026-04-23T09:51:00.094000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "context",
+      "visualFinding": "After selected tower, street-tree corridor and neighboring architecture, no positive facade assignment.",
+      "primarySource": "https://www.mapillary.com/app/?pKey=2000920627463112"
+    },
+    {
+      "sourceId": "980505441150584",
+      "cameraGPS": [
+        38.5811339294,
+        68.7881416082
+      ],
+      "localXZ": [
+        169.1817,
+        -769.7195
+      ],
+      "cameraHeadingDeg": 88.88172282098913,
+      "captured": "2026-04-23T09:51:03.093000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "context",
+      "visualFinding": "Further east, trees & opposite mass, not used for tower geometry.",
+      "primarySource": "https://www.mapillary.com/app/?pKey=980505441150584"
+    },
+    {
+      "sourceId": "1381032770451853",
+      "cameraGPS": [
+        38.5812890889,
+        68.7866556644
+      ],
+      "localXZ": [
+        39.7042,
+        -786.9417
+      ],
+      "cameraHeadingDeg": 358.6574301239752,
+      "captured": "2026-04-23T09:46:38.090000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "context",
+      "visualFinding": "Northbound beyond selected tower; V5.8 farther tower distinct, no new facade information for V5.10.",
+      "primarySource": "https://www.mapillary.com/app/?pKey=1381032770451853"
+    },
+    {
+      "sourceId": "1704469393938539",
+      "cameraGPS": [
+        38.5809116734,
+        68.7856686115
+      ],
+      "localXZ": [
+        -46.3026,
+        -745.0458
+      ],
+      "cameraHeadingDeg": 78.13798703168538,
+      "captured": "2026-06-19T12:47:44.097000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "context",
+      "visualFinding": "Distant approach, tree-obscured; no useful reconstruction details.",
+      "primarySource": "https://www.mapillary.com/app/?pKey=1704469393938539"
+    },
+    {
+      "sourceId": "1317247586702886",
+      "cameraGPS": [
+        38.5804839333,
+        68.7866073847
+      ],
+      "localXZ": [
+        35.4977,
+        -697.5634
+      ],
+      "cameraHeadingDeg": 357.4304481530618,
+      "captured": "2026-06-19T11:53:31.091000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "context",
+      "visualFinding": "Northern street approach, insufficient direct facade visibility.",
+      "primarySource": "https://www.mapillary.com/app/?pKey=1317247586702886"
+    },
+    {
+      "sourceId": "1295049055944637",
+      "cameraGPS": [
+        38.5815113438,
+        68.786585927
+      ],
+      "localXZ": [
+        33.6275,
+        -811.6136
+      ],
+      "cameraHeadingDeg": 6.741148409202253,
+      "captured": "2026-06-19T12:48:24.093000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "context-reused",
+      "visualFinding": "Earlier V5.8 distant tower reference, not a positive V5.10 match.",
+      "primarySource": "https://www.mapillary.com/app/?pKey=1295049055944637"
+    },
+    {
+      "sourceId": "1578496010298741",
+      "cameraGPS": [
+        38.5704019503,
+        68.7924867868
+      ],
+      "localXZ": [
+        547.8796,
+        421.5926
+      ],
+      "cameraHeadingDeg": 265.1582507282341,
+      "captured": "2026-06-19T11:39:30.087000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "alternative-reused",
+      "visualFinding": "Rounded glass/banded tower & podium alternative; different location, not reconstructed now.",
+      "primarySource": "https://www.mapillary.com/app/?pKey=1578496010298741"
+    },
+    {
+      "sourceId": "1913016815992804",
+      "cameraGPS": [
+        38.5704019503,
+        68.7924385071
+      ],
+      "localXZ": [
+        543.6721,
+        421.5929
+      ],
+      "cameraHeadingDeg": 265.7858792317063,
+      "captured": "2026-06-19T11:39:31.084000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "alternative",
+      "visualFinding": "Closer alternate rounded building and podium, unused.",
+      "primarySource": "https://www.mapillary.com/app/?pKey=1913016815992804"
+    },
+    {
+      "sourceId": "1677066333559413",
+      "cameraGPS": [
+        38.5704019503,
+        68.7923955917
+      ],
+      "localXZ": [
+        539.9321,
+        421.5932
+      ],
+      "cameraHeadingDeg": 266.2511870577822,
+      "captured": "2026-06-19T11:39:32.090000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "alternative",
+      "visualFinding": "Alternate rounded building clipped, different street.",
+      "primarySource": "https://www.mapillary.com/app/?pKey=1677066333559413"
+    },
+    {
+      "sourceId": "865773459460278",
+      "cameraGPS": [
+        38.5704019503,
+        68.7925994396
+      ],
+      "localXZ": [
+        557.697,
+        421.592
+      ],
+      "cameraHeadingDeg": 263.86610340080586,
+      "captured": "2026-06-19T11:39:27.088000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "alternative",
+      "visualFinding": "Earlier view of alternate rounded volume with pale horizontal bands.",
+      "primarySource": "https://www.mapillary.com/app/?pKey=865773459460278"
+    },
+    {
+      "sourceId": "1770411713968517",
+      "cameraGPS": [
+        38.5702719321,
+        68.7916606665
+      ],
+      "localXZ": [
+        475.8859,
+        436.0302
+      ],
+      "cameraHeadingDeg": 232.25114300653593,
+      "captured": "2026-06-19T11:43:35.093000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "alternative-context",
+      "visualFinding": "Position west away from rounded building, not useful facade match.",
+      "primarySource": "https://www.mapillary.com/app/?pKey=1770411713968517"
+    }
+  ]
+}

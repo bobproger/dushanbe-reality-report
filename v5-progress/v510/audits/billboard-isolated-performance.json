@@ -1,0 +1,1521 @@
+{
+  "schema": "v510-billboard-runtime/1",
+  "scope": "Actual Chromium WebGL2 SwiftShader CPU, frozen 640×360 LOW internal 544×306. Exact same settled scene and camera, toggling only new billboard pool to original fallback. Real renderBufferDirect counters and Matrix multiset; not Android FPS. No provider requests or graphics quality reduction.",
+  "dateUTC": "2026-12-30T05:30:52.174Z",
+  "bundle": "assets/index-C6dgXAao.js",
+  "expected": "f8b46d580b34f314c378c6221ca80c580be351ba57cc8508d3a58699331eaca8",
+  "actual": "f8b46d580b34f314c378c6221ca80c580be351ba57cc8508d3a58699331eaca8",
+  "checks": {
+    "lock": true,
+    "versions": true,
+    "exactSubmittedMatrices": true,
+    "sameNonBillboardDraws": true,
+    "sameTriangleCount": true,
+    "actualHotspotSavings": true,
+    "unchangedShadowPass": true,
+    "originalCaptureMatches": true,
+    "actualTransitions": true,
+    "cleanRuntime": true,
+    "allRestored": true,
+    "pixelTolerance": true,
+    "legacyOriginalSame": true
+  },
+  "physicalPhone": false,
+  "candidate": {
+    "version": "5.10",
+    "quality": "low",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "webgl2": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "bounds": [
+      -1118.033988749895,
+      -1118.033988749895,
+      1118.033988749895,
+      1118.033988749895
+    ],
+    "area": 5000000,
+    "tiles": 192,
+    "coreTreeV510": {
+      "enabled": true,
+      "active": true,
+      "sourceBatches": 353,
+      "unsupportedBatches": 0,
+      "totalSupercellBins": 147,
+      "sourceInstances": 426,
+      "bufferCapacityBytes": 8576,
+      "originalVisibleBatches": 78,
+      "pooledVisibleBatches": 43,
+      "selectedInstances": 89,
+      "selectedTriangles": 2190,
+      "avoidedBatches": 35,
+      "projectedExactFrustum": true,
+      "dirtyBins": 43,
+      "copiedInstances": 89,
+      "lastUpdateMs": 3.300000000745058,
+      "membershipChanges": 1,
+      "totalUpdates": 1
+    }
+  },
+  "transition": {
+    "cell": "tree tree3 -5:-4",
+    "position": [
+      -118.63602321833605,
+      -76.65856943896506
+    ],
+    "poses": [
+      {
+        "label": "near-transition",
+        "x": -111.63602321833605,
+        "z": -76.65856943896506,
+        "yawRad": 1.5707963267948966,
+        "pitchRad": 0,
+        "heightAboveGroundM": 1.68,
+        "transitionCell": "tree tree3 -5:-4"
+      },
+      {
+        "label": "far-transition",
+        "x": -83.63602321833605,
+        "z": -76.65856943896506,
+        "yawRad": 1.5707963267948966,
+        "pitchRad": 0,
+        "heightAboveGroundM": 1.68,
+        "transitionCell": "tree tree3 -5:-4"
+      },
+      {
+        "label": "billboard-transition",
+        "x": -23.63602321833605,
+        "z": -76.65856943896506,
+        "yawRad": 1.5707963267948966,
+        "pitchRad": 0,
+        "heightAboveGroundM": 1.68,
+        "transitionCell": "tree tree3 -5:-4"
+      }
+    ]
+  },
+  "pass": true,
+  "originalAuditSHA256": "f4bbff9d8245f068b79d4b090e9dd228c58f03fc79a57b131603b0d896c74986",
+  "stage": "Isolated V5.10 billboard optimization pilot lock, separate from final combined visual reconstruction",
+  "legacy": {
+    "version": 5.9,
+    "quality": "low",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "webgl2": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "bounds": [
+      -1118.033988749895,
+      -1118.033988749895,
+      1118.033988749895,
+      1118.033988749895
+    ],
+    "area": 5000000,
+    "tiles": 192,
+    "coreTreeV510": null,
+    "pose": {
+      "version": 5.9,
+      "calls": 1243,
+      "triangles": 1924344,
+      "stream": {
+        "active": 19,
+        "near": 9,
+        "far": 10,
+        "pending": 0,
+        "wanted": 19,
+        "total": 192,
+        "assetsLoaded": 26,
+        "disposed": 7,
+        "aborted": 0,
+        "peakActive": 19,
+        "mode": "local",
+        "buildings": 121,
+        "roads": 100,
+        "areas": 61,
+        "outerGeometryBytes": 15400645,
+        "outerTriangles": 209754,
+        "outerBatches": 193,
+        "errors": [],
+        "quality": "low"
+      },
+      "profile": "low",
+      "coreTreeV510": null,
+      "camera": {
+        "position": [
+          196.7838,
+          5.546113500000003,
+          200.9275
+        ],
+        "fov": 53,
+        "yaw": 0.8263115367213842,
+        "pitch": 0
+      },
+      "hash": "495061c1c74ac0e2e793dd5184a1c314ea12979cac00f4d92c5d2925bf6b124f"
+    },
+    "poseMatchesControlledOriginal": true
+  },
+  "views": [
+    {
+      "label": "3330743437131623",
+      "actualCamera": {
+        "position": [
+          196.7838,
+          5.546113500000003,
+          200.9275
+        ],
+        "fov": 53,
+        "yaw": 0.8263115367213842,
+        "pitch": 0
+      },
+      "sameMatrices": true,
+      "sameOther": true,
+      "restoredRenderMethod": true,
+      "diff": {
+        "width": 544,
+        "height": 306,
+        "meanAbsoluteRGB": 0,
+        "maxAbsoluteChannel": 0,
+        "changedPixels": 0,
+        "changedPct": 0,
+        "unequalChannels": 0
+      },
+      "targetLOD": null,
+      "hashes": {
+        "original": "495061c1c74ac0e2e793dd5184a1c314ea12979cac00f4d92c5d2925bf6b124f",
+        "old": "495061c1c74ac0e2e793dd5184a1c314ea12979cac00f4d92c5d2925bf6b124f",
+        "new": "495061c1c74ac0e2e793dd5184a1c314ea12979cac00f4d92c5d2925bf6b124f"
+      },
+      "sourcePhotoID": "3330743437131623",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=3330743437131623",
+      "oldFull": {
+        "totals": {
+          "frame": 58,
+          "calls": 1243,
+          "triangles": 1924344,
+          "points": 31350,
+          "lines": 0
+        },
+        "byPass": {
+          "main": {
+            "calls": 1046,
+            "triangles": 1190396,
+            "lines": 0,
+            "points": 31350
+          },
+          "shadow": {
+            "calls": 197,
+            "triangles": 733948,
+            "lines": 0,
+            "points": 0
+          },
+          "other": {
+            "calls": 0,
+            "triangles": 0,
+            "lines": 0,
+            "points": 0
+          }
+        },
+        "billboards": {
+          "calls": 316,
+          "triangles": 9472,
+          "lines": 0,
+          "points": 0
+        },
+        "matrixCount": 380,
+        "treeStats": {
+          "enabled": true,
+          "active": false,
+          "sourceBatches": 353,
+          "unsupportedBatches": 0,
+          "totalSupercellBins": 147,
+          "sourceInstances": 426,
+          "bufferCapacityBytes": 25088,
+          "originalVisibleBatches": 0,
+          "pooledVisibleBatches": 0,
+          "selectedInstances": 0,
+          "selectedTriangles": 0,
+          "avoidedBatches": 0,
+          "projectedExactFrustum": true,
+          "dirtyBins": 0,
+          "copiedInstances": 0,
+          "lastUpdateMs": 38.69999999925494,
+          "membershipChanges": 2,
+          "totalUpdates": 3
+        }
+      },
+      "newFull": {
+        "totals": {
+          "frame": 60,
+          "calls": 1053,
+          "triangles": 1924344,
+          "points": 31350,
+          "lines": 0
+        },
+        "byPass": {
+          "main": {
+            "calls": 856,
+            "triangles": 1190396,
+            "lines": 0,
+            "points": 31350
+          },
+          "shadow": {
+            "calls": 197,
+            "triangles": 733948,
+            "lines": 0,
+            "points": 0
+          },
+          "other": {
+            "calls": 0,
+            "triangles": 0,
+            "lines": 0,
+            "points": 0
+          }
+        },
+        "billboards": {
+          "calls": 126,
+          "triangles": 9472,
+          "lines": 0,
+          "points": 0
+        },
+        "matrixCount": 380,
+        "treeStats": {
+          "enabled": true,
+          "active": true,
+          "sourceBatches": 353,
+          "unsupportedBatches": 0,
+          "totalSupercellBins": 147,
+          "sourceInstances": 426,
+          "bufferCapacityBytes": 25088,
+          "originalVisibleBatches": 316,
+          "pooledVisibleBatches": 126,
+          "selectedInstances": 380,
+          "selectedTriangles": 9472,
+          "avoidedBatches": 190,
+          "projectedExactFrustum": true,
+          "dirtyBins": 0,
+          "copiedInstances": 0,
+          "lastUpdateMs": 1.699999999254942,
+          "membershipChanges": 2,
+          "totalUpdates": 4
+        }
+      },
+      "oldCache": {
+        "totals": {
+          "frame": 59,
+          "calls": 1046,
+          "triangles": 1190396,
+          "points": 31350,
+          "lines": 0
+        },
+        "byPass": {
+          "main": {
+            "calls": 1046,
+            "triangles": 1190396,
+            "lines": 0,
+            "points": 31350
+          },
+          "shadow": {
+            "calls": 0,
+            "triangles": 0,
+            "lines": 0,
+            "points": 0
+          },
+          "other": {
+            "calls": 0,
+            "triangles": 0,
+            "lines": 0,
+            "points": 0
+          }
+        },
+        "billboards": {
+          "calls": 316,
+          "triangles": 9472,
+          "lines": 0,
+          "points": 0
+        },
+        "matrixCount": 380,
+        "treeStats": {
+          "enabled": true,
+          "active": false,
+          "sourceBatches": 353,
+          "unsupportedBatches": 0,
+          "totalSupercellBins": 147,
+          "sourceInstances": 426,
+          "bufferCapacityBytes": 25088,
+          "originalVisibleBatches": 0,
+          "pooledVisibleBatches": 0,
+          "selectedInstances": 0,
+          "selectedTriangles": 0,
+          "avoidedBatches": 0,
+          "projectedExactFrustum": true,
+          "dirtyBins": 0,
+          "copiedInstances": 0,
+          "lastUpdateMs": 38.69999999925494,
+          "membershipChanges": 2,
+          "totalUpdates": 3
+        }
+      },
+      "newCache": {
+        "totals": {
+          "frame": 61,
+          "calls": 856,
+          "triangles": 1190396,
+          "points": 31350,
+          "lines": 0
+        },
+        "byPass": {
+          "main": {
+            "calls": 856,
+            "triangles": 1190396,
+            "lines": 0,
+            "points": 31350
+          },
+          "shadow": {
+            "calls": 0,
+            "triangles": 0,
+            "lines": 0,
+            "points": 0
+          },
+          "other": {
+            "calls": 0,
+            "triangles": 0,
+            "lines": 0,
+            "points": 0
+          }
+        },
+        "billboards": {
+          "calls": 126,
+          "triangles": 9472,
+          "lines": 0,
+          "points": 0
+        },
+        "matrixCount": 380,
+        "treeStats": {
+          "enabled": true,
+          "active": true,
+          "sourceBatches": 353,
+          "unsupportedBatches": 0,
+          "totalSupercellBins": 147,
+          "sourceInstances": 426,
+          "bufferCapacityBytes": 25088,
+          "originalVisibleBatches": 316,
+          "pooledVisibleBatches": 126,
+          "selectedInstances": 380,
+          "selectedTriangles": 9472,
+          "avoidedBatches": 190,
+          "projectedExactFrustum": true,
+          "dirtyBins": 0,
+          "copiedInstances": 0,
+          "lastUpdateMs": 3,
+          "membershipChanges": 2,
+          "totalUpdates": 5
+        }
+      },
+      "independentSavedPNGByteAndPixelCheck": true
+    },
+    {
+      "label": "330067028636375",
+      "actualCamera": {
+        "position": [
+          671.7498,
+          8.140449284174235,
+          224.1801
+        ],
+        "fov": 53,
+        "yaw": 1.8312299977240603,
+        "pitch": 0
+      },
+      "sameMatrices": true,
+      "sameOther": true,
+      "restoredRenderMethod": true,
+      "diff": {
+        "width": 544,
+        "height": 306,
+        "meanAbsoluteRGB": 0,
+        "maxAbsoluteChannel": 0,
+        "changedPixels": 0,
+        "changedPct": 0,
+        "unequalChannels": 0
+      },
+      "targetLOD": null,
+      "hashes": {
+        "original": "505c3740765f83565db1a518a9aaceeff0200df9d788b0f0532bb6466b984d12",
+        "old": "505c3740765f83565db1a518a9aaceeff0200df9d788b0f0532bb6466b984d12",
+        "new": "505c3740765f83565db1a518a9aaceeff0200df9d788b0f0532bb6466b984d12"
+      },
+      "sourcePhotoID": "330067028636375",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=330067028636375",
+      "oldFull": {
+        "totals": {
+          "frame": 63,
+          "calls": 1088,
+          "triangles": 1193547,
+          "points": 31350,
+          "lines": 0
+        },
+        "byPass": {
+          "main": {
+            "calls": 1062,
+            "triangles": 976353,
+            "lines": 0,
+            "points": 31350
+          },
+          "shadow": {
+            "calls": 26,
+            "triangles": 217194,
+            "lines": 0,
+            "points": 0
+          },
+          "other": {
+            "calls": 0,
+            "triangles": 0,
+            "lines": 0,
+            "points": 0
+          }
+        },
+        "billboards": {
+          "calls": 257,
+          "triangles": 7446,
+          "lines": 0,
+          "points": 0
+        },
+        "matrixCount": 305,
+        "treeStats": {
+          "enabled": true,
+          "active": false,
+          "sourceBatches": 353,
+          "unsupportedBatches": 0,
+          "totalSupercellBins": 147,
+          "sourceInstances": 426,
+          "bufferCapacityBytes": 26240,
+          "originalVisibleBatches": 0,
+          "pooledVisibleBatches": 0,
+          "selectedInstances": 0,
+          "selectedTriangles": 0,
+          "avoidedBatches": 0,
+          "projectedExactFrustum": true,
+          "dirtyBins": 0,
+          "copiedInstances": 0,
+          "lastUpdateMs": 0.7999999970197678,
+          "membershipChanges": 3,
+          "totalUpdates": 6
+        }
+      },
+      "newFull": {
+        "totals": {
+          "frame": 65,
+          "calls": 944,
+          "triangles": 1193547,
+          "points": 31350,
+          "lines": 0
+        },
+        "byPass": {
+          "main": {
+            "calls": 918,
+            "triangles": 976353,
+            "lines": 0,
+            "points": 31350
+          },
+          "shadow": {
+            "calls": 26,
+            "triangles": 217194,
+            "lines": 0,
+            "points": 0
+          },
+          "other": {
+            "calls": 0,
+            "triangles": 0,
+            "lines": 0,
+            "points": 0
+          }
+        },
+        "billboards": {
+          "calls": 113,
+          "triangles": 7446,
+          "lines": 0,
+          "points": 0
+        },
+        "matrixCount": 305,
+        "treeStats": {
+          "enabled": true,
+          "active": true,
+          "sourceBatches": 353,
+          "unsupportedBatches": 0,
+          "totalSupercellBins": 147,
+          "sourceInstances": 426,
+          "bufferCapacityBytes": 26240,
+          "originalVisibleBatches": 257,
+          "pooledVisibleBatches": 113,
+          "selectedInstances": 305,
+          "selectedTriangles": 7446,
+          "avoidedBatches": 144,
+          "projectedExactFrustum": true,
+          "dirtyBins": 0,
+          "copiedInstances": 0,
+          "lastUpdateMs": 1.8999999985098839,
+          "membershipChanges": 3,
+          "totalUpdates": 7
+        }
+      },
+      "oldCache": {
+        "totals": {
+          "frame": 64,
+          "calls": 1062,
+          "triangles": 976353,
+          "points": 31350,
+          "lines": 0
+        },
+        "byPass": {
+          "main": {
+            "calls": 1062,
+            "triangles": 976353,
+            "lines": 0,
+            "points": 31350
+          },
+          "shadow": {
+            "calls": 0,
+            "triangles": 0,
+            "lines": 0,
+            "points": 0
+          },
+          "other": {
+            "calls": 0,
+            "triangles": 0,
+            "lines": 0,
+            "points": 0
+          }
+        },
+        "billboards": {
+          "calls": 257,
+          "triangles": 7446,
+          "lines": 0,
+          "points": 0
+        },
+        "matrixCount": 305,
+        "treeStats": {
+          "enabled": true,
+          "active": false,
+          "sourceBatches": 353,
+          "unsupportedBatches": 0,
+          "totalSupercellBins": 147,
+          "sourceInstances": 426,
+          "bufferCapacityBytes": 26240,
+          "originalVisibleBatches": 0,
+          "pooledVisibleBatches": 0,
+          "selectedInstances": 0,
+          "selectedTriangles": 0,
+          "avoidedBatches": 0,
+          "projectedExactFrustum": true,
+          "dirtyBins": 0,
+          "copiedInstances": 0,
+          "lastUpdateMs": 0.7999999970197678,
+          "membershipChanges": 3,
+          "totalUpdates": 6
+        }
+      },
+      "newCache": {
+        "totals": {
+          "frame": 66,
+          "calls": 918,
+          "triangles": 976353,
+          "points": 31350,
+          "lines": 0
+        },
+        "byPass": {
+          "main": {
+            "calls": 918,
+            "triangles": 976353,
+            "lines": 0,
+            "points": 31350
+          },
+          "shadow": {
+            "calls": 0,
+            "triangles": 0,
+            "lines": 0,
+            "points": 0
+          },
+          "other": {
+            "calls": 0,
+            "triangles": 0,
+            "lines": 0,
+            "points": 0
+          }
+        },
+        "billboards": {
+          "calls": 113,
+          "triangles": 7446,
+          "lines": 0,
+          "points": 0
+        },
+        "matrixCount": 305,
+        "treeStats": {
+          "enabled": true,
+          "active": true,
+          "sourceBatches": 353,
+          "unsupportedBatches": 0,
+          "totalSupercellBins": 147,
+          "sourceInstances": 426,
+          "bufferCapacityBytes": 26240,
+          "originalVisibleBatches": 257,
+          "pooledVisibleBatches": 113,
+          "selectedInstances": 305,
+          "selectedTriangles": 7446,
+          "avoidedBatches": 144,
+          "projectedExactFrustum": true,
+          "dirtyBins": 0,
+          "copiedInstances": 0,
+          "lastUpdateMs": 0.8000000007450581,
+          "membershipChanges": 3,
+          "totalUpdates": 8
+        }
+      },
+      "independentSavedPNGByteAndPixelCheck": true
+    },
+    {
+      "label": "near-transition",
+      "actualCamera": {
+        "position": [
+          -111.63602321833605,
+          2.5150099956791374,
+          -76.65856943896506
+        ],
+        "fov": 53,
+        "yaw": 1.5707963267948966,
+        "pitch": 0
+      },
+      "sameMatrices": true,
+      "sameOther": true,
+      "restoredRenderMethod": true,
+      "diff": {
+        "width": 544,
+        "height": 306,
+        "meanAbsoluteRGB": 0,
+        "maxAbsoluteChannel": 0,
+        "changedPixels": 0,
+        "changedPct": 0,
+        "unequalChannels": 0
+      },
+      "targetLOD": [
+        "near"
+      ],
+      "hashes": {
+        "original": "d992ca2d10dca91ead6af29f3763c53bf323737ce12cefe211fe507e3769ad16",
+        "old": "d992ca2d10dca91ead6af29f3763c53bf323737ce12cefe211fe507e3769ad16",
+        "new": "d992ca2d10dca91ead6af29f3763c53bf323737ce12cefe211fe507e3769ad16"
+      },
+      "sourcePhotoID": null,
+      "oldFull": {
+        "totals": {
+          "frame": 68,
+          "calls": 388,
+          "triangles": 805562,
+          "points": 31350,
+          "lines": 0
+        },
+        "byPass": {
+          "main": {
+            "calls": 263,
+            "triangles": 352187,
+            "lines": 0,
+            "points": 31350
+          },
+          "shadow": {
+            "calls": 125,
+            "triangles": 453375,
+            "lines": 0,
+            "points": 0
+          },
+          "other": {
+            "calls": 0,
+            "triangles": 0,
+            "lines": 0,
+            "points": 0
+          }
+        },
+        "billboards": {
+          "calls": 47,
+          "triangles": 1238,
+          "lines": 0,
+          "points": 0
+        },
+        "matrixCount": 50,
+        "treeStats": {
+          "enabled": true,
+          "active": false,
+          "sourceBatches": 353,
+          "unsupportedBatches": 0,
+          "totalSupercellBins": 147,
+          "sourceInstances": 426,
+          "bufferCapacityBytes": 26240,
+          "originalVisibleBatches": 0,
+          "pooledVisibleBatches": 0,
+          "selectedInstances": 0,
+          "selectedTriangles": 0,
+          "avoidedBatches": 0,
+          "projectedExactFrustum": true,
+          "dirtyBins": 0,
+          "copiedInstances": 0,
+          "lastUpdateMs": 0.8999999985098839,
+          "membershipChanges": 4,
+          "totalUpdates": 9
+        }
+      },
+      "newFull": {
+        "totals": {
+          "frame": 69,
+          "calls": 369,
+          "triangles": 805562,
+          "points": 31350,
+          "lines": 0
+        },
+        "byPass": {
+          "main": {
+            "calls": 244,
+            "triangles": 352187,
+            "lines": 0,
+            "points": 31350
+          },
+          "shadow": {
+            "calls": 125,
+            "triangles": 453375,
+            "lines": 0,
+            "points": 0
+          },
+          "other": {
+            "calls": 0,
+            "triangles": 0,
+            "lines": 0,
+            "points": 0
+          }
+        },
+        "billboards": {
+          "calls": 28,
+          "triangles": 1238,
+          "lines": 0,
+          "points": 0
+        },
+        "matrixCount": 50,
+        "treeStats": {
+          "enabled": true,
+          "active": true,
+          "sourceBatches": 353,
+          "unsupportedBatches": 0,
+          "totalSupercellBins": 147,
+          "sourceInstances": 426,
+          "bufferCapacityBytes": 26240,
+          "originalVisibleBatches": 47,
+          "pooledVisibleBatches": 28,
+          "selectedInstances": 50,
+          "selectedTriangles": 1238,
+          "avoidedBatches": 19,
+          "projectedExactFrustum": true,
+          "dirtyBins": 0,
+          "copiedInstances": 0,
+          "lastUpdateMs": 0.5,
+          "membershipChanges": 4,
+          "totalUpdates": 10
+        }
+      },
+      "oldCache": null,
+      "newCache": null,
+      "independentSavedPNGByteAndPixelCheck": true
+    },
+    {
+      "label": "far-transition",
+      "actualCamera": {
+        "position": [
+          -83.63602321833605,
+          3.5736223131918807,
+          -76.65856943896506
+        ],
+        "fov": 53,
+        "yaw": 1.5707963267948966,
+        "pitch": 0
+      },
+      "sameMatrices": true,
+      "sameOther": true,
+      "restoredRenderMethod": true,
+      "diff": {
+        "width": 544,
+        "height": 306,
+        "meanAbsoluteRGB": 0,
+        "maxAbsoluteChannel": 0,
+        "changedPixels": 0,
+        "changedPct": 0,
+        "unequalChannels": 0
+      },
+      "targetLOD": [
+        "far"
+      ],
+      "hashes": {
+        "original": "c3d3f86a648a9a960ea9d16e46aa3cd17c70b082340c201afe710a1e363c84aa",
+        "old": "c3d3f86a648a9a960ea9d16e46aa3cd17c70b082340c201afe710a1e363c84aa",
+        "new": "c3d3f86a648a9a960ea9d16e46aa3cd17c70b082340c201afe710a1e363c84aa"
+      },
+      "sourcePhotoID": null,
+      "oldFull": {
+        "totals": {
+          "frame": 71,
+          "calls": 415,
+          "triangles": 916107,
+          "points": 31350,
+          "lines": 0
+        },
+        "byPass": {
+          "main": {
+            "calls": 309,
+            "triangles": 462443,
+            "lines": 0,
+            "points": 31350
+          },
+          "shadow": {
+            "calls": 106,
+            "triangles": 453664,
+            "lines": 0,
+            "points": 0
+          },
+          "other": {
+            "calls": 0,
+            "triangles": 0,
+            "lines": 0,
+            "points": 0
+          }
+        },
+        "billboards": {
+          "calls": 71,
+          "triangles": 2034,
+          "lines": 0,
+          "points": 0
+        },
+        "matrixCount": 79,
+        "treeStats": {
+          "enabled": true,
+          "active": false,
+          "sourceBatches": 353,
+          "unsupportedBatches": 0,
+          "totalSupercellBins": 147,
+          "sourceInstances": 426,
+          "bufferCapacityBytes": 26240,
+          "originalVisibleBatches": 0,
+          "pooledVisibleBatches": 0,
+          "selectedInstances": 0,
+          "selectedTriangles": 0,
+          "avoidedBatches": 0,
+          "projectedExactFrustum": true,
+          "dirtyBins": 0,
+          "copiedInstances": 0,
+          "lastUpdateMs": 1.699999999254942,
+          "membershipChanges": 5,
+          "totalUpdates": 11
+        }
+      },
+      "newFull": {
+        "totals": {
+          "frame": 72,
+          "calls": 378,
+          "triangles": 916107,
+          "points": 31350,
+          "lines": 0
+        },
+        "byPass": {
+          "main": {
+            "calls": 272,
+            "triangles": 462443,
+            "lines": 0,
+            "points": 31350
+          },
+          "shadow": {
+            "calls": 106,
+            "triangles": 453664,
+            "lines": 0,
+            "points": 0
+          },
+          "other": {
+            "calls": 0,
+            "triangles": 0,
+            "lines": 0,
+            "points": 0
+          }
+        },
+        "billboards": {
+          "calls": 34,
+          "triangles": 2034,
+          "lines": 0,
+          "points": 0
+        },
+        "matrixCount": 79,
+        "treeStats": {
+          "enabled": true,
+          "active": true,
+          "sourceBatches": 353,
+          "unsupportedBatches": 0,
+          "totalSupercellBins": 147,
+          "sourceInstances": 426,
+          "bufferCapacityBytes": 26240,
+          "originalVisibleBatches": 71,
+          "pooledVisibleBatches": 34,
+          "selectedInstances": 79,
+          "selectedTriangles": 2034,
+          "avoidedBatches": 37,
+          "projectedExactFrustum": true,
+          "dirtyBins": 0,
+          "copiedInstances": 0,
+          "lastUpdateMs": 1.5,
+          "membershipChanges": 5,
+          "totalUpdates": 12
+        }
+      },
+      "oldCache": null,
+      "newCache": null,
+      "independentSavedPNGByteAndPixelCheck": false
+    },
+    {
+      "label": "billboard-transition",
+      "actualCamera": {
+        "position": [
+          -23.63602321833605,
+          4.132304246430248,
+          -76.65856943896506
+        ],
+        "fov": 53,
+        "yaw": 1.5707963267948966,
+        "pitch": 0
+      },
+      "sameMatrices": true,
+      "sameOther": true,
+      "restoredRenderMethod": true,
+      "diff": {
+        "width": 544,
+        "height": 306,
+        "meanAbsoluteRGB": 0,
+        "maxAbsoluteChannel": 0,
+        "changedPixels": 0,
+        "changedPct": 0,
+        "unequalChannels": 0
+      },
+      "targetLOD": [
+        "billboard"
+      ],
+      "hashes": {
+        "original": "f262684beee62bef7d24968ae0b3a3275bcca80e3664c3ea2f183c66b0942b0e",
+        "old": "f262684beee62bef7d24968ae0b3a3275bcca80e3664c3ea2f183c66b0942b0e",
+        "new": "f262684beee62bef7d24968ae0b3a3275bcca80e3664c3ea2f183c66b0942b0e"
+      },
+      "sourcePhotoID": null,
+      "oldFull": {
+        "totals": {
+          "frame": 74,
+          "calls": 458,
+          "triangles": 604673,
+          "points": 31350,
+          "lines": 0
+        },
+        "byPass": {
+          "main": {
+            "calls": 389,
+            "triangles": 357101,
+            "lines": 0,
+            "points": 31350
+          },
+          "shadow": {
+            "calls": 69,
+            "triangles": 247572,
+            "lines": 0,
+            "points": 0
+          },
+          "other": {
+            "calls": 0,
+            "triangles": 0,
+            "lines": 0,
+            "points": 0
+          }
+        },
+        "billboards": {
+          "calls": 121,
+          "triangles": 3672,
+          "lines": 0,
+          "points": 0
+        },
+        "matrixCount": 140,
+        "treeStats": {
+          "enabled": true,
+          "active": false,
+          "sourceBatches": 353,
+          "unsupportedBatches": 0,
+          "totalSupercellBins": 147,
+          "sourceInstances": 426,
+          "bufferCapacityBytes": 26240,
+          "originalVisibleBatches": 0,
+          "pooledVisibleBatches": 0,
+          "selectedInstances": 0,
+          "selectedTriangles": 0,
+          "avoidedBatches": 0,
+          "projectedExactFrustum": true,
+          "dirtyBins": 0,
+          "copiedInstances": 0,
+          "lastUpdateMs": 0.5,
+          "membershipChanges": 6,
+          "totalUpdates": 13
+        }
+      },
+      "newFull": {
+        "totals": {
+          "frame": 75,
+          "calls": 384,
+          "triangles": 604673,
+          "points": 31350,
+          "lines": 0
+        },
+        "byPass": {
+          "main": {
+            "calls": 315,
+            "triangles": 357101,
+            "lines": 0,
+            "points": 31350
+          },
+          "shadow": {
+            "calls": 69,
+            "triangles": 247572,
+            "lines": 0,
+            "points": 0
+          },
+          "other": {
+            "calls": 0,
+            "triangles": 0,
+            "lines": 0,
+            "points": 0
+          }
+        },
+        "billboards": {
+          "calls": 47,
+          "triangles": 3672,
+          "lines": 0,
+          "points": 0
+        },
+        "matrixCount": 140,
+        "treeStats": {
+          "enabled": true,
+          "active": true,
+          "sourceBatches": 353,
+          "unsupportedBatches": 0,
+          "totalSupercellBins": 147,
+          "sourceInstances": 426,
+          "bufferCapacityBytes": 26240,
+          "originalVisibleBatches": 121,
+          "pooledVisibleBatches": 47,
+          "selectedInstances": 140,
+          "selectedTriangles": 3672,
+          "avoidedBatches": 74,
+          "projectedExactFrustum": true,
+          "dirtyBins": 0,
+          "copiedInstances": 0,
+          "lastUpdateMs": 0.5999999977648258,
+          "membershipChanges": 6,
+          "totalUpdates": 14
+        }
+      },
+      "oldCache": null,
+      "newCache": null,
+      "independentSavedPNGByteAndPixelCheck": true
+    },
+    {
+      "label": "return-near",
+      "actualCamera": {
+        "position": [
+          -111.63602321833605,
+          2.5150099956791374,
+          -76.65856943896506
+        ],
+        "fov": 53,
+        "yaw": 1.5707963267948966,
+        "pitch": 0
+      },
+      "sameMatrices": true,
+      "sameOther": true,
+      "restoredRenderMethod": true,
+      "diff": {
+        "width": 544,
+        "height": 306,
+        "meanAbsoluteRGB": 0,
+        "maxAbsoluteChannel": 0,
+        "changedPixels": 0,
+        "changedPct": 0,
+        "unequalChannels": 0
+      },
+      "targetLOD": [
+        "near"
+      ],
+      "hashes": {
+        "original": "d992ca2d10dca91ead6af29f3763c53bf323737ce12cefe211fe507e3769ad16",
+        "old": "d992ca2d10dca91ead6af29f3763c53bf323737ce12cefe211fe507e3769ad16",
+        "new": "d992ca2d10dca91ead6af29f3763c53bf323737ce12cefe211fe507e3769ad16"
+      },
+      "sourcePhotoID": null,
+      "oldFull": {
+        "totals": {
+          "frame": 77,
+          "calls": 388,
+          "triangles": 805562,
+          "points": 31350,
+          "lines": 0
+        },
+        "byPass": {
+          "main": {
+            "calls": 263,
+            "triangles": 352187,
+            "lines": 0,
+            "points": 31350
+          },
+          "shadow": {
+            "calls": 125,
+            "triangles": 453375,
+            "lines": 0,
+            "points": 0
+          },
+          "other": {
+            "calls": 0,
+            "triangles": 0,
+            "lines": 0,
+            "points": 0
+          }
+        },
+        "billboards": {
+          "calls": 47,
+          "triangles": 1238,
+          "lines": 0,
+          "points": 0
+        },
+        "matrixCount": 50,
+        "treeStats": {
+          "enabled": true,
+          "active": false,
+          "sourceBatches": 353,
+          "unsupportedBatches": 0,
+          "totalSupercellBins": 147,
+          "sourceInstances": 426,
+          "bufferCapacityBytes": 26240,
+          "originalVisibleBatches": 0,
+          "pooledVisibleBatches": 0,
+          "selectedInstances": 0,
+          "selectedTriangles": 0,
+          "avoidedBatches": 0,
+          "projectedExactFrustum": true,
+          "dirtyBins": 0,
+          "copiedInstances": 0,
+          "lastUpdateMs": 0.4000000022351742,
+          "membershipChanges": 7,
+          "totalUpdates": 15
+        }
+      },
+      "newFull": {
+        "totals": {
+          "frame": 78,
+          "calls": 369,
+          "triangles": 805562,
+          "points": 31350,
+          "lines": 0
+        },
+        "byPass": {
+          "main": {
+            "calls": 244,
+            "triangles": 352187,
+            "lines": 0,
+            "points": 31350
+          },
+          "shadow": {
+            "calls": 125,
+            "triangles": 453375,
+            "lines": 0,
+            "points": 0
+          },
+          "other": {
+            "calls": 0,
+            "triangles": 0,
+            "lines": 0,
+            "points": 0
+          }
+        },
+        "billboards": {
+          "calls": 28,
+          "triangles": 1238,
+          "lines": 0,
+          "points": 0
+        },
+        "matrixCount": 50,
+        "treeStats": {
+          "enabled": true,
+          "active": true,
+          "sourceBatches": 353,
+          "unsupportedBatches": 0,
+          "totalSupercellBins": 147,
+          "sourceInstances": 426,
+          "bufferCapacityBytes": 26240,
+          "originalVisibleBatches": 47,
+          "pooledVisibleBatches": 28,
+          "selectedInstances": 50,
+          "selectedTriangles": 1238,
+          "avoidedBatches": 19,
+          "projectedExactFrustum": true,
+          "dirtyBins": 0,
+          "copiedInstances": 0,
+          "lastUpdateMs": 1.800000000745058,
+          "membershipChanges": 7,
+          "totalUpdates": 16
+        }
+      },
+      "oldCache": null,
+      "newCache": null,
+      "independentSavedPNGByteAndPixelCheck": false
+    }
+  ],
+  "independentSavedImagesVerified": 8,
+  "independentSheetProofPanelMaxMAE": 3.189836841599385,
+  "cpuAudit": {
+    "scope": "Actual V510 module CPU Frustum/InstancedMesh audit, synthetic camera/cell fixture. Not runtime visual quality or phone FPS.",
+    "checks": {
+      "equivalent": true,
+      "reduced": true,
+      "stableNoReupload": true,
+      "fallback": true,
+      "returnExact": true,
+      "transparentUnchanged": true,
+      "disposedRestore": true
+    },
+    "views": [
+      {
+        "name": "east",
+        "x": 350,
+        "z": 70,
+        "yaw": 1.5707963267948966,
+        "quality": "low",
+        "coreVisible": true,
+        "expectedInstances": 525,
+        "actualInstances": 525,
+        "originalDraws": 175,
+        "newDraws": 13,
+        "exactMatrixMultiset": true,
+        "nearShadowFlagsPreserved": true,
+        "stats": {
+          "enabled": true,
+          "active": true,
+          "sourceBatches": 175,
+          "unsupportedBatches": 1,
+          "totalSupercellBins": 12,
+          "sourceInstances": 525,
+          "bufferCapacityBytes": 33600,
+          "originalVisibleBatches": 174,
+          "pooledVisibleBatches": 12,
+          "selectedInstances": 522,
+          "selectedTriangles": 1044,
+          "avoidedBatches": 162,
+          "projectedExactFrustum": true,
+          "dirtyBins": 12,
+          "copiedInstances": 522,
+          "lastUpdateMs": 32.53267799999958,
+          "membershipChanges": 1,
+          "totalUpdates": 1
+        }
+      },
+      {
+        "name": "east-repeat",
+        "x": 350,
+        "z": 70,
+        "yaw": 1.5707963267948966,
+        "quality": "low",
+        "coreVisible": true,
+        "expectedInstances": 525,
+        "actualInstances": 525,
+        "originalDraws": 175,
+        "newDraws": 13,
+        "exactMatrixMultiset": true,
+        "nearShadowFlagsPreserved": true,
+        "stats": {
+          "enabled": true,
+          "active": true,
+          "sourceBatches": 175,
+          "unsupportedBatches": 1,
+          "totalSupercellBins": 12,
+          "sourceInstances": 525,
+          "bufferCapacityBytes": 33600,
+          "originalVisibleBatches": 174,
+          "pooledVisibleBatches": 12,
+          "selectedInstances": 522,
+          "selectedTriangles": 1044,
+          "avoidedBatches": 162,
+          "projectedExactFrustum": true,
+          "dirtyBins": 0,
+          "copiedInstances": 0,
+          "lastUpdateMs": 0.632448999999724,
+          "membershipChanges": 1,
+          "totalUpdates": 2
+        }
+      },
+      {
+        "name": "west",
+        "x": -350,
+        "z": 60,
+        "yaw": -1.5707963267948966,
+        "quality": "low",
+        "coreVisible": true,
+        "expectedInstances": 528,
+        "actualInstances": 528,
+        "originalDraws": 176,
+        "newDraws": 13,
+        "exactMatrixMultiset": true,
+        "nearShadowFlagsPreserved": true,
+        "stats": {
+          "enabled": true,
+          "active": true,
+          "sourceBatches": 175,
+          "unsupportedBatches": 1,
+          "totalSupercellBins": 12,
+          "sourceInstances": 525,
+          "bufferCapacityBytes": 33600,
+          "originalVisibleBatches": 175,
+          "pooledVisibleBatches": 12,
+          "selectedInstances": 525,
+          "selectedTriangles": 1050,
+          "avoidedBatches": 163,
+          "projectedExactFrustum": true,
+          "dirtyBins": 1,
+          "copiedInstances": 48,
+          "lastUpdateMs": 0.4389179999998305,
+          "membershipChanges": 2,
+          "totalUpdates": 3
+        }
+      },
+      {
+        "name": "near/far mix",
+        "x": 15,
+        "z": 30,
+        "yaw": 0,
+        "quality": "low",
+        "coreVisible": true,
+        "expectedInstances": 96,
+        "actualInstances": 96,
+        "originalDraws": 32,
+        "newDraws": 4,
+        "exactMatrixMultiset": true,
+        "nearShadowFlagsPreserved": true,
+        "stats": {
+          "enabled": true,
+          "active": true,
+          "sourceBatches": 175,
+          "unsupportedBatches": 1,
+          "totalSupercellBins": 12,
+          "sourceInstances": 525,
+          "bufferCapacityBytes": 33600,
+          "originalVisibleBatches": 32,
+          "pooledVisibleBatches": 4,
+          "selectedInstances": 96,
+          "selectedTriangles": 192,
+          "avoidedBatches": 28,
+          "projectedExactFrustum": true,
+          "dirtyBins": 12,
+          "copiedInstances": 96,
+          "lastUpdateMs": 14.449171999999635,
+          "membershipChanges": 3,
+          "totalUpdates": 4
+        }
+      },
+      {
+        "name": "fallback higher quality",
+        "x": 15,
+        "z": 30,
+        "yaw": 0,
+        "quality": "medium",
+        "coreVisible": true,
+        "expectedInstances": 96,
+        "actualInstances": 96,
+        "originalDraws": 32,
+        "newDraws": 32,
+        "exactMatrixMultiset": true,
+        "nearShadowFlagsPreserved": true,
+        "stats": {
+          "enabled": true,
+          "active": false,
+          "sourceBatches": 175,
+          "unsupportedBatches": 1,
+          "totalSupercellBins": 12,
+          "sourceInstances": 525,
+          "bufferCapacityBytes": 33600,
+          "originalVisibleBatches": 0,
+          "pooledVisibleBatches": 0,
+          "selectedInstances": 0,
+          "selectedTriangles": 0,
+          "avoidedBatches": 0,
+          "projectedExactFrustum": true,
+          "dirtyBins": 0,
+          "copiedInstances": 0,
+          "lastUpdateMs": 14.449171999999635,
+          "membershipChanges": 3,
+          "totalUpdates": 4
+        }
+      },
+      {
+        "name": "core hidden",
+        "x": 1100,
+        "z": 1100,
+        "yaw": 0,
+        "quality": "low",
+        "coreVisible": false,
+        "expectedInstances": 0,
+        "actualInstances": 0,
+        "originalDraws": 0,
+        "newDraws": 0,
+        "exactMatrixMultiset": true,
+        "nearShadowFlagsPreserved": true,
+        "stats": {
+          "enabled": true,
+          "active": false,
+          "sourceBatches": 175,
+          "unsupportedBatches": 1,
+          "totalSupercellBins": 12,
+          "sourceInstances": 525,
+          "bufferCapacityBytes": 33600,
+          "originalVisibleBatches": 0,
+          "pooledVisibleBatches": 0,
+          "selectedInstances": 0,
+          "selectedTriangles": 0,
+          "avoidedBatches": 0,
+          "projectedExactFrustum": true,
+          "dirtyBins": 0,
+          "copiedInstances": 0,
+          "lastUpdateMs": 14.449171999999635,
+          "membershipChanges": 3,
+          "totalUpdates": 4
+        }
+      },
+      {
+        "name": "return low",
+        "x": 350,
+        "z": 70,
+        "yaw": 1.5707963267948966,
+        "quality": "low",
+        "coreVisible": true,
+        "expectedInstances": 525,
+        "actualInstances": 525,
+        "originalDraws": 175,
+        "newDraws": 13,
+        "exactMatrixMultiset": true,
+        "nearShadowFlagsPreserved": true,
+        "stats": {
+          "enabled": true,
+          "active": true,
+          "sourceBatches": 175,
+          "unsupportedBatches": 1,
+          "totalSupercellBins": 12,
+          "sourceInstances": 525,
+          "bufferCapacityBytes": 33600,
+          "originalVisibleBatches": 174,
+          "pooledVisibleBatches": 12,
+          "selectedInstances": 522,
+          "selectedTriangles": 1044,
+          "avoidedBatches": 162,
+          "projectedExactFrustum": true,
+          "dirtyBins": 12,
+          "copiedInstances": 522,
+          "lastUpdateMs": 2.4703660000004675,
+          "membershipChanges": 4,
+          "totalUpdates": 5
+        }
+      }
+    ],
+    "pass": true
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "scope": "V59 locked vs V510 locked actual static output excluding generated JS and entry HTML",
+  "staticPathsBefore": 1220,
+  "staticPathsAfter": 1220,
+  "byteIdentical": 1220,
+  "changedOrMissing": [],
+  "pass": true
+}

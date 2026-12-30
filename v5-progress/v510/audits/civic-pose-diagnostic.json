@@ -1,0 +1,32 @@
+{
+  "scope": "Read-only source and existing runtime geometry evidence, no source downloads, application modification or new browser capture. CPU ray queries generate only isolated building geometry using actual V5.10 architecture callback and V4 geographic floor.",
+  "conclusion": {
+    "status": "IDENTIFIED with positive isolated CPU ray-hit evidence",
+    "actor": "OSM building41537246 in r02c07; vertical facade/window-reveal wall strips from an unrelated four-storey house viewed from inside because raw provider GPS falls inside this polygon",
+    "not": "Not a separately floating traffic sign, pole, tower geometry, road furniture or near-plane clipping defect. No support for deleting the building or fabricating a sign position.",
+    "reason": "Actual upper and lower screen segments intersect the same wall batch at exactly coincident XZ and different floor height intervals; the intervening screen gap sees no front-facing triangles of this building. Exterior face/recess visibility from interior raw pose explains disconnected-looking silhouette. 3.9–4.1m distances far exceed current near plane ~0.12m.",
+    "placementVsCollision": "Raw survey QA pose is direct __city.pose(..., ground=false), not collision-resolved pedestrian locomotion. Raw coordinate inside footprint is a registration issue. Preserve exact raw as a diagnostic, provide aligned exterior diagnostic separately. No evidence of a normal walking-mode collision regression."
+  },
+  "reference": {
+    "sourcePhotoID": "1589787156046876",
+    "sourceDate": "2026-06-19T12:48:14.090000Z",
+    "sourceURL": "https://www.mapillary.com/app/?pKey=1589787156046876",
+    "license": "CC BY-SA 4.0",
+    "visualObservation": "Real photo includes round rear-facing traffic sign with narrow post at left, planter/flower display and curb. The model rectangle is different; source photo position/height/heading do not establish exact sign location."
+  },
+  "alignedDiagnostic": {
+    "rawPositionInsideMappedFootprint": "41537246",
+    "rawDistanceFromFootprintBoundaryM": 2.569715,
+    "horizontalShiftM": 20.360617,
+    "nearestMappedRoad": "1425281645",
+    "allKnownV4MappedAndSupplementalFootprintsExcludeAlignedPosition": true,
+    "alignmentType": "Nearest orthogonal projection to mapped road centreline, diagnostic only. Source heading retained across north-south road; not proof of actual camera lane/trajectory. No calibrated GPS relocation or source pose match."
+  },
+  "recommendation": [
+    "Do not delete/disable building 41537246, its window reveals or the real photographed sign, and do not move confirmed tower/road geometry to fit uncalibrated raw GPS.",
+    "Capture the additional aligned exterior pose from nearest mapped road centreline, same source heading, eye height1.68 and exact matched V5.9/V5.10 cameras. Treat it as a diagnostic only, keep original raw source frame/coordinates as transparent audit.",
+    "For future runtime aerial/manual comparison poses, detect when raw camera centre is inside an OSM building polygon/hole-aware, explain it and offer/compute a separate safe aligned exterior pose; preserve freely inspectable flight positions. Apply safe placement only to explicit ground-mode spawning, not automatic relocation of every raw reference shot.",
+    "Photo has an actual traffic sign and planter edge; there is no sign-specific mapped point in immediate raw camera vicinity, so reconstruct them only with separate location evidence, never as a fix for these wall-reveal fragments."
+  ],
+  "finalPairAudit": "pose-hash-verification.json"
+}

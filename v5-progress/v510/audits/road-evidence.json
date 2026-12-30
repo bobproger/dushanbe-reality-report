@@ -1,0 +1,2042 @@
+{
+  "scope": "Local cached 2026 Mapillary imagery and actual existing map geometry, no provider requests / app code modifications. Geometry proposals are bounded reference-based illustrations, not surveyed road regulations.",
+  "counts": {
+    "newProviderDownloads": 0,
+    "newSourceIdsAdded": 0,
+    "cachedThumbnailsHashVerifiedAndExamined": 21,
+    "knownPreviouslyIndividuallyReviewedMainIds": 2,
+    "supplementaryCachedFramesReviewedThisTask": 19,
+    "newUniqueDetailedReviewsClaimedAcrossProject": 0,
+    "priorAppFramesVerified": 2,
+    "newAppFramesCreated": 0
+  },
+  "reviewCounting": "2 target IDs already individually reviewed by V59 independent QA. 19 nearby frame observations recorded here, no new IDs/pixels; some may already be broadly screened or individually reviewed elsewhere. Do not add to unique 5000-photo target without dedup across prior logs.",
+  "coreZebra": {
+    "status": "Strong: confirmed yellow-white motif in one direct 2026 frame and post-crossing same-sequence photos that bracket exact OSM crossing node. Not a second calibrated independent survey.",
+    "targetRoad": "1434925360",
+    "mappedCrossingNode": "4747731181",
+    "centerXZ": [
+      106.924,
+      -31.96
+    ],
+    "westboundCameraXZ": [
+      113.1008,
+      -31.8508
+    ],
+    "cameraDistanceToCrossingM": 6.17777,
+    "nodeTags": {
+      "highway": "crossing"
+    },
+    "crossingPedestrianWay": "1392878423",
+    "roadDirectionEastUnitXZ": [
+      0.99999,
+      0.00429
+    ],
+    "axisFromMappedCrosswalkPath": [
+      [
+        106.733,
+        -22.68
+      ],
+      [
+        106.924,
+        -31.96
+      ],
+      [
+        107.098,
+        -41.451
+      ]
+    ],
+    "mappedRoadWidthEstimateM": 6,
+    "actualGeneratedAsphaltWidthAtCenterM": 6.00006,
+    "sidewalkCenterSeparationRoughM": 18.77455,
+    "widthConflict": "Photo shows broader multi-lane roadway than the current 6m generic OSM-derived ribbon. Sidewalks are ~18.77m apart, not an observed road width. No explicit mapped lanes/actual curb survey; do not enlarge core road solely from this image. Paint only on existing 6m actual asphalt, record discrepancy.",
+    "observedPattern": "Alternating white/yellow long bands, near-contiguous with thin dark seams. Approximately ~19 bands visible across broader photographed roadway; count and width uncertain due occlusion/perspective. Proposed 10 bounded bands are scaled to existing narrower map deck, not asserted as actual count.",
+    "studyStripeDimensionsM": {
+      "approximateLongitudinalLength": 3.3,
+      "stripeWidth": 0.51,
+      "pitch": 0.56,
+      "gap": 0.05,
+      "edgeMarginApprox": 0.225
+    },
+    "stripePolygons": [
+      {
+        "stripeIndex": 0,
+        "color": "yellow",
+        "polygonLocalXZ": [
+          [
+            [
+              105.2621,
+              -29.19211
+            ],
+            [
+              108.56207,
+              -29.17794
+            ],
+            [
+              108.56426,
+              -29.68794
+            ],
+            [
+              105.26429,
+              -29.7021
+            ],
+            [
+              105.2621,
+              -29.19211
+            ]
+          ]
+        ],
+        "areaSqM": 1.683,
+        "outsideActualAsphaltSqM": 0,
+        "existingV2PaintOverlapSqM": 0,
+        "existingV55PaintOverlapSqM": 0
+      },
+      {
+        "stripeIndex": 1,
+        "color": "white",
+        "polygonLocalXZ": [
+          [
+            [
+              105.26451,
+              -29.7521
+            ],
+            [
+              108.56448,
+              -29.73794
+            ],
+            [
+              108.56667,
+              -30.24793
+            ],
+            [
+              105.2667,
+              -30.2621
+            ],
+            [
+              105.26451,
+              -29.7521
+            ]
+          ]
+        ],
+        "areaSqM": 1.683,
+        "outsideActualAsphaltSqM": 0,
+        "existingV2PaintOverlapSqM": 0,
+        "existingV55PaintOverlapSqM": 0
+      },
+      {
+        "stripeIndex": 2,
+        "color": "yellow",
+        "polygonLocalXZ": [
+          [
+            [
+              105.26691,
+              -30.3121
+            ],
+            [
+              108.56688,
+              -30.29793
+            ],
+            [
+              108.56907,
+              -30.80793
+            ],
+            [
+              105.2691,
+              -30.82209
+            ],
+            [
+              105.26691,
+              -30.3121
+            ]
+          ]
+        ],
+        "areaSqM": 1.683,
+        "outsideActualAsphaltSqM": 0,
+        "existingV2PaintOverlapSqM": 0,
+        "existingV55PaintOverlapSqM": 0
+      },
+      {
+        "stripeIndex": 3,
+        "color": "white",
+        "polygonLocalXZ": [
+          [
+            [
+              105.26931,
+              -30.87209
+            ],
+            [
+              108.56928,
+              -30.85793
+            ],
+            [
+              108.57147,
+              -31.36792
+            ],
+            [
+              105.2715,
+              -31.38209
+            ],
+            [
+              105.26931,
+              -30.87209
+            ]
+          ]
+        ],
+        "areaSqM": 1.683,
+        "outsideActualAsphaltSqM": 0,
+        "existingV2PaintOverlapSqM": 0,
+        "existingV55PaintOverlapSqM": 0
+      },
+      {
+        "stripeIndex": 4,
+        "color": "yellow",
+        "polygonLocalXZ": [
+          [
+            [
+              105.27172,
+              -31.43209
+            ],
+            [
+              108.57169,
+              -31.41792
+            ],
+            [
+              108.57388,
+              -31.92792
+            ],
+            [
+              105.27391,
+              -31.94208
+            ],
+            [
+              105.27172,
+              -31.43209
+            ]
+          ]
+        ],
+        "areaSqM": 1.683,
+        "outsideActualAsphaltSqM": 0,
+        "existingV2PaintOverlapSqM": 0,
+        "existingV55PaintOverlapSqM": 0
+      },
+      {
+        "stripeIndex": 5,
+        "color": "white",
+        "polygonLocalXZ": [
+          [
+            [
+              105.27412,
+              -31.99208
+            ],
+            [
+              108.57409,
+              -31.97792
+            ],
+            [
+              108.57628,
+              -32.48791
+            ],
+            [
+              105.27631,
+              -32.50208
+            ],
+            [
+              105.27412,
+              -31.99208
+            ]
+          ]
+        ],
+        "areaSqM": 1.683,
+        "outsideActualAsphaltSqM": 0,
+        "existingV2PaintOverlapSqM": 0,
+        "existingV55PaintOverlapSqM": 0
+      },
+      {
+        "stripeIndex": 6,
+        "color": "yellow",
+        "polygonLocalXZ": [
+          [
+            [
+              105.27653,
+              -32.55208
+            ],
+            [
+              108.5765,
+              -32.53791
+            ],
+            [
+              108.57869,
+              -33.04791
+            ],
+            [
+              105.27872,
+              -33.06207
+            ],
+            [
+              105.27653,
+              -32.55208
+            ]
+          ]
+        ],
+        "areaSqM": 1.683,
+        "outsideActualAsphaltSqM": 0,
+        "existingV2PaintOverlapSqM": 0,
+        "existingV55PaintOverlapSqM": 0
+      },
+      {
+        "stripeIndex": 7,
+        "color": "white",
+        "polygonLocalXZ": [
+          [
+            [
+              105.27893,
+              -33.11207
+            ],
+            [
+              108.5789,
+              -33.09791
+            ],
+            [
+              108.58109,
+              -33.6079
+            ],
+            [
+              105.28112,
+              -33.62207
+            ],
+            [
+              105.27893,
+              -33.11207
+            ]
+          ]
+        ],
+        "areaSqM": 1.683,
+        "outsideActualAsphaltSqM": 0,
+        "existingV2PaintOverlapSqM": 0,
+        "existingV55PaintOverlapSqM": 0
+      },
+      {
+        "stripeIndex": 8,
+        "color": "yellow",
+        "polygonLocalXZ": [
+          [
+            [
+              105.28133,
+              -33.67207
+            ],
+            [
+              108.5813,
+              -33.6579
+            ],
+            [
+              108.58349,
+              -34.1679
+            ],
+            [
+              105.28352,
+              -34.18206
+            ],
+            [
+              105.28133,
+              -33.67207
+            ]
+          ]
+        ],
+        "areaSqM": 1.683,
+        "outsideActualAsphaltSqM": 0,
+        "existingV2PaintOverlapSqM": 0,
+        "existingV55PaintOverlapSqM": 0
+      },
+      {
+        "stripeIndex": 9,
+        "color": "white",
+        "polygonLocalXZ": [
+          [
+            [
+              105.28374,
+              -34.23206
+            ],
+            [
+              108.58371,
+              -34.2179
+            ],
+            [
+              108.5859,
+              -34.72789
+            ],
+            [
+              105.28593,
+              -34.74206
+            ],
+            [
+              105.28374,
+              -34.23206
+            ]
+          ]
+        ],
+        "areaSqM": 1.683,
+        "outsideActualAsphaltSqM": 0,
+        "existingV2PaintOverlapSqM": 0,
+        "existingV55PaintOverlapSqM": 0
+      }
+    ],
+    "proposedTotalPaintSqM": 16.82999,
+    "allInsideActualAsphalt": true,
+    "existingV2PaintIntersectionSqM": 0,
+    "existingV55PaintIntersectionSqM": 0,
+    "curbAudit": {
+      "currentCurbIntersectionCrossingBandSqM": 0.96005,
+      "polygonsLocalXZ": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                108.479,
+                -34.954
+              ],
+              [
+                108.482,
+                -35.114
+              ],
+              [
+                106.938,
+                -35.12
+              ],
+              [
+                105.482,
+                -35.126
+              ],
+              [
+                105.479,
+                -34.966
+              ],
+              [
+                106.937,
+                -34.96
+              ],
+              [
+                108.479,
+                -34.954
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                106.911,
+                -28.96
+              ],
+              [
+                105.362,
+                -28.967
+              ],
+              [
+                105.359,
+                -28.807
+              ],
+              [
+                106.91,
+                -28.8
+              ],
+              [
+                108.359,
+                -28.794
+              ],
+              [
+                108.362,
+                -28.954
+              ],
+              [
+                106.911,
+                -28.96
+              ]
+            ]
+          ]
+        ]
+      },
+      "interpretation": "Original generation saw footway=sidewalk instead of footway=crossing, so it left narrow curb strips at node. Zebra polygons lie inside actual asphalt; lowering/removing only these intersecting curb pieces would improve pedestrian access, but if not implemented label as remaining conflict. No new curb width or full road widening inferred."
+    },
+    "actualGeometry": [
+      {
+        "id": "1434925360",
+        "type": "roads",
+        "tags": {
+          "highway": "residential",
+          "int_name": "Tekhron Str.",
+          "lit": "yes",
+          "name": "кӯчаи Теҳрон",
+          "name:de": "Tehronstraße",
+          "name:en": "Tekhron Street",
+          "name:fa": "خیابان تهران",
+          "name:ru": "улица Техрон",
+          "name:tg": "кӯчаи Теҳрон",
+          "oneway": "no",
+          "sidewalk:both": "separate",
+          "surface": "asphalt"
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              97.095,
+              -32.004
+            ],
+            [
+              106.924,
+              -31.96
+            ],
+            [
+              250,
+              -31.372
+            ]
+          ]
+        },
+        "widthEstimateM": 6
+      },
+      {
+        "id": "1392878423",
+        "type": "roads",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              106.733,
+              -22.68
+            ],
+            [
+              106.924,
+              -31.96
+            ],
+            [
+              107.098,
+              -41.451
+            ]
+          ]
+        },
+        "widthEstimateM": 2
+      },
+      {
+        "id": "1392878421",
+        "type": "roads",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              250,
+              -22.664
+            ],
+            [
+              106.733,
+              -22.68
+            ],
+            [
+              103.935,
+              -22.679
+            ]
+          ]
+        },
+        "widthEstimateM": 2
+      },
+      {
+        "id": "1168007097",
+        "type": "roads",
+        "tags": {
+          "footway": "sidewalk",
+          "highway": "footway",
+          "lit": "yes",
+          "surface": "paving_stones"
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              107.098,
+              -41.451
+            ],
+            [
+              117.19,
+              -41.029
+            ],
+            [
+              250,
+              -41.533
+            ]
+          ]
+        },
+        "widthEstimateM": 2
+      },
+      {
+        "id": "1426429184",
+        "type": "roads",
+        "tags": {
+          "highway": "residential",
+          "int_name": "Tekhron Str.",
+          "lit": "yes",
+          "name": "кӯчаи Теҳрон",
+          "name:de": "Tehronstraße",
+          "name:en": "Tekhron Street",
+          "name:fa": "خیابان تهران",
+          "name:ru": "улица Техрон",
+          "oneway": "no",
+          "sidewalk:both": "separate",
+          "surface": "asphalt"
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              63.649,
+              -31.449
+            ],
+            [
+              97.095,
+              -32.004
+            ]
+          ]
+        },
+        "widthEstimateM": 6
+      },
+      {
+        "id": "1430927376",
+        "type": "roads",
+        "tags": {
+          "highway": "service"
+        },
+        "geometry": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              97.495,
+              -103.67
+            ],
+            [
+              97.312,
+              -71.678
+            ],
+            [
+              97.147,
+              -41.595
+            ],
+            [
+              97.095,
+              -32.004
+            ]
+          ]
+        },
+        "widthEstimateM": 4.5
+      },
+      {
+        "id": "4747731181",
+        "type": "points",
+        "tags": {
+          "highway": "crossing"
+        },
+        "geometry": {
+          "type": "Point",
+          "coordinates": [
+            106.924,
+            -31.96
+          ]
+        },
+        "widthEstimateM": null
+      }
+    ],
+    "mappedSignalsAndOtherCrossings": [
+      {
+        "id": "14519658135",
+        "localXZ": [
+          51.684,
+          -31.271
+        ],
+        "tags": {
+          "highway": "traffic_signals",
+          "traffic_signals:direction": "backward"
+        },
+        "distanceFromTargetCameraM": 61.41954
+      },
+      {
+        "id": "10862720257",
+        "localXZ": [
+          49.489,
+          -15.497
+        ],
+        "tags": {
+          "button_operated": "no",
+          "crossing": "traffic_signals",
+          "crossing:signals": "yes",
+          "highway": "crossing",
+          "traffic_signals:sound": "no",
+          "traffic_signals:vibration": "no"
+        },
+        "distanceFromTargetCameraM": 65.68035
+      },
+      {
+        "id": "14424149766",
+        "localXZ": [
+          41.131,
+          -31.115
+        ],
+        "tags": {
+          "button_operated": "no",
+          "crossing": "traffic_signals",
+          "crossing:island": "no",
+          "crossing:signals": "yes",
+          "highway": "crossing",
+          "traffic_signals:sound": "no",
+          "traffic_signals:vibration": "no"
+        },
+        "distanceFromTargetCameraM": 71.97356
+      },
+      {
+        "id": "14519658134",
+        "localXZ": [
+          32.313,
+          -25.809
+        ],
+        "tags": {
+          "highway": "traffic_signals",
+          "traffic_signals:direction": "forward"
+        },
+        "distanceFromTargetCameraM": 81.01341
+      }
+    ],
+    "signalCaution": "No traffic-signals tag at node4747731181, nearest known Tehron signal14519658135 ~61m west of source camera at another segment. Photo has signal/overhead support farther ahead but its exact pole is not mapped here. Do not duplicate / put a guessed signal in lane. Existing curb strips across path not removed by this audit."
+  },
+  "southArrows": {
+    "status": "Observed 2026 straight+left upstream and straight heads on mapped SE one-way road. Multiple same-day neighboring images, not survey or legal lane-control verification.",
+    "mainWay": "1595889008",
+    "upstreamConnectedWay": "592240468",
+    "oppositeSeparateWay": "23344851",
+    "startA_XZ": [
+      611.72312,
+      736.68773
+    ],
+    "firstMappedSignalB_XZ": [
+      637.61818,
+      767.246
+    ],
+    "firstSegmentLengthM": 40.05449,
+    "forwardUnitXZ": [
+      0.6465,
+      0.76292
+    ],
+    "leftUnitXZ": [
+      0.76292,
+      -0.6465
+    ],
+    "forwardHeadingDeg": 139.72208,
+    "direction": "Southeast mapped one-way; OSM lanes=3, widthEstimate10.2, leftmost center +3.4m, center0, rightmost -3.4 if necessary (right lane occluded; no proposal). Opposite carriageway center ~27.2m left, not the target.",
+    "actualGeometry": [
+      {
+        "id": "1595889008",
+        "type": "way",
+        "tags": {
+          "highway": "trunk",
+          "lanes": "3",
+          "name": "хиёбони Абуабдуллои Рӯдакӣ",
+          "name:ru": "проспект Рудаки",
+          "name:tg": "хиёбони Абуабдуллои Рӯдакӣ",
+          "oneway": "yes",
+          "sidewalk:left": "separate",
+          "sidewalk:right": "yes",
+          "surface": "asphalt"
+        },
+        "widthEstimateM": 10.2,
+        "widthSource": "OSM lanes × estimated width",
+        "geometryLocalXZ": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              611.72312,
+              736.68773
+            ],
+            [
+              637.61818,
+              767.246
+            ],
+            [
+              638.87656,
+              768.73102
+            ],
+            [
+              647.0053,
+              778.32377
+            ],
+            [
+              659.15543,
+              792.73152
+            ],
+            [
+              664.10266,
+              798.59571
+            ],
+            [
+              673.00523,
+              809.14834
+            ],
+            [
+              676.22146,
+              812.93341
+            ],
+            [
+              688.49371,
+              827.37441
+            ],
+            [
+              744.95708,
+              893.74057
+            ],
+            [
+              798.59571,
+              957.66716
+            ],
+            [
+              799.13916,
+              958.31485
+            ]
+          ]
+        }
+      },
+      {
+        "id": "592240468",
+        "type": "way",
+        "tags": {
+          "highway": "trunk",
+          "lanes": "3",
+          "name": "хиёбони Абуабдуллои Рӯдакӣ",
+          "name:ru": "проспект Рудаки",
+          "oneway": "yes",
+          "sidewalk:left": "separate",
+          "sidewalk:right": "yes",
+          "surface": "asphalt"
+        },
+        "widthEstimateM": 10.2,
+        "widthSource": "OSM lanes × estimated width",
+        "geometryLocalXZ": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              479.15742,
+              580.0824
+            ],
+            [
+              492.59618,
+              596.01645
+            ],
+            [
+              528.73438,
+              638.87656
+            ],
+            [
+              548.87331,
+              662.76145
+            ],
+            [
+              559.59369,
+              675.26013
+            ],
+            [
+              566.69704,
+              683.55187
+            ],
+            [
+              577.17343,
+              695.75082
+            ],
+            [
+              611.72312,
+              736.68773
+            ]
+          ]
+        }
+      },
+      {
+        "id": "1595889007",
+        "type": "way",
+        "tags": {
+          "highway": "tertiary",
+          "name": "кӯчаи Академикҳо Раҷабовҳо",
+          "name:ru": "улица Академиков Раджабовых",
+          "name:tg": "кӯчаи Академикҳо Раҷабовҳо",
+          "oneway": "yes",
+          "surface": "paved"
+        },
+        "widthEstimateM": 7,
+        "widthSource": "estimated by highway class",
+        "geometryLocalXZ": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              558.78187,
+              781.2721
+            ],
+            [
+              594.39854,
+              751.27538
+            ],
+            [
+              611.72312,
+              736.68773
+            ]
+          ]
+        }
+      },
+      {
+        "id": "23344851",
+        "type": "way",
+        "tags": {
+          "highway": "trunk",
+          "name": "хиёбони Рӯдакӣ",
+          "name:ru": "проспект Рудаки",
+          "oneway": "yes",
+          "sidewalk:left": "separate",
+          "sidewalk:right": "yes",
+          "surface": "asphalt"
+        },
+        "widthEstimateM": 10.2,
+        "widthSource": "estimated by highway class",
+        "geometryLocalXZ": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              835.62508,
+              958.31485
+            ],
+            [
+              798.59571,
+              914.70917
+            ],
+            [
+              699.99365,
+              798.59571
+            ],
+            [
+              685.96242,
+              782.07257
+            ],
+            [
+              680.90711,
+              776.12302
+            ],
+            [
+              667.97254,
+              760.89391
+            ],
+            [
+              638.87656,
+              726.52428
+            ],
+            [
+              632.72519,
+              719.25796
+            ],
+            [
+              608.64321,
+              690.91967
+            ],
+            [
+              597.83557,
+              678.19906
+            ],
+            [
+              587.55962,
+              666.08893
+            ],
+            [
+              564.45403,
+              638.87656
+            ],
+            [
+              559.29441,
+              632.79987
+            ],
+            [
+              479.15742,
+              538.42637
+            ]
+          ]
+        }
+      },
+      {
+        "id": "1591404497",
+        "type": "way",
+        "tags": {
+          "highway": "trunk_link",
+          "lanes": "2",
+          "oneway": "yes",
+          "sidewalk": "no",
+          "surface": "asphalt"
+        },
+        "widthEstimateM": 7,
+        "widthSource": "OSM lanes × estimated width",
+        "geometryLocalXZ": {
+          "type": "LineString",
+          "coordinates": [
+            [
+              647.0053,
+              778.32377
+            ],
+            [
+              656.84405,
+              770.14174
+            ],
+            [
+              667.97254,
+              760.89391
+            ]
+          ]
+        }
+      },
+      {
+        "id": "14519663374",
+        "type": "node",
+        "tags": {
+          "highway": "traffic_signals"
+        },
+        "geometryLocalXZ": {
+          "type": "Point",
+          "coordinates": [
+            637.61818,
+            767.246
+          ]
+        },
+        "stationAndLeftOffsetRelativeToA": [
+          40.05449,
+          0
+        ]
+      },
+      {
+        "id": "14519663375",
+        "type": "node",
+        "tags": {
+          "highway": "traffic_signals"
+        },
+        "geometryLocalXZ": {
+          "type": "Point",
+          "coordinates": [
+            559.59369,
+            675.26013
+          ]
+        },
+        "stationAndLeftOffsetRelativeToA": [
+          -80.56565,
+          -0.05777
+        ]
+      },
+      {
+        "id": "14519663377",
+        "type": "node",
+        "tags": {
+          "highway": "traffic_signals"
+        },
+        "geometryLocalXZ": {
+          "type": "Point",
+          "coordinates": [
+            608.64321,
+            690.91967
+          ]
+        },
+        "stationAndLeftOffsetRelativeToA": [
+          -36.9084,
+          27.23914
+        ]
+      },
+      {
+        "id": "14208375094",
+        "type": "node",
+        "tags": {
+          "crossing": "traffic_signals",
+          "highway": "crossing"
+        },
+        "geometryLocalXZ": {
+          "type": "Point",
+          "coordinates": [
+            566.69704,
+            683.55187
+          ]
+        },
+        "stationAndLeftOffsetRelativeToA": [
+          -69.64745,
+          0.00093
+        ]
+      },
+      {
+        "id": "14208375108",
+        "type": "node",
+        "tags": {
+          "crossing": "traffic_signals",
+          "highway": "crossing"
+        },
+        "geometryLocalXZ": {
+          "type": "Point",
+          "coordinates": [
+            659.15543,
+            792.73152
+          ]
+        },
+        "stationAndLeftOffsetRelativeToA": [
+          73.42158,
+          -0.04514
+        ]
+      },
+      {
+        "id": "3663363813",
+        "type": "node",
+        "tags": {
+          "crossing": "traffic_signals",
+          "highway": "crossing"
+        },
+        "geometryLocalXZ": {
+          "type": "Point",
+          "coordinates": [
+            656.84405,
+            770.14174
+          ]
+        },
+        "stationAndLeftOffsetRelativeToA": [
+          54.69314,
+          12.79567
+        ]
+      },
+      {
+        "id": "14208375092",
+        "type": "node",
+        "tags": {
+          "highway": "crossing"
+        },
+        "geometryLocalXZ": {
+          "type": "Point",
+          "coordinates": [
+            594.39854,
+            751.27538
+          ]
+        },
+        "stationAndLeftOffsetRelativeToA": [
+          -0.0711,
+          -22.64808
+        ]
+      },
+      {
+        "id": "14208375104",
+        "type": "node",
+        "tags": {
+          "crossing": "traffic_signals",
+          "highway": "crossing"
+        },
+        "geometryLocalXZ": {
+          "type": "Point",
+          "coordinates": [
+            676.8265,
+            753.46679
+          ]
+        },
+        "stationAndLeftOffsetRelativeToA": [
+          54.8901,
+          38.82092
+        ]
+      },
+      {
+        "id": "14208375106",
+        "type": "node",
+        "tags": {
+          "crossing": "traffic_signals",
+          "highway": "crossing"
+        },
+        "geometryLocalXZ": {
+          "type": "Point",
+          "coordinates": [
+            680.90711,
+            776.12302
+          ]
+        },
+        "stationAndLeftOffsetRelativeToA": [
+          74.81304,
+          27.28693
+        ]
+      }
+    ],
+    "arrowPlacementProposals": [
+      {
+        "roadId": "592240468",
+        "stationRelativeToA_M": -9,
+        "laneOffsetLeftM": 3.4,
+        "centerXZ": [
+          608.51669,
+          727.61696
+        ],
+        "directionUnitXZ": [
+          0.64497,
+          0.76421
+        ],
+        "type": "straight+left",
+        "confidence": "strong observed type/lane; estimated station",
+        "refs": [
+          "1516571746734308",
+          "1328163835828474"
+        ],
+        "reason": "Actual combined straight/left in leftmost lane on upstream way. Between camera at -17.382 and -10.452m with hood occlusion; proposed s-9.0m not a photogrammetric metric fit.",
+        "polygonLocalXZ": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                608.90546,
+                727.13183
+              ],
+              [
+                609.12475,
+                727.39166
+              ],
+              [
+                609.20967,
+                726.63954
+              ],
+              [
+                608.45398,
+                726.59688
+              ],
+              [
+                608.66037,
+                726.84143
+              ],
+              [
+                608.2859,
+                727.15746
+              ],
+              [
+                607.44744,
+                726.164
+              ],
+              [
+                607.26403,
+                726.31879
+              ],
+              [
+                608.74747,
+                728.07647
+              ],
+              [
+                608.51056,
+                728.27641
+              ],
+              [
+                609.67763,
+                728.99254
+              ],
+              [
+                609.16778,
+                727.72173
+              ],
+              [
+                608.93088,
+                727.92167
+              ],
+              [
+                608.53099,
+                727.44786
+              ],
+              [
+                608.90546,
+                727.13183
+              ]
+            ]
+          ]
+        },
+        "nominalArrowLengthM": 3.6,
+        "headWidthM": 0.86,
+        "leftBranchMaximumOffsetM": 1.16,
+        "areaSqM": 1.5832,
+        "outsideOwnEstimatedRoadSqM": 0,
+        "otherRoadOverlapSqM": 0,
+        "buildingOverlapSqM": 0,
+        "distanceToEstimatedRoadEdgeM": 0.54
+      },
+      {
+        "roadId": "592240468",
+        "stationRelativeToA_M": -9,
+        "laneOffsetLeftM": 0,
+        "centerXZ": [
+          605.91838,
+          729.80987
+        ],
+        "directionUnitXZ": [
+          0.64497,
+          0.76421
+        ],
+        "type": "straight",
+        "confidence": "medium observed head; estimated station",
+        "refs": [
+          "1516571746734308"
+        ],
+        "reason": "Adjacent middle appears straight, no turn branch established. May omit if strict interpretation.",
+        "polygonLocalXZ": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                604.66573,
+                728.51169
+              ],
+              [
+                606.14916,
+                730.26937
+              ],
+              [
+                605.91226,
+                730.46931
+              ],
+              [
+                607.07933,
+                731.18544
+              ],
+              [
+                606.56948,
+                729.91463
+              ],
+              [
+                606.33257,
+                730.11457
+              ],
+              [
+                604.84914,
+                728.3569
+              ],
+              [
+                604.66573,
+                728.51169
+              ]
+            ]
+          ]
+        },
+        "nominalArrowLengthM": 3.6,
+        "headWidthM": 0.86,
+        "leftBranchMaximumOffsetM": 0,
+        "areaSqM": 1.111,
+        "outsideOwnEstimatedRoadSqM": 0,
+        "otherRoadOverlapSqM": 0,
+        "buildingOverlapSqM": 0,
+        "distanceToEstimatedRoadEdgeM": 4.67
+      },
+      {
+        "roadId": "1595889008",
+        "stationRelativeToA_M": 17.5,
+        "laneOffsetLeftM": 3.4,
+        "centerXZ": [
+          625.63072,
+          747.8407
+        ],
+        "directionUnitXZ": [
+          0.6465,
+          0.76292
+        ],
+        "type": "straight",
+        "confidence": "strong observed straight head, lower branch unknown; estimated station",
+        "refs": [
+          "1691306688552946",
+          "732374336568322"
+        ],
+        "reason": "Clear straight head in left lane; lower possible branch visually occluded; simplified straight representation only.",
+        "polygonLocalXZ": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                624.37547,
+                746.54503
+              ],
+              [
+                625.86241,
+                748.29974
+              ],
+              [
+                625.62591,
+                748.50015
+              ],
+              [
+                626.79441,
+                749.21395
+              ],
+              [
+                626.28202,
+                747.94417
+              ],
+              [
+                626.04551,
+                748.14458
+              ],
+              [
+                624.55857,
+                746.38987
+              ],
+              [
+                624.37547,
+                746.54503
+              ]
+            ]
+          ]
+        },
+        "nominalArrowLengthM": 3.6,
+        "headWidthM": 0.86,
+        "leftBranchMaximumOffsetM": 0,
+        "areaSqM": 1.111,
+        "outsideOwnEstimatedRoadSqM": 0,
+        "otherRoadOverlapSqM": 0,
+        "buildingOverlapSqM": 0,
+        "distanceToEstimatedRoadEdgeM": 1.27
+      },
+      {
+        "roadId": "1595889008",
+        "stationRelativeToA_M": 17.5,
+        "laneOffsetLeftM": 0,
+        "centerXZ": [
+          623.0368,
+          750.03879
+        ],
+        "directionUnitXZ": [
+          0.6465,
+          0.76292
+        ],
+        "type": "straight",
+        "confidence": "strong observed straight-like head; estimated station",
+        "refs": [
+          "1691306688552946",
+          "732374336568322"
+        ],
+        "reason": "Adjacent middle arrow leans left in image because perspective converges; no separate turn branch confirmed.",
+        "polygonLocalXZ": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                621.78155,
+                748.74311
+              ],
+              [
+                623.2685,
+                750.49782
+              ],
+              [
+                623.03199,
+                750.69824
+              ],
+              [
+                624.20049,
+                751.41204
+              ],
+              [
+                623.6881,
+                750.14225
+              ],
+              [
+                623.4516,
+                750.34267
+              ],
+              [
+                621.96465,
+                748.58796
+              ],
+              [
+                621.78155,
+                748.74311
+              ]
+            ]
+          ]
+        },
+        "nominalArrowLengthM": 3.6,
+        "headWidthM": 0.86,
+        "leftBranchMaximumOffsetM": 0,
+        "areaSqM": 1.111,
+        "outsideOwnEstimatedRoadSqM": 0,
+        "otherRoadOverlapSqM": 0,
+        "buildingOverlapSqM": 0,
+        "distanceToEstimatedRoadEdgeM": 4.67
+      },
+      {
+        "roadId": "1595889008",
+        "stationRelativeToA_M": 35.5,
+        "laneOffsetLeftM": 3.4,
+        "centerXZ": [
+          637.26764,
+          761.57322
+        ],
+        "directionUnitXZ": [
+          0.6465,
+          0.76292
+        ],
+        "type": "straight",
+        "confidence": "optional medium-low full symbol; estimated station",
+        "refs": [
+          "1974131163976785",
+          "717934571381183"
+        ],
+        "reason": "Head visible near hood immediately before mapped signal; tail/branch obscured. Optional; no implication of legally assigned lane movement.",
+        "polygonLocalXZ": {
+          "type": "Polygon",
+          "coordinates": [
+            [
+              [
+                636.0124,
+                760.27754
+              ],
+              [
+                637.49934,
+                762.03225
+              ],
+              [
+                637.26284,
+                762.23267
+              ],
+              [
+                638.43133,
+                762.94647
+              ],
+              [
+                637.91894,
+                761.67668
+              ],
+              [
+                637.68244,
+                761.87709
+              ],
+              [
+                636.1955,
+                760.12238
+              ],
+              [
+                636.0124,
+                760.27754
+              ]
+            ]
+          ]
+        },
+        "nominalArrowLengthM": 3.6,
+        "headWidthM": 0.86,
+        "leftBranchMaximumOffsetM": 0,
+        "areaSqM": 1.111,
+        "outsideOwnEstimatedRoadSqM": 0,
+        "otherRoadOverlapSqM": 0,
+        "buildingOverlapSqM": 0,
+        "distanceToEstimatedRoadEdgeM": 1.27
+      }
+    ],
+    "sceneConflict": "Existing V5.8 screenshot already has ordinary dashed lane separators and a visible signal mast; v3-geometry automatically draws lane dashes around offsets +-1.65m, none of these arrow polygons reach the separator. Outer existing mapped signal node14519663374 is on axis at s40.054m; represents control, not a physical centered pole. No exact signal head mounting survey; retain existing signal/avoid duplicate. Target arrows do not overlap other mapped motor-road buffers or buildings.",
+    "limits": [
+      "The near-centerline provider GPS and heading establish road association, not lane identity or measured arrow station; visual ordering across adjacent frames gives a bounded approximation.",
+      "Upstream direct combined straight+left head is on 592240468; do not falsely label it 1595889008.",
+      "Primary frame left large head straight; possible hidden turn branch in lower-left cannot be confirmed; do not infer right-turn. Middle head straight-like due perspective.",
+      "Optional second left arrow before signal, at s35.5, has a visible straight head but tail hidden; may omit until evidence.",
+      "Do not paint an additional third-lane arrow or unverified signal, crossing, stop-line sequence."
+    ]
+  },
+  "verification": {
+    "noNewSourceFiles": true,
+    "noAppCodeChanges": true,
+    "cacheHashesAndImagesValid": true,
+    "sourceRuntimeHashesValid": true,
+    "stripePolygonsInsideExistingGeneratedAsphalt": true,
+    "zebraPriorPaintOverlapZero": true,
+    "arrowPolygonsInsideOwnMappedEstimatedRoad": true,
+    "arrowOtherRoadBuildingOverlapZero": true
+  },
+  "reviewedFrames": [
+    {
+      "id": "2403261400101492",
+      "area": "core",
+      "role": "upstream context",
+      "sourceDate": "2026-04-23T10:20:54.090000Z",
+      "localXZ": [
+        157.5105,
+        -31.8515
+      ],
+      "gpsLatLon": [
+        38.5744869176,
+        68.7880074978
+      ],
+      "headingDeg": 267.8439806306411,
+      "priorOriginalSHA256": "d4356e0b12b58fbb5dbf9a68a4704acde6d21621fe13886d42555db2f54050f6",
+      "license": "CC BY-SA 4.0",
+      "knownPriorIndividualV59Review": false,
+      "newSourceDownload": false,
+      "localDetailedObservation": "44m east/behind target, same westbound travel direction, two apparent westbound travel lanes, dense tree edge and continuous roadway. No clear zebra itself in this view; lane/width context only.",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=2403261400101492"
+    },
+    {
+      "id": "953714054309572",
+      "area": "core",
+      "role": "primary",
+      "sourceDate": "2026-04-23T10:28:23.082000Z",
+      "localXZ": [
+        113.1008,
+        -31.8508
+      ],
+      "gpsLatLon": [
+        38.5744869176,
+        68.7874978781
+      ],
+      "headingDeg": 267.6932049095539,
+      "priorOriginalSHA256": "7250c2a55a20ea009fcc4339b1e7925e916f3d3568dcccde9e35f7b28413611a",
+      "license": "CC BY-SA 4.0",
+      "knownPriorIndividualV59Review": true,
+      "newSourceDownload": false,
+      "localDetailedObservation": "Broad alternating yellow-white crossing bands; thin dark asphalt joints; at least two lanes westbound plus opposing traffic. Pedestrians at left edge, nearby curb and ahead signal. Exact mapped crossing ~6.2m ahead of reported camera. Source aspect/lens and road width uncalibrated.",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=953714054309572"
+    },
+    {
+      "id": "1266639392339465",
+      "area": "core",
+      "role": "post-crossing corroboration",
+      "sourceDate": "2026-04-23T10:28:25.082000Z",
+      "localXZ": [
+        101.414,
+        -31.8506
+      ],
+      "gpsLatLon": [
+        38.5744869176,
+        68.7873637676
+      ],
+      "headingDeg": 267.7037893482765,
+      "priorOriginalSHA256": "a2ba492fa22b9c6764a990bc32e012be20b2999f384eb9ee82e936373399bd54",
+      "license": "CC BY-SA 4.0",
+      "knownPriorIndividualV59Review": false,
+      "newSourceDownload": false,
+      "localDetailedObservation": "Same westbound sequence two seconds later, ~11.7m west of target camera; zebra no longer in view after passing mapped node. Same monument and roadside geometry. Supports crossing location bracket, not stripe dimensions.",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=1266639392339465"
+    },
+    {
+      "id": "944961374812890",
+      "area": "core",
+      "role": "post-crossing corroboration",
+      "sourceDate": "2026-04-23T10:28:26.081000Z",
+      "localXZ": [
+        95.8044,
+        -31.8505
+      ],
+      "gpsLatLon": [
+        38.5744869176,
+        68.7872993946
+      ],
+      "headingDeg": 267.8106474559273,
+      "priorOriginalSHA256": "ecd70cd66a42eb229fefa90cca474f5cf20ec3737d3b42306b7135c0629049f3",
+      "license": "CC BY-SA 4.0",
+      "knownPriorIndividualV59Review": false,
+      "newSourceDownload": false,
+      "localDetailedObservation": "Same westbound sequence three seconds later, ~17.3m west; zebra behind, same arch and trees. A separate arrow ahead under the vehicle is not added to this crossing reconstruction.",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=944961374812890"
+    },
+    {
+      "id": "1637601920698053",
+      "area": "core",
+      "role": "upstream context",
+      "sourceDate": "2026-04-23T10:20:10.087000Z",
+      "localXZ": [
+        187.8961,
+        -32.3177
+      ],
+      "gpsLatLon": [
+        38.5744911115,
+        68.788356185
+      ],
+      "headingDeg": 265.31592185815487,
+      "priorOriginalSHA256": "a4dcafc205fb3905bd494d9942df93b479eca68e13f108ad7b9e2657d1dd7782",
+      "license": "CC BY-SA 4.0",
+      "knownPriorIndividualV59Review": false,
+      "newSourceDownload": false,
+      "localDetailedObservation": "~74.8m east of source, westbound same-day earlier timestamp: tree-lined roadway, visible lane markings, yellow/dark curb. Zebra not directly visible.",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=1637601920698053"
+    },
+    {
+      "id": "1230932122214235",
+      "area": "core",
+      "role": "upstream context",
+      "sourceDate": "2026-04-23T10:20:07.088000Z",
+      "localXZ": [
+        196.3106,
+        -30.9213
+      ],
+      "gpsLatLon": [
+        38.5744785298,
+        68.7884527445
+      ],
+      "headingDeg": 267.6491230419467,
+      "priorOriginalSHA256": "88fb76da44a08972b2be7e0df6dc0fbff477210417a0aa6f3bf08f277f17992b",
+      "license": "CC BY-SA 4.0",
+      "knownPriorIndividualV59Review": false,
+      "newSourceDownload": false,
+      "localDetailedObservation": "~83.2m east, westbound; same building/trees, lane dash and curb. Not a second direct zebra photo.",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=1230932122214235"
+    },
+    {
+      "id": "1437228074814801",
+      "area": "south",
+      "role": "upstream context",
+      "sourceDate": "2026-04-23T10:35:36.089000Z",
+      "localXZ": [
+        583.8973,
+        701.8736
+      ],
+      "gpsLatLon": [
+        38.5678770392,
+        68.792899847
+      ],
+      "headingDeg": 139.99013672747498,
+      "priorOriginalSHA256": "7138cf47176c5a3269783b5085657148770dc827f6adb9bd4c4b7aff7ebf3d80",
+      "license": "CC BY-SA 4.0",
+      "knownPriorIndividualV59Review": false,
+      "newSourceDownload": false,
+      "localDetailedObservation": "Same SE trip at station -44.55m relative to target way start; vehicles partly hide road paint; median and forward signal. No distinct arrow type confirmed.",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=1437228074814801"
+    },
+    {
+      "id": "1516571746734308",
+      "area": "south",
+      "role": "direct upstream turn+straight",
+      "sourceDate": "2026-04-23T10:36:44.088000Z",
+      "localXZ": [
+        601.1969,
+        722.8241
+      ],
+      "gpsLatLon": [
+        38.5676882964,
+        68.7930983305
+      ],
+      "headingDeg": 140.58845292051808,
+      "priorOriginalSHA256": "48e1535657f123e5ef8ac1bc1c57986d3774bde6084241cb22167654c1411a03",
+      "license": "CC BY-SA 4.0",
+      "knownPriorIndividualV59Review": false,
+      "newSourceDownload": false,
+      "localDetailedObservation": "At station -17.382m on prior connected way, large combined straight + LEFT branch unmistakably in leftmost lane, separate straight-like arrow in middle lane. Camera is traveling in leftmost lane by image but GPS lies near mapped axis; lane positions must use OSM three-lane geometry, not GPS offset.",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=1516571746734308"
+    },
+    {
+      "id": "1328163835828474",
+      "area": "south",
+      "role": "upstream post-arrow bracket",
+      "sourceDate": "2026-04-23T10:36:46.089000Z",
+      "localXZ": [
+        605.8724,
+        727.9453
+      ],
+      "gpsLatLon": [
+        38.5676421592,
+        68.7931519747
+      ],
+      "headingDeg": 140.7658057141137,
+      "priorOriginalSHA256": "7d076fabff22196a719a8a00bfccfcecaef9c13006f5266e22e5bb0493cf32f3",
+      "license": "CC BY-SA 4.0",
+      "knownPriorIndividualV59Review": false,
+      "newSourceDownload": false,
+      "localDetailedObservation": "Same SE sequence two seconds later, station -10.452m; arrow row has moved under/behind car hood, close green signal on median side. Supports prior arrow row near approach; not exact surveyed station.",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=1328163835828474"
+    },
+    {
+      "id": "1691306688552946",
+      "area": "south",
+      "role": "direct first target-row",
+      "sourceDate": "2026-04-23T10:36:49.089000Z",
+      "localXZ": [
+        619.4316,
+        744.7058
+      ],
+      "gpsLatLon": [
+        38.5674911645,
+        68.7933075428
+      ],
+      "headingDeg": 140.44123205534527,
+      "priorOriginalSHA256": "289842fb57e5a74b748bf1d62aa1fe72fabd4fe6e7eecceb708db2fba85f6149",
+      "license": "CC BY-SA 4.0",
+      "knownPriorIndividualV59Review": true,
+      "newSourceDownload": false,
+      "localDetailedObservation": "At station +11.101m, clear straight arrow head leftmost lane and straight-like arrow head adjacent middle lane; image rightward offset of middle head reflects perspective, not a confirmed right/left branch. Lower-left of first arrow may have branch hidden by hood, so safe straight-head representation only, not proven full symbol.",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=1691306688552946"
+    },
+    {
+      "id": "732374336568322",
+      "area": "south",
+      "role": "first target-row post-arrow bracket",
+      "sourceDate": "2026-04-23T10:36:50.091000Z",
+      "localXZ": [
+        624.5748,
+        750.2926
+      ],
+      "gpsLatLon": [
+        38.5674408329,
+        68.7933665514
+      ],
+      "headingDeg": 140.74064411272525,
+      "priorOriginalSHA256": "75e6502bc06af7ee953bb06fd65ea80bf5e3b5ef4fe7311922511bdbb4ce2ad6",
+      "license": "CC BY-SA 4.0",
+      "knownPriorIndividualV59Review": false,
+      "newSourceDownload": false,
+      "localDetailedObservation": "One second later, station +18.688m, near first arrow row now under/behind hood; another small farther marking visible. Supports target row station bracket and direction.",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=732374336568322"
+    },
+    {
+      "id": "1974131163976785",
+      "area": "south",
+      "role": "direct second head only",
+      "sourceDate": "2026-04-23T10:36:52.089000Z",
+      "localXZ": [
+        632.9909,
+        761.0007
+      ],
+      "gpsLatLon": [
+        38.5673443639,
+        68.7934631109
+      ],
+      "headingDeg": 142.04819830664258,
+      "priorOriginalSHA256": "c4c70d32f96af60483fa9bca80c3a8deea16ccdb8ae1e14fa115f6352f4754dd",
+      "license": "CC BY-SA 4.0",
+      "knownPriorIndividualV59Review": false,
+      "newSourceDownload": false,
+      "localDetailedObservation": "Station +32.298m, immediately before mapped signal/junction, large straight-pointing head in left lane near hood. Tail/possible turn branch and other lanes obscured. Optional lower-confidence second row; do not claim full shape.",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=1974131163976785"
+    },
+    {
+      "id": "717934571381183",
+      "area": "south",
+      "role": "second-row post-arrow bracket",
+      "sourceDate": "2026-04-23T10:36:53.090000Z",
+      "localXZ": [
+        636.2638,
+        765.1908
+      ],
+      "gpsLatLon": [
+        38.5673066151,
+        68.7935006618
+      ],
+      "headingDeg": 141.85673873760766,
+      "priorOriginalSHA256": "1bc227e271ccd7f54595634ca3661fb4f575c4bc6d9134e56bebf7cc2332845f",
+      "license": "CC BY-SA 4.0",
+      "knownPriorIndividualV59Review": false,
+      "newSourceDownload": false,
+      "localDetailedObservation": "Station +37.611m, same SE direction at signal approach; left marking now under/behind hood and forward traffic near junction. Supports proximity of second arrow, not exact position.",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=717934571381183"
+    },
+    {
+      "id": "1286834696912460",
+      "area": "south",
+      "role": "intersection context",
+      "sourceDate": "2026-04-23T10:36:54.090000Z",
+      "localXZ": [
+        639.5368,
+        768.9153
+      ],
+      "gpsLatLon": [
+        38.5672730606,
+        68.7935382128
+      ],
+      "headingDeg": 141.34907705734292,
+      "priorOriginalSHA256": "a800bbf11bb467aefa3a172139d9e41ad33f0eaff60c6bd2af78fb67af09418e",
+      "license": "CC BY-SA 4.0",
+      "knownPriorIndividualV59Review": false,
+      "newSourceDownload": false,
+      "localDetailedObservation": "Station +42.568m, after mapped signal node; traffic entering junction, paired guide dashes. No new definite arrow positions.",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=1286834696912460"
+    },
+    {
+      "id": "1881818512383849",
+      "area": "south",
+      "role": "downstream context",
+      "sourceDate": "2026-04-23T10:36:59.095000Z",
+      "localXZ": [
+        662.9149,
+        796.3838
+      ],
+      "gpsLatLon": [
+        38.5670255956,
+        68.7938064337
+      ],
+      "headingDeg": 140.19615645494594,
+      "priorOriginalSHA256": "800295be13993340072fbb91b71ef5fde393ba6cc3d40eab85235e032b00136a",
+      "license": "CC BY-SA 4.0",
+      "knownPriorIndividualV59Review": false,
+      "newSourceDownload": false,
+      "localDetailedObservation": "Station +78.638m, south-eastward avenue after junction with dense canopy. Not same arrow approach.",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=1881818512383849"
+    },
+    {
+      "id": "1252239423787712",
+      "area": "south",
+      "role": "opposite carriageway contextual",
+      "sourceDate": "2026-04-23T09:37:05.096000Z",
+      "localXZ": [
+        646.0792,
+        733.9949
+      ],
+      "gpsLatLon": [
+        38.5675876334,
+        68.7936133146
+      ],
+      "headingDeg": 319.8316723439627,
+      "priorOriginalSHA256": "ef022e83182f5a7d6434100a57a8e85e2f02f25adf76cc20d8d81f37918e7f14",
+      "license": "CC BY-SA 4.0",
+      "knownPriorIndividualV59Review": false,
+      "newSourceDownload": false,
+      "localDetailedObservation": "Opposite NW direction on geographically distinct one-way 23344851, median and signal; not the target SE arrow row.",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=1252239423787712"
+    },
+    {
+      "id": "1494288412099037",
+      "area": "south",
+      "role": "opposite carriageway contextual",
+      "sourceDate": "2026-04-23T09:37:04.097000Z",
+      "localXZ": [
+        651.6899,
+        740.5129
+      ],
+      "gpsLatLon": [
+        38.5675289132,
+        68.7936776876
+      ],
+      "headingDeg": 319.78607100247035,
+      "priorOriginalSHA256": "2004656f22d9298c79c9dccb30cf35e0b5827743d777f817d06337e08c32dd2c",
+      "license": "CC BY-SA 4.0",
+      "knownPriorIndividualV59Review": false,
+      "newSourceDownload": false,
+      "localDetailedObservation": "NW-facing three-way traffic lanes, visible paint/arrow at separate approach. Do not copy arrows to target from this opposite carriageway.",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=1494288412099037"
+    },
+    {
+      "id": "2480481309080347",
+      "area": "south",
+      "role": "opposite carriageway contextual",
+      "sourceDate": "2026-04-23T09:37:10.093000Z",
+      "localXZ": [
+        625.0393,
+        712.5792
+      ],
+      "gpsLatLon": [
+        38.5677805707,
+        68.7933719158
+      ],
+      "headingDeg": 319.5803838618241,
+      "priorOriginalSHA256": "3470f178fafbd1de3013037ccab32f9eb640f66862444b32edf3a9eef555842b",
+      "license": "CC BY-SA 4.0",
+      "knownPriorIndividualV59Review": false,
+      "newSourceDownload": false,
+      "localDetailedObservation": "NW-facing opposite side traffic and dense trees; no direct target-lane evidence.",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=2480481309080347"
+    },
+    {
+      "id": "2439275276545500",
+      "area": "south",
+      "role": "opposite carriageway contextual",
+      "sourceDate": "2026-04-23T09:37:11.092000Z",
+      "localXZ": [
+        622.7015,
+        709.3202
+      ],
+      "gpsLatLon": [
+        38.5678099307,
+        68.7933450937
+      ],
+      "headingDeg": 319.58978419455764,
+      "priorOriginalSHA256": "5287bc9235628aae0ee1f8c9710a8031b154137841be7eb1f0ba67ef056d9023",
+      "license": "CC BY-SA 4.0",
+      "knownPriorIndividualV59Review": false,
+      "newSourceDownload": false,
+      "localDetailedObservation": "NW-facing signal approach, opposite carriageway, tree-lined frontage. No SE arrow attribution.",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=2439275276545500"
+    },
+    {
+      "id": "1454638096413003",
+      "area": "south",
+      "role": "opposite carriageway contextual",
+      "sourceDate": "2026-04-23T09:37:01.093000Z",
+      "localXZ": [
+        669.9249,
+        763.3257
+      ],
+      "gpsLatLon": [
+        38.5673233923,
+        68.7938868999
+      ],
+      "headingDeg": 319.8486961636817,
+      "priorOriginalSHA256": "3059b90d4316ead8839e4ecc54665a37582553d57c95285c86a2b7b1659ab64d",
+      "license": "CC BY-SA 4.0",
+      "knownPriorIndividualV59Review": false,
+      "newSourceDownload": false,
+      "localDetailedObservation": "NW-facing opposite junction signals and overhead decorative wires. Do not place a signal at guessed position on SE road from this.",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=1454638096413003"
+    },
+    {
+      "id": "2430954207421291",
+      "area": "south",
+      "role": "opposite carriageway contextual",
+      "sourceDate": "2026-04-23T09:37:00.092000Z",
+      "localXZ": [
+        675.5357,
+        770.3092
+      ],
+      "gpsLatLon": [
+        38.5672604776,
+        68.793951273
+      ],
+      "headingDeg": 319.87985637073814,
+      "priorOriginalSHA256": "c120a286d344a411f785deb3caa4eaa01af7d689350ccf7ae29171aacf14940d",
+      "license": "CC BY-SA 4.0",
+      "knownPriorIndividualV59Review": false,
+      "newSourceDownload": false,
+      "localDetailedObservation": "NW direction junction channelization, opposite way/path. No direct target-lane evidence.",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=2430954207421291"
+    }
+  ],
+  "existingRuntimeVerified": [
+    {
+      "id": "953714054309572",
+      "version": 5.8,
+      "sha256": "17531a1acab9a083c457c13b1750d7be231750ce89d9499b9aff13de11e3a82f",
+      "camera": {
+        "position": [
+          113.1008,
+          7.735282,
+          -31.8508
+        ],
+        "fov": 53,
+        "yaw": 1.6110574962920214,
+        "pitch": 0
+      },
+      "size": [
+        1920,
+        1080
+      ],
+      "verified": true,
+      "observation": "Existing V5.8 actual image confirms visible defect. Core target: no close zebra, road represented only 6m, abrupt curb/ground gaps. South: two existing ordinary dashed lane separators, right-side traffic-signal mast already visible, no large arrows."
+    },
+    {
+      "id": "1691306688552946",
+      "version": 5.8,
+      "sha256": "fdf257fa045110f2771d3830c7f8a30ec5b4e87e0a52d6f963ef260b1a60183a",
+      "camera": {
+        "position": [
+          619.4316,
+          -3.591084572927378,
+          744.7058
+        ],
+        "fov": 53,
+        "yaw": -2.451161904923178,
+        "pitch": 0
+      },
+      "size": [
+        1920,
+        1080
+      ],
+      "verified": true,
+      "observation": "Existing V5.8 actual image confirms visible defect. Core target: no close zebra, road represented only 6m, abrupt curb/ground gaps. South: two existing ordinary dashed lane separators, right-side traffic-signal mast already visible, no large arrows."
+    }
+  ],
+  "scopeNote": "21 road-source observations, 19 supplementary entries not counted in cumulative individual total; not new original downloads."
+}

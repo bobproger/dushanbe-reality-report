@@ -1,0 +1,299 @@
+{
+  "pass": true,
+  "scope": "Final integrated V510 second visual iteration, six exactly matched actual V59→V510 native FHD app camera pairs: five approximate raw photo poses + one separately shifted aligned diagnostic. No provider pixels. Legacy camera raw inside mapped building not removed or silently adjusted.",
+  "finalEntrypointSHA256": "9f638aa5a344207e7eeb5377cb13a1e468943b7e8face4f25f0473fa9d6e34d7",
+  "staticAssetsPreserved": 1220,
+  "pairs": [
+    {
+      "category": "road",
+      "id": "v510-road-953714054309572",
+      "sourcePhotoID": "953714054309572",
+      "alignedDiagnostic": false,
+      "profile": "medium",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "sameExactAppCamera": true,
+      "camera": {
+        "position": [
+          113.1008,
+          7.735282,
+          -31.8508
+        ],
+        "fov": 53,
+        "yaw": 1.6110574962920214,
+        "pitch": 0
+      },
+      "sourcePoseLimit": "Original source GPS/heading, approximate eye height and uncalibrated source FOV/pitch. Identical absolute runtime pose before and after. Geometry/marking scales are inferred from current road and photograph; no survey or real-world road widening.",
+      "before": {
+        "filename": "v510-road-953714054309572.png",
+        "version": 5.9,
+        "sha256": "d6b619b97b4453542835ff77e7a533163abf78778ca71e4c33865a7d896c0492",
+        "buildFingerprint": "2bebbad6a59c4a26deeeb01abfef153b5432dd99ec36d74c36baba87bd200745",
+        "drawCalls": 1160,
+        "triangles": 2398555,
+        "activeTiles": 27,
+        "errors": [],
+        "failedRequests": [],
+        "sourceDirectory": "screenshots-v510-shared-before"
+      },
+      "after": {
+        "filename": "v510-road-953714054309572.png",
+        "version": "5.10",
+        "sha256": "2f18782087caa244619b34e888509d77ae3d6ab47e9634f3b9b0259e1e270624",
+        "buildFingerprint": "e6724acf13c033bc74f50d8fb9fc04e918a84dc83e767865964b5fee014d062e",
+        "drawCalls": 1161,
+        "triangles": 2398651,
+        "activeTiles": 27,
+        "errors": [],
+        "failedRequests": [],
+        "sourceDirectory": "screenshots-v510-final-combined"
+      }
+    },
+    {
+      "category": "road",
+      "id": "v510-road-1691306688552946",
+      "sourcePhotoID": "1691306688552946",
+      "alignedDiagnostic": false,
+      "profile": "medium",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "sameExactAppCamera": true,
+      "camera": {
+        "position": [
+          619.4316,
+          -3.591084572927378,
+          744.7058
+        ],
+        "fov": 53,
+        "yaw": -2.451161904923178,
+        "pitch": 0
+      },
+      "sourcePoseLimit": "Original source GPS/heading, approximate eye height and uncalibrated source FOV/pitch. Identical absolute runtime pose before and after. Geometry/marking scales are inferred from current road and photograph; no survey or real-world road widening.",
+      "before": {
+        "filename": "v510-road-1691306688552946.png",
+        "version": 5.9,
+        "sha256": "22a50a1cecac750b973d0454524522cc498aa27a5170cffae56feb2bd3f6198e",
+        "buildFingerprint": "2bebbad6a59c4a26deeeb01abfef153b5432dd99ec36d74c36baba87bd200745",
+        "drawCalls": 317,
+        "triangles": 819290,
+        "activeTiles": 18,
+        "errors": [],
+        "failedRequests": [],
+        "sourceDirectory": "screenshots-v510-shared-before"
+      },
+      "after": {
+        "filename": "v510-road-1691306688552946.png",
+        "version": "5.10",
+        "sha256": "23bc64b0f32d85f227e2cfd39b80165edf3078128afbdc8f34f15a6f57ec18a9",
+        "buildFingerprint": "e6724acf13c033bc74f50d8fb9fc04e918a84dc83e767865964b5fee014d062e",
+        "drawCalls": 318,
+        "triangles": 819389,
+        "activeTiles": 18,
+        "errors": [],
+        "failedRequests": [],
+        "sourceDirectory": "screenshots-v510-final-combined"
+      }
+    },
+    {
+      "category": "road",
+      "id": "v510-road-1516571746734308",
+      "sourcePhotoID": "1516571746734308",
+      "alignedDiagnostic": false,
+      "profile": "medium",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "sameExactAppCamera": true,
+      "camera": {
+        "position": [
+          601.1969,
+          -2.9532473444059466,
+          722.8241
+        ],
+        "fov": 53,
+        "yaw": -2.4537313937480785,
+        "pitch": 0
+      },
+      "sourcePoseLimit": "Original source GPS/heading, approximate eye height and uncalibrated source FOV/pitch. Identical absolute runtime pose before and after. Geometry/marking scales are inferred from current road and photograph; no survey or real-world road widening.",
+      "before": {
+        "filename": "v510-road-1516571746734308.png",
+        "version": 5.9,
+        "sha256": "a51c586f59166f449bd763fa86ab72de93ca2b19026ef517c4dfd78ea3f885bd",
+        "buildFingerprint": "2bebbad6a59c4a26deeeb01abfef153b5432dd99ec36d74c36baba87bd200745",
+        "drawCalls": 279,
+        "triangles": 788631,
+        "activeTiles": 18,
+        "errors": [],
+        "failedRequests": [],
+        "sourceDirectory": "screenshots-v510-shared-before"
+      },
+      "after": {
+        "filename": "v510-road-1516571746734308.png",
+        "version": "5.10",
+        "sha256": "0505f06e608d21ed1a51ba4727ecb15d36d4e671c56c6325ad2a83d855ca7469",
+        "buildFingerprint": "e6724acf13c033bc74f50d8fb9fc04e918a84dc83e767865964b5fee014d062e",
+        "drawCalls": 280,
+        "triangles": 788730,
+        "activeTiles": 18,
+        "errors": [],
+        "failedRequests": [],
+        "sourceDirectory": "screenshots-v510-final-combined"
+      }
+    },
+    {
+      "category": "civic",
+      "id": "v510-civic-1589787156046876",
+      "sourcePhotoID": "1589787156046876",
+      "alignedDiagnostic": false,
+      "profile": "medium",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "sameExactAppCamera": true,
+      "camera": {
+        "position": [
+          10.7237,
+          14.25941445024691,
+          -792.9932
+        ],
+        "fov": 53,
+        "yaw": -1.4049034989941116,
+        "pitch": 0
+      },
+      "sourcePoseLimit": "Exact app before/after; source pose/field of view not calibrated from street photograph.",
+      "before": {
+        "filename": "v510-civic-1589787156046876.png",
+        "version": 5.9,
+        "sha256": "066c7038e905d7ae26b89f82e478cd1729a878437c4fa30ade6c329619bca031",
+        "buildFingerprint": "2bebbad6a59c4a26deeeb01abfef153b5432dd99ec36d74c36baba87bd200745",
+        "drawCalls": 262,
+        "triangles": 703343,
+        "activeTiles": 24,
+        "errors": [],
+        "failedRequests": [],
+        "sourceDirectory": "screenshots-v510-shared-before"
+      },
+      "after": {
+        "filename": "v510-civic-1589787156046876.png",
+        "version": "5.10",
+        "sha256": "82930f4fa5b23ca6d9ccda461f8a50510c5b407e47b45797d2219ba8bb22ffa3",
+        "buildFingerprint": "e6724acf13c033bc74f50d8fb9fc04e918a84dc83e767865964b5fee014d062e",
+        "drawCalls": 270,
+        "triangles": 764949,
+        "activeTiles": 24,
+        "errors": [],
+        "failedRequests": [],
+        "sourceDirectory": "screenshots-v510-final-combined"
+      }
+    },
+    {
+      "category": "civic",
+      "id": "v510-civic-1672952907179662",
+      "sourcePhotoID": "1672952907179662",
+      "alignedDiagnostic": false,
+      "profile": "medium",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "sameExactAppCamera": true,
+      "camera": {
+        "position": [
+          51.3899,
+          13.723149407525147,
+          -767.8558
+        ],
+        "fov": 53,
+        "yaw": -1.4923980143332392,
+        "pitch": 0
+      },
+      "sourcePoseLimit": "Exact app before/after; source pose/field of view not calibrated from street photograph.",
+      "before": {
+        "filename": "v510-civic-1672952907179662.png",
+        "version": 5.9,
+        "sha256": "af484af431e6fbadb431e27ad980983bc22d6583336b4337e6dc5822ba090638",
+        "buildFingerprint": "2bebbad6a59c4a26deeeb01abfef153b5432dd99ec36d74c36baba87bd200745",
+        "drawCalls": 219,
+        "triangles": 589344,
+        "activeTiles": 25,
+        "errors": [],
+        "failedRequests": [],
+        "sourceDirectory": "screenshots-v510-shared-before"
+      },
+      "after": {
+        "filename": "v510-civic-1672952907179662.png",
+        "version": "5.10",
+        "sha256": "8018c9393f19cd2f227a882e5a115a2bcb910d6fb8c9ffa7fdd874651cb1bff6",
+        "buildFingerprint": "e6724acf13c033bc74f50d8fb9fc04e918a84dc83e767865964b5fee014d062e",
+        "drawCalls": 227,
+        "triangles": 650950,
+        "activeTiles": 25,
+        "errors": [],
+        "failedRequests": [],
+        "sourceDirectory": "screenshots-v510-final-combined"
+      }
+    },
+    {
+      "category": "civic",
+      "id": "v510-civic-aligned-1589787156046876",
+      "sourcePhotoID": "1589787156046876",
+      "alignedDiagnostic": true,
+      "profile": "medium",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "sameExactAppCamera": true,
+      "camera": {
+        "position": [
+          31.080962,
+          13.6173289482,
+          -792.623599
+        ],
+        "fov": 53,
+        "yaw": -1.4049034989941116,
+        "pitch": 0
+      },
+      "sourcePoseLimit": "Separate diagnostic projection 20.360617m from raw position inside a mapped building, not precise photo position; exact same camera between app versions.",
+      "before": {
+        "filename": "v510-civic-aligned-1589787156046876.png",
+        "version": 5.9,
+        "sha256": "9a07502848193427f86e85c4a6e2b956f709276a7bc2350a84f86267163df781",
+        "buildFingerprint": "16f1c257fa3ddf0e35e6943e7d8f620c4728a950740039832e952670e68d3b7d",
+        "drawCalls": 241,
+        "triangles": 657639,
+        "activeTiles": 23,
+        "errors": [],
+        "failedRequests": [],
+        "sourceDirectory": "screenshots-v510-aligned-before"
+      },
+      "after": {
+        "filename": "v510-civic-aligned-1589787156046876.png",
+        "version": "5.10",
+        "sha256": "73cd26485a6694b7723b98a96e175d9cb26979ac1baa1870974324d2f7675e94",
+        "buildFingerprint": "e6724acf13c033bc74f50d8fb9fc04e918a84dc83e767865964b5fee014d062e",
+        "drawCalls": 249,
+        "triangles": 719245,
+        "activeTiles": 24,
+        "errors": [],
+        "failedRequests": [],
+        "sourceDirectory": "screenshots-v510-final-combined"
+      }
+    }
+  ],
+  "renderer": "ANGLE SwiftShader MEDIUM CPU, not Android FPS",
+  "verifiedNativeImages": 12,
+  "verifiedUniqueHashes": 12,
+  "verifiedMontageMaxMAE": 2.1794296553497943,
+  "actualComparisonPairs": {
+    "road": 3,
+    "civic": 3
+  },
+  "finalBuildFingerprint": "e6724acf13c033bc74f50d8fb9fc04e918a84dc83e767865964b5fee014d062e"
+}

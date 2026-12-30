@@ -1,0 +1,75 @@
+{
+  "goalOriginalHashes": 5000,
+  "verifiedOriginalHashes": 2338,
+  "kartaViewUnique": 1012,
+  "mapillaryBulkUnique": 1315,
+  "mapillaryIndependentUnique": 11,
+  "uniqueOriginalsScreened": 1747,
+  "individualDetailed": 193,
+  "newIndividualFromPreviouslyScreened": 40,
+  "newIndependentV59PhotoComparisons": 21,
+  "newDetailedCivicSources": 19,
+  "supplementaryRoadContextNotCounted": 19,
+  "provisionalNoVerifiedOriginalHashExcluded": 17,
+  "newProviderRequests": 0,
+  "mapAreaSqM": 5000000,
+  "spatialCells": 192,
+  "staticAssetsByteIdentical": 1220,
+  "independentOtherStaticPathsIdentical": 1219,
+  "tileFilesByteIdentical": 384,
+  "finalNativeAppPairs": 6,
+  "finalNativeAppUniqueSHA256": 12,
+  "finalBundleSHA256": "9f638aa5a344207e7eeb5377cb13a1e468943b7e8face4f25f0473fa9d6e34d7",
+  "isolatedOptimization": {
+    "runtime": "13/13",
+    "cpu": "7/7",
+    "southCalls": [
+      1243,
+      1053
+    ],
+    "southTriangles": 1924344,
+    "eastCalls": [
+      1088,
+      944
+    ],
+    "eastTriangles": 1193547,
+    "changedRGBPixels": 0,
+    "actualBuffer": [
+      544,
+      306
+    ]
+  },
+  "finalCombinedSouth": {
+    "calls": [
+      1244,
+      1054
+    ],
+    "triangles": 1924440,
+    "changedRGBPixels": 0
+  },
+  "finalStrictRegression": "15/16",
+  "finalRegressionPass": false,
+  "legacyNorth": {
+    "exactPNG": true,
+    "nearTiles": [
+      7,
+      7
+    ],
+    "far": [
+      9,
+      10
+    ],
+    "drawCalls": [
+      186,
+      190
+    ],
+    "triangles": [
+      357740,
+      358722
+    ],
+    "diagnosis": "Prior route via ramp vs current via arc; old far tile hysteresis, not exact replay"
+  },
+  "finalRegressionSHA256": "f59e9b28b679fb72b17f4767d1253599421b723b0fd60570be750e91715b9c45",
+  "nativePhoneTested": false,
+  "webStatus": "V5.10 verified local, no public deployment claim"
+}

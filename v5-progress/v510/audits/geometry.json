@@ -1,0 +1,428 @@
+{
+  "architecture": {
+    "schema": "v510-photo-led-public-exterior-audit/1",
+    "osmWay": "1092558959",
+    "retainedHeightM": 44.15,
+    "scope": "CPU-only actual callbacks, no Android performance or survey claims",
+    "manifestSHA256": "4b5cd1338ea8847d17baeb17dd6331cb665d4b6633664c1dc585191ae7052c0d",
+    "previousSourceSHA256": "fd835a4cebb1415828d44584b9fb1329670b66ab832e42cefe6b0f677780db7c",
+    "newSourceSHA256": "a616c0def7c453669aa81a5bf6095b679fc4d64b161e607c08c28c76c9de04a6",
+    "details": {
+      "near": {
+        "uniqueSourceIDs": 1839,
+        "targetFragments": 1,
+        "planAreaSqM": 909.3449043978035,
+        "oldTriangles": 8368,
+        "newTriangles": 31866,
+        "invalid": 0,
+        "unchangedActualSampleIDs": 60,
+        "otherIDsByConstruction": "Direct return addV59Building",
+        "tiles": [
+          {
+            "tile": "r01c07",
+            "inputFootprint": [
+              [
+                [
+                  144.26788,
+                  -838.84013
+                ],
+                [
+                  119.87905,
+                  -839.21716
+                ],
+                [
+                  119.30452,
+                  -801.94083
+                ],
+                [
+                  143.69347,
+                  -801.5638
+                ]
+              ]
+            ],
+            "retainedEstimate": 44.15,
+            "before": {
+              "tri": 8368,
+              "invalid": 0,
+              "degenerate": 0,
+              "faces": 4189,
+              "minY": -0.13,
+              "maxY": 48.34,
+              "extentXZ": [
+                119.09403043790597,
+                -839.9147784751447,
+                144.45729831756196,
+                -801.3559453290576
+              ],
+              "roofProjectedAreaM2": 980.3241655012432,
+              "kinds": {
+                "facadeFlatRoof": 62,
+                "facadeStone": 1828,
+                "wall": 4608,
+                "glass": 866,
+                "metal": 1004
+              }
+            },
+            "after": {
+              "tri": 31866,
+              "invalid": 0,
+              "degenerate": 0,
+              "faces": 14495,
+              "minY": -0.26,
+              "maxY": 44.15,
+              "extentXZ": [
+                116.10097688953971,
+                -839.7065608052951,
+                144.75728254122166,
+                -801.0743991920438
+              ],
+              "roofProjectedAreaM2": 909.3333204553292,
+              "kinds": {
+                "facadeFlatRoof": 11,
+                "v510CivicStone": 9164,
+                "v510CivicTrim": 17426,
+                "v510CivicFrame": 1890,
+                "v510CivicGlass": 3375
+              }
+            },
+            "slopingGrade": {
+              "tri": 31866,
+              "invalid": 0,
+              "degenerate": 0,
+              "faces": 14495,
+              "minY": 8.061313599999998,
+              "maxY": 53.174380799999994,
+              "extentXZ": [
+                116.10097688953971,
+                -839.7065608052951,
+                144.75728254122166,
+                -801.0743991920438
+              ],
+              "roofProjectedAreaM2": 909.3333204553292,
+              "kinds": {
+                "facadeFlatRoof": 11,
+                "v510CivicStone": 9164,
+                "v510CivicTrim": 17426,
+                "v510CivicFrame": 1890,
+                "v510CivicGlass": 3375
+              }
+            }
+          }
+        ]
+      },
+      "far": {
+        "uniqueSourceIDs": 1836,
+        "targetFragments": 1,
+        "planAreaSqM": 909.3449043978035,
+        "oldTriangles": 58,
+        "newTriangles": 11269,
+        "invalid": 0,
+        "unchangedActualSampleIDs": 60,
+        "otherIDsByConstruction": "Direct return addV59Building",
+        "tiles": [
+          {
+            "tile": "r01c07",
+            "inputFootprint": [
+              [
+                [
+                  144.26788,
+                  -838.84013
+                ],
+                [
+                  119.87905,
+                  -839.21716
+                ],
+                [
+                  119.30452,
+                  -801.94083
+                ],
+                [
+                  143.69347,
+                  -801.5638
+                ]
+              ]
+            ],
+            "retainedEstimate": 44.15,
+            "before": {
+              "tri": 58,
+              "invalid": 0,
+              "degenerate": 0,
+              "faces": 30,
+              "minY": -0.13,
+              "maxY": 48.34,
+              "extentXZ": [
+                119.30452,
+                -839.21716,
+                144.26788,
+                -801.5638
+              ],
+              "roofProjectedAreaM2": 938.3868243977997,
+              "kinds": {
+                "facadeFlatRoof": 22,
+                "facadeStone": 28,
+                "facadeLod": 8
+              }
+            },
+            "after": {
+              "tri": 11269,
+              "invalid": 0,
+              "degenerate": 0,
+              "faces": 5142,
+              "minY": -0.26,
+              "maxY": 44.15,
+              "extentXZ": [
+                116.10097688953971,
+                -839.7065608052951,
+                144.75728254122166,
+                -801.0743991920438
+              ],
+              "roofProjectedAreaM2": 909.3333204553292,
+              "kinds": {
+                "facadeFlatRoof": 11,
+                "v510CivicStone": 5228,
+                "v510CivicTrim": 4118,
+                "v510CivicFrame": 906,
+                "v510CivicGlass": 1006
+              }
+            },
+            "slopingGrade": {
+              "tri": 11269,
+              "invalid": 0,
+              "degenerate": 0,
+              "faces": 5142,
+              "minY": 8.061313599999998,
+              "maxY": 53.174380799999994,
+              "extentXZ": [
+                116.10097688953971,
+                -839.7065608052951,
+                144.75728254122166,
+                -801.0743991920438
+              ],
+              "roofProjectedAreaM2": 909.3333204553292,
+              "kinds": {
+                "facadeFlatRoof": 11,
+                "v510CivicStone": 5228,
+                "v510CivicTrim": 4118,
+                "v510CivicFrame": 906,
+                "v510CivicGlass": 1006
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "roadPaint": {
+    "pass": true,
+    "core": {
+      "maxActualSurfaceLiftErrorM": 4.145469934043605e-7,
+      "minNormalY": 0.9982895255088806,
+      "stats": {
+        "crossingNode": 4747731181,
+        "road": 1434925360,
+        "footway": 1392878423,
+        "center": [
+          106.924,
+          -31.96
+        ],
+        "sourceId": "953714054309572",
+        "actualRenderedRoadWidthM": 6,
+        "observedPhotoWidth": "Wider multi-lane roadway, exact current measured width unavailable; do not widen map or paint outside rendered asphalt.",
+        "estimatedCrossingLengthM": 3.3,
+        "stripes": 10,
+        "stripeWidthM": 0.51,
+        "gapM": 0.05,
+        "estimatedNotSurveyed": true,
+        "triangleCount": 96,
+        "paintedAreaM2": 16.828027807551962,
+        "desiredAreaM2": 16.828027807550598,
+        "assignedMarks": 10,
+        "marks": [
+          {
+            "id": "tehron-zebra-1",
+            "kind": "yellow",
+            "road": "1434925360",
+            "source": [
+              "953714054309572"
+            ],
+            "desiredAreaM2": 1.6828027807550825,
+            "paintedAreaM2": 1.6828027807550825,
+            "triangleCount": 6
+          },
+          {
+            "id": "tehron-zebra-2",
+            "kind": "white",
+            "road": "1434925360",
+            "source": [
+              "953714054309572"
+            ],
+            "desiredAreaM2": 1.6828027807550825,
+            "paintedAreaM2": 1.6828027807550825,
+            "triangleCount": 10
+          },
+          {
+            "id": "tehron-zebra-3",
+            "kind": "yellow",
+            "road": "1434925360",
+            "source": [
+              "953714054309572"
+            ],
+            "desiredAreaM2": 1.6828027807548551,
+            "paintedAreaM2": 1.6828027807555372,
+            "triangleCount": 10
+          },
+          {
+            "id": "tehron-zebra-4",
+            "kind": "white",
+            "road": "1434925360",
+            "source": [
+              "953714054309572"
+            ],
+            "desiredAreaM2": 1.6828027807550825,
+            "paintedAreaM2": 1.6828027807546277,
+            "triangleCount": 10
+          },
+          {
+            "id": "tehron-zebra-5",
+            "kind": "yellow",
+            "road": "1434925360",
+            "source": [
+              "953714054309572"
+            ],
+            "desiredAreaM2": 1.6828027807550825,
+            "paintedAreaM2": 1.6828027807553099,
+            "triangleCount": 14
+          },
+          {
+            "id": "tehron-zebra-6",
+            "kind": "white",
+            "road": "1434925360",
+            "source": [
+              "953714054309572"
+            ],
+            "desiredAreaM2": 1.6828027807550825,
+            "paintedAreaM2": 1.6828027807553099,
+            "triangleCount": 14
+          },
+          {
+            "id": "tehron-zebra-7",
+            "kind": "yellow",
+            "road": "1434925360",
+            "source": [
+              "953714054309572"
+            ],
+            "desiredAreaM2": 1.6828027807550825,
+            "paintedAreaM2": 1.6828027807553099,
+            "triangleCount": 10
+          },
+          {
+            "id": "tehron-zebra-8",
+            "kind": "white",
+            "road": "1434925360",
+            "source": [
+              "953714054309572"
+            ],
+            "desiredAreaM2": 1.6828027807548551,
+            "paintedAreaM2": 1.6828027807553099,
+            "triangleCount": 10
+          },
+          {
+            "id": "tehron-zebra-9",
+            "kind": "yellow",
+            "road": "1434925360",
+            "source": [
+              "953714054309572"
+            ],
+            "desiredAreaM2": 1.6828027807550825,
+            "paintedAreaM2": 1.6828027807553099,
+            "triangleCount": 6
+          },
+          {
+            "id": "tehron-zebra-10",
+            "kind": "white",
+            "road": "1434925360",
+            "source": [
+              "953714054309572"
+            ],
+            "desiredAreaM2": 1.6828027807553099,
+            "paintedAreaM2": 1.6828027807550825,
+            "triangleCount": 6
+          }
+        ],
+        "outOfAsphaltM2": 0,
+        "maxSurfaceLiftM": 0.006,
+        "priorPaintOverlapM2": 0,
+        "failure": null
+      }
+    },
+    "outer": {
+      "maxActualSurfaceLiftErrorM": 2.667829275323358e-7,
+      "minNormalY": 0.9994454383850098,
+      "stats": {
+        "triangleCount": 99,
+        "paintedAreaM2": 5.313399999926332,
+        "desiredAreaM2": 5.31339999998454,
+        "assignedMarks": 4,
+        "marks": [
+          {
+            "id": "rudaki-upstream-left-combined",
+            "kind": "white",
+            "road": "592240468",
+            "source": [
+              "1516571746734308"
+            ],
+            "desiredAreaM2": 1.7760999999882188,
+            "paintedAreaM2": 1.7760999999882188,
+            "triangleCount": 54
+          },
+          {
+            "id": "rudaki-upstream-middle-straight",
+            "kind": "white",
+            "road": "592240468",
+            "source": [
+              "1516571746734308"
+            ],
+            "desiredAreaM2": 1.1790999999793712,
+            "paintedAreaM2": 1.1790999999793712,
+            "triangleCount": 11
+          },
+          {
+            "id": "rudaki-approach-left-straight",
+            "kind": "white",
+            "road": "1595889008",
+            "source": [
+              "1691306688552946",
+              "732374336568322"
+            ],
+            "desiredAreaM2": 1.179100000008475,
+            "paintedAreaM2": 1.1790999999793712,
+            "triangleCount": 15
+          },
+          {
+            "id": "rudaki-approach-middle-straight",
+            "kind": "white",
+            "road": "1595889008",
+            "source": [
+              "1691306688552946",
+              "732374336568322"
+            ],
+            "desiredAreaM2": 1.179100000008475,
+            "paintedAreaM2": 1.1790999999793712,
+            "triangleCount": 19
+          }
+        ],
+        "outOfAsphaltM2": 0,
+        "maxSurfaceLiftM": 0.006,
+        "priorPaintOverlapM2": 0,
+        "failure": null
+      }
+    },
+    "changedTiles": [
+      "r11c10"
+    ],
+    "sourceMutations": 0,
+    "farArrowMeshCount": 0,
+    "exactSurfaceContact": "verified every paint vertex against the same actual rendered road triangle Y with 6mm bias; no previous paint overlap",
+    "notes": "All coordinates/dimensions photo-informed and approximate; zebra clipped to existing narrow 6m road representation, no new signal or road geometry."
+  }
+}
