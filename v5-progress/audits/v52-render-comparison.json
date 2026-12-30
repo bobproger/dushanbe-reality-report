@@ -1,0 +1,36 @@
+{
+  "scope": "Real renderer captured at same approximate road-aligned camera positions (not calibrated against camera lens). No generated images. Local V5.2 draft.",
+  "pairs": [
+    {
+      "id": "v52-inspect-1718488252818528-road-aligned",
+      "samePose": true,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "different": true,
+      "pixelLumaDifferenceGt5Fraction": 0.07550636574074074,
+      "beforeSHA256": "f292ec92d32306e0ab752819ad1e1f42539f2f6487519276ec21462958969077",
+      "afterSHA256": "1cf2136f5941976e6b497fd91a4da8139d19bd1f9c9ddb1e16a6974cc5a1adda",
+      "beforeVersion": 5.1,
+      "afterVersion": 5.2,
+      "noCaptureErrors": true
+    },
+    {
+      "id": "v52-inspect-1836311727792383-road-aligned",
+      "samePose": true,
+      "dimensions": [
+        1920,
+        1080
+      ],
+      "different": true,
+      "pixelLumaDifferenceGt5Fraction": 0.03214940200617284,
+      "beforeSHA256": "5f22e14309ca79b485b0b0db25c04ddc6c5fa8ad26b5d14fc5c2b688c79786b8",
+      "afterSHA256": "43d1e712ea921f08ad8e04dd0cfa70b64bb65cdc28d72b4e3f894130f4316316",
+      "beforeVersion": 5.1,
+      "afterVersion": 5.2,
+      "noCaptureErrors": true
+    }
+  ],
+  "allPass": true
+}

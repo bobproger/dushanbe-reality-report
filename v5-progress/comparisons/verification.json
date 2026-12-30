@@ -1,0 +1,816 @@
+{
+  "scope": "Actual Three.js runtime comparisons only. No source-photo pixels; all input PNG captures are recorded native 1920x1080. Before/after camera equality is within virtual scene, not calibrated source-photo pose. V52 original PNG bytes absent in this checkout; previously audited contact sheet and capture metadata verified. V53-V56 original file SHA and PNG integrity independently rechecked.",
+  "versions": [
+    {
+      "version": 5.2,
+      "previousVersion": 5.1,
+      "pairs": [
+        {
+          "frameID": "v52-inspect-1718488252818528-road-aligned",
+          "sourcePhotoID": "1718488252818528",
+          "sourceLink": "https://www.mapillary.com/app/?pKey=1718488252818528",
+          "technicalView": false,
+          "sameVirtualCamera": true,
+          "originalPngBytesRechecked": false,
+          "before": {
+            "originalPngSHA256": "f292ec92d32306e0ab752819ad1e1f42539f2f6487519276ec21462958969077",
+            "version": 5.1,
+            "buildFingerprint": "4fdfae3b3192f55adfe098ef0caa2287606105ef045e9cb7ef3d199d726891ec",
+            "actualCamera": {
+              "position": [
+                -1014.3129,
+                -6,
+                -1018.7274686450552
+              ],
+              "fov": 53,
+              "yaw": -1.5026887939513776,
+              "pitch": 0
+            },
+            "nativeSize": [
+              1920,
+              1080
+            ],
+            "status": "PASS",
+            "drawCalls": 112,
+            "triangles": 597946
+          },
+          "after": {
+            "originalPngSHA256": "1cf2136f5941976e6b497fd91a4da8139d19bd1f9c9ddb1e16a6974cc5a1adda",
+            "version": 5.2,
+            "buildFingerprint": "0750a3665c4d5a82eb4c2ecba6ab0c07d1f1df3eb44c4c64f3ae92ef481a436b",
+            "actualCamera": {
+              "position": [
+                -1014.3129,
+                -6,
+                -1018.7274686450552
+              ],
+              "fov": 53,
+              "yaw": -1.5026887939513776,
+              "pitch": 0
+            },
+            "nativeSize": [
+              1920,
+              1080
+            ],
+            "status": "PASS",
+            "drawCalls": 118,
+            "triangles": 620962
+          }
+        },
+        {
+          "frameID": "v52-inspect-1836311727792383-road-aligned",
+          "sourcePhotoID": "1836311727792383",
+          "sourceLink": "https://www.mapillary.com/app/?pKey=1836311727792383",
+          "technicalView": false,
+          "sameVirtualCamera": true,
+          "originalPngBytesRechecked": false,
+          "before": {
+            "originalPngSHA256": "5f22e14309ca79b485b0b0db25c04ddc6c5fa8ad26b5d14fc5c2b688c79786b8",
+            "version": 5.1,
+            "buildFingerprint": "4fdfae3b3192f55adfe098ef0caa2287606105ef045e9cb7ef3d199d726891ec",
+            "actualCamera": {
+              "position": [
+                -1032.0725,
+                -6,
+                -1031.790192420158
+              ],
+              "fov": 53,
+              "yaw": -4.6703518025408775,
+              "pitch": 0
+            },
+            "nativeSize": [
+              1920,
+              1080
+            ],
+            "status": "PASS",
+            "drawCalls": 35,
+            "triangles": 460502
+          },
+          "after": {
+            "originalPngSHA256": "43d1e712ea921f08ad8e04dd0cfa70b64bb65cdc28d72b4e3f894130f4316316",
+            "version": 5.2,
+            "buildFingerprint": "0750a3665c4d5a82eb4c2ecba6ab0c07d1f1df3eb44c4c64f3ae92ef481a436b",
+            "actualCamera": {
+              "position": [
+                -1032.0725,
+                -6,
+                -1031.790192420158
+              ],
+              "fov": 53,
+              "yaw": -4.6703518025408775,
+              "pitch": 0
+            },
+            "nativeSize": [
+              1920,
+              1080
+            ],
+            "status": "PASS",
+            "drawCalls": 41,
+            "triangles": 483518
+          }
+        }
+      ],
+      "pairCount": 2,
+      "comparisonSheet": "v52-comparison.jpg",
+      "sheetSize": [
+        1920,
+        1150
+      ],
+      "sheetBytes": 452337,
+      "sheetSHA256": "b98b497c942cd30ee846c5c2ba9a886ad46cdd4f49c6e243843af98b9ca2267e",
+      "publishedStatus": "local draft only",
+      "sourceAuditPass": true
+    },
+    {
+      "version": 5.3,
+      "previousVersion": 5.2,
+      "pairs": [
+        {
+          "frameID": "v53-reference-1018512410563860",
+          "sourcePhotoID": "1018512410563860",
+          "sourceLink": "https://www.mapillary.com/app/?pKey=1018512410563860",
+          "technicalView": false,
+          "sameVirtualCamera": true,
+          "originalPngBytesRechecked": true,
+          "before": {
+            "originalPngSHA256": "a95f3138367b27414a891b1f5fd739c4ba3130b408e26f98f821fd6a99078d90",
+            "version": 5.2,
+            "buildFingerprint": "a2e922dcaa4174ea9fcb18e80cf652904d965c334619bed9a93a57c7e17428e4",
+            "actualCamera": {
+              "position": [
+                -963.833,
+                -5.093517413470607,
+                -1016.25
+              ],
+              "fov": 53,
+              "yaw": -1.4960180549083208,
+              "pitch": 0
+            },
+            "nativeSize": [
+              1920,
+              1080
+            ],
+            "status": "PASS",
+            "drawCalls": 76,
+            "triangles": 418410
+          },
+          "after": {
+            "originalPngSHA256": "023946b7153a0240895f8a136e6a2438f0573abee529a97f48a26a73cb976472",
+            "version": 5.3,
+            "buildFingerprint": "36f58c76b006e62aeb255a0d435481161b3076655326a44ce06b9472a838b583",
+            "actualCamera": {
+              "position": [
+                -963.833,
+                -5.093517413470607,
+                -1016.25
+              ],
+              "fov": 53,
+              "yaw": -1.4960180549083208,
+              "pitch": 0
+            },
+            "nativeSize": [
+              1920,
+              1080
+            ],
+            "status": "PASS",
+            "drawCalls": 80,
+            "triangles": 432410
+          }
+        },
+        {
+          "frameID": "v53-reference-1022501923563019",
+          "sourcePhotoID": "1022501923563019",
+          "sourceLink": "https://www.mapillary.com/app/?pKey=1022501923563019",
+          "technicalView": false,
+          "sameVirtualCamera": true,
+          "originalPngBytesRechecked": true,
+          "before": {
+            "originalPngSHA256": "25b1f62e64aea466965a7a7ccd06810967bc9ba52fe3c73f8e785ec56d2150b4",
+            "version": 5.2,
+            "buildFingerprint": "a2e922dcaa4174ea9fcb18e80cf652904d965c334619bed9a93a57c7e17428e4",
+            "actualCamera": {
+              "position": [
+                -904.001,
+                -7.712353563873352,
+                -1026
+              ],
+              "fov": 53,
+              "yaw": -4.641856050932089,
+              "pitch": 0
+            },
+            "nativeSize": [
+              1920,
+              1080
+            ],
+            "status": "PASS",
+            "drawCalls": 41,
+            "triangles": 382761
+          },
+          "after": {
+            "originalPngSHA256": "80f04ae6c2f7f2b1214532f6f7cd68a3fe85319500a96538c9b5cc8fdf34627e",
+            "version": 5.3,
+            "buildFingerprint": "36f58c76b006e62aeb255a0d435481161b3076655326a44ce06b9472a838b583",
+            "actualCamera": {
+              "position": [
+                -904.001,
+                -7.712353563873352,
+                -1026
+              ],
+              "fov": 53,
+              "yaw": -4.641856050932089,
+              "pitch": 0
+            },
+            "nativeSize": [
+              1920,
+              1080
+            ],
+            "status": "PASS",
+            "drawCalls": 45,
+            "triangles": 396761
+          }
+        }
+      ],
+      "pairCount": 2,
+      "comparisonSheet": "v53-comparison.jpg",
+      "sheetSize": [
+        1920,
+        1180
+      ],
+      "sheetBytes": 674597,
+      "sheetSHA256": "557283e568d3398acc4d65a760ede50268bf2cc6d0bcce523bc511d7ac1d266c",
+      "publishedStatus": "local draft only",
+      "sourceAuditPass": true
+    },
+    {
+      "version": 5.4,
+      "previousVersion": 5.3,
+      "pairs": [
+        {
+          "frameID": "v54-telecom-2197233991025417",
+          "sourcePhotoID": "2197233991025417",
+          "sourceLink": "https://www.mapillary.com/app/?pKey=2197233991025417",
+          "technicalView": false,
+          "sameVirtualCamera": true,
+          "originalPngBytesRechecked": true,
+          "before": {
+            "originalPngSHA256": "860f5c7935c6e7d28120dd9dcb63ac3aa62b58b1a45b0535fcdbe068354d501e",
+            "version": 5.3,
+            "buildFingerprint": "36f58c76b006e62aeb255a0d435481161b3076655326a44ce06b9472a838b583",
+            "actualCamera": {
+              "position": [
+                23.814,
+                3.628569999999999,
+                -24.867
+              ],
+              "fov": 53,
+              "yaw": -3.3086886024204305,
+              "pitch": 0.2
+            },
+            "nativeSize": [
+              1920,
+              1080
+            ],
+            "status": "PASS",
+            "drawCalls": 540,
+            "triangles": 785735
+          },
+          "after": {
+            "originalPngSHA256": "7154381d8590571dcf282213ebfdd77838a3acb22a06c6ba52a1e12c6a7e7f25",
+            "version": 5.4,
+            "buildFingerprint": "987bd445d10cad5386621ce98991ea6d46c373c0fb9252aa230508ab48172b36",
+            "actualCamera": {
+              "position": [
+                23.814,
+                3.628569999999999,
+                -24.867
+              ],
+              "fov": 53,
+              "yaw": -3.3086886024204305,
+              "pitch": 0.2
+            },
+            "nativeSize": [
+              1920,
+              1080
+            ],
+            "status": "PASS",
+            "drawCalls": 547,
+            "triangles": 799393
+          }
+        },
+        {
+          "frameID": "v54-telecom-1851906415448753",
+          "sourcePhotoID": "1851906415448753",
+          "sourceLink": "https://www.mapillary.com/app/?pKey=1851906415448753",
+          "technicalView": false,
+          "sameVirtualCamera": true,
+          "originalPngBytesRechecked": true,
+          "before": {
+            "originalPngSHA256": "effc78cf474ca41ad8339dae975df4a0e06dfe7a79ac7a15a61cc644ada97185",
+            "version": 5.3,
+            "buildFingerprint": "36f58c76b006e62aeb255a0d435481161b3076655326a44ce06b9472a838b583",
+            "actualCamera": {
+              "position": [
+                25.216,
+                3.3156999999999996,
+                -6.245
+              ],
+              "fov": 53,
+              "yaw": -2.9368725155423,
+              "pitch": 0.25
+            },
+            "nativeSize": [
+              1920,
+              1080
+            ],
+            "status": "PASS",
+            "drawCalls": 479,
+            "triangles": 573932
+          },
+          "after": {
+            "originalPngSHA256": "18d9a6572cedb11e1c0b61f81bdb9e588347cde6104232ebe527d415b5ea2f8b",
+            "version": 5.4,
+            "buildFingerprint": "987bd445d10cad5386621ce98991ea6d46c373c0fb9252aa230508ab48172b36",
+            "actualCamera": {
+              "position": [
+                25.216,
+                3.3156999999999996,
+                -6.245
+              ],
+              "fov": 53,
+              "yaw": -2.9368725155423,
+              "pitch": 0.25
+            },
+            "nativeSize": [
+              1920,
+              1080
+            ],
+            "status": "PASS",
+            "drawCalls": 485,
+            "triangles": 591836
+          }
+        },
+        {
+          "frameID": "v54-telecom-2022514638615365",
+          "sourcePhotoID": "2022514638615365",
+          "sourceLink": "https://www.mapillary.com/app/?pKey=2022514638615365",
+          "technicalView": false,
+          "sameVirtualCamera": true,
+          "originalPngBytesRechecked": true,
+          "before": {
+            "originalPngSHA256": "00eff872a2ed1fd441d659de3f5e3a8685dedd9b44ffd65cf1cd139133e35ee5",
+            "version": 5.3,
+            "buildFingerprint": "36f58c76b006e62aeb255a0d435481161b3076655326a44ce06b9472a838b583",
+            "actualCamera": {
+              "position": [
+                30.359,
+                3.5015399999999985,
+                18.43
+              ],
+              "fov": 53,
+              "yaw": -2.8507744026737063,
+              "pitch": 0.32
+            },
+            "nativeSize": [
+              1920,
+              1080
+            ],
+            "status": "PASS",
+            "drawCalls": 457,
+            "triangles": 616466
+          },
+          "after": {
+            "originalPngSHA256": "0104f314b48b1ea0375892278f006d6815f1c4f44165a118efedd5ce2c068371",
+            "version": 5.4,
+            "buildFingerprint": "987bd445d10cad5386621ce98991ea6d46c373c0fb9252aa230508ab48172b36",
+            "actualCamera": {
+              "position": [
+                30.359,
+                3.5015399999999985,
+                18.43
+              ],
+              "fov": 53,
+              "yaw": -2.8507744026737063,
+              "pitch": 0.32
+            },
+            "nativeSize": [
+              1920,
+              1080
+            ],
+            "status": "PASS",
+            "drawCalls": 461,
+            "triangles": 635500
+          }
+        }
+      ],
+      "pairCount": 3,
+      "comparisonSheet": "v54-comparison.jpg",
+      "sheetSize": [
+        1920,
+        1770
+      ],
+      "sheetBytes": 1118314,
+      "sheetSHA256": "294162eef67cdfc107901b57a0a094e2739b5adbc8e8d9a969939f3fe757309c",
+      "publishedStatus": "local draft only",
+      "sourceAuditPass": true
+    },
+    {
+      "version": 5.5,
+      "previousVersion": 5.4,
+      "pairs": [
+        {
+          "frameID": "v55-rudaki-4270139466534575",
+          "sourcePhotoID": "4270139466534575",
+          "sourceLink": "https://www.mapillary.com/app/?pKey=4270139466534575",
+          "technicalView": false,
+          "sameVirtualCamera": true,
+          "originalPngBytesRechecked": true,
+          "before": {
+            "originalPngSHA256": "256fc84bd1cb6c863ae81be773c54a5c84f99d266104b4a3a30b0b87abd2a585",
+            "version": 5.4,
+            "buildFingerprint": "987bd445d10cad5386621ce98991ea6d46c373c0fb9252aa230508ab48172b36",
+            "actualCamera": {
+              "position": [
+                23.814,
+                3.5063000000000004,
+                -19.28
+              ],
+              "fov": 53,
+              "yaw": -3.073752482208855,
+              "pitch": -0.055
+            },
+            "nativeSize": [
+              1920,
+              1080
+            ],
+            "status": "PASS",
+            "drawCalls": 514,
+            "triangles": 733758
+          },
+          "after": {
+            "originalPngSHA256": "16614638c554f9eb2ff7b384b86efbd0afc65c1c40f1f3021faabc799c802aea",
+            "version": 5.5,
+            "buildFingerprint": "3441e61005aefcb9157539f829ece58b16dc301940e92b419518a0ccf52fe100",
+            "actualCamera": {
+              "position": [
+                23.814,
+                3.5063000000000004,
+                -19.28
+              ],
+              "fov": 53,
+              "yaw": -3.073752482208855,
+              "pitch": -0.055
+            },
+            "nativeSize": [
+              1920,
+              1080
+            ],
+            "status": "PASS",
+            "drawCalls": 515,
+            "triangles": 734243
+          }
+        },
+        {
+          "frameID": "v55-rudaki-1851906415448753",
+          "sourcePhotoID": "1851906415448753",
+          "sourceLink": "https://www.mapillary.com/app/?pKey=1851906415448753",
+          "technicalView": false,
+          "sameVirtualCamera": true,
+          "originalPngBytesRechecked": true,
+          "before": {
+            "originalPngSHA256": "0b941b208bf98293507b9cc0039c4b7fd9e65439b567e55d212955db64f60e0c",
+            "version": 5.4,
+            "buildFingerprint": "987bd445d10cad5386621ce98991ea6d46c373c0fb9252aa230508ab48172b36",
+            "actualCamera": {
+              "position": [
+                25.216,
+                3.3156999999999996,
+                -6.245
+              ],
+              "fov": 53,
+              "yaw": -2.9368725155423,
+              "pitch": -0.055
+            },
+            "nativeSize": [
+              1920,
+              1080
+            ],
+            "status": "PASS",
+            "drawCalls": 485,
+            "triangles": 594251
+          },
+          "after": {
+            "originalPngSHA256": "62f198413705b68dd7f3ffc21119410c3938f04fbdeabe436abf6c967bc3268b",
+            "version": 5.5,
+            "buildFingerprint": "3441e61005aefcb9157539f829ece58b16dc301940e92b419518a0ccf52fe100",
+            "actualCamera": {
+              "position": [
+                25.216,
+                3.3156999999999996,
+                -6.245
+              ],
+              "fov": 53,
+              "yaw": -2.9368725155423,
+              "pitch": -0.055
+            },
+            "nativeSize": [
+              1920,
+              1080
+            ],
+            "status": "PASS",
+            "drawCalls": 486,
+            "triangles": 594736
+          }
+        },
+        {
+          "frameID": "v55-rudaki-2167979970639672",
+          "sourcePhotoID": "2167979970639672",
+          "sourceLink": "https://www.mapillary.com/app/?pKey=2167979970639672",
+          "technicalView": false,
+          "sameVirtualCamera": true,
+          "originalPngBytesRechecked": true,
+          "before": {
+            "originalPngSHA256": "fe1c163cc8af3dae2137b546e6b049ab49afc470b47b7545abdbc412a91e0e7b",
+            "version": 5.4,
+            "buildFingerprint": "987bd445d10cad5386621ce98991ea6d46c373c0fb9252aa230508ab48172b36",
+            "actualCamera": {
+              "position": [
+                28.489,
+                3.389339999999999,
+                10.515
+              ],
+              "fov": 53,
+              "yaw": -2.884479181328015,
+              "pitch": -0.055
+            },
+            "nativeSize": [
+              1920,
+              1080
+            ],
+            "status": "PASS",
+            "drawCalls": 461,
+            "triangles": 623156
+          },
+          "after": {
+            "originalPngSHA256": "d3121f811e91ab94f89495f64e0edb291678e0e67fd29cbae5f674c7b2564a6e",
+            "version": 5.5,
+            "buildFingerprint": "3441e61005aefcb9157539f829ece58b16dc301940e92b419518a0ccf52fe100",
+            "actualCamera": {
+              "position": [
+                28.489,
+                3.389339999999999,
+                10.515
+              ],
+              "fov": 53,
+              "yaw": -2.884479181328015,
+              "pitch": -0.055
+            },
+            "nativeSize": [
+              1920,
+              1080
+            ],
+            "status": "PASS",
+            "drawCalls": 462,
+            "triangles": 623641
+          }
+        },
+        {
+          "frameID": "v55-asphalt-inspection-close",
+          "sourcePhotoID": null,
+          "sourceLink": null,
+          "technicalView": true,
+          "sameVirtualCamera": true,
+          "originalPngBytesRechecked": true,
+          "before": {
+            "originalPngSHA256": "5bb9fbef4a6c5c6fc3b14e2de261c3a90a6b6b8394c83e4cfaf89d6c68a547ca",
+            "version": 5.4,
+            "buildFingerprint": "987bd445d10cad5386621ce98991ea6d46c373c0fb9252aa230508ab48172b36",
+            "actualCamera": {
+              "position": [
+                25.5,
+                2.199,
+                -11.2
+              ],
+              "fov": 53,
+              "yaw": -3.05,
+              "pitch": -0.55
+            },
+            "nativeSize": [
+              1920,
+              1080
+            ],
+            "status": "PASS",
+            "drawCalls": 300,
+            "triangles": 538328
+          },
+          "after": {
+            "originalPngSHA256": "4151b6842c5181bffd1786cb4f5454de4ba532b7f12d43e9a961927370e37533",
+            "version": 5.5,
+            "buildFingerprint": "3441e61005aefcb9157539f829ece58b16dc301940e92b419518a0ccf52fe100",
+            "actualCamera": {
+              "position": [
+                25.5,
+                2.199,
+                -11.2
+              ],
+              "fov": 53,
+              "yaw": -3.05,
+              "pitch": -0.55
+            },
+            "nativeSize": [
+              1920,
+              1080
+            ],
+            "status": "PASS",
+            "drawCalls": 301,
+            "triangles": 538813
+          }
+        }
+      ],
+      "pairCount": 4,
+      "comparisonSheet": "v55-comparison.jpg",
+      "sheetSize": [
+        1920,
+        2360
+      ],
+      "sheetBytes": 1229334,
+      "sheetSHA256": "d112e39b1d7175da2325ce642c72387f0221bd37668cef0620cf86456a4ecd1c",
+      "publishedStatus": "local draft only",
+      "sourceAuditPass": true
+    },
+    {
+      "version": 5.6,
+      "previousVersion": 5.5,
+      "pairs": [
+        {
+          "frameID": "v56-rudaki-trees-1302720251831759",
+          "sourcePhotoID": "1302720251831759",
+          "sourceLink": "https://www.mapillary.com/app/?pKey=1302720251831759",
+          "technicalView": false,
+          "sameVirtualCamera": true,
+          "originalPngBytesRechecked": true,
+          "before": {
+            "originalPngSHA256": "4fefc0bc0ee48e0045560ed65d92cf29df19eb494c5da91250794229ea480a27",
+            "version": 5.5,
+            "buildFingerprint": "3441e61005aefcb9157539f829ece58b16dc301940e92b419518a0ccf52fe100",
+            "actualCamera": {
+              "position": [
+                277.663,
+                -0.06924858060551298,
+                340.131
+              ],
+              "fov": 53,
+              "yaw": -2.427056098667901,
+              "pitch": 0
+            },
+            "nativeSize": [
+              1920,
+              1080
+            ],
+            "status": "PASS",
+            "drawCalls": 195,
+            "triangles": 527129
+          },
+          "after": {
+            "originalPngSHA256": "3f3517936d57899b993842809b2e992a5f2aab1c241e16e482c899508fb968aa",
+            "version": 5.6,
+            "buildFingerprint": "61667ae93b3dc35ddf87433d84d1e5b119a6ba38b7db48fbb98c416ef88aab0f",
+            "actualCamera": {
+              "position": [
+                277.663,
+                -0.06924858060551298,
+                340.131
+              ],
+              "fov": 53,
+              "yaw": -2.427056098667901,
+              "pitch": 0
+            },
+            "nativeSize": [
+              1920,
+              1080
+            ],
+            "status": "PASS",
+            "drawCalls": 193,
+            "triangles": 476017
+          }
+        },
+        {
+          "frameID": "v56-rudaki-trees-1624228485461011",
+          "sourcePhotoID": "1624228485461011",
+          "sourceLink": "https://www.mapillary.com/app/?pKey=1624228485461011",
+          "technicalView": false,
+          "sameVirtualCamera": true,
+          "originalPngBytesRechecked": true,
+          "before": {
+            "originalPngSHA256": "4dd01ee98484915357abd9efd10cd95bb6a6e29aea088665ba33ce3e82bcbb38",
+            "version": 5.5,
+            "buildFingerprint": "3441e61005aefcb9157539f829ece58b16dc301940e92b419518a0ccf52fe100",
+            "actualCamera": {
+              "position": [
+                298.234,
+                0.7636765912544127,
+                364.34
+              ],
+              "fov": 53,
+              "yaw": -2.4295469598782424,
+              "pitch": 0
+            },
+            "nativeSize": [
+              1920,
+              1080
+            ],
+            "status": "PASS",
+            "drawCalls": 181,
+            "triangles": 443245
+          },
+          "after": {
+            "originalPngSHA256": "21b24ac02144fad9cbf0059c21e887a9578d6b18b66d55c92df0cd5d17aebc72",
+            "version": 5.6,
+            "buildFingerprint": "61667ae93b3dc35ddf87433d84d1e5b119a6ba38b7db48fbb98c416ef88aab0f",
+            "actualCamera": {
+              "position": [
+                298.234,
+                0.7636765912544127,
+                364.34
+              ],
+              "fov": 53,
+              "yaw": -2.4295469598782424,
+              "pitch": 0
+            },
+            "nativeSize": [
+              1920,
+              1080
+            ],
+            "status": "PASS",
+            "drawCalls": 178,
+            "triangles": 393835
+          }
+        },
+        {
+          "frameID": "v56-rudaki-trees-1645530820086189",
+          "sourcePhotoID": "1645530820086189",
+          "sourceLink": "https://www.mapillary.com/app/?pKey=1645530820086189",
+          "technicalView": false,
+          "sameVirtualCamera": true,
+          "originalPngBytesRechecked": true,
+          "before": {
+            "originalPngSHA256": "43e5abde9bb5f760220fe6ed2312eef4fef6387a856806308e054a567de7f87e",
+            "version": 5.5,
+            "buildFingerprint": "3441e61005aefcb9157539f829ece58b16dc301940e92b419518a0ccf52fe100",
+            "actualCamera": {
+              "position": [
+                323.012,
+                0.7742104049268816,
+                394.136
+              ],
+              "fov": 53,
+              "yaw": -2.432635694792122,
+              "pitch": 0
+            },
+            "nativeSize": [
+              1920,
+              1080
+            ],
+            "status": "PASS",
+            "drawCalls": 187,
+            "triangles": 543258
+          },
+          "after": {
+            "originalPngSHA256": "eac7c91bf2651d1ae8e3bb5a505cc74bb489e3e2b2ac17dc06467f2ef3b99917",
+            "version": 5.6,
+            "buildFingerprint": "61667ae93b3dc35ddf87433d84d1e5b119a6ba38b7db48fbb98c416ef88aab0f",
+            "actualCamera": {
+              "position": [
+                323.012,
+                0.7742104049268816,
+                394.136
+              ],
+              "fov": 53,
+              "yaw": -2.432635694792122,
+              "pitch": 0
+            },
+            "nativeSize": [
+              1920,
+              1080
+            ],
+            "status": "PASS",
+            "drawCalls": 184,
+            "triangles": 503521
+          }
+        }
+      ],
+      "pairCount": 3,
+      "comparisonSheet": "v56-comparison.jpg",
+      "sheetSize": [
+        1920,
+        1770
+      ],
+      "sheetBytes": 1248584,
+      "sheetSHA256": "d3f541576703cff8835ab822e8af9f65feb106549f483e64313385582d6283fd",
+      "publishedStatus": "local draft only",
+      "sourceAuditPass": true
+    }
+  ],
+  "originalPngFilesRechecked": 24,
+  "distinctOriginalPngSHA256Rechecked": 24,
+  "totalPairs": 14
+}

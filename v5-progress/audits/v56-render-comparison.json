@@ -1,0 +1,393 @@
+{
+  "scope": "Native WebGL2 software render; identical camera pairs; no phone FPS claim",
+  "pass": true,
+  "pairs": [
+    {
+      "id": "v56-rudaki-trees-1302720251831759",
+      "sourcePhotoID": "1302720251831759",
+      "sameCamera": true,
+      "before": {
+        "position": [
+          277.663,
+          -0.06924858060551298,
+          340.131
+        ],
+        "camera": {
+          "position": [
+            277.663,
+            -0.06924858060551298,
+            340.131
+          ],
+          "fov": 53,
+          "yaw": -2.427056098667901,
+          "pitch": 0
+        },
+        "sha": "4fefc0bc0ee48e0045560ed65d92cf29df19eb494c5da91250794229ea480a27",
+        "width": 1920,
+        "height": 1080,
+        "status": "PASS",
+        "triangles": 527129,
+        "calls": 195,
+        "groundV4": {
+          "satellite": "Copernicus Sentinel-2, 10m apparent color only",
+          "classMask": "OSM + Sentinel-2 + ESA WorldCover, classified; not surveyed individual placement",
+          "worldBounds": [
+            -1118.033988749895,
+            -1118.033988749895,
+            1118.033988749895,
+            1118.033988749895
+          ],
+          "dimensions": [
+            512,
+            512
+          ],
+          "contactAO": "actual footprints / canopy distance, indirect diffuse only",
+          "loadedTreeModels": [
+            "tree4_lod2_optimized",
+            "pineMedium_lod2_optimized",
+            "tree3_lod2_optimized"
+          ],
+          "failed": [],
+          "nearTreeCaps": {
+            "low": 7,
+            "medium": 14,
+            "high": 24,
+            "ultra": 36
+          },
+          "nearTreeDistances": {
+            "low": 25,
+            "medium": 43,
+            "high": 58,
+            "ultra": 76
+          }
+        },
+        "errors": [],
+        "failedRequests": [],
+        "visualVersion": 5.5
+      },
+      "after": {
+        "position": [
+          277.663,
+          -0.06924858060551298,
+          340.131
+        ],
+        "camera": {
+          "position": [
+            277.663,
+            -0.06924858060551298,
+            340.131
+          ],
+          "fov": 53,
+          "yaw": -2.427056098667901,
+          "pitch": 0
+        },
+        "sha": "3f3517936d57899b993842809b2e992a5f2aab1c241e16e482c899508fb968aa",
+        "width": 1920,
+        "height": 1080,
+        "status": "PASS",
+        "triangles": 476017,
+        "calls": 193,
+        "groundV4": {
+          "satellite": "Copernicus Sentinel-2, 10m apparent color only",
+          "classMask": "OSM + Sentinel-2 + ESA WorldCover, classified; not surveyed individual placement",
+          "worldBounds": [
+            -1118.033988749895,
+            -1118.033988749895,
+            1118.033988749895,
+            1118.033988749895
+          ],
+          "dimensions": [
+            512,
+            512
+          ],
+          "contactAO": "actual footprints / canopy distance, indirect diffuse only",
+          "loadedTreeModels": [
+            "tree4_lod2_optimized",
+            "pineMedium_lod2_optimized",
+            "tree3_lod2_optimized",
+            "V56-derived-tree3"
+          ],
+          "failed": [],
+          "mature56": {
+            "enabled": true,
+            "barkLoaded": true,
+            "barkFailure": null
+          },
+          "nearTreeCaps": {
+            "low": 7,
+            "medium": 14,
+            "high": 24,
+            "ultra": 36
+          },
+          "nearTreeDistances": {
+            "low": 25,
+            "medium": 43,
+            "high": 58,
+            "ultra": 76
+          }
+        },
+        "errors": [],
+        "failedRequests": [],
+        "visualVersion": 5.6
+      }
+    },
+    {
+      "id": "v56-rudaki-trees-1624228485461011",
+      "sourcePhotoID": "1624228485461011",
+      "sameCamera": true,
+      "before": {
+        "position": [
+          298.234,
+          0.7636765912544127,
+          364.34
+        ],
+        "camera": {
+          "position": [
+            298.234,
+            0.7636765912544127,
+            364.34
+          ],
+          "fov": 53,
+          "yaw": -2.4295469598782424,
+          "pitch": 0
+        },
+        "sha": "4dd01ee98484915357abd9efd10cd95bb6a6e29aea088665ba33ce3e82bcbb38",
+        "width": 1920,
+        "height": 1080,
+        "status": "PASS",
+        "triangles": 443245,
+        "calls": 181,
+        "groundV4": {
+          "satellite": "Copernicus Sentinel-2, 10m apparent color only",
+          "classMask": "OSM + Sentinel-2 + ESA WorldCover, classified; not surveyed individual placement",
+          "worldBounds": [
+            -1118.033988749895,
+            -1118.033988749895,
+            1118.033988749895,
+            1118.033988749895
+          ],
+          "dimensions": [
+            512,
+            512
+          ],
+          "contactAO": "actual footprints / canopy distance, indirect diffuse only",
+          "loadedTreeModels": [
+            "tree4_lod2_optimized",
+            "pineMedium_lod2_optimized",
+            "tree3_lod2_optimized"
+          ],
+          "failed": [],
+          "nearTreeCaps": {
+            "low": 7,
+            "medium": 14,
+            "high": 24,
+            "ultra": 36
+          },
+          "nearTreeDistances": {
+            "low": 25,
+            "medium": 43,
+            "high": 58,
+            "ultra": 76
+          }
+        },
+        "errors": [],
+        "failedRequests": [],
+        "visualVersion": 5.5
+      },
+      "after": {
+        "position": [
+          298.234,
+          0.7636765912544127,
+          364.34
+        ],
+        "camera": {
+          "position": [
+            298.234,
+            0.7636765912544127,
+            364.34
+          ],
+          "fov": 53,
+          "yaw": -2.4295469598782424,
+          "pitch": 0
+        },
+        "sha": "21b24ac02144fad9cbf0059c21e887a9578d6b18b66d55c92df0cd5d17aebc72",
+        "width": 1920,
+        "height": 1080,
+        "status": "PASS",
+        "triangles": 393835,
+        "calls": 178,
+        "groundV4": {
+          "satellite": "Copernicus Sentinel-2, 10m apparent color only",
+          "classMask": "OSM + Sentinel-2 + ESA WorldCover, classified; not surveyed individual placement",
+          "worldBounds": [
+            -1118.033988749895,
+            -1118.033988749895,
+            1118.033988749895,
+            1118.033988749895
+          ],
+          "dimensions": [
+            512,
+            512
+          ],
+          "contactAO": "actual footprints / canopy distance, indirect diffuse only",
+          "loadedTreeModels": [
+            "tree4_lod2_optimized",
+            "pineMedium_lod2_optimized",
+            "tree3_lod2_optimized",
+            "V56-derived-tree3"
+          ],
+          "failed": [],
+          "mature56": {
+            "enabled": true,
+            "barkLoaded": true,
+            "barkFailure": null
+          },
+          "nearTreeCaps": {
+            "low": 7,
+            "medium": 14,
+            "high": 24,
+            "ultra": 36
+          },
+          "nearTreeDistances": {
+            "low": 25,
+            "medium": 43,
+            "high": 58,
+            "ultra": 76
+          }
+        },
+        "errors": [],
+        "failedRequests": [],
+        "visualVersion": 5.6
+      }
+    },
+    {
+      "id": "v56-rudaki-trees-1645530820086189",
+      "sourcePhotoID": "1645530820086189",
+      "sameCamera": true,
+      "before": {
+        "position": [
+          323.012,
+          0.7742104049268816,
+          394.136
+        ],
+        "camera": {
+          "position": [
+            323.012,
+            0.7742104049268816,
+            394.136
+          ],
+          "fov": 53,
+          "yaw": -2.432635694792122,
+          "pitch": 0
+        },
+        "sha": "43e5abde9bb5f760220fe6ed2312eef4fef6387a856806308e054a567de7f87e",
+        "width": 1920,
+        "height": 1080,
+        "status": "PASS",
+        "triangles": 543258,
+        "calls": 187,
+        "groundV4": {
+          "satellite": "Copernicus Sentinel-2, 10m apparent color only",
+          "classMask": "OSM + Sentinel-2 + ESA WorldCover, classified; not surveyed individual placement",
+          "worldBounds": [
+            -1118.033988749895,
+            -1118.033988749895,
+            1118.033988749895,
+            1118.033988749895
+          ],
+          "dimensions": [
+            512,
+            512
+          ],
+          "contactAO": "actual footprints / canopy distance, indirect diffuse only",
+          "loadedTreeModels": [
+            "tree4_lod2_optimized",
+            "pineMedium_lod2_optimized",
+            "tree3_lod2_optimized"
+          ],
+          "failed": [],
+          "nearTreeCaps": {
+            "low": 7,
+            "medium": 14,
+            "high": 24,
+            "ultra": 36
+          },
+          "nearTreeDistances": {
+            "low": 25,
+            "medium": 43,
+            "high": 58,
+            "ultra": 76
+          }
+        },
+        "errors": [],
+        "failedRequests": [],
+        "visualVersion": 5.5
+      },
+      "after": {
+        "position": [
+          323.012,
+          0.7742104049268816,
+          394.136
+        ],
+        "camera": {
+          "position": [
+            323.012,
+            0.7742104049268816,
+            394.136
+          ],
+          "fov": 53,
+          "yaw": -2.432635694792122,
+          "pitch": 0
+        },
+        "sha": "eac7c91bf2651d1ae8e3bb5a505cc74bb489e3e2b2ac17dc06467f2ef3b99917",
+        "width": 1920,
+        "height": 1080,
+        "status": "PASS",
+        "triangles": 503521,
+        "calls": 184,
+        "groundV4": {
+          "satellite": "Copernicus Sentinel-2, 10m apparent color only",
+          "classMask": "OSM + Sentinel-2 + ESA WorldCover, classified; not surveyed individual placement",
+          "worldBounds": [
+            -1118.033988749895,
+            -1118.033988749895,
+            1118.033988749895,
+            1118.033988749895
+          ],
+          "dimensions": [
+            512,
+            512
+          ],
+          "contactAO": "actual footprints / canopy distance, indirect diffuse only",
+          "loadedTreeModels": [
+            "tree4_lod2_optimized",
+            "pineMedium_lod2_optimized",
+            "tree3_lod2_optimized",
+            "V56-derived-tree3"
+          ],
+          "failed": [],
+          "mature56": {
+            "enabled": true,
+            "barkLoaded": true,
+            "barkFailure": null
+          },
+          "nearTreeCaps": {
+            "low": 7,
+            "medium": 14,
+            "high": 24,
+            "ultra": 36
+          },
+          "nearTreeDistances": {
+            "low": 25,
+            "medium": 43,
+            "high": 58,
+            "ultra": 76
+          }
+        },
+        "errors": [],
+        "failedRequests": [],
+        "visualVersion": 5.6
+      }
+    }
+  ]
+}

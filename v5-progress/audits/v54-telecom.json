@@ -1,0 +1,615 @@
+{
+  "scope": "Actual CPU architecture factory, approximate public facade, no surveyed height claim",
+  "targetIDs": [
+    "1069549958",
+    "1069549959",
+    "1069549960",
+    "1069827450"
+  ],
+  "buildings": 23,
+  "checks": {
+    "finite": true,
+    "footprintCountPreserved": true,
+    "positionsPreserved": true,
+    "cityInputUnchanged": true,
+    "unrelatedBuildingsIdenticalGeometry": true,
+    "targetAllChanged": true,
+    "farBatchLimit": true
+  },
+  "details": [
+    {
+      "id": "1069549958",
+      "before": [
+        {
+          "triangles": 11200,
+          "drawCalls": 8,
+          "materialNames": [
+            "civic-stone",
+            "glass-blue",
+            "glass-blue-2",
+            "slate-mullion",
+            "glass-dark",
+            "civic-trim",
+            "roof",
+            "dome-blue"
+          ],
+          "bounds": [
+            -15.74337387084961,
+            11.381999969482422,
+            -16.41809844970703,
+            15.714591979980469,
+            99.4800033569336,
+            16.538053512573242
+          ],
+          "sha256": "32eadb31609f01a38607707fb0622740981c96f77c284f5eb8dd00671dabed7c"
+        },
+        {
+          "triangles": 11200,
+          "drawCalls": 8,
+          "materialNames": [
+            "civic-stone",
+            "glass-blue",
+            "glass-blue-2",
+            "slate-mullion",
+            "glass-dark",
+            "civic-trim",
+            "roof",
+            "dome-blue"
+          ],
+          "bounds": [
+            -15.74337387084961,
+            11.381999969482422,
+            -16.41809844970703,
+            15.714591979980469,
+            99.4800033569336,
+            16.538053512573242
+          ],
+          "sha256": "32eadb31609f01a38607707fb0622740981c96f77c284f5eb8dd00671dabed7c"
+        },
+        {
+          "triangles": 592,
+          "drawCalls": 5,
+          "materialNames": [
+            "civic-stone",
+            "glass-blue",
+            "civic-trim",
+            "roof",
+            "dome-blue"
+          ],
+          "bounds": [
+            -15.74337387084961,
+            11.399999618530273,
+            -16.41809844970703,
+            15.714591979980469,
+            99.4800033569336,
+            16.538053512573242
+          ],
+          "sha256": "b49dc5b24a2ccf3d8f5f08a15da354c2e330d98354c348f0801c00ae85ac24de"
+        }
+      ],
+      "after": [
+        {
+          "triangles": 10280,
+          "drawCalls": 8,
+          "materialNames": [
+            "telecom54-limestone",
+            "telecom54-glass",
+            "telecom54-glass2",
+            "slate-mullion",
+            "glass-dark",
+            "telecom54-trim",
+            "roof",
+            "dome-blue"
+          ],
+          "bounds": [
+            -15.74337387084961,
+            11.381999969482422,
+            -16.41809844970703,
+            15.714591979980469,
+            99.4800033569336,
+            16.538053512573242
+          ],
+          "sha256": "b939bc5a774b9e6f7304a901392bcff77d5e455c0467acdd6363b0b31a541712"
+        },
+        {
+          "triangles": 10280,
+          "drawCalls": 8,
+          "materialNames": [
+            "telecom54-limestone",
+            "telecom54-glass",
+            "telecom54-glass2",
+            "slate-mullion",
+            "glass-dark",
+            "telecom54-trim",
+            "roof",
+            "dome-blue"
+          ],
+          "bounds": [
+            -15.74337387084961,
+            11.381999969482422,
+            -16.41809844970703,
+            15.714591979980469,
+            99.4800033569336,
+            16.538053512573242
+          ],
+          "sha256": "b939bc5a774b9e6f7304a901392bcff77d5e455c0467acdd6363b0b31a541712"
+        },
+        {
+          "triangles": 4576,
+          "drawCalls": 8,
+          "materialNames": [
+            "telecom54-limestone",
+            "telecom54-glass",
+            "telecom54-spandrel",
+            "telecom54-glass2",
+            "glass-dark",
+            "telecom54-trim",
+            "roof",
+            "dome-blue"
+          ],
+          "bounds": [
+            -15.74337387084961,
+            11.399999618530273,
+            -16.41809844970703,
+            15.714591979980469,
+            99.4800033569336,
+            16.538053512573242
+          ],
+          "sha256": "bc1a25751c769a75d1fab9866c3a07fab7a1ccf8f00d72fee47593c91eb44a61"
+        }
+      ]
+    },
+    {
+      "id": "1069549959",
+      "before": [
+        {
+          "triangles": 11198,
+          "drawCalls": 8,
+          "materialNames": [
+            "civic-stone",
+            "glass-blue",
+            "glass-blue-2",
+            "slate-mullion",
+            "glass-dark",
+            "civic-trim",
+            "roof",
+            "dome-blue"
+          ],
+          "bounds": [
+            -15.99222469329834,
+            11.381999969482422,
+            -16.224929809570312,
+            16.390247344970703,
+            99.4800033569336,
+            16.210674285888672
+          ],
+          "sha256": "054cad5e42663afc75f59402044e006e5a174dd06dd24f795c55b93418321bce"
+        },
+        {
+          "triangles": 11198,
+          "drawCalls": 8,
+          "materialNames": [
+            "civic-stone",
+            "glass-blue",
+            "glass-blue-2",
+            "slate-mullion",
+            "glass-dark",
+            "civic-trim",
+            "roof",
+            "dome-blue"
+          ],
+          "bounds": [
+            -15.99222469329834,
+            11.381999969482422,
+            -16.224929809570312,
+            16.390247344970703,
+            99.4800033569336,
+            16.210674285888672
+          ],
+          "sha256": "054cad5e42663afc75f59402044e006e5a174dd06dd24f795c55b93418321bce"
+        },
+        {
+          "triangles": 592,
+          "drawCalls": 5,
+          "materialNames": [
+            "civic-stone",
+            "glass-blue",
+            "civic-trim",
+            "roof",
+            "dome-blue"
+          ],
+          "bounds": [
+            -15.99222469329834,
+            11.399999618530273,
+            -16.224929809570312,
+            16.390247344970703,
+            99.4800033569336,
+            16.210674285888672
+          ],
+          "sha256": "37843db7d09c69780d2adb42234ac3dcbcfd2c02c67aaa4e46541fbbdbd842d3"
+        }
+      ],
+      "after": [
+        {
+          "triangles": 10278,
+          "drawCalls": 8,
+          "materialNames": [
+            "telecom54-limestone",
+            "telecom54-glass",
+            "telecom54-glass2",
+            "slate-mullion",
+            "glass-dark",
+            "telecom54-trim",
+            "roof",
+            "dome-blue"
+          ],
+          "bounds": [
+            -15.99222469329834,
+            11.381999969482422,
+            -16.224929809570312,
+            16.390247344970703,
+            99.4800033569336,
+            16.210674285888672
+          ],
+          "sha256": "b19f699281fb95e195f7cbef65ae73d7713b69fd5583f17e7fd778bca5237265"
+        },
+        {
+          "triangles": 10278,
+          "drawCalls": 8,
+          "materialNames": [
+            "telecom54-limestone",
+            "telecom54-glass",
+            "telecom54-glass2",
+            "slate-mullion",
+            "glass-dark",
+            "telecom54-trim",
+            "roof",
+            "dome-blue"
+          ],
+          "bounds": [
+            -15.99222469329834,
+            11.381999969482422,
+            -16.224929809570312,
+            16.390247344970703,
+            99.4800033569336,
+            16.210674285888672
+          ],
+          "sha256": "b19f699281fb95e195f7cbef65ae73d7713b69fd5583f17e7fd778bca5237265"
+        },
+        {
+          "triangles": 4574,
+          "drawCalls": 8,
+          "materialNames": [
+            "telecom54-limestone",
+            "telecom54-glass",
+            "telecom54-spandrel",
+            "telecom54-glass2",
+            "glass-dark",
+            "telecom54-trim",
+            "roof",
+            "dome-blue"
+          ],
+          "bounds": [
+            -15.99222469329834,
+            11.399999618530273,
+            -16.224929809570312,
+            16.390247344970703,
+            99.4800033569336,
+            16.210674285888672
+          ],
+          "sha256": "92c23f0c4b6b59d13443d1cdb26a304370dc4053109f1ed3190703e95a43226f"
+        }
+      ]
+    },
+    {
+      "id": "1069549960",
+      "before": [
+        {
+          "triangles": 16760,
+          "drawCalls": 8,
+          "materialNames": [
+            "civic-stone",
+            "glass-blue",
+            "glass-blue-2",
+            "slate-mullion",
+            "glass-dark",
+            "civic-trim",
+            "roof",
+            "dome-blue"
+          ],
+          "bounds": [
+            -15.703720092773438,
+            11.381999969482422,
+            -18.8234806060791,
+            15.305949211120605,
+            114.68000030517578,
+            18.455299377441406
+          ],
+          "sha256": "de60173abc8ff97c402f8f0899e39c2004d8d98b3cecfc05207d3c780b583694"
+        },
+        {
+          "triangles": 16760,
+          "drawCalls": 8,
+          "materialNames": [
+            "civic-stone",
+            "glass-blue",
+            "glass-blue-2",
+            "slate-mullion",
+            "glass-dark",
+            "civic-trim",
+            "roof",
+            "dome-blue"
+          ],
+          "bounds": [
+            -15.703720092773438,
+            11.381999969482422,
+            -18.8234806060791,
+            15.305949211120605,
+            114.68000030517578,
+            18.455299377441406
+          ],
+          "sha256": "de60173abc8ff97c402f8f0899e39c2004d8d98b3cecfc05207d3c780b583694"
+        },
+        {
+          "triangles": 1116,
+          "drawCalls": 5,
+          "materialNames": [
+            "civic-stone",
+            "glass-blue",
+            "civic-trim",
+            "roof",
+            "dome-blue"
+          ],
+          "bounds": [
+            -15.703720092773438,
+            11.399999618530273,
+            -18.8234806060791,
+            15.305949211120605,
+            114.68000030517578,
+            18.455299377441406
+          ],
+          "sha256": "95b86348a4526af9f8f473aefec5b365b6ed514fd5a1846ab86e92858a5d3ee5"
+        }
+      ],
+      "after": [
+        {
+          "triangles": 15032,
+          "drawCalls": 8,
+          "materialNames": [
+            "telecom54-limestone",
+            "telecom54-glass",
+            "telecom54-glass2",
+            "slate-mullion",
+            "glass-dark",
+            "telecom54-trim",
+            "roof",
+            "dome-blue"
+          ],
+          "bounds": [
+            -15.703720092773438,
+            11.381999969482422,
+            -18.8234806060791,
+            15.305949211120605,
+            114.68000030517578,
+            18.455299377441406
+          ],
+          "sha256": "4730f067f12a3a59141fd32f430f475372dc34b1951b3e9228f3c209a6c303da"
+        },
+        {
+          "triangles": 15032,
+          "drawCalls": 8,
+          "materialNames": [
+            "telecom54-limestone",
+            "telecom54-glass",
+            "telecom54-glass2",
+            "slate-mullion",
+            "glass-dark",
+            "telecom54-trim",
+            "roof",
+            "dome-blue"
+          ],
+          "bounds": [
+            -15.703720092773438,
+            11.381999969482422,
+            -18.8234806060791,
+            15.305949211120605,
+            114.68000030517578,
+            18.455299377441406
+          ],
+          "sha256": "4730f067f12a3a59141fd32f430f475372dc34b1951b3e9228f3c209a6c303da"
+        },
+        {
+          "triangles": 6392,
+          "drawCalls": 8,
+          "materialNames": [
+            "telecom54-limestone",
+            "telecom54-glass",
+            "telecom54-spandrel",
+            "telecom54-glass2",
+            "glass-dark",
+            "telecom54-trim",
+            "roof",
+            "dome-blue"
+          ],
+          "bounds": [
+            -15.703720092773438,
+            11.399999618530273,
+            -18.8234806060791,
+            15.305949211120605,
+            114.68000030517578,
+            18.455299377441406
+          ],
+          "sha256": "c27f38a17dc4aa9f79ada652a0bbf6f1bdca2ee6e48c771ddbc2b6916e215ed8"
+        }
+      ]
+    },
+    {
+      "id": "1069827450",
+      "before": [
+        {
+          "triangles": 59786,
+          "drawCalls": 15,
+          "materialNames": [
+            "foundation",
+            "plinth-dark",
+            "gray-stone",
+            "glass",
+            "recess",
+            "white-frame",
+            "reveal-shadow",
+            "glass-warm",
+            "civic-trim",
+            "glass-dark",
+            "glass-cool",
+            "screen",
+            "metal-frame",
+            "gold",
+            "roof"
+          ],
+          "bounds": [
+            -52.61312484741211,
+            -3.5626299381256104,
+            -58.22428512573242,
+            59.4608268737793,
+            17,
+            38.686370849609375
+          ],
+          "sha256": "f67beb834ad8dbcc4945725edd944216ecebdd8821dd2f4cd9092c2573d37691"
+        },
+        {
+          "triangles": 30101,
+          "drawCalls": 13,
+          "materialNames": [
+            "foundation",
+            "plinth-dark",
+            "gray-stone",
+            "glass",
+            "recess",
+            "white-frame",
+            "glass-warm",
+            "civic-trim",
+            "glass-dark",
+            "glass-cool",
+            "screen",
+            "gold",
+            "roof"
+          ],
+          "bounds": [
+            -52.61312484741211,
+            -3.5626299381256104,
+            -58.22428512573242,
+            59.4608268737793,
+            17,
+            38.686370849609375
+          ],
+          "sha256": "bdab4f6ebffd7d7ce364ec130e25913422b59fb470246348b1b412942577c1d7"
+        },
+        {
+          "triangles": 4724,
+          "drawCalls": 11,
+          "materialNames": [
+            "foundation",
+            "plinth-dark",
+            "gray-stone",
+            "glass",
+            "recess",
+            "glass-warm",
+            "civic-trim",
+            "glass-dark",
+            "glass-cool",
+            "screen",
+            "roof"
+          ],
+          "bounds": [
+            -52.536949157714844,
+            -3.5626299381256104,
+            -58.1761360168457,
+            59.39302062988281,
+            17,
+            38.59627151489258
+          ],
+          "sha256": "171e561ad7ac79d1c884275e556b11e7830ad74383a30d77666e876f58c3e7f9"
+        }
+      ],
+      "after": [
+        {
+          "triangles": 60782,
+          "drawCalls": 12,
+          "materialNames": [
+            "telecom54-limestone",
+            "telecom54-podium-glass",
+            "recess",
+            "telecom54-trim",
+            "reveal-shadow",
+            "glass-dark",
+            "screen",
+            "telecom54-screen",
+            "metal-frame",
+            "telecom54-gold",
+            "roof",
+            "gray-stone"
+          ],
+          "bounds": [
+            -52.61312484741211,
+            -3.5626299381256104,
+            -58.39604949951172,
+            59.4608268737793,
+            17,
+            38.686370849609375
+          ],
+          "sha256": "4a68a80ab6928e4659a2813cefa034de0e2221e72fa663052c8ef7ace405d12f"
+        },
+        {
+          "triangles": 31097,
+          "drawCalls": 10,
+          "materialNames": [
+            "telecom54-limestone",
+            "telecom54-podium-glass",
+            "recess",
+            "telecom54-trim",
+            "glass-dark",
+            "screen",
+            "telecom54-screen",
+            "telecom54-gold",
+            "roof",
+            "gray-stone"
+          ],
+          "bounds": [
+            -52.61312484741211,
+            -3.5626299381256104,
+            -58.39604949951172,
+            59.4608268737793,
+            17,
+            38.686370849609375
+          ],
+          "sha256": "0425f78432acf6f81de48b527a5bfe8e5445738207d0873832b905d6840770f1"
+        },
+        {
+          "triangles": 5140,
+          "drawCalls": 9,
+          "materialNames": [
+            "telecom54-limestone",
+            "telecom54-podium-glass",
+            "recess",
+            "telecom54-trim",
+            "screen",
+            "telecom54-screen",
+            "telecom54-gold",
+            "roof",
+            "gray-stone"
+          ],
+          "bounds": [
+            -52.536949157714844,
+            -3.5626299381256104,
+            -58.33141326904297,
+            59.39302062988281,
+            17,
+            38.59627151489258
+          ],
+          "sha256": "8e835200916e87b4f378f101a8dae1b82ad6c5cabd1fc2d16d065b87072e087a"
+        }
+      ]
+    }
+  ],
+  "pass": true
+}

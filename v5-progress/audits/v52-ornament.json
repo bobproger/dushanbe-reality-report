@@ -1,0 +1,34 @@
+{
+  "scope": "CPU geometry validation, not surveyed ornament dimensions or engineering model",
+  "sourceIDs": [
+    "1718488252818528",
+    "1836311727792383",
+    "2122142525017949",
+    "2095774114367553"
+  ],
+  "faces": 3556,
+  "vertices": 14784,
+  "towers": 6,
+  "otherTowers": 0,
+  "minDistanceFromCarriagewayCenterM": 11.774722232728783,
+  "integrated": [
+    {
+      "active": false,
+      "towers": 0,
+      "triangles": 16646
+    },
+    {
+      "active": true,
+      "towers": 6,
+      "triangles": 24318
+    }
+  ],
+  "checks": {
+    "finite": true,
+    "oneTileOnly": true,
+    "clearCarriageway": true,
+    "inputUnchanged": true,
+    "versionGuard": true
+  },
+  "pass": true
+}

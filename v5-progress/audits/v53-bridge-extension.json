@@ -1,0 +1,37 @@
+{
+  "scope": "CPU geometry and guard validation; inferred model dimensions, not field survey",
+  "sourceIDs": [
+    "1018512410563860",
+    "1022501923563019"
+  ],
+  "faces": 3364,
+  "vertices": 13728,
+  "towers": 6,
+  "oldTileTowers": 0,
+  "minDistanceFromCarriagewayCenterM": 9.815191935927418,
+  "integrated": [
+    {
+      "active": false,
+      "towers": 0,
+      "triangles": 2842,
+      "farTriangles": 2327,
+      "farTowers": 0
+    },
+    {
+      "active": true,
+      "towers": 6,
+      "triangles": 9842,
+      "farTriangles": 5535,
+      "farTowers": 6
+    }
+  ],
+  "checks": {
+    "finite": true,
+    "oneTileOnly": true,
+    "clearCarriageway": true,
+    "inputUnchanged": true,
+    "versionGuard": true,
+    "farSimplified": true
+  },
+  "pass": true
+}

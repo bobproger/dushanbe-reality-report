@@ -1,0 +1,12 @@
+{
+  "scope": "CPU geometry byte equality all LOD meshes, V5.3 architecture input, V5.4 disabled",
+  "old": {
+    "meshes": 845,
+    "hash": "4b536ea57ca945584bc85a8f397dc45de551f34b8f69287399c0b04feb390852"
+  },
+  "current": {
+    "meshes": 845,
+    "hash": "4b536ea57ca945584bc85a8f397dc45de551f34b8f69287399c0b04feb390852"
+  },
+  "pass": true
+}

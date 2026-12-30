@@ -1,0 +1,234 @@
+{
+  "scope": "Actual native 1920x1080 WebGL2 software-rendered frames; anti-alias enabled by normal launch; same camera per pair; source images not included; asynchronous LOD may differ",
+  "pairs": [
+    {
+      "id": "v55-rudaki-4270139466534575",
+      "category": "new-photo-reference",
+      "before": {
+        "position": [
+          23.814,
+          3.5063000000000004,
+          -19.28
+        ],
+        "camera": {
+          "position": [
+            23.814,
+            3.5063000000000004,
+            -19.28
+          ],
+          "fov": 53,
+          "yaw": -3.073752482208855,
+          "pitch": -0.055
+        },
+        "sha": "256fc84bd1cb6c863ae81be773c54a5c84f99d266104b4a3a30b0b87abd2a585",
+        "recordHash": "256fc84bd1cb6c863ae81be773c54a5c84f99d266104b4a3a30b0b87abd2a585",
+        "width": 1920,
+        "height": 1080,
+        "errors": [],
+        "failedRequests": [],
+        "triangles": 733758,
+        "buildFingerprint": "987bd445d10cad5386621ce98991ea6d46c373c0fb9252aa230508ab48172b36",
+        "status": "PASS"
+      },
+      "after": {
+        "position": [
+          23.814,
+          3.5063000000000004,
+          -19.28
+        ],
+        "camera": {
+          "position": [
+            23.814,
+            3.5063000000000004,
+            -19.28
+          ],
+          "fov": 53,
+          "yaw": -3.073752482208855,
+          "pitch": -0.055
+        },
+        "sha": "16614638c554f9eb2ff7b384b86efbd0afc65c1c40f1f3021faabc799c802aea",
+        "recordHash": "16614638c554f9eb2ff7b384b86efbd0afc65c1c40f1f3021faabc799c802aea",
+        "width": 1920,
+        "height": 1080,
+        "errors": [],
+        "failedRequests": [],
+        "triangles": 734243,
+        "buildFingerprint": "3441e61005aefcb9157539f829ece58b16dc301940e92b419518a0ccf52fe100",
+        "status": "PASS"
+      },
+      "sameCameraDifferentVerifiedFrames": true
+    },
+    {
+      "id": "v55-rudaki-1851906415448753",
+      "category": "new-photo-reference",
+      "before": {
+        "position": [
+          25.216,
+          3.3156999999999996,
+          -6.245
+        ],
+        "camera": {
+          "position": [
+            25.216,
+            3.3156999999999996,
+            -6.245
+          ],
+          "fov": 53,
+          "yaw": -2.9368725155423,
+          "pitch": -0.055
+        },
+        "sha": "0b941b208bf98293507b9cc0039c4b7fd9e65439b567e55d212955db64f60e0c",
+        "recordHash": "0b941b208bf98293507b9cc0039c4b7fd9e65439b567e55d212955db64f60e0c",
+        "width": 1920,
+        "height": 1080,
+        "errors": [],
+        "failedRequests": [],
+        "triangles": 594251,
+        "buildFingerprint": "987bd445d10cad5386621ce98991ea6d46c373c0fb9252aa230508ab48172b36",
+        "status": "PASS"
+      },
+      "after": {
+        "position": [
+          25.216,
+          3.3156999999999996,
+          -6.245
+        ],
+        "camera": {
+          "position": [
+            25.216,
+            3.3156999999999996,
+            -6.245
+          ],
+          "fov": 53,
+          "yaw": -2.9368725155423,
+          "pitch": -0.055
+        },
+        "sha": "62f198413705b68dd7f3ffc21119410c3938f04fbdeabe436abf6c967bc3268b",
+        "recordHash": "62f198413705b68dd7f3ffc21119410c3938f04fbdeabe436abf6c967bc3268b",
+        "width": 1920,
+        "height": 1080,
+        "errors": [],
+        "failedRequests": [],
+        "triangles": 594736,
+        "buildFingerprint": "3441e61005aefcb9157539f829ece58b16dc301940e92b419518a0ccf52fe100",
+        "status": "PASS"
+      },
+      "sameCameraDifferentVerifiedFrames": true
+    },
+    {
+      "id": "v55-rudaki-2167979970639672",
+      "category": "new-photo-reference",
+      "before": {
+        "position": [
+          28.489,
+          3.389339999999999,
+          10.515
+        ],
+        "camera": {
+          "position": [
+            28.489,
+            3.389339999999999,
+            10.515
+          ],
+          "fov": 53,
+          "yaw": -2.884479181328015,
+          "pitch": -0.055
+        },
+        "sha": "fe1c163cc8af3dae2137b546e6b049ab49afc470b47b7545abdbc412a91e0e7b",
+        "recordHash": "fe1c163cc8af3dae2137b546e6b049ab49afc470b47b7545abdbc412a91e0e7b",
+        "width": 1920,
+        "height": 1080,
+        "errors": [],
+        "failedRequests": [],
+        "triangles": 623156,
+        "buildFingerprint": "987bd445d10cad5386621ce98991ea6d46c373c0fb9252aa230508ab48172b36",
+        "status": "PASS"
+      },
+      "after": {
+        "position": [
+          28.489,
+          3.389339999999999,
+          10.515
+        ],
+        "camera": {
+          "position": [
+            28.489,
+            3.389339999999999,
+            10.515
+          ],
+          "fov": 53,
+          "yaw": -2.884479181328015,
+          "pitch": -0.055
+        },
+        "sha": "d3121f811e91ab94f89495f64e0edb291678e0e67fd29cbae5f674c7b2564a6e",
+        "recordHash": "d3121f811e91ab94f89495f64e0edb291678e0e67fd29cbae5f674c7b2564a6e",
+        "width": 1920,
+        "height": 1080,
+        "errors": [],
+        "failedRequests": [],
+        "triangles": 623641,
+        "buildFingerprint": "3441e61005aefcb9157539f829ece58b16dc301940e92b419518a0ccf52fe100",
+        "status": "PASS"
+      },
+      "sameCameraDifferentVerifiedFrames": true
+    },
+    {
+      "id": "v55-asphalt-inspection-close",
+      "category": "technical-close-surface",
+      "before": {
+        "position": [
+          25.5,
+          2.199,
+          -11.2
+        ],
+        "camera": {
+          "position": [
+            25.5,
+            2.199,
+            -11.2
+          ],
+          "fov": 53,
+          "yaw": -3.05,
+          "pitch": -0.55
+        },
+        "sha": "5bb9fbef4a6c5c6fc3b14e2de261c3a90a6b6b8394c83e4cfaf89d6c68a547ca",
+        "recordHash": "5bb9fbef4a6c5c6fc3b14e2de261c3a90a6b6b8394c83e4cfaf89d6c68a547ca",
+        "width": 1920,
+        "height": 1080,
+        "errors": [],
+        "failedRequests": [],
+        "triangles": 538328,
+        "buildFingerprint": "987bd445d10cad5386621ce98991ea6d46c373c0fb9252aa230508ab48172b36",
+        "status": "PASS"
+      },
+      "after": {
+        "position": [
+          25.5,
+          2.199,
+          -11.2
+        ],
+        "camera": {
+          "position": [
+            25.5,
+            2.199,
+            -11.2
+          ],
+          "fov": 53,
+          "yaw": -3.05,
+          "pitch": -0.55
+        },
+        "sha": "4151b6842c5181bffd1786cb4f5454de4ba532b7f12d43e9a961927370e37533",
+        "recordHash": "4151b6842c5181bffd1786cb4f5454de4ba532b7f12d43e9a961927370e37533",
+        "width": 1920,
+        "height": 1080,
+        "errors": [],
+        "failedRequests": [],
+        "triangles": 538813,
+        "buildFingerprint": "3441e61005aefcb9157539f829ece58b16dc301940e92b419518a0ccf52fe100",
+        "status": "PASS"
+      },
+      "sameCameraDifferentVerifiedFrames": true
+    }
+  ],
+  "allPass": true
+}

@@ -1,0 +1,23 @@
+{
+  "updatedUTC": "2026-12-30T00:34:27.333828+00:00",
+  "goalDecoded": 5000,
+  "priorVerifiedDecoded": 2023,
+  "KartaDecodedUniqueHashes": 1012,
+  "KartaNewDecoded": 0,
+  "KartaStatus": "Paused after repeated HTTP503 in prior runs; no new requests this run",
+  "MapillaryBulkDecodedUniqueHashes": 1215,
+  "MapillarySelectedSeparateDecoded": 11,
+  "MapillaryNewDecoded": 215,
+  "MapillarySourceStop": "Official metadata endpoint HTTP503 at 00:33 UTC; stop flag recorded, no retries; next run only review source availability and official guidance, no cleared flag without grounds",
+  "totalFreshDecodedConservative": 2238,
+  "newThisRun": 215,
+  "visualScreenedUniqueAnyLevel": 1647,
+  "individualDetailedReviewsCumulative": 77,
+  "contactSheetScreenedUnique": 1600,
+  "newContactScreenedUnique": 215,
+  "unusableFramesSeenThisRun": 1,
+  "partiallyUnusableFramesSeenThisRun": 1,
+  "geographicComparisonCountSeparate": 15033,
+  "currentMapStatus": "V5.1 published, V5.2–5.5 local photo-led drafts only",
+  "caveat": "Decoded original-byte hashes are not perceptual uniqueness or individual photo comparisons. 215 fresh images broad screened; 3 new opened individually. At least 7 unusable and 1 partly unusable frames seen cumulatively. No raw photos or signed URLs included."
+}

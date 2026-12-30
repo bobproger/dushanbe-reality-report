@@ -1,0 +1,118 @@
+{
+  "scope": "Actual locally captured native 1920x1080 WebGL2 frames; software renderer; source photos not included; camera alignment approximate",
+  "pairs": [
+    {
+      "id": "v53-reference-1018512410563860",
+      "before": {
+        "pose": [
+          -963.833,
+          -5.093517413470607,
+          -1016.25
+        ],
+        "cam": {
+          "position": [
+            -963.833,
+            -5.093517413470607,
+            -1016.25
+          ],
+          "fov": 53,
+          "yaw": -1.4960180549083208,
+          "pitch": 0
+        },
+        "sha": "a95f3138367b27414a891b1f5fd739c4ba3130b408e26f98f821fd6a99078d90",
+        "recordHash": "a95f3138367b27414a891b1f5fd739c4ba3130b408e26f98f821fd6a99078d90",
+        "width": 1920,
+        "height": 1080,
+        "errors": [],
+        "failedRequests": [],
+        "triangles": 418410,
+        "buildFingerprint": "a2e922dcaa4174ea9fcb18e80cf652904d965c334619bed9a93a57c7e17428e4",
+        "status": "PASS"
+      },
+      "after": {
+        "pose": [
+          -963.833,
+          -5.093517413470607,
+          -1016.25
+        ],
+        "cam": {
+          "position": [
+            -963.833,
+            -5.093517413470607,
+            -1016.25
+          ],
+          "fov": 53,
+          "yaw": -1.4960180549083208,
+          "pitch": 0
+        },
+        "sha": "023946b7153a0240895f8a136e6a2438f0573abee529a97f48a26a73cb976472",
+        "recordHash": "023946b7153a0240895f8a136e6a2438f0573abee529a97f48a26a73cb976472",
+        "width": 1920,
+        "height": 1080,
+        "errors": [],
+        "failedRequests": [],
+        "triangles": 432410,
+        "buildFingerprint": "36f58c76b006e62aeb255a0d435481161b3076655326a44ce06b9472a838b583",
+        "status": "PASS"
+      },
+      "sameCameraDifferentVerifiedFrames": true
+    },
+    {
+      "id": "v53-reference-1022501923563019",
+      "before": {
+        "pose": [
+          -904.001,
+          -7.712353563873352,
+          -1026
+        ],
+        "cam": {
+          "position": [
+            -904.001,
+            -7.712353563873352,
+            -1026
+          ],
+          "fov": 53,
+          "yaw": -4.641856050932089,
+          "pitch": 0
+        },
+        "sha": "25b1f62e64aea466965a7a7ccd06810967bc9ba52fe3c73f8e785ec56d2150b4",
+        "recordHash": "25b1f62e64aea466965a7a7ccd06810967bc9ba52fe3c73f8e785ec56d2150b4",
+        "width": 1920,
+        "height": 1080,
+        "errors": [],
+        "failedRequests": [],
+        "triangles": 382761,
+        "buildFingerprint": "a2e922dcaa4174ea9fcb18e80cf652904d965c334619bed9a93a57c7e17428e4",
+        "status": "PASS"
+      },
+      "after": {
+        "pose": [
+          -904.001,
+          -7.712353563873352,
+          -1026
+        ],
+        "cam": {
+          "position": [
+            -904.001,
+            -7.712353563873352,
+            -1026
+          ],
+          "fov": 53,
+          "yaw": -4.641856050932089,
+          "pitch": 0
+        },
+        "sha": "80f04ae6c2f7f2b1214532f6f7cd68a3fe85319500a96538c9b5cc8fdf34627e",
+        "recordHash": "80f04ae6c2f7f2b1214532f6f7cd68a3fe85319500a96538c9b5cc8fdf34627e",
+        "width": 1920,
+        "height": 1080,
+        "errors": [],
+        "failedRequests": [],
+        "triangles": 396761,
+        "buildFingerprint": "36f58c76b006e62aeb255a0d435481161b3076655326a44ce06b9472a838b583",
+        "status": "PASS"
+      },
+      "sameCameraDifferentVerifiedFrames": true
+    }
+  ],
+  "allPass": true
+}

@@ -1,0 +1,22 @@
+{
+  "updatedUTC": "2026-12-30T01:35:49.335127+00:00",
+  "goalDecoded": 5000,
+  "priorVerifiedDecoded": 2238,
+  "KartaDecodedUniqueHashes": 1012,
+  "KartaNewDecoded": 0,
+  "KartaStatus": "Paused following previous repeated HTTP503; no new requests",
+  "MapillaryBulkDecodedUniqueHashes": 1315,
+  "MapillarySelectedSeparateDecoded": 11,
+  "MapillaryNewDecoded": 100,
+  "MapillarySourceStop": null,
+  "MapillaryProviderRecovery": "Same official metadata endpoint returned HTTP200 after a 52 minute cooldown; reduced one-worker batch completed 100 successful images; no new provider errors/restriction observed. No bypass.",
+  "totalFreshDecodedConservative": 2338,
+  "newThisRun": 100,
+  "visualScreenedUniqueAnyLevel": 1747,
+  "individualDetailedReviewsCumulative": 80,
+  "contactSheetScreenedUnique": 1700,
+  "newContactScreenedUnique": 100,
+  "unusableFramesSeenThisRun": 1,
+  "currentMapStatus": "V5.1 published, V5.2\u20135.6 local photo-led drafts only",
+  "caveat": "100 new private contact-sheet screenings, three previously broadly screened frames opened individually. Byte hashes are not perceptual uniqueness or 5000 individual comparisons. One indoor parking ramp unsuitable for outdoor reconstruction. No raw photos or signed URLs published."
+}

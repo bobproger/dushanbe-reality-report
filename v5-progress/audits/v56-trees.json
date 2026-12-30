@@ -1,0 +1,174 @@
+{
+  "scope": "Actual code CPU audit with representative source cylinder for deformation, real tile records; not a survey or GPU test",
+  "checks": {
+    "sourceUnchanged": true,
+    "finite": true,
+    "extendedStem": true,
+    "retainedMappedPosition": true,
+    "mappedRowReplacement": true,
+    "vergeCandidates": true,
+    "fence": true,
+    "otherTileUnchanged": true
+  },
+  "results": [
+    {
+      "tile": "r09c08",
+      "baseline": {
+        "v3Tile": "r09c08",
+        "lod": "near",
+        "triangles": 12829,
+        "geometryBytes": 994639,
+        "representativeTrees": 9,
+        "batches": 10,
+        "buildingFeatures": 11,
+        "v51BridgeSupports": 0,
+        "v52OrnamentalTowers": 0,
+        "v53OrnamentalTowers": 0,
+        "mature56MappedTrees": 0,
+        "mature56VergeTrees": 0,
+        "mature56FenceSegments": 0
+      },
+      "changed": {
+        "v3Tile": "r09c08",
+        "lod": "near",
+        "triangles": 14481,
+        "geometryBytes": 1117251,
+        "representativeTrees": 13,
+        "batches": 10,
+        "buildingFeatures": 11,
+        "v51BridgeSupports": 0,
+        "v52OrnamentalTowers": 0,
+        "v53OrnamentalTowers": 0,
+        "mature56MappedTrees": 9,
+        "mature56VergeTrees": 4,
+        "mature56FenceSegments": 28
+      },
+      "replacementCount": 9,
+      "newVerge": [
+        {
+          "x": 263.32,
+          "z": 334.315,
+          "id": 56001,
+          "height": 17.4,
+          "species": 3
+        },
+        {
+          "x": 283.514,
+          "z": 358.313,
+          "id": 56002,
+          "height": 18.3,
+          "species": 3
+        },
+        {
+          "x": 294.451,
+          "z": 371.313,
+          "id": 56003,
+          "height": 16.5,
+          "species": 3
+        },
+        {
+          "x": 305.389,
+          "z": 384.313,
+          "id": 56004,
+          "height": 19.1,
+          "species": 3
+        }
+      ],
+      "allMappedRetained": true,
+      "finite": true,
+      "sourceUnchanged": true
+    },
+    {
+      "tile": "r09c09",
+      "baseline": {
+        "v3Tile": "r09c09",
+        "lod": "near",
+        "triangles": 15574,
+        "geometryBytes": 1206024,
+        "representativeTrees": 32,
+        "batches": 10,
+        "buildingFeatures": 9,
+        "v51BridgeSupports": 0,
+        "v52OrnamentalTowers": 0,
+        "v53OrnamentalTowers": 0,
+        "mature56MappedTrees": 0,
+        "mature56VergeTrees": 0,
+        "mature56FenceSegments": 0
+      },
+      "changed": {
+        "v3Tile": "r09c09",
+        "lod": "near",
+        "triangles": 17285,
+        "geometryBytes": 1333015,
+        "representativeTrees": 34,
+        "batches": 10,
+        "buildingFeatures": 9,
+        "v51BridgeSupports": 0,
+        "v52OrnamentalTowers": 0,
+        "v53OrnamentalTowers": 0,
+        "mature56MappedTrees": 18,
+        "mature56VergeTrees": 2,
+        "mature56FenceSegments": 29
+      },
+      "replacementCount": 18,
+      "newVerge": [
+        {
+          "x": 328.103,
+          "z": 411.313,
+          "id": 56005,
+          "height": 16.7,
+          "species": 3
+        },
+        {
+          "x": 339.903,
+          "z": 425.319,
+          "id": 56006,
+          "height": 18,
+          "species": 3
+        }
+      ],
+      "allMappedRetained": true,
+      "finite": true,
+      "sourceUnchanged": true
+    },
+    {
+      "tile": "r09c07",
+      "baseline": {
+        "v3Tile": "r09c07",
+        "lod": "near",
+        "triangles": 16791,
+        "geometryBytes": 1297221,
+        "representativeTrees": 0,
+        "batches": 9,
+        "buildingFeatures": 19,
+        "v51BridgeSupports": 0,
+        "v52OrnamentalTowers": 0,
+        "v53OrnamentalTowers": 0,
+        "mature56MappedTrees": 0,
+        "mature56VergeTrees": 0,
+        "mature56FenceSegments": 0
+      },
+      "changed": {
+        "v3Tile": "r09c07",
+        "lod": "near",
+        "triangles": 16791,
+        "geometryBytes": 1297221,
+        "representativeTrees": 0,
+        "batches": 9,
+        "buildingFeatures": 19,
+        "v51BridgeSupports": 0,
+        "v52OrnamentalTowers": 0,
+        "v53OrnamentalTowers": 0,
+        "mature56MappedTrees": 0,
+        "mature56VergeTrees": 0,
+        "mature56FenceSegments": 0
+      },
+      "replacementCount": 0,
+      "newVerge": [],
+      "allMappedRetained": true,
+      "finite": true,
+      "sourceUnchanged": true
+    }
+  ],
+  "pass": true
+}

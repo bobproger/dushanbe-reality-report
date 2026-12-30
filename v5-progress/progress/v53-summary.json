@@ -1,0 +1,22 @@
+{
+  "updatedUTC": "2026-12-29T22:41:08.908318+00:00",
+  "goalDecoded": 5000,
+  "priorVerifiedDecoded": 1423,
+  "KartaDecodedUniqueHashes": 1012,
+  "KartaNewDecoded": 0,
+  "KartaStatus": "Paused after repeated HTTP503 in prior runs; no new requests this run",
+  "MapillaryBulkDecodedUniqueHashes": 700,
+  "MapillarySelectedSeparateDecoded": 11,
+  "MapillaryNewDecoded": 300,
+  "MapillarySourceStop": null,
+  "totalFreshDecodedConservative": 1723,
+  "newThisRun": 300,
+  "visualScreenedUniqueAnyLevel": 1132,
+  "individualDetailedReviewsCumulative": 68,
+  "contactSheetScreenedUnique": 1085,
+  "newContactScreenedUnique": 300,
+  "unusableFramesSeenThisRun": 2,
+  "geographicComparisonCountSeparate": 15033,
+  "currentMapStatus": "V5.1 published, V5.2 and V5.3 local approximate ornament drafts only",
+  "caveat": "Decoded original-byte hashes are not perceptual uniqueness or individual photo comparisons; 300 new reviewed on contact sheets, 3 individually opened. At least 4 unusable frames observed cumulatively. No raw photographs or signed URLs included."
+}

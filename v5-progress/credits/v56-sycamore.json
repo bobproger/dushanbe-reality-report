@@ -1,0 +1,51 @@
+{
+  "source": "https://polyhaven.com/a/japanese_sycamore",
+  "license": "CC0-1.0",
+  "author": "Charlotte Baglioni",
+  "metricDimensions": [
+    1.1,
+    2.2
+  ],
+  "maps": [
+    {
+      "kind": "diff",
+      "path": "public/assets/materials/v56-sycamore/diff.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/japanese_sycamore/japanese_sycamore_diff_1k.jpg",
+      "sha256": "3e0768d2277aef01afbb44fd021781fa3853fdd8fd6c8cb1b9fe0d2cb6f0e5fd",
+      "md5": "105bdb502d5898c099531320f00df508",
+      "size": 1626605,
+      "pixels": [
+        1024,
+        2048
+      ],
+      "colorSpace": "sRGB"
+    },
+    {
+      "kind": "normal",
+      "path": "public/assets/materials/v56-sycamore/normal.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/japanese_sycamore/japanese_sycamore_nor_gl_1k.jpg",
+      "sha256": "d53b32603330676b9816f177928010ccb242550863a8e164c26126283483f0e4",
+      "md5": "dbf60693b51da3126499e163e575a663",
+      "size": 1434634,
+      "pixels": [
+        1024,
+        2048
+      ],
+      "colorSpace": "linear data"
+    },
+    {
+      "kind": "orm",
+      "path": "public/assets/materials/v56-sycamore/orm.jpg",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/japanese_sycamore/japanese_sycamore_arm_1k.jpg",
+      "sha256": "17327be503bdb9b181048ede707190476294827aef5886238e239fb2359514b6",
+      "md5": "2e734930f9edbd43de565942899eaf88",
+      "size": 989030,
+      "pixels": [
+        1024,
+        2048
+      ],
+      "colorSpace": "linear data"
+    }
+  ],
+  "scope": "Representative pale mottled bark, not confirmed species at photographed site. No raw street photos used."
+}

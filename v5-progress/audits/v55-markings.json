@@ -1,0 +1,51 @@
+{
+  "scope": "inferred road paint on existing asphalt only; reference-visible type, not surveyed dimensions",
+  "sourceIDs": [
+    "4270139466534575",
+    "1851906415448753",
+    "2167979970639672",
+    "2022514638615365"
+  ],
+  "sourceDate": "2026-04-23",
+  "osmRoadIDs": [
+    139733436,
+    743809585,
+    1425281638,
+    1425281639,
+    1425281648,
+    1425281650,
+    1425281651,
+    1425281652,
+    1425281653,
+    1597374658
+  ],
+  "baseGroundSHA256": "ccf5c03b11b6414b481bb0dcc009e6096154eb4a806a69f3959bff5705aeb767",
+  "islandAreaM2": 210.44601075886035,
+  "paintAreaM2": 55.18825922944993,
+  "bars": 32,
+  "triangles": 485,
+  "outsideAsphaltM2": 0.0,
+  "overlapExistingMarkingsM2": 0.0,
+  "minDistanceToMappedRoadCenterM": 2.1966877786978443,
+  "laneGuideAreaM2": 4.505312929681514,
+  "laneGuideCount": 12,
+  "laneGuideDistanceFromApproachCenterM": 1.6149558638300208,
+  "nearConnectorDistanceM": 2.1966877786978443,
+  "bounds": [
+    21.53923,
+    -29.2,
+    42.84005,
+    31.57239
+  ],
+  "checks": {
+    "noPaintOutsideExistingAsphalt": true,
+    "noOverlappingOldPaint": true,
+    "centerlineClearance": true,
+    "connectorClearance": true,
+    "positiveAndBounded": true,
+    "laneGuideClearance": true,
+    "triangleCountBounded": true,
+    "noGeographyChanged": true
+  },
+  "pass": true
+}

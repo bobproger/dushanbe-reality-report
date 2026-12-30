@@ -1,0 +1,174 @@
+{
+  "scope": "Actual native 1920x1080 WebGL2 frames; software renderer, source photos not included; source camera position approximate; asynchronous geometry LOD may differ between captures",
+  "pairs": [
+    {
+      "id": "v54-telecom-2197233991025417",
+      "before": {
+        "pose": [
+          23.814,
+          3.628569999999999,
+          -24.867
+        ],
+        "cam": {
+          "position": [
+            23.814,
+            3.628569999999999,
+            -24.867
+          ],
+          "fov": 53,
+          "yaw": -3.3086886024204305,
+          "pitch": 0.2
+        },
+        "sha": "860f5c7935c6e7d28120dd9dcb63ac3aa62b58b1a45b0535fcdbe068354d501e",
+        "recordHash": "860f5c7935c6e7d28120dd9dcb63ac3aa62b58b1a45b0535fcdbe068354d501e",
+        "width": 1920,
+        "height": 1080,
+        "errors": [],
+        "failedRequests": [],
+        "triangles": 785735,
+        "buildFingerprint": "36f58c76b006e62aeb255a0d435481161b3076655326a44ce06b9472a838b583",
+        "status": "PASS"
+      },
+      "after": {
+        "pose": [
+          23.814,
+          3.628569999999999,
+          -24.867
+        ],
+        "cam": {
+          "position": [
+            23.814,
+            3.628569999999999,
+            -24.867
+          ],
+          "fov": 53,
+          "yaw": -3.3086886024204305,
+          "pitch": 0.2
+        },
+        "sha": "7154381d8590571dcf282213ebfdd77838a3acb22a06c6ba52a1e12c6a7e7f25",
+        "recordHash": "7154381d8590571dcf282213ebfdd77838a3acb22a06c6ba52a1e12c6a7e7f25",
+        "width": 1920,
+        "height": 1080,
+        "errors": [],
+        "failedRequests": [],
+        "triangles": 799393,
+        "buildFingerprint": "987bd445d10cad5386621ce98991ea6d46c373c0fb9252aa230508ab48172b36",
+        "status": "PASS"
+      },
+      "sameCameraDifferentVerifiedFrames": true
+    },
+    {
+      "id": "v54-telecom-1851906415448753",
+      "before": {
+        "pose": [
+          25.216,
+          3.3156999999999996,
+          -6.245
+        ],
+        "cam": {
+          "position": [
+            25.216,
+            3.3156999999999996,
+            -6.245
+          ],
+          "fov": 53,
+          "yaw": -2.9368725155423,
+          "pitch": 0.25
+        },
+        "sha": "effc78cf474ca41ad8339dae975df4a0e06dfe7a79ac7a15a61cc644ada97185",
+        "recordHash": "effc78cf474ca41ad8339dae975df4a0e06dfe7a79ac7a15a61cc644ada97185",
+        "width": 1920,
+        "height": 1080,
+        "errors": [],
+        "failedRequests": [],
+        "triangles": 573932,
+        "buildFingerprint": "36f58c76b006e62aeb255a0d435481161b3076655326a44ce06b9472a838b583",
+        "status": "PASS"
+      },
+      "after": {
+        "pose": [
+          25.216,
+          3.3156999999999996,
+          -6.245
+        ],
+        "cam": {
+          "position": [
+            25.216,
+            3.3156999999999996,
+            -6.245
+          ],
+          "fov": 53,
+          "yaw": -2.9368725155423,
+          "pitch": 0.25
+        },
+        "sha": "18d9a6572cedb11e1c0b61f81bdb9e588347cde6104232ebe527d415b5ea2f8b",
+        "recordHash": "18d9a6572cedb11e1c0b61f81bdb9e588347cde6104232ebe527d415b5ea2f8b",
+        "width": 1920,
+        "height": 1080,
+        "errors": [],
+        "failedRequests": [],
+        "triangles": 591836,
+        "buildFingerprint": "987bd445d10cad5386621ce98991ea6d46c373c0fb9252aa230508ab48172b36",
+        "status": "PASS"
+      },
+      "sameCameraDifferentVerifiedFrames": true
+    },
+    {
+      "id": "v54-telecom-2022514638615365",
+      "before": {
+        "pose": [
+          30.359,
+          3.5015399999999985,
+          18.43
+        ],
+        "cam": {
+          "position": [
+            30.359,
+            3.5015399999999985,
+            18.43
+          ],
+          "fov": 53,
+          "yaw": -2.8507744026737063,
+          "pitch": 0.32
+        },
+        "sha": "00eff872a2ed1fd441d659de3f5e3a8685dedd9b44ffd65cf1cd139133e35ee5",
+        "recordHash": "00eff872a2ed1fd441d659de3f5e3a8685dedd9b44ffd65cf1cd139133e35ee5",
+        "width": 1920,
+        "height": 1080,
+        "errors": [],
+        "failedRequests": [],
+        "triangles": 616466,
+        "buildFingerprint": "36f58c76b006e62aeb255a0d435481161b3076655326a44ce06b9472a838b583",
+        "status": "PASS"
+      },
+      "after": {
+        "pose": [
+          30.359,
+          3.5015399999999985,
+          18.43
+        ],
+        "cam": {
+          "position": [
+            30.359,
+            3.5015399999999985,
+            18.43
+          ],
+          "fov": 53,
+          "yaw": -2.8507744026737063,
+          "pitch": 0.32
+        },
+        "sha": "0104f314b48b1ea0375892278f006d6815f1c4f44165a118efedd5ce2c068371",
+        "recordHash": "0104f314b48b1ea0375892278f006d6815f1c4f44165a118efedd5ce2c068371",
+        "width": 1920,
+        "height": 1080,
+        "errors": [],
+        "failedRequests": [],
+        "triangles": 635500,
+        "buildFingerprint": "987bd445d10cad5386621ce98991ea6d46c373c0fb9252aa230508ab48172b36",
+        "status": "PASS"
+      },
+      "sameCameraDifferentVerifiedFrames": true
+    }
+  ],
+  "allPass": true
+}

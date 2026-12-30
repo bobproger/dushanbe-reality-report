@@ -1,0 +1,17 @@
+{
+  "scope": "CPU actual new mesh; no geographic survey claim",
+  "triangles": 485,
+  "minNY": 0.9980059862136841,
+  "maxOffsetError": 2.2315978929349223e-7,
+  "checks": {
+    "finite": true,
+    "upwardNormals": true,
+    "terrainOffsetCorrect": true,
+    "triangleCountMatches": true,
+    "singleMesh": true,
+    "normalScanReused": true,
+    "cityInputUnchanged": true,
+    "nonShadowCasters": true
+  },
+  "pass": true
+}
