@@ -1,0 +1,51 @@
+{
+  "source": "Granite001A",
+  "px": 4096,
+  "uv_metres": 1.56,
+  "displacement_m": 0.00053,
+  "zero": 0.5,
+  "percentiles_1_50_99": {
+    "AO": [
+      245,
+      255,
+      255
+    ],
+    "roughness": [
+      65,
+      89,
+      128
+    ],
+    "metallic": [
+      0,
+      0,
+      0
+    ],
+    "height": [
+      99,
+      125,
+      148
+    ]
+  },
+  "files": {
+    "BaseColor": {
+      "path": "Buff/Buff_BaseColor.jpg",
+      "bytes": 9443828,
+      "sha256": "7f95df7d460a2b763f073c3b3634d1de2c26e3c0d5ccc4ac3288efe63042b6af"
+    },
+    "NormalGL": {
+      "path": "Buff/Buff_NormalGL.jpg",
+      "bytes": 9095289,
+      "sha256": "efcf6d33157a881650bd8f8e0cf331c176e2ee06722e6249d5499204c467ec58"
+    },
+    "ORM": {
+      "path": "Buff/Buff_ORM.jpg",
+      "bytes": 12480763,
+      "sha256": "3aaeecee818bb7d4c38215db5e5af67e40f6d647c88e5387d073e4e761c424fe"
+    },
+    "Height": {
+      "path": "Buff/Buff_Height.png",
+      "bytes": 10386011,
+      "sha256": "d1ad576e20cd30c78f3711d377c5d6725b227dd7da9993655bf849bbac06a886"
+    }
+  }
+}

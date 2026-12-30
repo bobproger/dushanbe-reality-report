@@ -1,0 +1,51 @@
+{
+  "source": "smooth_concrete_floor",
+  "px": 4096,
+  "uv_metres": 2.8,
+  "displacement_m": 0.0022,
+  "zero": 0.5,
+  "percentiles_1_50_99": {
+    "AO": [
+      240,
+      255,
+      255
+    ],
+    "roughness": [
+      78,
+      102,
+      167
+    ],
+    "metallic": [
+      102,
+      217,
+      221
+    ],
+    "height": [
+      106,
+      131,
+      171
+    ]
+  },
+  "files": {
+    "BaseColor": {
+      "path": "Bronze/Bronze_BaseColor.jpg",
+      "bytes": 7773686,
+      "sha256": "14871852892a22e066ec01b68f0f9ae30678ee2737cca88e1e8d617ade0610c4"
+    },
+    "NormalGL": {
+      "path": "Bronze/Bronze_NormalGL.jpg",
+      "bytes": 8835752,
+      "sha256": "98bf765dc05be0ec7ed22ffb655f075e3c60369d1e87985b8d96e92d64945e35"
+    },
+    "ORM": {
+      "path": "Bronze/Bronze_ORM.jpg",
+      "bytes": 18830881,
+      "sha256": "5b9728c817c86b10b13ce634d957f31561b9ef78dde749dbef613d13a2fdc124"
+    },
+    "Height": {
+      "path": "Bronze/Bronze_Height.png",
+      "bytes": 9383836,
+      "sha256": "a9bfa0a2f6929d10f5cf7bcb90c4438c8eb90833938b5ecf9895f485da20aecb"
+    }
+  }
+}

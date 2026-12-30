@@ -1,0 +1,51 @@
+{
+  "source": "smooth_concrete_floor",
+  "px": 4096,
+  "uv_metres": 2.24,
+  "displacement_m": 0.00021,
+  "zero": 0.5,
+  "percentiles_1_50_99": {
+    "AO": [
+      241,
+      255,
+      255
+    ],
+    "roughness": [
+      42,
+      66,
+      91
+    ],
+    "metallic": [
+      246,
+      251,
+      254
+    ],
+    "height": [
+      101,
+      127,
+      155
+    ]
+  },
+  "files": {
+    "BaseColor": {
+      "path": "Gilding/Gilding_BaseColor.jpg",
+      "bytes": 3311745,
+      "sha256": "cfd96b4adb76df21789b92e8aa8534144bd6f1d972c8a61460a994b64263665f"
+    },
+    "NormalGL": {
+      "path": "Gilding/Gilding_NormalGL.jpg",
+      "bytes": 1893118,
+      "sha256": "b599ca0b300a62dad0e756b438975bcc6fe94f454bac18891f086a6ce69b6390"
+    },
+    "ORM": {
+      "path": "Gilding/Gilding_ORM.jpg",
+      "bytes": 15615478,
+      "sha256": "d99b09e9a9d1cd4f0c7c461c88d33979faf2d2970d66bc799e080edd3e773e8e"
+    },
+    "Height": {
+      "path": "Gilding/Gilding_Height.png",
+      "bytes": 8776975,
+      "sha256": "7a1f55ba34fc3d390ceeb3140ff54a0cd704b329bec6171ca70977c3b8b4ae9e"
+    }
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "source": "concrete_floor_03",
+  "px": 4096,
+  "uv_metres": 2.5,
+  "displacement_m": 0.0031,
+  "zero": 0.5,
+  "percentiles_1_50_99": {
+    "AO": [
+      212,
+      245,
+      255
+    ],
+    "roughness": [
+      118,
+      162,
+      190
+    ],
+    "metallic": [
+      0,
+      0,
+      0
+    ],
+    "height": [
+      81,
+      136,
+      197
+    ]
+  },
+  "files": {
+    "BaseColor": {
+      "path": "Paving/Paving_BaseColor.jpg",
+      "bytes": 11356479,
+      "sha256": "628e73244648a9293e84310c06dbeef25397275ddaa576e7e9710e74ea6c28d6"
+    },
+    "NormalGL": {
+      "path": "Paving/Paving_NormalGL.jpg",
+      "bytes": 18213494,
+      "sha256": "42b3e6fa8f17dce70646e178c2267198230f9e58b4c3c6d798d3708f1d4dcd89"
+    },
+    "ORM": {
+      "path": "Paving/Paving_ORM.jpg",
+      "bytes": 20047169,
+      "sha256": "57184385464c440c40615b464fe2fd78015b217627a9e290d5cca70f919fdd03"
+    },
+    "Height": {
+      "path": "Paving/Paving_Height.png",
+      "bytes": 7534664,
+      "sha256": "e347638e57930db2ca4af08f6a50fefb222ac2f036fd8f0567c055236f14e3ae"
+    }
+  }
+}

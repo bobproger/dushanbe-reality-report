@@ -1,0 +1,51 @@
+{
+  "source": "Granite002A",
+  "px": 4096,
+  "uv_metres": 1.48,
+  "displacement_m": 0.00036,
+  "zero": 0.5,
+  "percentiles_1_50_99": {
+    "AO": [
+      246,
+      255,
+      255
+    ],
+    "roughness": [
+      72,
+      94,
+      123
+    ],
+    "metallic": [
+      0,
+      0,
+      0
+    ],
+    "height": [
+      107,
+      132,
+      156
+    ]
+  },
+  "files": {
+    "BaseColor": {
+      "path": "Ivory/Ivory_BaseColor.jpg",
+      "bytes": 5046274,
+      "sha256": "078a2c874467cfbcd5ad75011e882111d3b7030525c0d915c783d076f2d61572"
+    },
+    "NormalGL": {
+      "path": "Ivory/Ivory_NormalGL.jpg",
+      "bytes": 5990256,
+      "sha256": "15c00bcac59d2fcee9b64682d85786a98f1f1c4f0e63aa0eaa73d1224f80caeb"
+    },
+    "ORM": {
+      "path": "Ivory/Ivory_ORM.jpg",
+      "bytes": 9163045,
+      "sha256": "e8b1ec485e735c5720993ef2197cfad2ce9cd50f0c8a6dba6f98f10f605d19f0"
+    },
+    "Height": {
+      "path": "Ivory/Ivory_Height.png",
+      "bytes": 9749844,
+      "sha256": "7cc75b00ac324cc77c58e1ac0f92fad18f53c334959dc0766b7053f8c064dbda"
+    }
+  }
+}

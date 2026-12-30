@@ -1,0 +1,51 @@
+{
+  "source": "grass_ground",
+  "px": 4096,
+  "uv_metres": 2.51,
+  "displacement_m": 0.021,
+  "zero": 0.5,
+  "percentiles_1_50_99": {
+    "AO": [
+      135,
+      207,
+      244
+    ],
+    "roughness": [
+      226,
+      239,
+      250
+    ],
+    "metallic": [
+      0,
+      0,
+      0
+    ],
+    "height": [
+      46,
+      86,
+      141
+    ]
+  },
+  "files": {
+    "BaseColor": {
+      "path": "Grass/Grass_BaseColor.jpg",
+      "bytes": 9070795,
+      "sha256": "40e52bd1785631aa8cc918cfe06bd7533ea5d6dea8c08ffd62665c4044805027"
+    },
+    "NormalGL": {
+      "path": "Grass/Grass_NormalGL.jpg",
+      "bytes": 24585028,
+      "sha256": "16749703642b8733afce2d1890cfdbb1a7418c101cf2a77a0b55021a5193999f"
+    },
+    "ORM": {
+      "path": "Grass/Grass_ORM.jpg",
+      "bytes": 18696493,
+      "sha256": "d007855ca236861dd5375350154935596a863dc4e43d5720a7d0c93d01b1c979"
+    },
+    "Height": {
+      "path": "Grass/Grass_Height.png",
+      "bytes": 9477708,
+      "sha256": "a0de8cd372394939ed364ccec95bdef3ee01b281b74d7cbe16037688f7443363"
+    }
+  }
+}

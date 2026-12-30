@@ -1,0 +1,51 @@
+{
+  "source": "Granite006A",
+  "px": 8192,
+  "uv_metres": 1.65,
+  "displacement_m": 0.00042,
+  "zero": 0.5,
+  "percentiles_1_50_99": {
+    "AO": [
+      247,
+      255,
+      255
+    ],
+    "roughness": [
+      52,
+      71,
+      109
+    ],
+    "metallic": [
+      0,
+      0,
+      0
+    ],
+    "height": [
+      98,
+      122,
+      144
+    ]
+  },
+  "files": {
+    "BaseColor": {
+      "path": "Porphyry/Porphyry_BaseColor.jpg",
+      "bytes": 37559018,
+      "sha256": "1c72dd706f28ea9dbb9b268c583d355926c259dc3c3db59b540f8b6086069c07"
+    },
+    "NormalGL": {
+      "path": "Porphyry/Porphyry_NormalGL.jpg",
+      "bytes": 40774324,
+      "sha256": "78536ffa0279d94dc0f05723263e7d72aa10abb200f306d2a18ad7be75367a82"
+    },
+    "ORM": {
+      "path": "Porphyry/Porphyry_ORM.jpg",
+      "bytes": 42168103,
+      "sha256": "78eea87d1c52545b40e72b9e70d5226443bec8b23bca9be56c4228a83989dc0f"
+    },
+    "Height": {
+      "path": "Porphyry/Porphyry_Height.png",
+      "bytes": 39081667,
+      "sha256": "5c8ac69a3463069d302bb882ae23b383492b5f4408717dadf86fff71bfb2834c"
+    }
+  }
+}

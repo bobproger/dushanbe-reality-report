@@ -1,0 +1,51 @@
+{
+  "source": "leafy_grass",
+  "px": 4096,
+  "uv_metres": 2.0,
+  "displacement_m": 0.014,
+  "zero": 0.5,
+  "percentiles_1_50_99": {
+    "AO": [
+      102,
+      195,
+      242
+    ],
+    "roughness": [
+      156,
+      175,
+      192
+    ],
+    "metallic": [
+      0,
+      0,
+      0
+    ],
+    "height": [
+      49,
+      93,
+      151
+    ]
+  },
+  "files": {
+    "BaseColor": {
+      "path": "Soil/Soil_BaseColor.jpg",
+      "bytes": 11796880,
+      "sha256": "807ea3c039685188d94a1f53833d5accec850db000f77174e43e8a947b44e026"
+    },
+    "NormalGL": {
+      "path": "Soil/Soil_NormalGL.jpg",
+      "bytes": 23287722,
+      "sha256": "bf98f10c89c7d6f9505fe60c2725484ea0676e2a9764b082ff83b3fb49b86f17"
+    },
+    "ORM": {
+      "path": "Soil/Soil_ORM.jpg",
+      "bytes": 19172098,
+      "sha256": "5f8276197b2b6d39942369c5b66f4319e49674ab4a6f164a715395c7faf1fc03"
+    },
+    "Height": {
+      "path": "Soil/Soil_Height.png",
+      "bytes": 8546777,
+      "sha256": "6683d5f23285898d41d1d40213ed92e43330ff567d7ef77a25200b178d389248"
+    }
+  }
+}

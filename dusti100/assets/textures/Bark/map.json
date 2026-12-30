@@ -1,0 +1,51 @@
+{
+  "source": "tree_bark_03",
+  "px": 4096,
+  "uv_metres": 1.0,
+  "displacement_m": 0.012,
+  "zero": 0.5,
+  "percentiles_1_50_99": {
+    "AO": [
+      31,
+      144,
+      208
+    ],
+    "roughness": [
+      238,
+      249,
+      255
+    ],
+    "metallic": [
+      0,
+      0,
+      0
+    ],
+    "height": [
+      119,
+      151,
+      178
+    ]
+  },
+  "files": {
+    "BaseColor": {
+      "path": "Bark/Bark_BaseColor.jpg",
+      "bytes": 7071938,
+      "sha256": "66de33143689578f61564e56b266e70066b975f8b91042eac132bb53e0be8a02"
+    },
+    "NormalGL": {
+      "path": "Bark/Bark_NormalGL.jpg",
+      "bytes": 16719407,
+      "sha256": "978490a04814045562646945e8b7a501c1ae9d54a09c2c9f42bac4f76cec45ab"
+    },
+    "ORM": {
+      "path": "Bark/Bark_ORM.jpg",
+      "bytes": 14385441,
+      "sha256": "e36ca83e4cd257d97f756853972903806d065cd061109d4e2b6de66ab500fe22"
+    },
+    "Height": {
+      "path": "Bark/Bark_Height.png",
+      "bytes": 4005139,
+      "sha256": "d47508a16acf81c828954ab0ad3595047a7d385b3041b651d02c061f44ac11b7"
+    }
+  }
+}

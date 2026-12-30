@@ -1,0 +1,51 @@
+{
+  "source": "Granite005B",
+  "px": 4096,
+  "uv_metres": 1.72,
+  "displacement_m": 0.0013,
+  "zero": 0.5,
+  "percentiles_1_50_99": {
+    "AO": [
+      232,
+      255,
+      255
+    ],
+    "roughness": [
+      113,
+      138,
+      159
+    ],
+    "metallic": [
+      0,
+      0,
+      0
+    ],
+    "height": [
+      61,
+      127,
+      164
+    ]
+  },
+  "files": {
+    "BaseColor": {
+      "path": "Honed/Honed_BaseColor.jpg",
+      "bytes": 10806078,
+      "sha256": "91889142b269f616d2df40df1d6b3c844e955cc29b362ea7d066adc40489e76e"
+    },
+    "NormalGL": {
+      "path": "Honed/Honed_NormalGL.jpg",
+      "bytes": 23261543,
+      "sha256": "7c3585e32c3ef523491810e48d77f16d6cae3bf580b85c45f3974ab1acde7ab3"
+    },
+    "ORM": {
+      "path": "Honed/Honed_ORM.jpg",
+      "bytes": 13293205,
+      "sha256": "3afc2cbef7f0e7dcf0c1c73a2bb778615e2ee44418ad14a4420559ed07efcd62"
+    },
+    "Height": {
+      "path": "Honed/Honed_Height.png",
+      "bytes": 11630344,
+      "sha256": "b09a5300787af952d5d310dd300984fae201d4ac6e6765a27ba971956418910a"
+    }
+  }
+}
