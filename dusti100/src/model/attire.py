@@ -157,7 +157,8 @@ def mantle():
     crest('Pendant leaves',center+offset,.011,c=1.218,loop=True)
 def wrist():
  group('08 | Somoni • cuffs')
- p=back(249,226,-1.535);v=unit(back(249,211,-1.651)-back(251,244,-1.446))
+ p=back(249,225,-1.565);v=unit(back(249,211,-1.651)-back(251,244,-1.446))
+ mark=set(scene)
  M=axis_frame(p+origin,v)
  profile=[(.221,-.114),(.251,-.104),(.251,-.091),(.235,-.078),(.236,-.068),(.239,-.062),(.232,.056),(.242,.068),(.233,.083),(.251,.093),(.249,.11),(.21,.119)]
  k=detail(68,37,21,12)
@@ -172,5 +173,8 @@ def wrist():
   M2=axis_frame(trans([.234*cos(t),.234*sin(t),0],M),xyz([cos(t),sin(t),0])@M[0])
   torus('Cuff boss',B,(0,0,0),.024,.0078,detail(15,10,8,6),F,M2,1.212)
   oval('Cuff boss',B,(0,0,0),(.011,.011,.013),9,7,M2,.737)
+ for layer in set(scene)-mark:
+  xyz0=np.frombuffer(scene[layer].vert,dtype="f4").reshape((-1,3))
+  xyz0[:]=(xyz0-M[1])*[1.102,1.196,1.018]+M[1]
 def make():
  sash();embroidery();mantle();wrist()

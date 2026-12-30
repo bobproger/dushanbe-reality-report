@@ -14,13 +14,13 @@ def cut(surface_points):
   a=np.linspace(0,1,len(center))
   k=detail(10,7,6,5)
   r=r*(.152+np.sin(a*pi)**.568*.848)
-  q=project(center,.003)
+  q=project(center,-.002)
   crest('Swept facial hair',q,r,c=tone,k=k)
   if not LOD:
    for j in range(-4,5):
     p1=center.copy()
     p1[:,1]+=.197*r*j
-    g=project(p1,-r*(.838-.021*j*j)+.011)
+    g=project(p1,-r*(.973-.017*j*j)-.004)
     crest('Chased facial hair',g,.0011+.00253*np.sin(pi*a),c=.889+.049*sin(j),k=5)
  for side in [-1,1]:
   dx=side*.010
@@ -35,12 +35,12 @@ def cut(surface_points):
     t=i/14
     x=-.052+side*(.053+t*.246);z=8.401+.026*np.sin(t*2.7)+.021*t
     q=samples([(x,z-.015),(x+side*.017,z+.009),(x+.034*side,z+.029),(x+.052*side,z+.039)],9)
-    crest('Brow scoring',project(q,-.008),.0024+.0062*np.sin(np.linspace(0,pi,9)),c=.886,k=6)
+    crest('Brow scoring',project(q,-.024),.0024+.0062*np.sin(np.linspace(0,pi,9)),c=.886,k=6)
    # Closely cropped beard. Strands run in two short courses from cheek to jaw.
    rng=np.random.default_rng(9371)
    for i in range(detail(70,23,5,3)):
     t=(i+.5)/detail(70,23,5,3)
-    x=-.037+side*(.002+.36*t);z=7.853+.218*t**2.76+.014*np.cos(t*6)+rng.uniform(-.012,.012)
+    x=-.037+side*(.002+.36*t);z=7.862+.28*t**2.76+.014*np.cos(t*6)+rng.uniform(-.012,.012)
     for j in range(2 if not LOD else 1):
      h=.092+.015*np.sin(7*t)+j*.034
      x0=x+.005*j*side

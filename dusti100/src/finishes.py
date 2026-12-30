@@ -16,7 +16,7 @@ sets={
  'Porphyry':('Granite006A',8192,1.65,.00042),
  'Ivory':('Granite002A',4096,1.48,.00036),
  'Gilding':('smooth_concrete_floor',4096,2.24,.00021),
- 'Bronze':('smooth_concrete_floor',4096,2.8,.0022),
+ 'Bronze':('Metal013',4096,1.726,.0019),
  'Paving':('concrete_floor_03',4096,2.5,.0031),
  'Buff':('Granite001A',4096,1.56,.00053),
  'Grass':('grass_ground',4096,2.51,.021),
@@ -27,7 +27,7 @@ sets={
 def fetch():
  import requests
  for name,pix,_,_ in dict.fromkeys(sets.values()):
-  if name.startswith('Granite'):
+  if name.startswith(('Granite','Metal')):
    fname=f'{name}_{pix//1024}K-JPG.zip';paths={SRC/'acg'/fname:'https://ambientcg.com/get?file='+fname}
   else:
    d=requests.get('https://api.polyhaven.com/files/'+name,timeout=45).json()
@@ -61,7 +61,7 @@ def one(key,entry):
  nx=n//1024;granite=src.startswith('Granite');metal=key in ('Gilding','Bronze')
  start=time.perf_counter()
  folder=DST/key;folder.mkdir(parents=True,exist_ok=True)
- if granite:
+ if granite or src.startswith('Metal'):
   file=SRC/'acg'/f'{src}_{nx}K-JPG.zip'
   z=zipfile.ZipFile(file)
   def raw(slot):
@@ -88,8 +88,29 @@ def one(key,entry):
  for scale,amp in [(n//4,.46),(n//16,.28),(n//64,.17),(n//256,.09)]:
   cloud+=noise(n,scale,rng)*amp
  mott=u8(cloud*54+128);del cloud
- if metal:
-  pad=key=='Bronze'
+ if key=='Bronze':
+  # ambientCG Metal013 provides correlated bronze wear, pits and roughness.
+  # Reduce corroded high points to the scale of this casting. Add polish and hairline abrasions.
+  col=raw('Color');H=raw('Displacement');R=raw('Roughness');M=raw('Metalness');N=raw('NormalGL');ao=None
+  cuts=np.zeros((n,n),'u1')
+  for i in range(710):
+   x,y=rng.integers(0,n,size=2);a=rng.random()*math.tau;t=rng.exponential(28)+3
+   cv.line(cuts,(int(x),int(y)),(round(x+t*math.cos(a)),round(y+t*math.sin(a))),int(rng.integers(68,210)),1,lineType=cv.LINE_AA)
+  grain=noise(n,5,rng)
+  for y in range(0,n,256):
+   sl=slice(y,y+256)
+   ch=mott[sl].astype('f')-128
+   micro=grain[sl]+.32*rng.standard_normal(ch.shape,dtype='f')
+   scar=cuts[sl].astype('f')/255.
+   for j,t in enumerate([107,128,144]):
+    col[sl,:,j]=u8((col[sl,:,j].astype('f')-[93,104,118][j])*1.146+t+ch*.268+micro*3+scar*41)
+   H[sl]=u8((H[sl].astype('f')-69)*.437+128+ch*.117+micro*3-scar*29)
+   R[sl]=u8((R[sl].astype('f')-112)*.823+132+ch*.23+micro*5+scar*26)
+   M[sl]=u8((M[sl].astype('f')-201)*.846+194+scar*71)
+  store('BaseColor',col,96)
+  del col,grain,cuts
+ elif metal:
+  pad=False
   dust=raw('Diffuse');lum=cv.cvtColor(dust,cv.COLOR_BGR2GRAY).astype('f');del dust
   l=(lum-lum.mean())/max(lum.std(),1.);del lum
   field=noise(n,128,rng)*.28+.16*noise(n,16,rng)+.41*(mott.astype('f')-128)/34+.2*l
@@ -148,7 +169,7 @@ def one(key,entry):
   if metal or granite:
    ao[sl]=u8(255-np.maximum(0,smooth[sl].astype('f')-hh)*(.63 if granite else 1.55))
   if metal or granite:
-   strength={'Porphyry':2.4,'Buff':2.4,'Honed':.61,'Ivory':1.8,'Bronze':0,'Gilding':0}[key]
+   strength={'Porphyry':2.4,'Buff':2.4,'Honed':.61,'Ivory':1.8,'Bronze':.42,'Gilding':0}[key]
    a=H[np.arange(y-1,y+257)%n,:].astype('f')
    sx=cv.Sobel(a,cv.CV_32F,1,0,ksize=3)[1:-1]*.125
    sy=cv.Sobel(a,cv.CV_32F,0,1,ksize=3)[1:-1]*.125

@@ -1,51 +1,51 @@
 {
-  "source": "smooth_concrete_floor",
+  "source": "Metal013",
   "px": 4096,
-  "uv_metres": 2.8,
-  "displacement_m": 0.0022,
+  "uv_metres": 1.726,
+  "displacement_m": 0.0019,
   "zero": 0.5,
   "percentiles_1_50_99": {
     "AO": [
-      240,
+      246,
       255,
       255
     ],
     "roughness": [
-      78,
-      102,
-      167
+      99,
+      134,
+      183
     ],
     "metallic": [
-      102,
-      217,
-      221
+      32,
+      209,
+      240
     ],
     "height": [
       106,
-      131,
-      171
+      128,
+      169
     ]
   },
   "files": {
     "BaseColor": {
       "path": "Bronze/Bronze_BaseColor.jpg",
-      "bytes": 7773686,
-      "sha256": "14871852892a22e066ec01b68f0f9ae30678ee2737cca88e1e8d617ade0610c4"
+      "bytes": 16619358,
+      "sha256": "edc3914337153d49468260e3885252b7920efd9fff05f91e4ea80de90172aa28"
     },
     "NormalGL": {
       "path": "Bronze/Bronze_NormalGL.jpg",
-      "bytes": 8835752,
-      "sha256": "98bf765dc05be0ec7ed22ffb655f075e3c60369d1e87985b8d96e92d64945e35"
+      "bytes": 16100848,
+      "sha256": "0155c77acaa25f49a83c4806516bad571433616aa5bcf4af7679d7faba2a6c68"
     },
     "ORM": {
       "path": "Bronze/Bronze_ORM.jpg",
-      "bytes": 18830881,
-      "sha256": "5b9728c817c86b10b13ce634d957f31561b9ef78dde749dbef613d13a2fdc124"
+      "bytes": 13807831,
+      "sha256": "2316c242377fcaa793119490502456b6be80df3fdc13dba6fcd2fa605fb54b77"
     },
     "Height": {
       "path": "Bronze/Bronze_Height.png",
-      "bytes": 9383836,
-      "sha256": "a9bfa0a2f6929d10f5cf7bcb90c4438c8eb90833938b5ecf9895f485da20aecb"
+      "bytes": 7768560,
+      "sha256": "3b6d294569b8d5eacf03003c240d33cfce59d5995001176af345cad7d4c102f9"
     }
   }
 }
