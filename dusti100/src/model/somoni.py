@@ -5,8 +5,8 @@ reprojected against N04. No photograph is sampled by the renderer.
 from bronze import *
 # Centre-line sections: reference row (N04), left/right contours, depth of centre, half depth.
 dims=[
- (305,337,357,.012,.28),(312,324,371,.01,.356),(321,291,376,.058,.389),
- (331,272,382,.06,.48),(344,269,397,.053,.555),(356,273,406,.04,.66),
+ (322,321,366,.087,.251),(326,300,373,.098,.331),(329,288,381,.075,.414),
+ (334,274,383,.06,.475),(344,269,397,.053,.555),(356,273,406,.04,.66),
  (369,278,403,.04,.694),(383,281,397,.02,.693),(396,285,395,-.018,.699),
  (408,290,397,-.043,.69),(420,295,396,-.057,.643),(431,298,395,-.045,.623),
  (442,298,395,-.046,.638),(451,298,397,-.043,.673),(465,297,403,-.012,.714),
@@ -37,25 +37,25 @@ def cloth(a,z,dz=0):
  r+=.059*angular(a,.855-.059*z,.395)*gauss((z-3.2)/1.33)
  r+=.041*angular(a,-.823+.13*z,.149)*gauss((z-4.22)/1.1)
  r-=.034*angular(a,-.91+.109*z,.217)*gauss((z-4.86)/1.1)
- r+=.092*angular(a,-.776,.326)*gauss((z-2.44+.228*f)/.297)
- r-=.062*angular(a,-.452,.654)*gauss((z-1.93+.271*f)/.111)
- r+=.064*angular(a,-.451,.766)*gauss((z-1.66-.314*f)/.171)
- r-=.083*angular(a,-.446,.721)*gauss((z-1.41-.354*f)/.114)
+ r+=.068*angular(a,-.776,.326)*gauss((z-2.44+.228*f)/.297)
+ r-=.032*angular(a,-.452,.654)*gauss((z-1.93+.271*f)/.111)
+ r+=.037*angular(a,-.451,.766)*gauss((z-1.66-.314*f)/.171)
+ r-=.039*angular(a,-.446,.721)*gauss((z-1.41-.354*f)/.114)
  # Tunic, ribs and folds under the arms
- r+=.055*gauss((z-6.145-g*.087)/.273)*(angular(a,.524,.443)+angular(a,-.68,.416))
+ r+=.043*gauss((z-6.145-g*.087)/.273)*(angular(a,.524,.443)+angular(a,-.68,.416))
  r-=.034*gauss((z-5.864+.203*f)/.097)*angular(a,0,1.214)
  r-=.025*gauss((z-5.103+f*.043)/.043)
  r+=.021*gauss((z-5.193+.066*f)/.072)
- r+=.062*gauss((z-6.40)/.47)*np.cos(7*a+z*3.71)*angular(a,1.38,.67)
- r+=.057*gauss((z-6.27)/.61)*np.cos(7*a-z*4.12)*angular(a,-1.62,.51)
+ r+=.039*gauss((z-6.40)/.47)*np.cos(7*a+z*3.71)*angular(a,1.38,.67)
+ r+=.031*gauss((z-6.27)/.61)*np.cos(7*a-z*4.12)*angular(a,-1.62,.51)
  # Back of the cloak, irregular chase marks and foundry joints
  r+=.067*(.68*np.cos(8*a+z*.86)-.39*np.sin(12*a+2.136*z))*angular(a,pi,1.27)
- r+=.012*np.sin(10*a+z*2.73)*np.cos(z*4-5*a)+.005*np.sin(23*a+z*7.2)*np.cos(5*a+z*8.2)
+ r+=.005*np.sin(10*a+z*2.73)*np.cos(z*4-5*a)+.002*np.sin(23*a+z*7.2)*np.cos(5*a+z*8.2)
  for idx,h in enumerate([.91,2.33,4.03,5.078,6.33]):
   r-=.018*gauss((z-h-.073*np.cos(3*a+idx*1.2))/.017)
  # chest flap overlap, edge, diagonal turnback below knee
  t=overlap(z)
- r+=.038*angular(a,t-.064,.119)-.039*angular(a,t+.04,.052)
+ r+=(.029*angular(a,t-.064,.119)-.025*angular(a,t+.04,.052))*np.clip((6.82-z)/.31,0,1)
  r+=.118*gauss((z-.7)/1.14)*angular(a,t+.22,.23)
  r-=.075*gauss((z-.72)/1.04)*angular(a,t+.04,.073)
  r+=np.asarray(dz)
@@ -68,7 +68,7 @@ def gown():
  surface('Wrap coat',B,p,True,s=True,c=.946,offset=(.41,.79))
  disk('Wrap coat',B,p[0],True);disk('Wrap coat',B,p[-1])
  # narrow tubular binding at the overlap and the folded-in continuation on the right leg
- z=np.linspace(.012,6.697,V//2);p=cloth(overlap(z),z,.008)
+ z=np.linspace(.012,6.756,V//2);p=cloth(overlap(z),z,.008)
  crest('Sewn border',p,.016,c=1.12)
  z=np.linspace(.025,2.86,V//3)[:,None];t=np.linspace(0,1,T//9)[None]
  a=overlap(z)+t*(.596-.48*z/2.9)
@@ -96,7 +96,7 @@ def cape():
  (250,479,1.25,382,.58,-.04,.806),(244,496,1.452,377,.63,-.094,.829),
  (241,514,1.679,367,.743,-.13,.839),(238,531,1.708,365,.843,-.265,.833),
  (232,546,1.596,363,.835,-.38,.799),(224,560,1.504,361,.841,-.427,.734),
- (213,571,1.414,352,.673,-.689,.606)])
+ (213,571,1.548,352,.673,-.501,.606)])
  k,l=detail(135,71,39,22),detail(123,64,34,20)
  A=samples(data,l);U=np.linspace(0,1,k)[None,:];V=np.linspace(0,1,l)[:,None]
  x,v,y,x2,y2,sag,d=A.T
@@ -121,5 +121,5 @@ def cape():
 def body():
  gown();cape()
 def make():
- import gesture,portrait
- body();gesture.arms();gesture.baton();portrait.skull()
+ import gesture,portrait,attire
+ body();gesture.arms();gesture.baton();portrait.skull();attire.make()

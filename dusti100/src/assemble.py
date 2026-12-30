@@ -27,14 +27,14 @@ def daylight(s):
  tex.location=(-540,80)
  tex.name='Sky | CC0'
  bg=w.nodes['Background']
- w.links.new(tex.outputs[0],bg.inputs[0]);bg.inputs[1].default_value=.52
+ w.links.new(tex.outputs[0],bg.inputs[0]);bg.inputs[1].default_value=.91
  coords=w.nodes.new('ShaderNodeTexCoord');coords.location=(-1090,75)
  mp=w.nodes.new('ShaderNodeMapping');mp.location=(-843,78);mp.inputs['Rotation'].default_value[2]=1.73
  w.links.new(coords.outputs['Generated'],mp.inputs[0]);w.links.new(mp.outputs[0],tex.inputs[0])
  sun=bpy.data.lights.new('Sun | AM','SUN');sun.color=(1.,.917,.812);sun.energy=4.2;sun.angle=.011
  ob=bpy.data.objects.new('Sun | AM',sun);collection('91 | Light').objects.link(ob)
  ob.location=(-28,-36,51)
- ob.rotation_euler=Vector((.68,.94,-1.27)).to_track_quat('-Z','Y').to_euler()
+ ob.rotation_euler=Vector((.63,1.12,-.763)).to_track_quat('-Z','Y').to_euler()
  s.view_settings.view_transform='AgX'
  s.view_settings.look='AgX - Medium High Contrast';s.view_settings.exposure=-.22
 def compose():
@@ -50,6 +50,8 @@ def compose():
  mats,metres=looks.library({row['material'] for row in cfg['buffers']},int(os.environ.get('PROXY','0')))
  import_stage.ingest(stage,mats,metres)
  coll=collection('90 | Cameras');cameras.cameras(ROOT/'survey/frames.json')
+ cameras.crop('N04','N04H',573*667/1365,430*1000/2048,277*667/1365,261*1000/2048,6.144)
+ cameras.crop('N04','N04T',410*667/1365,111*1000/2048,559*667/1365,822*1000/2048,3.072)
  camera(coll,'Aerial',(5,-22,137),(0,0,4),29,1800,1560)
  camera(coll,'Eye',(-4.65,-48.7,1.64),(0,-5.1,16.3),21,1700,1800)
  camera(coll,'Vault',(.56,-13.83,16.7),(0,0,30.4),36,1792,1462)
@@ -61,6 +63,8 @@ def compose():
  camera(coll,'Bust',(-.62,-23.8,13.247),(-.271,-14.01,13.37),70,1700,1540)
  camera(coll,'Face',(-.88,-17.26,13.36),(-.063,-13.97,14.382),69,1700,1800)
  camera(coll,'Medal',(-2.62,-18.83,16.63),(-1.745,-15.646,16.979),59,1690,1580)
+ camera(coll,'Clasp',(-1.232,-17.41,11.846),(.051,-14.56,11.562),64,1690,1320)
+ camera(coll,'Hem',(-1.26,-16.585,6.64),(-.28,-14.42,6.681),52,1690,1220)
  daylight(s);setcam('Eye',s)
  s['territory']='100.000 x 100.000 m';s['axes']='X north, Y west, Z up'
  s['origin_lat']=38.5739417095;s['origin_lon']=68.7853031605;s['LOD']=cfg['lod']

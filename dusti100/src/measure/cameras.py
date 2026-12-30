@@ -26,3 +26,15 @@ def select(key,scale=1):
     w,h=scene.camera['dimensions']
     scene.render.resolution_x=round(w*scale);scene.render.resolution_y=round(h*scale)
     scene.render.resolution_percentage=100
+def crop(source,name,x,y,w,h,scale=1):
+    """A calibrated off-axis subframe, with the optical centre retained."""
+    ref=bpy.data.objects['REF '+source]
+    obj=ref.copy();obj.data=ref.data.copy()
+    obj.name='REF '+name;obj.data.name='Lens '+name
+    ref.users_collection[0].objects.link(obj)
+    W,H=ref['dimensions'];cx=W*(.5-ref.data.shift_x);cy=H*.5+ref.data.shift_y*W
+    obj.data.lens=ref.data.lens*W/w
+    obj.data.shift_x=.5-(cx-x)/w;obj.data.shift_y=(cy-y-.5*h)/w
+    obj['dimensions']=[round(w*scale),round(h*scale)]
+    obj['source_crop']=[float(x),float(y),float(w),float(h)]
+    return obj

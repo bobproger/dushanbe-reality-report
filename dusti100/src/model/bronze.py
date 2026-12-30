@@ -53,3 +53,16 @@ def tendon(name,keys,k,steps,mod=None,c=1,m=B,axis=(1,0,0),roundends=True):
  return g-origin
 def from_view(keys):
  a=xyz(keys);return np.column_stack((back(*a[:,:3].T),a[:,3:]))
+def facing(points):
+ """Nearest visible layer in a small neighbourhood of a vertical surface."""
+ from scipy.spatial import cKDTree
+ p=points
+ region=p[(p[:,1]<-.26)&(p[:,2]<8.788)&(p[:,2]>7.595)]
+ tree=cKDTree(region[:,[0,2]])
+ def lookup(xz):
+  d,j=tree.query(xz,k=11)
+  # Minimise distance along frontal viewing axis. Ignore back-facing interior surfaces (mouth, nostrils).
+  w=region[j,1]
+  r=np.maximum(d-d[:,0,None],.0)
+  return np.min(w+np.minimum(.98*r,28*r*r+.001),axis=1)
+ return lookup
