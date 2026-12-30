@@ -20,5 +20,25 @@
   "finalBundleSHA256": "faaa7556cc78701df9337426b2be221acece2164a6bd5ff6389d04c388e96225",
   "finalCameraMatch": "Identical app pose, approximate source photo pose",
   "nativePhoneTested": false,
-  "webStatus": "V5.1 prior deployed; V5.9 verified local only at report cutoff"
+  "webStatus": "V5.1 prior deployed; V5.9 verified local only at report cutoff",
+  "finalRegressionPass": "15/15",
+  "finalRegressionSHA256": "9b564d2317590c7ee6ffa2b3228dce642bc04d8bbf714a6ed359eb657597e09c",
+  "finalTileFilesIdentical": 384,
+  "independentStaticFilesIdentical": 1219,
+  "finalRampTriangles": 3171,
+  "finalRampBatches": 5,
+  "finalRuntimeRouteRanges": {
+    "calls": [
+      124,
+      186
+    ],
+    "triangles": [
+      357740,
+      691125
+    ],
+    "activeTiles": [
+      16,
+      21
+    ]
+  }
 }

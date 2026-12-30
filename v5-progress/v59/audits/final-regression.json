@@ -1,0 +1,3251 @@
+{
+  "stage": "Locked V5.9 final + default V5.1 and explicit V5.8 gates",
+  "dateUTC": "2026-12-30T04:46:09.545Z",
+  "method": "Actual Chromium WebGL 2, ANGLE SwiftShader CPU, deterministic frozen LOW 640×360 viewport at 544×306 drawing buffer. No phone or FPS claims. Frame probes verify visible nonblack output, not aesthetic realism. No app behavior changes, provider calls or driver VRAM claims.",
+  "physicalPhone": false,
+  "checks": {
+    "lockedBundles": true,
+    "knownGeodata": true,
+    "tilePaths": true,
+    "V59Explicit": true,
+    "V58Explicit": true,
+    "defaultV51": true,
+    "actualV59SW": true,
+    "actualV59Arc": true,
+    "actualV59Ramp": true,
+    "realFrames": true,
+    "cameraAndStreaming": true,
+    "cleanedTileWork": true,
+    "cleanLocalRuntime": true,
+    "defaultUnchanged": true,
+    "V58Unchanged": true
+  },
+  "sessions": {
+    "candidate-explicit-5.9": {
+      "name": "candidate-explicit-5.9",
+      "build": "candidate",
+      "queryVersion": "5.9",
+      "network": {
+        "pageErrors": [],
+        "consoleErrors": [],
+        "tileWarnings": [],
+        "httpErrors": [],
+        "requestErrors": [],
+        "external": [],
+        "intentionalAborts": [
+          {
+            "path": "/candidate/data/v4/tiles/r02c11.json",
+            "error": "net::ERR_ABORTED"
+          },
+          {
+            "path": "/candidate/data/v4/tiles/r01c11.json",
+            "error": "net::ERR_ABORTED"
+          },
+          {
+            "path": "/candidate/data/v4/tiles/r02c10.json",
+            "error": "net::ERR_ABORTED"
+          },
+          {
+            "path": "/candidate/data/v4/tiles/r00c06.json",
+            "error": "net::ERR_ABORTED"
+          },
+          {
+            "path": "/candidate/data/v4/tiles/r01c06.json",
+            "error": "net::ERR_ABORTED"
+          },
+          {
+            "path": "/candidate/data/v4/tiles/r00c07.json",
+            "error": "net::ERR_ABORTED"
+          },
+          {
+            "path": "/candidate/data/v4/tiles/r10c05.json",
+            "error": "net::ERR_ABORTED"
+          },
+          {
+            "path": "/candidate/data/v4/tiles/r10c04.json",
+            "error": "net::ERR_ABORTED"
+          },
+          {
+            "path": "/candidate/data/v4/tiles/r09c05.json",
+            "error": "net::ERR_ABORTED"
+          },
+          {
+            "path": "/candidate/data/v4/tiles/r00c06.json",
+            "error": "net::ERR_ABORTED"
+          },
+          {
+            "path": "/candidate/data/v4/tiles/r01c06.json",
+            "error": "net::ERR_ABORTED"
+          },
+          {
+            "path": "/candidate/data/v4/tiles/r00c07.json",
+            "error": "net::ERR_ABORTED"
+          }
+        ]
+      },
+      "route": [
+        {
+          "label": "v59-arc-1612982863501395",
+          "x": 642.2186,
+          "z": -767.8814,
+          "height": 1.68,
+          "position": [
+            642.2186,
+            20.351359523659834,
+            -767.8814
+          ],
+          "camera": {
+            "position": [
+              642.2186,
+              20.351359523659834,
+              -767.8814
+            ],
+            "fov": 53,
+            "yaw": -1.5522322245540903,
+            "pitch": 0
+          },
+          "ground": 18.671359523659834,
+          "frameSHA256": "44d896f2dc8f99d0337d107387e8a32acf10dee07fa9f3397f6f6c413e7c3e04",
+          "drawCalls": 124,
+          "triangles": 413124,
+          "textures": 132,
+          "geometries": 366,
+          "profile": "low",
+          "resolution": [
+            544,
+            306
+          ],
+          "stream": {
+            "active": 20,
+            "near": 10,
+            "far": 10,
+            "pending": 0,
+            "wanted": 20,
+            "total": 192,
+            "assetsLoaded": 36,
+            "disposed": 16,
+            "aborted": 0,
+            "peakActive": 20,
+            "mode": "local",
+            "buildings": 433,
+            "roads": 104,
+            "areas": 62,
+            "outerGeometryBytes": 24257498,
+            "outerTriangles": 459637,
+            "outerBatches": 249,
+            "errors": [],
+            "quality": "low"
+          },
+          "version": 5.9,
+          "northV58": {
+            "referenceIds": [
+              "1321252600174149",
+              "1037179165404216",
+              "2190056618516515",
+              "2674362326279390",
+              "1337573655018803"
+            ],
+            "sourceDate": "2026-06-19",
+            "placement": "Approximate photo evidence, not surveyed/OSM nodes",
+            "features": [
+              "way/686568913",
+              "way/671977988",
+              "way/27564684",
+              "way/486304828"
+            ],
+            "lampHeightEstimateM": 9.43,
+            "lampMaximumDiameterEstimateM": 1.85,
+            "lamps": [
+              {
+                "id": "corner-petal-lamp",
+                "x": -74,
+                "z": -961,
+                "angle": 0.19
+              },
+              {
+                "id": "further-petal-lamp",
+                "x": -56,
+                "z": -961,
+                "angle": 0.39
+              }
+            ],
+            "tree": {
+              "x": -62,
+              "z": -962.5,
+              "height": 9.1,
+              "species": 0,
+              "id": 58001
+            },
+            "treeSpecies": "Mature representative deciduous, not botanical identification; existing CC0 Poly Haven tree4_lod2_optimized jacaranda source, fuller crown chosen after pilot",
+            "countsSinceLoad": {
+              "lamps": 0,
+              "returnCurbPieces": 0,
+              "nearTilesBuilt": 0
+            },
+            "curb": "Existing main road curb colors; short bounded inferred east-side return curb on existing edge."
+          },
+          "mature56": {
+            "enabled": true,
+            "barkLoaded": true,
+            "barkFailure": null
+          },
+          "surface57": {
+            "enabled": true,
+            "referencePhotos": [
+              "1302720251831759",
+              "1624228485461011",
+              "1645530820086189"
+            ],
+            "observedBounds": [
+              261,
+              324,
+              379,
+              432
+            ],
+            "featheredBounds": [
+              245,
+              308,
+              396,
+              458
+            ],
+            "grassSource": "Poly Haven grass_bermuda_01 CC0 source grassTuft_lod2.glb",
+            "soilSource": "Poly Haven stadium_limestone_gravel_floor CC0; existing metric PBR",
+            "curbMapping": "world-space actual surface normal: top XZ / side tangent+height",
+            "rootMask": "actual active tree stems, representative inferred root wear",
+            "caps": {
+              "low": 180,
+              "medium": 660,
+              "high": 1050,
+              "ultra": 1500
+            },
+            "radii": {
+              "low": 8,
+              "medium": 14,
+              "high": 18,
+              "ultra": 22
+            },
+            "meshParts": 1,
+            "loadFailure": null,
+            "activeTiles": 0,
+            "activeTufts": 0,
+            "materialChanges": [
+              "grass",
+              "curb"
+            ]
+          },
+          "conifer59": {
+            "enabled": true,
+            "loaded": true,
+            "failure": null,
+            "farFallback": "existing conifer albedo impostor"
+          },
+          "swV59": {
+            "totalCandidates": 17,
+            "historicalReferenceIDs": [
+              "773637373298416",
+              "304652154484456",
+              "139121878204713",
+              "2953855358232681",
+              "1764557807084435",
+              "615900212665043",
+              "2838441853089906",
+              "477887683430221",
+              "771571216864490",
+              "176369514392795"
+            ]
+          },
+          "swGround59": {
+            "enabled": true,
+            "source": "Existing Sentinel2C 2026 native NDVI, ESA WorldCover and actual OSM/derived building exclusions",
+            "bounds": [
+              -425,
+              287,
+              -218,
+              613
+            ],
+            "dimensions": [
+              104,
+              163
+            ],
+            "positiveTexels": 750,
+            "native10mPixels": 66,
+            "rasterSHA256": "042e3b5f1bdb4db66c2947f0c3ec451b21860ccc5c76bd953e47fb8d71006c8b",
+            "shaderApplied": true,
+            "activeCandidates": 0,
+            "activeNear": 0,
+            "activeFar": 0,
+            "activeIDs": [],
+            "supportOnly": "existing ground mesh, exact road/sidewalk/building/parking geometry retained; inferred low vegetation contribution where NDVI supports",
+            "assetSource": "Existing CC0 scan leafy_grass plus soil/aggregate; no source-photo pixels"
+          },
+          "rampV59": {
+            "source": "Photo-informed local rendering trial, no survey",
+            "referenceIds": [
+              "8860725677305545",
+              "2443469342672157"
+            ],
+            "sourceDate": "2024-09-22",
+            "road": "way/108068918",
+            "adjacentFootprints": [
+              "way/1069599832",
+              "way/1069599831"
+            ],
+            "originXZ": [
+              -186.86255,
+              806.19944
+            ],
+            "stationRangeM": [
+              12,
+              36
+            ],
+            "approximateLaneWidthM": 4.5,
+            "approximateLeftStripWidthM": 0.9500000000000002,
+            "approximateWallWidthM": 0.2999999999999998,
+            "visualRelativeRiseParameterM": 1.55,
+            "crestStudyStationsM": [
+              24,
+              25.25
+            ],
+            "wallStudyStationsM": [
+              15.25,
+              26.2
+            ],
+            "stairCountRepresentative": 8,
+            "stairStartStudyStationM": 20.16,
+            "revision": "Native first-pass visual QA: neutral scan albedo, light yellow paint, flatter middle slope, tapered stair lip, tessellated solid metal insert with neutral metallic material.",
+            "extentEvidence": "Within audited 2D non-overlap envelopes only. Taper back to existing road is an inferred continuity provision; actual crest unknown.",
+            "verticalEvidence": "Source photos show positive local grade, but 27.27m DEM cannot measure it. Numeric rise, stair count, wall length/thickness and metal dimensions are provisional visual parameters, not measured.",
+            "materials": "Existing licensed CC0 concrete_floor_03 / concrete_floor_worn_02 / white_plaster_02 scans; metal uses existing material if loaded. No provider image pixels in assets.",
+            "triangles": 3171,
+            "batches": 5,
+            "geometryBytes": 299218,
+            "approximateRiseM": 1.55,
+            "relativeToMacroDEM": true,
+            "stairTreads": 8,
+            "materialBatches": [
+              "V59 solid rising paved carriageway",
+              "V59 left concrete stair strip",
+              "V59 yellow side retaining wall",
+              "V59 transverse metal panels and utility cover",
+              "V59 pavement joints"
+            ],
+            "visible": false
+          },
+          "arcMeshes": [
+            {
+              "name": "r02c11 / v59ArcStone",
+              "visibleHierarchy": true,
+              "triangles": 5096
+            },
+            {
+              "name": "r02c11 / v59ArcTrim",
+              "visibleHierarchy": true,
+              "triangles": 4964
+            },
+            {
+              "name": "r02c11 / v59ArcGlass",
+              "visibleHierarchy": true,
+              "triangles": 1880
+            },
+            {
+              "name": "r02c11 / v59ArcFrame",
+              "visibleHierarchy": true,
+              "triangles": 1474
+            },
+            {
+              "name": "r02c11 / v59ArcMedal",
+              "visibleHierarchy": true,
+              "triangles": 4928
+            }
+          ],
+          "elapsedSettleMs": 8022,
+          "pixelProbe": {
+            "mean": 159.64120370370358,
+            "min": 7.666666666666667,
+            "max": 242,
+            "colors": 122,
+            "n": 576
+          }
+        },
+        {
+          "label": "v59-sw-2838441853089906",
+          "x": -269.7766,
+          "z": 527.7596,
+          "height": 1.68,
+          "position": [
+            -269.7766,
+            -3.610086751499928,
+            527.7596
+          ],
+          "camera": {
+            "position": [
+              -269.7766,
+              -3.610086751499928,
+              527.7596
+            ],
+            "fov": 53,
+            "yaw": -3.139736010688448,
+            "pitch": 0
+          },
+          "ground": -5.290086751499928,
+          "frameSHA256": "1aa7c47d88adf73dc575998d8105d5abccff363f461ea95def533c353b9a1a56",
+          "drawCalls": 131,
+          "triangles": 539777,
+          "textures": 154,
+          "geometries": 363,
+          "profile": "low",
+          "resolution": [
+            544,
+            306
+          ],
+          "stream": {
+            "active": 21,
+            "near": 9,
+            "far": 12,
+            "pending": 0,
+            "wanted": 21,
+            "total": 192,
+            "assetsLoaded": 57,
+            "disposed": 36,
+            "aborted": 0,
+            "peakActive": 21,
+            "mode": "local",
+            "buildings": 420,
+            "roads": 135,
+            "areas": 46,
+            "outerGeometryBytes": 27158794,
+            "outerTriangles": 349515,
+            "outerBatches": 155,
+            "errors": [],
+            "quality": "low"
+          },
+          "version": 5.9,
+          "northV58": {
+            "referenceIds": [
+              "1321252600174149",
+              "1037179165404216",
+              "2190056618516515",
+              "2674362326279390",
+              "1337573655018803"
+            ],
+            "sourceDate": "2026-06-19",
+            "placement": "Approximate photo evidence, not surveyed/OSM nodes",
+            "features": [
+              "way/686568913",
+              "way/671977988",
+              "way/27564684",
+              "way/486304828"
+            ],
+            "lampHeightEstimateM": 9.43,
+            "lampMaximumDiameterEstimateM": 1.85,
+            "lamps": [
+              {
+                "id": "corner-petal-lamp",
+                "x": -74,
+                "z": -961,
+                "angle": 0.19
+              },
+              {
+                "id": "further-petal-lamp",
+                "x": -56,
+                "z": -961,
+                "angle": 0.39
+              }
+            ],
+            "tree": {
+              "x": -62,
+              "z": -962.5,
+              "height": 9.1,
+              "species": 0,
+              "id": 58001
+            },
+            "treeSpecies": "Mature representative deciduous, not botanical identification; existing CC0 Poly Haven tree4_lod2_optimized jacaranda source, fuller crown chosen after pilot",
+            "countsSinceLoad": {
+              "lamps": 0,
+              "returnCurbPieces": 0,
+              "nearTilesBuilt": 0
+            },
+            "curb": "Existing main road curb colors; short bounded inferred east-side return curb on existing edge."
+          },
+          "mature56": {
+            "enabled": true,
+            "barkLoaded": true,
+            "barkFailure": null
+          },
+          "surface57": {
+            "enabled": true,
+            "referencePhotos": [
+              "1302720251831759",
+              "1624228485461011",
+              "1645530820086189"
+            ],
+            "observedBounds": [
+              261,
+              324,
+              379,
+              432
+            ],
+            "featheredBounds": [
+              245,
+              308,
+              396,
+              458
+            ],
+            "grassSource": "Poly Haven grass_bermuda_01 CC0 source grassTuft_lod2.glb",
+            "soilSource": "Poly Haven stadium_limestone_gravel_floor CC0; existing metric PBR",
+            "curbMapping": "world-space actual surface normal: top XZ / side tangent+height",
+            "rootMask": "actual active tree stems, representative inferred root wear",
+            "caps": {
+              "low": 180,
+              "medium": 660,
+              "high": 1050,
+              "ultra": 1500
+            },
+            "radii": {
+              "low": 8,
+              "medium": 14,
+              "high": 18,
+              "ultra": 22
+            },
+            "meshParts": 1,
+            "loadFailure": null,
+            "activeTiles": 0,
+            "activeTufts": 0,
+            "materialChanges": [
+              "grass",
+              "curb"
+            ]
+          },
+          "conifer59": {
+            "enabled": true,
+            "loaded": true,
+            "failure": null,
+            "farFallback": "existing conifer albedo impostor"
+          },
+          "swV59": {
+            "totalCandidates": 17,
+            "historicalReferenceIDs": [
+              "773637373298416",
+              "304652154484456",
+              "139121878204713",
+              "2953855358232681",
+              "1764557807084435",
+              "615900212665043",
+              "2838441853089906",
+              "477887683430221",
+              "771571216864490",
+              "176369514392795"
+            ]
+          },
+          "swGround59": {
+            "enabled": true,
+            "source": "Existing Sentinel2C 2026 native NDVI, ESA WorldCover and actual OSM/derived building exclusions",
+            "bounds": [
+              -425,
+              287,
+              -218,
+              613
+            ],
+            "dimensions": [
+              104,
+              163
+            ],
+            "positiveTexels": 750,
+            "native10mPixels": 66,
+            "rasterSHA256": "042e3b5f1bdb4db66c2947f0c3ec451b21860ccc5c76bd953e47fb8d71006c8b",
+            "shaderApplied": true,
+            "activeCandidates": 17,
+            "activeNear": 16,
+            "activeFar": 1,
+            "activeIDs": [
+              59001,
+              59002,
+              59003,
+              59004,
+              59005,
+              59006,
+              59007,
+              59008,
+              59009,
+              59010,
+              59011,
+              59012,
+              59013,
+              59014,
+              59015,
+              59016,
+              59017
+            ],
+            "supportOnly": "existing ground mesh, exact road/sidewalk/building/parking geometry retained; inferred low vegetation contribution where NDVI supports",
+            "assetSource": "Existing CC0 scan leafy_grass plus soil/aggregate; no source-photo pixels"
+          },
+          "rampV59": {
+            "source": "Photo-informed local rendering trial, no survey",
+            "referenceIds": [
+              "8860725677305545",
+              "2443469342672157"
+            ],
+            "sourceDate": "2024-09-22",
+            "road": "way/108068918",
+            "adjacentFootprints": [
+              "way/1069599832",
+              "way/1069599831"
+            ],
+            "originXZ": [
+              -186.86255,
+              806.19944
+            ],
+            "stationRangeM": [
+              12,
+              36
+            ],
+            "approximateLaneWidthM": 4.5,
+            "approximateLeftStripWidthM": 0.9500000000000002,
+            "approximateWallWidthM": 0.2999999999999998,
+            "visualRelativeRiseParameterM": 1.55,
+            "crestStudyStationsM": [
+              24,
+              25.25
+            ],
+            "wallStudyStationsM": [
+              15.25,
+              26.2
+            ],
+            "stairCountRepresentative": 8,
+            "stairStartStudyStationM": 20.16,
+            "revision": "Native first-pass visual QA: neutral scan albedo, light yellow paint, flatter middle slope, tapered stair lip, tessellated solid metal insert with neutral metallic material.",
+            "extentEvidence": "Within audited 2D non-overlap envelopes only. Taper back to existing road is an inferred continuity provision; actual crest unknown.",
+            "verticalEvidence": "Source photos show positive local grade, but 27.27m DEM cannot measure it. Numeric rise, stair count, wall length/thickness and metal dimensions are provisional visual parameters, not measured.",
+            "materials": "Existing licensed CC0 concrete_floor_03 / concrete_floor_worn_02 / white_plaster_02 scans; metal uses existing material if loaded. No provider image pixels in assets.",
+            "triangles": 3171,
+            "batches": 5,
+            "geometryBytes": 299218,
+            "approximateRiseM": 1.55,
+            "relativeToMacroDEM": true,
+            "stairTreads": 8,
+            "materialBatches": [
+              "V59 solid rising paved carriageway",
+              "V59 left concrete stair strip",
+              "V59 yellow side retaining wall",
+              "V59 transverse metal panels and utility cover",
+              "V59 pavement joints"
+            ],
+            "visible": false
+          },
+          "arcMeshes": [],
+          "elapsedSettleMs": 7848.10000000149,
+          "pixelProbe": {
+            "mean": 116.24884259259261,
+            "min": 12.333333333333334,
+            "max": 239,
+            "colors": 202,
+            "n": 576
+          }
+        },
+        {
+          "label": "v59-ramp-8860725677305545",
+          "x": -179.0871,
+          "z": 803.8589,
+          "height": 1.68,
+          "position": [
+            -179.0871,
+            -7.105074602877163,
+            803.8589
+          ],
+          "camera": {
+            "position": [
+              -179.0871,
+              -7.105074602877163,
+              803.8589
+            ],
+            "fov": 53,
+            "yaw": -1.2520944936628164,
+            "pitch": 0
+          },
+          "ground": -8.785074602877163,
+          "frameSHA256": "efca31169704696b14f00c76862702d688c82baeb86b71ffe4e4f08f82719a94",
+          "drawCalls": 133,
+          "triangles": 691125,
+          "textures": 155,
+          "geometries": 391,
+          "profile": "low",
+          "resolution": [
+            544,
+            306
+          ],
+          "stream": {
+            "active": 20,
+            "near": 12,
+            "far": 8,
+            "pending": 0,
+            "wanted": 20,
+            "total": 192,
+            "assetsLoaded": 71,
+            "disposed": 51,
+            "aborted": 0,
+            "peakActive": 21,
+            "mode": "local",
+            "buildings": 392,
+            "roads": 190,
+            "areas": 42,
+            "outerGeometryBytes": 43854818,
+            "outerTriangles": 566081,
+            "outerBatches": 174,
+            "errors": [],
+            "quality": "low"
+          },
+          "version": 5.9,
+          "northV58": {
+            "referenceIds": [
+              "1321252600174149",
+              "1037179165404216",
+              "2190056618516515",
+              "2674362326279390",
+              "1337573655018803"
+            ],
+            "sourceDate": "2026-06-19",
+            "placement": "Approximate photo evidence, not surveyed/OSM nodes",
+            "features": [
+              "way/686568913",
+              "way/671977988",
+              "way/27564684",
+              "way/486304828"
+            ],
+            "lampHeightEstimateM": 9.43,
+            "lampMaximumDiameterEstimateM": 1.85,
+            "lamps": [
+              {
+                "id": "corner-petal-lamp",
+                "x": -74,
+                "z": -961,
+                "angle": 0.19
+              },
+              {
+                "id": "further-petal-lamp",
+                "x": -56,
+                "z": -961,
+                "angle": 0.39
+              }
+            ],
+            "tree": {
+              "x": -62,
+              "z": -962.5,
+              "height": 9.1,
+              "species": 0,
+              "id": 58001
+            },
+            "treeSpecies": "Mature representative deciduous, not botanical identification; existing CC0 Poly Haven tree4_lod2_optimized jacaranda source, fuller crown chosen after pilot",
+            "countsSinceLoad": {
+              "lamps": 0,
+              "returnCurbPieces": 0,
+              "nearTilesBuilt": 0
+            },
+            "curb": "Existing main road curb colors; short bounded inferred east-side return curb on existing edge."
+          },
+          "mature56": {
+            "enabled": true,
+            "barkLoaded": true,
+            "barkFailure": null
+          },
+          "surface57": {
+            "enabled": true,
+            "referencePhotos": [
+              "1302720251831759",
+              "1624228485461011",
+              "1645530820086189"
+            ],
+            "observedBounds": [
+              261,
+              324,
+              379,
+              432
+            ],
+            "featheredBounds": [
+              245,
+              308,
+              396,
+              458
+            ],
+            "grassSource": "Poly Haven grass_bermuda_01 CC0 source grassTuft_lod2.glb",
+            "soilSource": "Poly Haven stadium_limestone_gravel_floor CC0; existing metric PBR",
+            "curbMapping": "world-space actual surface normal: top XZ / side tangent+height",
+            "rootMask": "actual active tree stems, representative inferred root wear",
+            "caps": {
+              "low": 180,
+              "medium": 660,
+              "high": 1050,
+              "ultra": 1500
+            },
+            "radii": {
+              "low": 8,
+              "medium": 14,
+              "high": 18,
+              "ultra": 22
+            },
+            "meshParts": 1,
+            "loadFailure": null,
+            "activeTiles": 0,
+            "activeTufts": 0,
+            "materialChanges": [
+              "grass",
+              "curb"
+            ]
+          },
+          "conifer59": {
+            "enabled": true,
+            "loaded": true,
+            "failure": null,
+            "farFallback": "existing conifer albedo impostor"
+          },
+          "swV59": {
+            "totalCandidates": 17,
+            "historicalReferenceIDs": [
+              "773637373298416",
+              "304652154484456",
+              "139121878204713",
+              "2953855358232681",
+              "1764557807084435",
+              "615900212665043",
+              "2838441853089906",
+              "477887683430221",
+              "771571216864490",
+              "176369514392795"
+            ]
+          },
+          "swGround59": {
+            "enabled": true,
+            "source": "Existing Sentinel2C 2026 native NDVI, ESA WorldCover and actual OSM/derived building exclusions",
+            "bounds": [
+              -425,
+              287,
+              -218,
+              613
+            ],
+            "dimensions": [
+              104,
+              163
+            ],
+            "positiveTexels": 750,
+            "native10mPixels": 66,
+            "rasterSHA256": "042e3b5f1bdb4db66c2947f0c3ec451b21860ccc5c76bd953e47fb8d71006c8b",
+            "shaderApplied": true,
+            "activeCandidates": 11,
+            "activeNear": 11,
+            "activeFar": 0,
+            "activeIDs": [
+              59005,
+              59006,
+              59007,
+              59008,
+              59009,
+              59010,
+              59013,
+              59014,
+              59015,
+              59016,
+              59017
+            ],
+            "supportOnly": "existing ground mesh, exact road/sidewalk/building/parking geometry retained; inferred low vegetation contribution where NDVI supports",
+            "assetSource": "Existing CC0 scan leafy_grass plus soil/aggregate; no source-photo pixels"
+          },
+          "rampV59": {
+            "source": "Photo-informed local rendering trial, no survey",
+            "referenceIds": [
+              "8860725677305545",
+              "2443469342672157"
+            ],
+            "sourceDate": "2024-09-22",
+            "road": "way/108068918",
+            "adjacentFootprints": [
+              "way/1069599832",
+              "way/1069599831"
+            ],
+            "originXZ": [
+              -186.86255,
+              806.19944
+            ],
+            "stationRangeM": [
+              12,
+              36
+            ],
+            "approximateLaneWidthM": 4.5,
+            "approximateLeftStripWidthM": 0.9500000000000002,
+            "approximateWallWidthM": 0.2999999999999998,
+            "visualRelativeRiseParameterM": 1.55,
+            "crestStudyStationsM": [
+              24,
+              25.25
+            ],
+            "wallStudyStationsM": [
+              15.25,
+              26.2
+            ],
+            "stairCountRepresentative": 8,
+            "stairStartStudyStationM": 20.16,
+            "revision": "Native first-pass visual QA: neutral scan albedo, light yellow paint, flatter middle slope, tapered stair lip, tessellated solid metal insert with neutral metallic material.",
+            "extentEvidence": "Within audited 2D non-overlap envelopes only. Taper back to existing road is an inferred continuity provision; actual crest unknown.",
+            "verticalEvidence": "Source photos show positive local grade, but 27.27m DEM cannot measure it. Numeric rise, stair count, wall length/thickness and metal dimensions are provisional visual parameters, not measured.",
+            "materials": "Existing licensed CC0 concrete_floor_03 / concrete_floor_worn_02 / white_plaster_02 scans; metal uses existing material if loaded. No provider image pixels in assets.",
+            "triangles": 3171,
+            "batches": 5,
+            "geometryBytes": 299218,
+            "approximateRiseM": 1.55,
+            "relativeToMacroDEM": true,
+            "stairTreads": 8,
+            "materialBatches": [
+              "V59 solid rising paved carriageway",
+              "V59 left concrete stair strip",
+              "V59 yellow side retaining wall",
+              "V59 transverse metal panels and utility cover",
+              "V59 pavement joints"
+            ],
+            "visible": true
+          },
+          "arcMeshes": [],
+          "elapsedSettleMs": 7087.79999999702,
+          "pixelProbe": {
+            "mean": 81.29224537037038,
+            "min": 10,
+            "max": 207.33333333333334,
+            "colors": 128,
+            "n": 576
+          }
+        },
+        {
+          "label": "North-flower-lamp-2190056618516515",
+          "x": -92.1081,
+          "z": -969.4198,
+          "height": 1.68,
+          "position": [
+            -92.1081,
+            14.306593039105408,
+            -969.4198
+          ],
+          "camera": {
+            "position": [
+              -92.1081,
+              14.306593039105408,
+              -969.4198
+            ],
+            "fov": 53,
+            "yaw": -1.795383811521422,
+            "pitch": 0
+          },
+          "ground": 12.626593039105408,
+          "frameSHA256": "3f8d07005c5a904ce7bb8bf9ccb9732333ffca841c14c9508e1d0d5cfb8da7cd",
+          "drawCalls": 186,
+          "triangles": 357740,
+          "textures": 155,
+          "geometries": 396,
+          "profile": "low",
+          "resolution": [
+            544,
+            306
+          ],
+          "stream": {
+            "active": 16,
+            "near": 7,
+            "far": 9,
+            "pending": 0,
+            "wanted": 16,
+            "total": 192,
+            "assetsLoaded": 87,
+            "disposed": 71,
+            "aborted": 0,
+            "peakActive": 21,
+            "mode": "local",
+            "buildings": 147,
+            "roads": 117,
+            "areas": 46,
+            "outerGeometryBytes": 20309162,
+            "outerTriangles": 337797,
+            "outerBatches": 231,
+            "errors": [],
+            "quality": "low"
+          },
+          "version": 5.9,
+          "northV58": {
+            "referenceIds": [
+              "1321252600174149",
+              "1037179165404216",
+              "2190056618516515",
+              "2674362326279390",
+              "1337573655018803"
+            ],
+            "sourceDate": "2026-06-19",
+            "placement": "Approximate photo evidence, not surveyed/OSM nodes",
+            "features": [
+              "way/686568913",
+              "way/671977988",
+              "way/27564684",
+              "way/486304828"
+            ],
+            "lampHeightEstimateM": 9.43,
+            "lampMaximumDiameterEstimateM": 1.85,
+            "lamps": [
+              {
+                "id": "corner-petal-lamp",
+                "x": -74,
+                "z": -961,
+                "angle": 0.19
+              },
+              {
+                "id": "further-petal-lamp",
+                "x": -56,
+                "z": -961,
+                "angle": 0.39
+              }
+            ],
+            "tree": {
+              "x": -62,
+              "z": -962.5,
+              "height": 9.1,
+              "species": 0,
+              "id": 58001
+            },
+            "treeSpecies": "Mature representative deciduous, not botanical identification; existing CC0 Poly Haven tree4_lod2_optimized jacaranda source, fuller crown chosen after pilot",
+            "countsSinceLoad": {
+              "lamps": 2,
+              "returnCurbPieces": 4,
+              "nearTilesBuilt": 1
+            },
+            "curb": "Existing main road curb colors; short bounded inferred east-side return curb on existing edge."
+          },
+          "mature56": {
+            "enabled": true,
+            "barkLoaded": true,
+            "barkFailure": null
+          },
+          "surface57": {
+            "enabled": true,
+            "referencePhotos": [
+              "1302720251831759",
+              "1624228485461011",
+              "1645530820086189"
+            ],
+            "observedBounds": [
+              261,
+              324,
+              379,
+              432
+            ],
+            "featheredBounds": [
+              245,
+              308,
+              396,
+              458
+            ],
+            "grassSource": "Poly Haven grass_bermuda_01 CC0 source grassTuft_lod2.glb",
+            "soilSource": "Poly Haven stadium_limestone_gravel_floor CC0; existing metric PBR",
+            "curbMapping": "world-space actual surface normal: top XZ / side tangent+height",
+            "rootMask": "actual active tree stems, representative inferred root wear",
+            "caps": {
+              "low": 180,
+              "medium": 660,
+              "high": 1050,
+              "ultra": 1500
+            },
+            "radii": {
+              "low": 8,
+              "medium": 14,
+              "high": 18,
+              "ultra": 22
+            },
+            "meshParts": 1,
+            "loadFailure": null,
+            "activeTiles": 0,
+            "activeTufts": 0,
+            "materialChanges": [
+              "grass",
+              "curb"
+            ]
+          },
+          "conifer59": {
+            "enabled": true,
+            "loaded": true,
+            "failure": null,
+            "farFallback": "existing conifer albedo impostor"
+          },
+          "swV59": {
+            "totalCandidates": 17,
+            "historicalReferenceIDs": [
+              "773637373298416",
+              "304652154484456",
+              "139121878204713",
+              "2953855358232681",
+              "1764557807084435",
+              "615900212665043",
+              "2838441853089906",
+              "477887683430221",
+              "771571216864490",
+              "176369514392795"
+            ]
+          },
+          "swGround59": {
+            "enabled": true,
+            "source": "Existing Sentinel2C 2026 native NDVI, ESA WorldCover and actual OSM/derived building exclusions",
+            "bounds": [
+              -425,
+              287,
+              -218,
+              613
+            ],
+            "dimensions": [
+              104,
+              163
+            ],
+            "positiveTexels": 750,
+            "native10mPixels": 66,
+            "rasterSHA256": "042e3b5f1bdb4db66c2947f0c3ec451b21860ccc5c76bd953e47fb8d71006c8b",
+            "shaderApplied": true,
+            "activeCandidates": 0,
+            "activeNear": 0,
+            "activeFar": 0,
+            "activeIDs": [],
+            "supportOnly": "existing ground mesh, exact road/sidewalk/building/parking geometry retained; inferred low vegetation contribution where NDVI supports",
+            "assetSource": "Existing CC0 scan leafy_grass plus soil/aggregate; no source-photo pixels"
+          },
+          "rampV59": {
+            "source": "Photo-informed local rendering trial, no survey",
+            "referenceIds": [
+              "8860725677305545",
+              "2443469342672157"
+            ],
+            "sourceDate": "2024-09-22",
+            "road": "way/108068918",
+            "adjacentFootprints": [
+              "way/1069599832",
+              "way/1069599831"
+            ],
+            "originXZ": [
+              -186.86255,
+              806.19944
+            ],
+            "stationRangeM": [
+              12,
+              36
+            ],
+            "approximateLaneWidthM": 4.5,
+            "approximateLeftStripWidthM": 0.9500000000000002,
+            "approximateWallWidthM": 0.2999999999999998,
+            "visualRelativeRiseParameterM": 1.55,
+            "crestStudyStationsM": [
+              24,
+              25.25
+            ],
+            "wallStudyStationsM": [
+              15.25,
+              26.2
+            ],
+            "stairCountRepresentative": 8,
+            "stairStartStudyStationM": 20.16,
+            "revision": "Native first-pass visual QA: neutral scan albedo, light yellow paint, flatter middle slope, tapered stair lip, tessellated solid metal insert with neutral metallic material.",
+            "extentEvidence": "Within audited 2D non-overlap envelopes only. Taper back to existing road is an inferred continuity provision; actual crest unknown.",
+            "verticalEvidence": "Source photos show positive local grade, but 27.27m DEM cannot measure it. Numeric rise, stair count, wall length/thickness and metal dimensions are provisional visual parameters, not measured.",
+            "materials": "Existing licensed CC0 concrete_floor_03 / concrete_floor_worn_02 / white_plaster_02 scans; metal uses existing material if loaded. No provider image pixels in assets.",
+            "triangles": 3171,
+            "batches": 5,
+            "geometryBytes": 299218,
+            "approximateRiseM": 1.55,
+            "relativeToMacroDEM": true,
+            "stairTreads": 8,
+            "materialBatches": [
+              "V59 solid rising paved carriageway",
+              "V59 left concrete stair strip",
+              "V59 yellow side retaining wall",
+              "V59 transverse metal panels and utility cover",
+              "V59 pavement joints"
+            ],
+            "visible": false
+          },
+          "arcMeshes": [],
+          "elapsedSettleMs": 5354.800000000745,
+          "pixelProbe": {
+            "mean": 138.9224537037036,
+            "min": 2.3333333333333335,
+            "max": 249.66666666666666,
+            "colors": 121,
+            "n": 576
+          }
+        },
+        {
+          "label": "rapid-teleport-bounce",
+          "x": 642.2186,
+          "z": -767.8814,
+          "height": 1.68,
+          "position": [
+            642.2186,
+            20.351359523659834,
+            -767.8814
+          ],
+          "camera": {
+            "position": [
+              642.2186,
+              20.351359523659834,
+              -767.8814
+            ],
+            "fov": 53,
+            "yaw": -1.5522322245540903,
+            "pitch": 0
+          },
+          "ground": 18.671359523659834,
+          "frameSHA256": "44d896f2dc8f99d0337d107387e8a32acf10dee07fa9f3397f6f6c413e7c3e04",
+          "drawCalls": 124,
+          "triangles": 413124,
+          "textures": 155,
+          "geometries": 387,
+          "profile": "low",
+          "resolution": [
+            544,
+            306
+          ],
+          "stream": {
+            "active": 20,
+            "near": 10,
+            "far": 10,
+            "pending": 0,
+            "wanted": 20,
+            "total": 192,
+            "assetsLoaded": 107,
+            "disposed": 87,
+            "aborted": 12,
+            "peakActive": 21,
+            "mode": "local",
+            "buildings": 433,
+            "roads": 104,
+            "areas": 62,
+            "outerGeometryBytes": 24257498,
+            "outerTriangles": 459637,
+            "outerBatches": 249,
+            "errors": [],
+            "quality": "low"
+          },
+          "version": 5.9,
+          "northV58": {
+            "referenceIds": [
+              "1321252600174149",
+              "1037179165404216",
+              "2190056618516515",
+              "2674362326279390",
+              "1337573655018803"
+            ],
+            "sourceDate": "2026-06-19",
+            "placement": "Approximate photo evidence, not surveyed/OSM nodes",
+            "features": [
+              "way/686568913",
+              "way/671977988",
+              "way/27564684",
+              "way/486304828"
+            ],
+            "lampHeightEstimateM": 9.43,
+            "lampMaximumDiameterEstimateM": 1.85,
+            "lamps": [
+              {
+                "id": "corner-petal-lamp",
+                "x": -74,
+                "z": -961,
+                "angle": 0.19
+              },
+              {
+                "id": "further-petal-lamp",
+                "x": -56,
+                "z": -961,
+                "angle": 0.39
+              }
+            ],
+            "tree": {
+              "x": -62,
+              "z": -962.5,
+              "height": 9.1,
+              "species": 0,
+              "id": 58001
+            },
+            "treeSpecies": "Mature representative deciduous, not botanical identification; existing CC0 Poly Haven tree4_lod2_optimized jacaranda source, fuller crown chosen after pilot",
+            "countsSinceLoad": {
+              "lamps": 2,
+              "returnCurbPieces": 4,
+              "nearTilesBuilt": 1
+            },
+            "curb": "Existing main road curb colors; short bounded inferred east-side return curb on existing edge."
+          },
+          "mature56": {
+            "enabled": true,
+            "barkLoaded": true,
+            "barkFailure": null
+          },
+          "surface57": {
+            "enabled": true,
+            "referencePhotos": [
+              "1302720251831759",
+              "1624228485461011",
+              "1645530820086189"
+            ],
+            "observedBounds": [
+              261,
+              324,
+              379,
+              432
+            ],
+            "featheredBounds": [
+              245,
+              308,
+              396,
+              458
+            ],
+            "grassSource": "Poly Haven grass_bermuda_01 CC0 source grassTuft_lod2.glb",
+            "soilSource": "Poly Haven stadium_limestone_gravel_floor CC0; existing metric PBR",
+            "curbMapping": "world-space actual surface normal: top XZ / side tangent+height",
+            "rootMask": "actual active tree stems, representative inferred root wear",
+            "caps": {
+              "low": 180,
+              "medium": 660,
+              "high": 1050,
+              "ultra": 1500
+            },
+            "radii": {
+              "low": 8,
+              "medium": 14,
+              "high": 18,
+              "ultra": 22
+            },
+            "meshParts": 1,
+            "loadFailure": null,
+            "activeTiles": 0,
+            "activeTufts": 0,
+            "materialChanges": [
+              "grass",
+              "curb"
+            ]
+          },
+          "conifer59": {
+            "enabled": true,
+            "loaded": true,
+            "failure": null,
+            "farFallback": "existing conifer albedo impostor"
+          },
+          "swV59": {
+            "totalCandidates": 17,
+            "historicalReferenceIDs": [
+              "773637373298416",
+              "304652154484456",
+              "139121878204713",
+              "2953855358232681",
+              "1764557807084435",
+              "615900212665043",
+              "2838441853089906",
+              "477887683430221",
+              "771571216864490",
+              "176369514392795"
+            ]
+          },
+          "swGround59": {
+            "enabled": true,
+            "source": "Existing Sentinel2C 2026 native NDVI, ESA WorldCover and actual OSM/derived building exclusions",
+            "bounds": [
+              -425,
+              287,
+              -218,
+              613
+            ],
+            "dimensions": [
+              104,
+              163
+            ],
+            "positiveTexels": 750,
+            "native10mPixels": 66,
+            "rasterSHA256": "042e3b5f1bdb4db66c2947f0c3ec451b21860ccc5c76bd953e47fb8d71006c8b",
+            "shaderApplied": true,
+            "activeCandidates": 0,
+            "activeNear": 0,
+            "activeFar": 0,
+            "activeIDs": [],
+            "supportOnly": "existing ground mesh, exact road/sidewalk/building/parking geometry retained; inferred low vegetation contribution where NDVI supports",
+            "assetSource": "Existing CC0 scan leafy_grass plus soil/aggregate; no source-photo pixels"
+          },
+          "rampV59": {
+            "source": "Photo-informed local rendering trial, no survey",
+            "referenceIds": [
+              "8860725677305545",
+              "2443469342672157"
+            ],
+            "sourceDate": "2024-09-22",
+            "road": "way/108068918",
+            "adjacentFootprints": [
+              "way/1069599832",
+              "way/1069599831"
+            ],
+            "originXZ": [
+              -186.86255,
+              806.19944
+            ],
+            "stationRangeM": [
+              12,
+              36
+            ],
+            "approximateLaneWidthM": 4.5,
+            "approximateLeftStripWidthM": 0.9500000000000002,
+            "approximateWallWidthM": 0.2999999999999998,
+            "visualRelativeRiseParameterM": 1.55,
+            "crestStudyStationsM": [
+              24,
+              25.25
+            ],
+            "wallStudyStationsM": [
+              15.25,
+              26.2
+            ],
+            "stairCountRepresentative": 8,
+            "stairStartStudyStationM": 20.16,
+            "revision": "Native first-pass visual QA: neutral scan albedo, light yellow paint, flatter middle slope, tapered stair lip, tessellated solid metal insert with neutral metallic material.",
+            "extentEvidence": "Within audited 2D non-overlap envelopes only. Taper back to existing road is an inferred continuity provision; actual crest unknown.",
+            "verticalEvidence": "Source photos show positive local grade, but 27.27m DEM cannot measure it. Numeric rise, stair count, wall length/thickness and metal dimensions are provisional visual parameters, not measured.",
+            "materials": "Existing licensed CC0 concrete_floor_03 / concrete_floor_worn_02 / white_plaster_02 scans; metal uses existing material if loaded. No provider image pixels in assets.",
+            "triangles": 3171,
+            "batches": 5,
+            "geometryBytes": 299218,
+            "approximateRiseM": 1.55,
+            "relativeToMacroDEM": true,
+            "stairTreads": 8,
+            "materialBatches": [
+              "V59 solid rising paved carriageway",
+              "V59 left concrete stair strip",
+              "V59 yellow side retaining wall",
+              "V59 transverse metal panels and utility cover",
+              "V59 pavement joints"
+            ],
+            "visible": false
+          },
+          "arcMeshes": [
+            {
+              "name": "r02c11 / v59ArcStone",
+              "visibleHierarchy": true,
+              "triangles": 5096
+            },
+            {
+              "name": "r02c11 / v59ArcTrim",
+              "visibleHierarchy": true,
+              "triangles": 4964
+            },
+            {
+              "name": "r02c11 / v59ArcGlass",
+              "visibleHierarchy": true,
+              "triangles": 1880
+            },
+            {
+              "name": "r02c11 / v59ArcFrame",
+              "visibleHierarchy": true,
+              "triangles": 1474
+            },
+            {
+              "name": "r02c11 / v59ArcMedal",
+              "visibleHierarchy": true,
+              "triangles": 4928
+            }
+          ],
+          "elapsedSettleMs": 2314.800000000745,
+          "pixelProbe": {
+            "mean": 159.64120370370358,
+            "min": 7.666666666666667,
+            "max": 242,
+            "colors": 122,
+            "n": 576
+          }
+        }
+      ],
+      "localAssetRequests": [
+        "/",
+        "/assets/buildings/dusti_monument_v2_final_lod_meshopt.glb",
+        "/assets/buildings/national_library_lod_meshopt.glb",
+        "/assets/environment/ground-contact-v2.png",
+        "/assets/environment/kloofendal_48d_v2_2k.hdr",
+        "/assets/index-DCfo0-Hg.js",
+        "/assets/index-fxH0ndhD.css",
+        "/assets/materials/asphalt/diff_low.jpg",
+        "/assets/materials/asphalt/normal_low.jpg",
+        "/assets/materials/asphalt/orm_low.jpg",
+        "/assets/materials/asphaltClean/diff_mid.jpg",
+        "/assets/materials/asphaltClean/normal_mid.jpg",
+        "/assets/materials/asphaltClean/orm_mid.jpg",
+        "/assets/materials/asphaltFine/diff_mid.jpg",
+        "/assets/materials/asphaltFine/normal_mid.jpg",
+        "/assets/materials/asphaltFine/orm_mid.jpg",
+        "/assets/materials/asphaltRepair/diff_low.jpg",
+        "/assets/materials/asphaltRepair/normal_low.jpg",
+        "/assets/materials/asphaltRepair/orm_low.jpg",
+        "/assets/materials/bronzePatina/diff_mid.jpg",
+        "/assets/materials/bronzePatina/normal_mid.jpg",
+        "/assets/materials/bronzePatina/orm_mid.jpg",
+        "/assets/materials/bronzeWarm/diff_mid.jpg",
+        "/assets/materials/bronzeWarm/orm_mid.jpg",
+        "/assets/materials/bronzeWorn/diff_mid.jpg",
+        "/assets/materials/bronzeWorn/normal_mid.jpg",
+        "/assets/materials/bronzeWorn/orm_mid.jpg",
+        "/assets/materials/civicIvory/diff_mid.jpg",
+        "/assets/materials/civicIvory/normal_mid.jpg",
+        "/assets/materials/civicIvory/orm_mid.jpg",
+        "/assets/materials/civicIvoryMatte/diff_mid.jpg",
+        "/assets/materials/civicIvoryMatte/orm_mid.jpg",
+        "/assets/materials/civicMarble/normal_mid.jpg",
+        "/assets/materials/cleanPlaster/diff_low.jpg",
+        "/assets/materials/cleanPlaster/normal_low.jpg",
+        "/assets/materials/cleanPlaster/orm_low.jpg",
+        "/assets/materials/concrete/diff_low.jpg",
+        "/assets/materials/concrete/normal.jpg",
+        "/assets/materials/concrete/normal_low.jpg",
+        "/assets/materials/concrete/orm_low.jpg",
+        "/assets/materials/copperSmooth/diff_low.jpg",
+        "/assets/materials/copperSmooth/normal.jpg",
+        "/assets/materials/copperSmooth/normal_low.jpg",
+        "/assets/materials/copperSmooth/orm_low.jpg",
+        "/assets/materials/curb/diff_low.jpg",
+        "/assets/materials/curb/normal_low.jpg",
+        "/assets/materials/curb/orm_low.jpg",
+        "/assets/materials/facadeBrickScan/diff_low.jpg",
+        "/assets/materials/facadeBrickScan/normal_low.jpg",
+        "/assets/materials/facadeBrickScan/orm_low.jpg",
+        "/assets/materials/goldPolished/diff.jpg",
+        "/assets/materials/goldPolished/orm.jpg",
+        "/assets/materials/granite/diff_low.jpg",
+        "/assets/materials/granite/normal_low.jpg",
+        "/assets/materials/granite/orm_low.jpg",
+        "/assets/materials/graniteDark/diff.jpg",
+        "/assets/materials/graniteDark/normal.jpg",
+        "/assets/materials/graniteDark/orm.jpg",
+        "/assets/materials/graniteSolid/diff_low.jpg",
+        "/assets/materials/graniteSolid/normal_low.jpg",
+        "/assets/materials/graniteSolid/orm_low.jpg",
+        "/assets/materials/graniteSpeckle/normal_mid.jpg",
+        "/assets/materials/graniteStairs/diff_mid.jpg",
+        "/assets/materials/graniteStairs/normal_mid.jpg",
+        "/assets/materials/graniteStairs/orm_mid.jpg",
+        "/assets/materials/grass/diff_low.jpg",
+        "/assets/materials/grass/normal_low.jpg",
+        "/assets/materials/grass/orm_low.jpg",
+        "/assets/materials/greenGrass/diff_low.jpg",
+        "/assets/materials/greenGrass/normal_low.jpg",
+        "/assets/materials/greenGrass/orm_low.jpg",
+        "/assets/materials/marble/diff_low.jpg",
+        "/assets/materials/marble/normal_low.jpg",
+        "/assets/materials/marble/orm_low.jpg",
+        "/assets/materials/metal/diff_low.jpg",
+        "/assets/materials/metal/normal_low.jpg",
+        "/assets/materials/metal/orm_low.jpg",
+        "/assets/materials/monumentGranite/diff_mid.jpg",
+        "/assets/materials/monumentGranite/orm_mid.jpg",
+        "/assets/materials/neutralPlaster/diff_low.jpg",
+        "/assets/materials/paving/diff_low.jpg",
+        "/assets/materials/paving/normal_low.jpg",
+        "/assets/materials/paving/orm_low.jpg",
+        "/assets/materials/pavingSlab/diff_low.jpg",
+        "/assets/materials/pavingSlab/normal_low.jpg",
+        "/assets/materials/pavingSlab/orm_low.jpg",
+        "/assets/materials/plaster/diff_low.jpg",
+        "/assets/materials/plaster/normal_low.jpg",
+        "/assets/materials/plaster/orm_low.jpg",
+        "/assets/materials/plazaGray/diff.jpg",
+        "/assets/materials/plazaGray/orm.jpg",
+        "/assets/materials/plazaStone/diff_low.jpg",
+        "/assets/materials/plazaStone/normal_low.jpg",
+        "/assets/materials/plazaStone/orm_low.jpg",
+        "/assets/materials/plazaStoneAlt/diff_mid.jpg",
+        "/assets/materials/plazaStoneAlt/normal_mid.jpg",
+        "/assets/materials/plazaStoneAlt/orm_mid.jpg",
+        "/assets/materials/plazaStoneFallback/diff_low.jpg",
+        "/assets/materials/plazaStoneFallback/normal_low.jpg",
+        "/assets/materials/plazaStoneFallback/orm_low.jpg",
+        "/assets/materials/plazaStoneMatte/diff_mid.jpg",
+        "/assets/materials/plazaStoneMatte/orm_mid.jpg",
+        "/assets/materials/redPlaster/diff_low.jpg",
+        "/assets/materials/roof/diff_low.jpg",
+        "/assets/materials/roof/normal_low.jpg",
+        "/assets/materials/roof/orm_low.jpg",
+        "/assets/materials/soil/diff_low.jpg",
+        "/assets/materials/soil/normal_low.jpg",
+        "/assets/materials/soil/orm_low.jpg",
+        "/assets/materials/stone/diff_low.jpg",
+        "/assets/materials/stone/normal_low.jpg",
+        "/assets/materials/stone/orm_low.jpg",
+        "/assets/materials/stoneWhite/diff_low.jpg",
+        "/assets/materials/stoneWhite/normal_low.jpg",
+        "/assets/materials/stoneWhite/orm_low.jpg",
+        "/assets/materials/v56-sycamore/diff.jpg",
+        "/assets/materials/v56-sycamore/normal.jpg",
+        "/assets/materials/v56-sycamore/orm.jpg",
+        "/assets/materials/wood/diff_low.jpg",
+        "/assets/materials/wood/normal_low.jpg",
+        "/assets/materials/wood/orm_low.jpg",
+        "/assets/props/bench.glb",
+        "/assets/props/bin.glb",
+        "/assets/props/carSUV_lod2_optimized.glb",
+        "/assets/props/carSedan_lod2_optimized.glb",
+        "/assets/props/carVan_lod2_optimized.glb",
+        "/assets/props/cedarLike_billboard.glb",
+        "/assets/props/cedarLike_lod2_optimized.glb",
+        "/assets/props/cypress_lod2_optimized.glb",
+        "/assets/props/fir_billboard.glb",
+        "/assets/props/fir_lod2.glb",
+        "/assets/props/flowerOrange.glb",
+        "/assets/props/flowerOrange_billboard.glb",
+        "/assets/props/flowerOrange_lod2_optimized.glb",
+        "/assets/props/flowerPink.glb",
+        "/assets/props/flowerPink_billboard.glb",
+        "/assets/props/flowerPink_lod2_optimized.glb",
+        "/assets/props/flowerPurple.glb",
+        "/assets/props/flowerPurple_billboard.glb",
+        "/assets/props/flowerPurple_lod2_optimized.glb",
+        "/assets/props/flowerWhite.glb",
+        "/assets/props/flowerWhite_billboard.glb",
+        "/assets/props/flowerWhite_lod2_optimized.glb",
+        "/assets/props/flowerYellow.glb",
+        "/assets/props/flowerYellow_billboard.glb",
+        "/assets/props/flowerYellow_lod2_optimized.glb",
+        "/assets/props/grassTuft_lod2.glb",
+        "/assets/props/lamp.glb",
+        "/assets/props/pineLarge_billboard.glb",
+        "/assets/props/pineLarge_lod2_optimized.glb",
+        "/assets/props/pineMedium_billboard.glb",
+        "/assets/props/pineMedium_lod2_optimized.glb",
+        "/assets/props/pine_billboard.glb",
+        "/assets/props/pine_lod2.glb",
+        "/assets/props/shrubGreen_lod2_optimized.glb",
+        "/assets/props/shrubTall.glb",
+        "/assets/props/shrubTall_lod2_optimized.glb",
+        "/assets/props/tree2_billboard.glb",
+        "/assets/props/tree2_lod2_optimized.glb",
+        "/assets/props/tree3_billboard.glb",
+        "/assets/props/tree3_lod2_optimized.glb",
+        "/assets/props/tree4_billboard.glb",
+        "/assets/props/tree4_lod2_optimized.glb",
+        "/assets/props/tree_billboard.glb",
+        "/assets/props/tree_lod2_optimized.glb",
+        "/data/assets.json",
+        "/data/buildings-assets.json",
+        "/data/city.json",
+        "/data/v4-art/tajikistan-flag.png",
+        "/data/v4-art/tree-atlas.webp",
+        "/data/v4-geo/contact-ao.png",
+        "/data/v4-geo/horizon-color.png",
+        "/data/v4-geo/horizon-dem.json",
+        "/data/v4-geo/landcover-mask.rgba",
+        "/data/v4-geo/manifest.json",
+        "/data/v4-geo/satellite-truecolor.png",
+        "/data/v4/manifest.json",
+        "/data/v4/overview/r00c08.json",
+        "/data/v4/overview/r00c09.json",
+        "/data/v4/overview/r00c10.json",
+        "/data/v4/overview/r00c11.json",
+        "/data/v4/overview/r00c12.json",
+        "/data/v4/overview/r00c13.json",
+        "/data/v4/overview/r01c08.json",
+        "/data/v4/overview/r01c09.json",
+        "/data/v4/overview/r01c13.json",
+        "/data/v4/overview/r02c05.json",
+        "/data/v4/overview/r02c07.json",
+        "/data/v4/overview/r02c08.json",
+        "/data/v4/overview/r02c13.json",
+        "/data/v4/overview/r03c07.json",
+        "/data/v4/overview/r03c08.json",
+        "/data/v4/overview/r03c09.json",
+        "/data/v4/overview/r03c12.json",
+        "/data/v4/overview/r03c13.json",
+        "/data/v4/overview/r04c13.json",
+        "/data/v4/overview/r05c04.json",
+        "/data/v4/overview/r05c05.json",
+        "/data/v4/overview/r05c06.json",
+        "/data/v4/overview/r05c07.json",
+        "/data/v4/overview/r06c04.json",
+        "/data/v4/overview/r06c08.json",
+        "/data/v4/overview/r07c04.json",
+        "/data/v4/overview/r07c08.json",
+        "/data/v4/overview/r08c04.json",
+        "/data/v4/overview/r08c05.json",
+        "/data/v4/overview/r09c03.json",
+        "/data/v4/overview/r09c04.json",
+        "/data/v4/overview/r09c05.json",
+        "/data/v4/overview/r09c07.json",
+        "/data/v4/overview/r10c03.json",
+        "/data/v4/overview/r10c04.json",
+        "/data/v4/overview/r10c07.json",
+        "/data/v4/overview/r10c08.json",
+        "/data/v4/overview/r11c03.json",
+        "/data/v4/overview/r11c08.json",
+        "/data/v4/overview/r12c03.json",
+        "/data/v4/overview/r12c04.json",
+        "/data/v4/overview/r12c05.json",
+        "/data/v4/overview/r12c06.json",
+        "/data/v4/overview/r12c07.json",
+        "/data/v4/overview/r12c08.json",
+        "/data/v4/overview/r13c04.json",
+        "/data/v4/overview/r13c05.json",
+        "/data/v4/overview/r13c08.json",
+        "/data/v4/tiles/r00c05.json",
+        "/data/v4/tiles/r00c06.json",
+        "/data/v4/tiles/r00c07.json",
+        "/data/v4/tiles/r01c05.json",
+        "/data/v4/tiles/r01c06.json",
+        "/data/v4/tiles/r01c07.json",
+        "/data/v4/tiles/r01c09.json",
+        "/data/v4/tiles/r01c10.json",
+        "/data/v4/tiles/r01c11.json",
+        "/data/v4/tiles/r01c12.json",
+        "/data/v4/tiles/r02c06.json",
+        "/data/v4/tiles/r02c09.json",
+        "/data/v4/tiles/r02c10.json",
+        "/data/v4/tiles/r02c11.json",
+        "/data/v4/tiles/r02c12.json",
+        "/data/v4/tiles/r03c10.json",
+        "/data/v4/tiles/r03c11.json",
+        "/data/v4/tiles/r06c05.json",
+        "/data/v4/tiles/r07c05.json",
+        "/data/v4/tiles/r08c06.json",
+        "/data/v4/tiles/r08c07.json",
+        "/data/v4/tiles/r09c04.json",
+        "/data/v4/tiles/r09c05.json",
+        "/data/v4/tiles/r09c06.json",
+        "/data/v4/tiles/r10c04.json",
+        "/data/v4/tiles/r10c05.json",
+        "/data/v4/tiles/r10c06.json",
+        "/data/v4/tiles/r11c04.json",
+        "/data/v4/tiles/r11c05.json",
+        "/data/v4/tiles/r11c06.json",
+        "/data/v4/tiles/r11c07.json",
+        "/data/v4/tiles/r12c04.json",
+        "/data/v4/tiles/r12c05.json",
+        "/data/v4/tiles/r12c06.json",
+        "/data/v4/tiles/r12c07.json",
+        "/data/v4/tiles/r13c05.json",
+        "/data/v4/tiles/r13c06.json",
+        "/data/vegetation-index.json"
+      ],
+      "startupMs": 61988.97132099999,
+      "runtime": {
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "webgl2": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "version": 5.9,
+        "manifestPath": "data/v4/manifest.json",
+        "bounds": [
+          -1118.033988749895,
+          -1118.033988749895,
+          1118.033988749895,
+          1118.033988749895
+        ],
+        "origin": {
+          "lat": 38.5742,
+          "lon": 68.7862
+        },
+        "coreBounds": [
+          -250,
+          -250,
+          250,
+          250
+        ],
+        "area": 5000000,
+        "tiles": 192,
+        "northV58": {
+          "referenceIds": [
+            "1321252600174149",
+            "1037179165404216",
+            "2190056618516515",
+            "2674362326279390",
+            "1337573655018803"
+          ],
+          "sourceDate": "2026-06-19",
+          "placement": "Approximate photo evidence, not surveyed/OSM nodes",
+          "features": [
+            "way/686568913",
+            "way/671977988",
+            "way/27564684",
+            "way/486304828"
+          ],
+          "lampHeightEstimateM": 9.43,
+          "lampMaximumDiameterEstimateM": 1.85,
+          "lamps": [
+            {
+              "id": "corner-petal-lamp",
+              "x": -74,
+              "z": -961,
+              "angle": 0.19
+            },
+            {
+              "id": "further-petal-lamp",
+              "x": -56,
+              "z": -961,
+              "angle": 0.39
+            }
+          ],
+          "tree": {
+            "x": -62,
+            "z": -962.5,
+            "height": 9.1,
+            "species": 0,
+            "id": 58001
+          },
+          "treeSpecies": "Mature representative deciduous, not botanical identification; existing CC0 Poly Haven tree4_lod2_optimized jacaranda source, fuller crown chosen after pilot",
+          "countsSinceLoad": {
+            "lamps": 0,
+            "returnCurbPieces": 0,
+            "nearTilesBuilt": 0
+          },
+          "curb": "Existing main road curb colors; short bounded inferred east-side return curb on existing edge."
+        },
+        "mature56": {
+          "enabled": true,
+          "barkLoaded": true,
+          "barkFailure": null
+        },
+        "surface57": {
+          "enabled": true,
+          "referencePhotos": [
+            "1302720251831759",
+            "1624228485461011",
+            "1645530820086189"
+          ],
+          "observedBounds": [
+            261,
+            324,
+            379,
+            432
+          ],
+          "featheredBounds": [
+            245,
+            308,
+            396,
+            458
+          ],
+          "grassSource": "Poly Haven grass_bermuda_01 CC0 source grassTuft_lod2.glb",
+          "soilSource": "Poly Haven stadium_limestone_gravel_floor CC0; existing metric PBR",
+          "curbMapping": "world-space actual surface normal: top XZ / side tangent+height",
+          "rootMask": "actual active tree stems, representative inferred root wear",
+          "caps": {
+            "low": 180,
+            "medium": 660,
+            "high": 1050,
+            "ultra": 1500
+          },
+          "radii": {
+            "low": 8,
+            "medium": 14,
+            "high": 18,
+            "ultra": 22
+          },
+          "meshParts": 1,
+          "loadFailure": null,
+          "activeTiles": 0,
+          "activeTufts": 0,
+          "materialChanges": [
+            "grass",
+            "curb"
+          ]
+        },
+        "groundFailures": [],
+        "grassFailure": null,
+        "wiresV51": {
+          "wireWayIDs": [
+            671213668,
+            1425281641
+          ],
+          "representativeContactHeightM": 5.65,
+          "estimatedWireLengthM": 859,
+          "observations": "overhead parallel lines in June 19 2026 photo and multiple 2020 street frames; placements inferred"
+        },
+        "conifer59": {
+          "enabled": true,
+          "loaded": true,
+          "failure": null,
+          "farFallback": "existing conifer albedo impostor"
+        }
+      },
+      "floorProbe": [
+        {
+          "station": 10,
+          "x": -177.1842149545761,
+          "z": 803.683524510855,
+          "floor": -8.775291776623845
+        },
+        {
+          "station": 18,
+          "x": -169.44154691823698,
+          "z": 801.6707921195391,
+          "floor": -7.890818930459168
+        },
+        {
+          "station": 24.5,
+          "x": -163.15062913871142,
+          "z": 800.0354470515948,
+          "floor": -7.134702746385716
+        },
+        {
+          "station": 36.1,
+          "x": -151.92376048601972,
+          "z": 797.1169850841867,
+          "floor": -8.865343704470876
+        }
+      ],
+      "sceneExtraction": [
+        true,
+        true,
+        true
+      ],
+      "servedBundleOK": true,
+      "pass": true
+    },
+    "candidate-default-5.1": {
+      "name": "candidate-default-5.1",
+      "build": "candidate",
+      "queryVersion": "default",
+      "network": {
+        "pageErrors": [],
+        "consoleErrors": [],
+        "tileWarnings": [],
+        "httpErrors": [],
+        "requestErrors": [],
+        "external": [],
+        "intentionalAborts": []
+      },
+      "route": [
+        {
+          "label": "North-flower-lamp-2190056618516515",
+          "x": -92.1081,
+          "z": -969.4198,
+          "height": 1.68,
+          "position": [
+            -92.1081,
+            14.306593039105408,
+            -969.4198
+          ],
+          "camera": {
+            "position": [
+              -92.1081,
+              14.306593039105408,
+              -969.4198
+            ],
+            "fov": 53,
+            "yaw": -1.795383811521422,
+            "pitch": 0
+          },
+          "ground": 12.626593039105408,
+          "frameSHA256": "c7ef81da5c9a4a3e609901b739f2b6fc4d7566097f38e6cc85fc3c776179daec",
+          "drawCalls": 160,
+          "triangles": 298743,
+          "textures": 126,
+          "geometries": 366,
+          "profile": "low",
+          "resolution": [
+            544,
+            306
+          ],
+          "stream": {
+            "active": 16,
+            "near": 7,
+            "far": 9,
+            "pending": 0,
+            "wanted": 16,
+            "total": 192,
+            "assetsLoaded": 32,
+            "disposed": 16,
+            "aborted": 0,
+            "peakActive": 16,
+            "mode": "local",
+            "buildings": 147,
+            "roads": 117,
+            "areas": 46,
+            "outerGeometryBytes": 17405060,
+            "outerTriangles": 292732,
+            "outerBatches": 212,
+            "errors": [],
+            "quality": "low"
+          },
+          "version": 5.1,
+          "northV58": null,
+          "mature56": {
+            "enabled": false,
+            "barkLoaded": false,
+            "barkFailure": null
+          },
+          "surface57": {
+            "enabled": false
+          },
+          "conifer59": {
+            "enabled": false,
+            "loaded": false,
+            "failure": null,
+            "farFallback": "existing conifer albedo impostor"
+          },
+          "swV59": null,
+          "swGround59": null,
+          "rampV59": null,
+          "arcMeshes": [],
+          "elapsedSettleMs": 10650.70000000298,
+          "pixelProbe": {
+            "mean": 124.60011574074072,
+            "min": 12.333333333333334,
+            "max": 246.33333333333334,
+            "colors": 108,
+            "n": 576
+          }
+        }
+      ],
+      "localAssetRequests": [
+        "/",
+        "/assets/buildings/dusti_monument_v2_final_lod_meshopt.glb",
+        "/assets/buildings/national_library_lod_meshopt.glb",
+        "/assets/environment/ground-contact-v2.png",
+        "/assets/environment/kloofendal_48d_v2_2k.hdr",
+        "/assets/index-DCfo0-Hg.js",
+        "/assets/index-fxH0ndhD.css",
+        "/assets/materials/asphalt/diff_low.jpg",
+        "/assets/materials/asphalt/normal_low.jpg",
+        "/assets/materials/asphalt/orm_low.jpg",
+        "/assets/materials/asphaltClean/diff_mid.jpg",
+        "/assets/materials/asphaltClean/normal_mid.jpg",
+        "/assets/materials/asphaltClean/orm_mid.jpg",
+        "/assets/materials/asphaltFine/diff_mid.jpg",
+        "/assets/materials/asphaltFine/normal_mid.jpg",
+        "/assets/materials/asphaltFine/orm_mid.jpg",
+        "/assets/materials/asphaltRepair/diff_low.jpg",
+        "/assets/materials/asphaltRepair/normal_low.jpg",
+        "/assets/materials/asphaltRepair/orm_low.jpg",
+        "/assets/materials/bronzePatina/diff_mid.jpg",
+        "/assets/materials/bronzePatina/normal_mid.jpg",
+        "/assets/materials/bronzePatina/orm_mid.jpg",
+        "/assets/materials/bronzeWarm/diff_mid.jpg",
+        "/assets/materials/bronzeWarm/orm_mid.jpg",
+        "/assets/materials/bronzeWorn/diff_mid.jpg",
+        "/assets/materials/bronzeWorn/normal_mid.jpg",
+        "/assets/materials/bronzeWorn/orm_mid.jpg",
+        "/assets/materials/civicIvory/diff_mid.jpg",
+        "/assets/materials/civicIvory/normal_mid.jpg",
+        "/assets/materials/civicIvory/orm_mid.jpg",
+        "/assets/materials/civicIvoryMatte/diff_mid.jpg",
+        "/assets/materials/civicIvoryMatte/orm_mid.jpg",
+        "/assets/materials/civicMarble/normal_mid.jpg",
+        "/assets/materials/cleanPlaster/diff_low.jpg",
+        "/assets/materials/cleanPlaster/normal_low.jpg",
+        "/assets/materials/cleanPlaster/orm_low.jpg",
+        "/assets/materials/concrete/diff_low.jpg",
+        "/assets/materials/concrete/normal.jpg",
+        "/assets/materials/concrete/normal_low.jpg",
+        "/assets/materials/concrete/orm_low.jpg",
+        "/assets/materials/copperSmooth/diff_low.jpg",
+        "/assets/materials/copperSmooth/normal.jpg",
+        "/assets/materials/copperSmooth/normal_low.jpg",
+        "/assets/materials/copperSmooth/orm_low.jpg",
+        "/assets/materials/curb/diff_low.jpg",
+        "/assets/materials/curb/normal_low.jpg",
+        "/assets/materials/curb/orm_low.jpg",
+        "/assets/materials/facadeBrickScan/diff_low.jpg",
+        "/assets/materials/facadeBrickScan/normal_low.jpg",
+        "/assets/materials/facadeBrickScan/orm_low.jpg",
+        "/assets/materials/goldPolished/diff.jpg",
+        "/assets/materials/goldPolished/orm.jpg",
+        "/assets/materials/granite/diff_low.jpg",
+        "/assets/materials/granite/normal_low.jpg",
+        "/assets/materials/granite/orm_low.jpg",
+        "/assets/materials/graniteDark/diff.jpg",
+        "/assets/materials/graniteDark/normal.jpg",
+        "/assets/materials/graniteDark/orm.jpg",
+        "/assets/materials/graniteSolid/diff_low.jpg",
+        "/assets/materials/graniteSolid/normal_low.jpg",
+        "/assets/materials/graniteSolid/orm_low.jpg",
+        "/assets/materials/graniteSpeckle/normal_mid.jpg",
+        "/assets/materials/graniteStairs/diff_mid.jpg",
+        "/assets/materials/graniteStairs/normal_mid.jpg",
+        "/assets/materials/graniteStairs/orm_mid.jpg",
+        "/assets/materials/grass/diff_low.jpg",
+        "/assets/materials/grass/normal_low.jpg",
+        "/assets/materials/grass/orm_low.jpg",
+        "/assets/materials/greenGrass/diff_low.jpg",
+        "/assets/materials/greenGrass/normal_low.jpg",
+        "/assets/materials/greenGrass/orm_low.jpg",
+        "/assets/materials/marble/diff_low.jpg",
+        "/assets/materials/marble/normal_low.jpg",
+        "/assets/materials/marble/orm_low.jpg",
+        "/assets/materials/metal/diff_low.jpg",
+        "/assets/materials/metal/normal_low.jpg",
+        "/assets/materials/metal/orm_low.jpg",
+        "/assets/materials/monumentGranite/diff_mid.jpg",
+        "/assets/materials/monumentGranite/orm_mid.jpg",
+        "/assets/materials/neutralPlaster/diff_low.jpg",
+        "/assets/materials/paving/diff_low.jpg",
+        "/assets/materials/paving/normal_low.jpg",
+        "/assets/materials/paving/orm_low.jpg",
+        "/assets/materials/pavingSlab/diff_low.jpg",
+        "/assets/materials/pavingSlab/normal_low.jpg",
+        "/assets/materials/pavingSlab/orm_low.jpg",
+        "/assets/materials/plaster/diff_low.jpg",
+        "/assets/materials/plaster/normal_low.jpg",
+        "/assets/materials/plaster/orm_low.jpg",
+        "/assets/materials/plazaGray/diff.jpg",
+        "/assets/materials/plazaGray/orm.jpg",
+        "/assets/materials/plazaStone/diff_low.jpg",
+        "/assets/materials/plazaStone/normal_low.jpg",
+        "/assets/materials/plazaStone/orm_low.jpg",
+        "/assets/materials/plazaStoneAlt/diff_mid.jpg",
+        "/assets/materials/plazaStoneAlt/normal_mid.jpg",
+        "/assets/materials/plazaStoneAlt/orm_mid.jpg",
+        "/assets/materials/plazaStoneFallback/diff_low.jpg",
+        "/assets/materials/plazaStoneFallback/normal_low.jpg",
+        "/assets/materials/plazaStoneFallback/orm_low.jpg",
+        "/assets/materials/plazaStoneMatte/diff_mid.jpg",
+        "/assets/materials/plazaStoneMatte/orm_mid.jpg",
+        "/assets/materials/redPlaster/diff_low.jpg",
+        "/assets/materials/roof/diff_low.jpg",
+        "/assets/materials/roof/normal_low.jpg",
+        "/assets/materials/roof/orm_low.jpg",
+        "/assets/materials/soil/diff_low.jpg",
+        "/assets/materials/soil/normal_low.jpg",
+        "/assets/materials/soil/orm_low.jpg",
+        "/assets/materials/stone/diff_low.jpg",
+        "/assets/materials/stone/normal_low.jpg",
+        "/assets/materials/stone/orm_low.jpg",
+        "/assets/materials/stoneWhite/diff_low.jpg",
+        "/assets/materials/stoneWhite/normal_low.jpg",
+        "/assets/materials/stoneWhite/orm_low.jpg",
+        "/assets/materials/wood/diff_low.jpg",
+        "/assets/materials/wood/normal_low.jpg",
+        "/assets/materials/wood/orm_low.jpg",
+        "/assets/props/bench.glb",
+        "/assets/props/bin.glb",
+        "/assets/props/carSUV_lod2_optimized.glb",
+        "/assets/props/carSedan_lod2_optimized.glb",
+        "/assets/props/carVan_lod2_optimized.glb",
+        "/assets/props/cedarLike_billboard.glb",
+        "/assets/props/cedarLike_lod2_optimized.glb",
+        "/assets/props/cypress_lod2_optimized.glb",
+        "/assets/props/fir_billboard.glb",
+        "/assets/props/fir_lod2.glb",
+        "/assets/props/flowerOrange.glb",
+        "/assets/props/flowerOrange_billboard.glb",
+        "/assets/props/flowerOrange_lod2_optimized.glb",
+        "/assets/props/flowerPink.glb",
+        "/assets/props/flowerPink_billboard.glb",
+        "/assets/props/flowerPink_lod2_optimized.glb",
+        "/assets/props/flowerPurple.glb",
+        "/assets/props/flowerPurple_billboard.glb",
+        "/assets/props/flowerPurple_lod2_optimized.glb",
+        "/assets/props/flowerWhite.glb",
+        "/assets/props/flowerWhite_billboard.glb",
+        "/assets/props/flowerWhite_lod2_optimized.glb",
+        "/assets/props/flowerYellow.glb",
+        "/assets/props/flowerYellow_billboard.glb",
+        "/assets/props/flowerYellow_lod2_optimized.glb",
+        "/assets/props/grassTuft_lod2.glb",
+        "/assets/props/lamp.glb",
+        "/assets/props/pineLarge_billboard.glb",
+        "/assets/props/pineLarge_lod2_optimized.glb",
+        "/assets/props/pineMedium_billboard.glb",
+        "/assets/props/pineMedium_lod2_optimized.glb",
+        "/assets/props/pine_billboard.glb",
+        "/assets/props/pine_lod2.glb",
+        "/assets/props/shrubGreen_lod2_optimized.glb",
+        "/assets/props/shrubTall.glb",
+        "/assets/props/shrubTall_lod2_optimized.glb",
+        "/assets/props/tree2_billboard.glb",
+        "/assets/props/tree2_lod2_optimized.glb",
+        "/assets/props/tree3_billboard.glb",
+        "/assets/props/tree3_lod2_optimized.glb",
+        "/assets/props/tree4_billboard.glb",
+        "/assets/props/tree4_lod2_optimized.glb",
+        "/assets/props/tree_billboard.glb",
+        "/assets/props/tree_lod2_optimized.glb",
+        "/data/assets.json",
+        "/data/buildings-assets.json",
+        "/data/city.json",
+        "/data/v4-art/tajikistan-flag.png",
+        "/data/v4-art/tree-atlas.webp",
+        "/data/v4-geo/contact-ao.png",
+        "/data/v4-geo/horizon-color.png",
+        "/data/v4-geo/horizon-dem.json",
+        "/data/v4-geo/landcover-mask.rgba",
+        "/data/v4-geo/manifest.json",
+        "/data/v4-geo/satellite-truecolor.png",
+        "/data/v4/manifest.json",
+        "/data/v4/overview/r00c08.json",
+        "/data/v4/overview/r00c09.json",
+        "/data/v4/overview/r01c08.json",
+        "/data/v4/overview/r01c09.json",
+        "/data/v4/overview/r02c05.json",
+        "/data/v4/overview/r02c07.json",
+        "/data/v4/overview/r02c08.json",
+        "/data/v4/overview/r03c07.json",
+        "/data/v4/overview/r03c08.json",
+        "/data/v4/overview/r05c04.json",
+        "/data/v4/overview/r05c05.json",
+        "/data/v4/overview/r05c06.json",
+        "/data/v4/overview/r05c07.json",
+        "/data/v4/overview/r06c04.json",
+        "/data/v4/overview/r06c08.json",
+        "/data/v4/overview/r07c04.json",
+        "/data/v4/overview/r07c08.json",
+        "/data/v4/overview/r08c04.json",
+        "/data/v4/overview/r08c05.json",
+        "/data/v4/overview/r09c04.json",
+        "/data/v4/overview/r09c05.json",
+        "/data/v4/tiles/r00c05.json",
+        "/data/v4/tiles/r00c06.json",
+        "/data/v4/tiles/r00c07.json",
+        "/data/v4/tiles/r01c05.json",
+        "/data/v4/tiles/r01c06.json",
+        "/data/v4/tiles/r01c07.json",
+        "/data/v4/tiles/r02c06.json",
+        "/data/v4/tiles/r06c05.json",
+        "/data/v4/tiles/r07c05.json",
+        "/data/v4/tiles/r08c06.json",
+        "/data/v4/tiles/r08c07.json",
+        "/data/vegetation-index.json"
+      ],
+      "startupMs": 36029.483670000016,
+      "runtime": {
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "webgl2": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "version": 5.1,
+        "manifestPath": "data/v4/manifest.json",
+        "bounds": [
+          -1118.033988749895,
+          -1118.033988749895,
+          1118.033988749895,
+          1118.033988749895
+        ],
+        "origin": {
+          "lat": 38.5742,
+          "lon": 68.7862
+        },
+        "coreBounds": [
+          -250,
+          -250,
+          250,
+          250
+        ],
+        "area": 5000000,
+        "tiles": 192,
+        "northV58": null,
+        "mature56": {
+          "enabled": false,
+          "barkLoaded": false,
+          "barkFailure": null
+        },
+        "surface57": {
+          "enabled": false
+        },
+        "groundFailures": [],
+        "grassFailure": null,
+        "wiresV51": {
+          "wireWayIDs": [
+            671213668,
+            1425281641
+          ],
+          "representativeContactHeightM": 5.65,
+          "estimatedWireLengthM": 859,
+          "observations": "overhead parallel lines in June 19 2026 photo and multiple 2020 street frames; placements inferred"
+        },
+        "conifer59": {
+          "enabled": false,
+          "loaded": false,
+          "failure": null,
+          "farFallback": "existing conifer albedo impostor"
+        }
+      },
+      "floorProbe": [
+        {
+          "station": 10,
+          "x": -177.1842149545761,
+          "z": 803.683524510855,
+          "floor": -8.775291776623845
+        },
+        {
+          "station": 18,
+          "x": -169.44154691823698,
+          "z": 801.6707921195391,
+          "floor": -8.774818930459166
+        },
+        {
+          "station": 24.5,
+          "x": -163.15062913871142,
+          "z": 800.0354470515948,
+          "floor": -8.793702746385716
+        },
+        {
+          "station": 36.1,
+          "x": -151.92376048601972,
+          "z": 797.1169850841867,
+          "floor": -8.865343704470876
+        }
+      ],
+      "servedBundleOK": true,
+      "pass": true
+    },
+    "candidate-explicit-5.8": {
+      "name": "candidate-explicit-5.8",
+      "build": "candidate",
+      "queryVersion": "5.8",
+      "network": {
+        "pageErrors": [],
+        "consoleErrors": [],
+        "tileWarnings": [],
+        "httpErrors": [],
+        "requestErrors": [],
+        "external": [],
+        "intentionalAborts": []
+      },
+      "route": [
+        {
+          "label": "North-flower-lamp-2190056618516515",
+          "x": -92.1081,
+          "z": -969.4198,
+          "height": 1.68,
+          "position": [
+            -92.1081,
+            14.306593039105408,
+            -969.4198
+          ],
+          "camera": {
+            "position": [
+              -92.1081,
+              14.306593039105408,
+              -969.4198
+            ],
+            "fov": 53,
+            "yaw": -1.795383811521422,
+            "pitch": 0
+          },
+          "ground": 12.626593039105408,
+          "frameSHA256": "3f8d07005c5a904ce7bb8bf9ccb9732333ffca841c14c9508e1d0d5cfb8da7cd",
+          "drawCalls": 186,
+          "triangles": 357740,
+          "textures": 127,
+          "geometries": 388,
+          "profile": "low",
+          "resolution": [
+            544,
+            306
+          ],
+          "stream": {
+            "active": 16,
+            "near": 7,
+            "far": 9,
+            "pending": 0,
+            "wanted": 16,
+            "total": 192,
+            "assetsLoaded": 32,
+            "disposed": 16,
+            "aborted": 0,
+            "peakActive": 16,
+            "mode": "local",
+            "buildings": 147,
+            "roads": 117,
+            "areas": 46,
+            "outerGeometryBytes": 20309162,
+            "outerTriangles": 337797,
+            "outerBatches": 231,
+            "errors": [],
+            "quality": "low"
+          },
+          "version": 5.8,
+          "northV58": {
+            "referenceIds": [
+              "1321252600174149",
+              "1037179165404216",
+              "2190056618516515",
+              "2674362326279390",
+              "1337573655018803"
+            ],
+            "sourceDate": "2026-06-19",
+            "placement": "Approximate photo evidence, not surveyed/OSM nodes",
+            "features": [
+              "way/686568913",
+              "way/671977988",
+              "way/27564684",
+              "way/486304828"
+            ],
+            "lampHeightEstimateM": 9.43,
+            "lampMaximumDiameterEstimateM": 1.85,
+            "lamps": [
+              {
+                "id": "corner-petal-lamp",
+                "x": -74,
+                "z": -961,
+                "angle": 0.19
+              },
+              {
+                "id": "further-petal-lamp",
+                "x": -56,
+                "z": -961,
+                "angle": 0.39
+              }
+            ],
+            "tree": {
+              "x": -62,
+              "z": -962.5,
+              "height": 9.1,
+              "species": 0,
+              "id": 58001
+            },
+            "treeSpecies": "Mature representative deciduous, not botanical identification; existing CC0 Poly Haven tree4_lod2_optimized jacaranda source, fuller crown chosen after pilot",
+            "countsSinceLoad": {
+              "lamps": 2,
+              "returnCurbPieces": 4,
+              "nearTilesBuilt": 1
+            },
+            "curb": "Existing main road curb colors; short bounded inferred east-side return curb on existing edge."
+          },
+          "mature56": {
+            "enabled": true,
+            "barkLoaded": true,
+            "barkFailure": null
+          },
+          "surface57": {
+            "enabled": true,
+            "referencePhotos": [
+              "1302720251831759",
+              "1624228485461011",
+              "1645530820086189"
+            ],
+            "observedBounds": [
+              261,
+              324,
+              379,
+              432
+            ],
+            "featheredBounds": [
+              245,
+              308,
+              396,
+              458
+            ],
+            "grassSource": "Poly Haven grass_bermuda_01 CC0 source grassTuft_lod2.glb",
+            "soilSource": "Poly Haven stadium_limestone_gravel_floor CC0; existing metric PBR",
+            "curbMapping": "world-space actual surface normal: top XZ / side tangent+height",
+            "rootMask": "actual active tree stems, representative inferred root wear",
+            "caps": {
+              "low": 180,
+              "medium": 660,
+              "high": 1050,
+              "ultra": 1500
+            },
+            "radii": {
+              "low": 8,
+              "medium": 14,
+              "high": 18,
+              "ultra": 22
+            },
+            "meshParts": 1,
+            "loadFailure": null,
+            "activeTiles": 0,
+            "activeTufts": 0,
+            "materialChanges": [
+              "grass",
+              "curb"
+            ]
+          },
+          "conifer59": {
+            "enabled": false,
+            "loaded": false,
+            "failure": null,
+            "farFallback": "existing conifer albedo impostor"
+          },
+          "swV59": null,
+          "swGround59": null,
+          "rampV59": null,
+          "arcMeshes": [],
+          "elapsedSettleMs": 16122.800000000745,
+          "pixelProbe": {
+            "mean": 138.9224537037036,
+            "min": 2.3333333333333335,
+            "max": 249.66666666666666,
+            "colors": 121,
+            "n": 576
+          }
+        },
+        {
+          "label": "v59-arc-1612982863501395",
+          "x": 642.2186,
+          "z": -767.8814,
+          "height": 1.68,
+          "position": [
+            642.2186,
+            20.351359523659834,
+            -767.8814
+          ],
+          "camera": {
+            "position": [
+              642.2186,
+              20.351359523659834,
+              -767.8814
+            ],
+            "fov": 53,
+            "yaw": -1.5522322245540903,
+            "pitch": 0
+          },
+          "ground": 18.671359523659834,
+          "frameSHA256": "ffcbb477a068b31c4e43efeda83083eb67b74641e5c5d3af5c9e1a0268d33fbb",
+          "drawCalls": 116,
+          "triangles": 387766,
+          "textures": 131,
+          "geometries": 376,
+          "profile": "low",
+          "resolution": [
+            544,
+            306
+          ],
+          "stream": {
+            "active": 20,
+            "near": 10,
+            "far": 10,
+            "pending": 0,
+            "wanted": 20,
+            "total": 192,
+            "assetsLoaded": 52,
+            "disposed": 32,
+            "aborted": 0,
+            "peakActive": 20,
+            "mode": "local",
+            "buildings": 433,
+            "roads": 104,
+            "areas": 62,
+            "outerGeometryBytes": 23194196,
+            "outerTriangles": 445555,
+            "outerBatches": 244,
+            "errors": [],
+            "quality": "low"
+          },
+          "version": 5.8,
+          "northV58": {
+            "referenceIds": [
+              "1321252600174149",
+              "1037179165404216",
+              "2190056618516515",
+              "2674362326279390",
+              "1337573655018803"
+            ],
+            "sourceDate": "2026-06-19",
+            "placement": "Approximate photo evidence, not surveyed/OSM nodes",
+            "features": [
+              "way/686568913",
+              "way/671977988",
+              "way/27564684",
+              "way/486304828"
+            ],
+            "lampHeightEstimateM": 9.43,
+            "lampMaximumDiameterEstimateM": 1.85,
+            "lamps": [
+              {
+                "id": "corner-petal-lamp",
+                "x": -74,
+                "z": -961,
+                "angle": 0.19
+              },
+              {
+                "id": "further-petal-lamp",
+                "x": -56,
+                "z": -961,
+                "angle": 0.39
+              }
+            ],
+            "tree": {
+              "x": -62,
+              "z": -962.5,
+              "height": 9.1,
+              "species": 0,
+              "id": 58001
+            },
+            "treeSpecies": "Mature representative deciduous, not botanical identification; existing CC0 Poly Haven tree4_lod2_optimized jacaranda source, fuller crown chosen after pilot",
+            "countsSinceLoad": {
+              "lamps": 2,
+              "returnCurbPieces": 4,
+              "nearTilesBuilt": 1
+            },
+            "curb": "Existing main road curb colors; short bounded inferred east-side return curb on existing edge."
+          },
+          "mature56": {
+            "enabled": true,
+            "barkLoaded": true,
+            "barkFailure": null
+          },
+          "surface57": {
+            "enabled": true,
+            "referencePhotos": [
+              "1302720251831759",
+              "1624228485461011",
+              "1645530820086189"
+            ],
+            "observedBounds": [
+              261,
+              324,
+              379,
+              432
+            ],
+            "featheredBounds": [
+              245,
+              308,
+              396,
+              458
+            ],
+            "grassSource": "Poly Haven grass_bermuda_01 CC0 source grassTuft_lod2.glb",
+            "soilSource": "Poly Haven stadium_limestone_gravel_floor CC0; existing metric PBR",
+            "curbMapping": "world-space actual surface normal: top XZ / side tangent+height",
+            "rootMask": "actual active tree stems, representative inferred root wear",
+            "caps": {
+              "low": 180,
+              "medium": 660,
+              "high": 1050,
+              "ultra": 1500
+            },
+            "radii": {
+              "low": 8,
+              "medium": 14,
+              "high": 18,
+              "ultra": 22
+            },
+            "meshParts": 1,
+            "loadFailure": null,
+            "activeTiles": 0,
+            "activeTufts": 0,
+            "materialChanges": [
+              "grass",
+              "curb"
+            ]
+          },
+          "conifer59": {
+            "enabled": false,
+            "loaded": false,
+            "failure": null,
+            "farFallback": "existing conifer albedo impostor"
+          },
+          "swV59": null,
+          "swGround59": null,
+          "rampV59": null,
+          "arcMeshes": [],
+          "elapsedSettleMs": 4025.699999999255,
+          "pixelProbe": {
+            "mean": 151.13599537037007,
+            "min": 7.666666666666667,
+            "max": 242,
+            "colors": 97,
+            "n": 576
+          }
+        }
+      ],
+      "localAssetRequests": [
+        "/",
+        "/assets/buildings/dusti_monument_v2_final_lod_meshopt.glb",
+        "/assets/buildings/national_library_lod_meshopt.glb",
+        "/assets/environment/ground-contact-v2.png",
+        "/assets/environment/kloofendal_48d_v2_2k.hdr",
+        "/assets/index-DCfo0-Hg.js",
+        "/assets/index-fxH0ndhD.css",
+        "/assets/materials/asphalt/diff_low.jpg",
+        "/assets/materials/asphalt/normal_low.jpg",
+        "/assets/materials/asphalt/orm_low.jpg",
+        "/assets/materials/asphaltClean/diff_mid.jpg",
+        "/assets/materials/asphaltClean/normal_mid.jpg",
+        "/assets/materials/asphaltClean/orm_mid.jpg",
+        "/assets/materials/asphaltFine/diff_mid.jpg",
+        "/assets/materials/asphaltFine/normal_mid.jpg",
+        "/assets/materials/asphaltFine/orm_mid.jpg",
+        "/assets/materials/asphaltRepair/diff_low.jpg",
+        "/assets/materials/asphaltRepair/normal_low.jpg",
+        "/assets/materials/asphaltRepair/orm_low.jpg",
+        "/assets/materials/bronzePatina/diff_mid.jpg",
+        "/assets/materials/bronzePatina/normal_mid.jpg",
+        "/assets/materials/bronzePatina/orm_mid.jpg",
+        "/assets/materials/bronzeWarm/diff_mid.jpg",
+        "/assets/materials/bronzeWarm/orm_mid.jpg",
+        "/assets/materials/bronzeWorn/diff_mid.jpg",
+        "/assets/materials/bronzeWorn/normal_mid.jpg",
+        "/assets/materials/bronzeWorn/orm_mid.jpg",
+        "/assets/materials/civicIvory/diff_mid.jpg",
+        "/assets/materials/civicIvory/normal_mid.jpg",
+        "/assets/materials/civicIvory/orm_mid.jpg",
+        "/assets/materials/civicIvoryMatte/diff_mid.jpg",
+        "/assets/materials/civicIvoryMatte/orm_mid.jpg",
+        "/assets/materials/civicMarble/normal_mid.jpg",
+        "/assets/materials/cleanPlaster/diff_low.jpg",
+        "/assets/materials/cleanPlaster/normal_low.jpg",
+        "/assets/materials/cleanPlaster/orm_low.jpg",
+        "/assets/materials/concrete/diff_low.jpg",
+        "/assets/materials/concrete/normal.jpg",
+        "/assets/materials/concrete/normal_low.jpg",
+        "/assets/materials/concrete/orm_low.jpg",
+        "/assets/materials/copperSmooth/diff_low.jpg",
+        "/assets/materials/copperSmooth/normal.jpg",
+        "/assets/materials/copperSmooth/normal_low.jpg",
+        "/assets/materials/copperSmooth/orm_low.jpg",
+        "/assets/materials/curb/diff_low.jpg",
+        "/assets/materials/curb/normal_low.jpg",
+        "/assets/materials/curb/orm_low.jpg",
+        "/assets/materials/facadeBrickScan/diff_low.jpg",
+        "/assets/materials/facadeBrickScan/normal_low.jpg",
+        "/assets/materials/facadeBrickScan/orm_low.jpg",
+        "/assets/materials/goldPolished/diff.jpg",
+        "/assets/materials/goldPolished/orm.jpg",
+        "/assets/materials/granite/diff_low.jpg",
+        "/assets/materials/granite/normal_low.jpg",
+        "/assets/materials/granite/orm_low.jpg",
+        "/assets/materials/graniteDark/diff.jpg",
+        "/assets/materials/graniteDark/normal.jpg",
+        "/assets/materials/graniteDark/orm.jpg",
+        "/assets/materials/graniteSolid/diff_low.jpg",
+        "/assets/materials/graniteSolid/normal_low.jpg",
+        "/assets/materials/graniteSolid/orm_low.jpg",
+        "/assets/materials/graniteSpeckle/normal_mid.jpg",
+        "/assets/materials/graniteStairs/diff_mid.jpg",
+        "/assets/materials/graniteStairs/normal_mid.jpg",
+        "/assets/materials/graniteStairs/orm_mid.jpg",
+        "/assets/materials/grass/diff_low.jpg",
+        "/assets/materials/grass/normal_low.jpg",
+        "/assets/materials/grass/orm_low.jpg",
+        "/assets/materials/greenGrass/diff_low.jpg",
+        "/assets/materials/greenGrass/normal_low.jpg",
+        "/assets/materials/greenGrass/orm_low.jpg",
+        "/assets/materials/marble/diff_low.jpg",
+        "/assets/materials/marble/normal_low.jpg",
+        "/assets/materials/marble/orm_low.jpg",
+        "/assets/materials/metal/diff_low.jpg",
+        "/assets/materials/metal/normal_low.jpg",
+        "/assets/materials/metal/orm_low.jpg",
+        "/assets/materials/monumentGranite/diff_mid.jpg",
+        "/assets/materials/monumentGranite/orm_mid.jpg",
+        "/assets/materials/neutralPlaster/diff_low.jpg",
+        "/assets/materials/paving/diff_low.jpg",
+        "/assets/materials/paving/normal_low.jpg",
+        "/assets/materials/paving/orm_low.jpg",
+        "/assets/materials/pavingSlab/diff_low.jpg",
+        "/assets/materials/pavingSlab/normal_low.jpg",
+        "/assets/materials/pavingSlab/orm_low.jpg",
+        "/assets/materials/plaster/diff_low.jpg",
+        "/assets/materials/plaster/normal_low.jpg",
+        "/assets/materials/plaster/orm_low.jpg",
+        "/assets/materials/plazaGray/diff.jpg",
+        "/assets/materials/plazaGray/orm.jpg",
+        "/assets/materials/plazaStone/diff_low.jpg",
+        "/assets/materials/plazaStone/normal_low.jpg",
+        "/assets/materials/plazaStone/orm_low.jpg",
+        "/assets/materials/plazaStoneAlt/diff_mid.jpg",
+        "/assets/materials/plazaStoneAlt/normal_mid.jpg",
+        "/assets/materials/plazaStoneAlt/orm_mid.jpg",
+        "/assets/materials/plazaStoneFallback/diff_low.jpg",
+        "/assets/materials/plazaStoneFallback/normal_low.jpg",
+        "/assets/materials/plazaStoneFallback/orm_low.jpg",
+        "/assets/materials/plazaStoneMatte/diff_mid.jpg",
+        "/assets/materials/plazaStoneMatte/orm_mid.jpg",
+        "/assets/materials/redPlaster/diff_low.jpg",
+        "/assets/materials/roof/diff_low.jpg",
+        "/assets/materials/roof/normal_low.jpg",
+        "/assets/materials/roof/orm_low.jpg",
+        "/assets/materials/soil/diff_low.jpg",
+        "/assets/materials/soil/normal_low.jpg",
+        "/assets/materials/soil/orm_low.jpg",
+        "/assets/materials/stone/diff_low.jpg",
+        "/assets/materials/stone/normal_low.jpg",
+        "/assets/materials/stone/orm_low.jpg",
+        "/assets/materials/stoneWhite/diff_low.jpg",
+        "/assets/materials/stoneWhite/normal_low.jpg",
+        "/assets/materials/stoneWhite/orm_low.jpg",
+        "/assets/materials/v56-sycamore/diff.jpg",
+        "/assets/materials/v56-sycamore/normal.jpg",
+        "/assets/materials/v56-sycamore/orm.jpg",
+        "/assets/materials/wood/diff_low.jpg",
+        "/assets/materials/wood/normal_low.jpg",
+        "/assets/materials/wood/orm_low.jpg",
+        "/assets/props/bench.glb",
+        "/assets/props/bin.glb",
+        "/assets/props/carSUV_lod2_optimized.glb",
+        "/assets/props/carSedan_lod2_optimized.glb",
+        "/assets/props/carVan_lod2_optimized.glb",
+        "/assets/props/cedarLike_billboard.glb",
+        "/assets/props/cedarLike_lod2_optimized.glb",
+        "/assets/props/cypress_lod2_optimized.glb",
+        "/assets/props/fir_billboard.glb",
+        "/assets/props/fir_lod2.glb",
+        "/assets/props/flowerOrange.glb",
+        "/assets/props/flowerOrange_billboard.glb",
+        "/assets/props/flowerOrange_lod2_optimized.glb",
+        "/assets/props/flowerPink.glb",
+        "/assets/props/flowerPink_billboard.glb",
+        "/assets/props/flowerPink_lod2_optimized.glb",
+        "/assets/props/flowerPurple.glb",
+        "/assets/props/flowerPurple_billboard.glb",
+        "/assets/props/flowerPurple_lod2_optimized.glb",
+        "/assets/props/flowerWhite.glb",
+        "/assets/props/flowerWhite_billboard.glb",
+        "/assets/props/flowerWhite_lod2_optimized.glb",
+        "/assets/props/flowerYellow.glb",
+        "/assets/props/flowerYellow_billboard.glb",
+        "/assets/props/flowerYellow_lod2_optimized.glb",
+        "/assets/props/grassTuft_lod2.glb",
+        "/assets/props/lamp.glb",
+        "/assets/props/pineLarge_billboard.glb",
+        "/assets/props/pineLarge_lod2_optimized.glb",
+        "/assets/props/pineMedium_billboard.glb",
+        "/assets/props/pineMedium_lod2_optimized.glb",
+        "/assets/props/pine_billboard.glb",
+        "/assets/props/pine_lod2.glb",
+        "/assets/props/shrubGreen_lod2_optimized.glb",
+        "/assets/props/shrubTall.glb",
+        "/assets/props/shrubTall_lod2_optimized.glb",
+        "/assets/props/tree2_billboard.glb",
+        "/assets/props/tree2_lod2_optimized.glb",
+        "/assets/props/tree3_billboard.glb",
+        "/assets/props/tree3_lod2_optimized.glb",
+        "/assets/props/tree4_billboard.glb",
+        "/assets/props/tree4_lod2_optimized.glb",
+        "/assets/props/tree_billboard.glb",
+        "/assets/props/tree_lod2_optimized.glb",
+        "/data/assets.json",
+        "/data/buildings-assets.json",
+        "/data/city.json",
+        "/data/v4-art/tajikistan-flag.png",
+        "/data/v4-art/tree-atlas.webp",
+        "/data/v4-geo/contact-ao.png",
+        "/data/v4-geo/horizon-color.png",
+        "/data/v4-geo/horizon-dem.json",
+        "/data/v4-geo/landcover-mask.rgba",
+        "/data/v4-geo/manifest.json",
+        "/data/v4-geo/satellite-truecolor.png",
+        "/data/v4/manifest.json",
+        "/data/v4/overview/r00c08.json",
+        "/data/v4/overview/r00c09.json",
+        "/data/v4/overview/r00c10.json",
+        "/data/v4/overview/r00c11.json",
+        "/data/v4/overview/r00c12.json",
+        "/data/v4/overview/r00c13.json",
+        "/data/v4/overview/r01c08.json",
+        "/data/v4/overview/r01c09.json",
+        "/data/v4/overview/r01c13.json",
+        "/data/v4/overview/r02c05.json",
+        "/data/v4/overview/r02c07.json",
+        "/data/v4/overview/r02c08.json",
+        "/data/v4/overview/r02c13.json",
+        "/data/v4/overview/r03c07.json",
+        "/data/v4/overview/r03c08.json",
+        "/data/v4/overview/r03c09.json",
+        "/data/v4/overview/r03c12.json",
+        "/data/v4/overview/r03c13.json",
+        "/data/v4/overview/r04c13.json",
+        "/data/v4/overview/r05c04.json",
+        "/data/v4/overview/r05c05.json",
+        "/data/v4/overview/r05c06.json",
+        "/data/v4/overview/r05c07.json",
+        "/data/v4/overview/r06c04.json",
+        "/data/v4/overview/r06c08.json",
+        "/data/v4/overview/r07c04.json",
+        "/data/v4/overview/r07c08.json",
+        "/data/v4/overview/r08c04.json",
+        "/data/v4/overview/r08c05.json",
+        "/data/v4/overview/r09c04.json",
+        "/data/v4/overview/r09c05.json",
+        "/data/v4/tiles/r00c05.json",
+        "/data/v4/tiles/r00c06.json",
+        "/data/v4/tiles/r00c07.json",
+        "/data/v4/tiles/r01c05.json",
+        "/data/v4/tiles/r01c06.json",
+        "/data/v4/tiles/r01c07.json",
+        "/data/v4/tiles/r01c09.json",
+        "/data/v4/tiles/r01c10.json",
+        "/data/v4/tiles/r01c11.json",
+        "/data/v4/tiles/r01c12.json",
+        "/data/v4/tiles/r02c06.json",
+        "/data/v4/tiles/r02c09.json",
+        "/data/v4/tiles/r02c10.json",
+        "/data/v4/tiles/r02c11.json",
+        "/data/v4/tiles/r02c12.json",
+        "/data/v4/tiles/r03c10.json",
+        "/data/v4/tiles/r03c11.json",
+        "/data/v4/tiles/r06c05.json",
+        "/data/v4/tiles/r07c05.json",
+        "/data/v4/tiles/r08c06.json",
+        "/data/v4/tiles/r08c07.json",
+        "/data/vegetation-index.json"
+      ],
+      "startupMs": 55561.513680000004,
+      "runtime": {
+        "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+        "webgl2": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+        "version": 5.8,
+        "manifestPath": "data/v4/manifest.json",
+        "bounds": [
+          -1118.033988749895,
+          -1118.033988749895,
+          1118.033988749895,
+          1118.033988749895
+        ],
+        "origin": {
+          "lat": 38.5742,
+          "lon": 68.7862
+        },
+        "coreBounds": [
+          -250,
+          -250,
+          250,
+          250
+        ],
+        "area": 5000000,
+        "tiles": 192,
+        "northV58": {
+          "referenceIds": [
+            "1321252600174149",
+            "1037179165404216",
+            "2190056618516515",
+            "2674362326279390",
+            "1337573655018803"
+          ],
+          "sourceDate": "2026-06-19",
+          "placement": "Approximate photo evidence, not surveyed/OSM nodes",
+          "features": [
+            "way/686568913",
+            "way/671977988",
+            "way/27564684",
+            "way/486304828"
+          ],
+          "lampHeightEstimateM": 9.43,
+          "lampMaximumDiameterEstimateM": 1.85,
+          "lamps": [
+            {
+              "id": "corner-petal-lamp",
+              "x": -74,
+              "z": -961,
+              "angle": 0.19
+            },
+            {
+              "id": "further-petal-lamp",
+              "x": -56,
+              "z": -961,
+              "angle": 0.39
+            }
+          ],
+          "tree": {
+            "x": -62,
+            "z": -962.5,
+            "height": 9.1,
+            "species": 0,
+            "id": 58001
+          },
+          "treeSpecies": "Mature representative deciduous, not botanical identification; existing CC0 Poly Haven tree4_lod2_optimized jacaranda source, fuller crown chosen after pilot",
+          "countsSinceLoad": {
+            "lamps": 0,
+            "returnCurbPieces": 0,
+            "nearTilesBuilt": 0
+          },
+          "curb": "Existing main road curb colors; short bounded inferred east-side return curb on existing edge."
+        },
+        "mature56": {
+          "enabled": true,
+          "barkLoaded": true,
+          "barkFailure": null
+        },
+        "surface57": {
+          "enabled": true,
+          "referencePhotos": [
+            "1302720251831759",
+            "1624228485461011",
+            "1645530820086189"
+          ],
+          "observedBounds": [
+            261,
+            324,
+            379,
+            432
+          ],
+          "featheredBounds": [
+            245,
+            308,
+            396,
+            458
+          ],
+          "grassSource": "Poly Haven grass_bermuda_01 CC0 source grassTuft_lod2.glb",
+          "soilSource": "Poly Haven stadium_limestone_gravel_floor CC0; existing metric PBR",
+          "curbMapping": "world-space actual surface normal: top XZ / side tangent+height",
+          "rootMask": "actual active tree stems, representative inferred root wear",
+          "caps": {
+            "low": 180,
+            "medium": 660,
+            "high": 1050,
+            "ultra": 1500
+          },
+          "radii": {
+            "low": 8,
+            "medium": 14,
+            "high": 18,
+            "ultra": 22
+          },
+          "meshParts": 1,
+          "loadFailure": null,
+          "activeTiles": 0,
+          "activeTufts": 0,
+          "materialChanges": [
+            "grass",
+            "curb"
+          ]
+        },
+        "groundFailures": [],
+        "grassFailure": null,
+        "wiresV51": {
+          "wireWayIDs": [
+            671213668,
+            1425281641
+          ],
+          "representativeContactHeightM": 5.65,
+          "estimatedWireLengthM": 859,
+          "observations": "overhead parallel lines in June 19 2026 photo and multiple 2020 street frames; placements inferred"
+        },
+        "conifer59": {
+          "enabled": false,
+          "loaded": false,
+          "failure": null,
+          "farFallback": "existing conifer albedo impostor"
+        }
+      },
+      "floorProbe": [
+        {
+          "station": 10,
+          "x": -177.1842149545761,
+          "z": 803.683524510855,
+          "floor": -8.775291776623845
+        },
+        {
+          "station": 18,
+          "x": -169.44154691823698,
+          "z": 801.6707921195391,
+          "floor": -8.774818930459166
+        },
+        {
+          "station": 24.5,
+          "x": -163.15062913871142,
+          "z": 800.0354470515948,
+          "floor": -8.793702746385716
+        },
+        {
+          "station": 36.1,
+          "x": -151.92376048601972,
+          "z": 797.1169850841867,
+          "floor": -8.865343704470876
+        }
+      ],
+      "servedBundleOK": true,
+      "pass": true
+    }
+  },
+  "comparisons": {
+    "arc": {
+      "v58": {
+        "frameSHA256": "ffcbb477a068b31c4e43efeda83083eb67b74641e5c5d3af5c9e1a0268d33fbb",
+        "calls": 116,
+        "triangles": 387766
+      },
+      "v59": {
+        "frameSHA256": "44d896f2dc8f99d0337d107387e8a32acf10dee07fa9f3397f6f6c413e7c3e04",
+        "calls": 124,
+        "triangles": 413124,
+        "visibleMeshes": [
+          {
+            "name": "r02c11 / v59ArcStone",
+            "visibleHierarchy": true,
+            "triangles": 5096
+          },
+          {
+            "name": "r02c11 / v59ArcTrim",
+            "visibleHierarchy": true,
+            "triangles": 4964
+          },
+          {
+            "name": "r02c11 / v59ArcGlass",
+            "visibleHierarchy": true,
+            "triangles": 1880
+          },
+          {
+            "name": "r02c11 / v59ArcFrame",
+            "visibleHierarchy": true,
+            "triangles": 1474
+          },
+          {
+            "name": "r02c11 / v59ArcMedal",
+            "visibleHierarchy": true,
+            "triangles": 4928
+          }
+        ]
+      },
+      "note": "Same exact requested camera. Arc material batches inspected read-only in runtime scene hierarchy, not draw-level attribution. V5.8 reached from north and V5.9 fresh, so stream/cached assets may differ; frame hash difference alone is not quantitative realism."
+    },
+    "rampFloorProbe": [
+      {
+        "station": 10,
+        "x": -177.1842149545761,
+        "z": 803.683524510855,
+        "floor": -8.775291776623845,
+        "oldFloor": -8.775291776623845,
+        "difference": 0
+      },
+      {
+        "station": 18,
+        "x": -169.44154691823698,
+        "z": 801.6707921195391,
+        "floor": -7.890818930459168,
+        "oldFloor": -8.774818930459166,
+        "difference": 0.8839999999999977
+      },
+      {
+        "station": 24.5,
+        "x": -163.15062913871142,
+        "z": 800.0354470515948,
+        "floor": -7.134702746385716,
+        "oldFloor": -8.793702746385716,
+        "difference": 1.6589999999999998
+      },
+      {
+        "station": 36.1,
+        "x": -151.92376048601972,
+        "z": 797.1169850841867,
+        "floor": -8.865343704470876,
+        "oldFloor": -8.865343704470876,
+        "difference": 0
+      }
+    ],
+    "default51": {
+      "prior": {
+        "calls": 160,
+        "triangles": 298743,
+        "outerTriangles": 292732,
+        "outerBatches": 212,
+        "active": 16,
+        "near": 7,
+        "far": 9,
+        "geometryObjects": 366,
+        "textures": 126
+      },
+      "candidate": {
+        "calls": 160,
+        "triangles": 298743,
+        "outerTriangles": 292732,
+        "outerBatches": 212,
+        "active": 16,
+        "near": 7,
+        "far": 9,
+        "geometryObjects": 366,
+        "textures": 126
+      },
+      "exactGeometryTelemetry": true,
+      "difference": {
+        "calls": 0,
+        "triangles": 0,
+        "outerTriangles": 0,
+        "outerBatches": 0,
+        "active": 0,
+        "near": 0,
+        "far": 0
+      },
+      "note": "Prior recorded locked V5.8 runtime vs fresh V5.9 bundle, same north requested pose/quality/frozen 640x360 FAST. Excludes cache object count as strict equivalence criterion. Not a fresh baseline-browser rerun."
+    },
+    "explicit58": {
+      "prior": {
+        "calls": 186,
+        "triangles": 357740,
+        "outerTriangles": 337797,
+        "outerBatches": 231,
+        "active": 16,
+        "near": 7,
+        "far": 9,
+        "geometryObjects": 388,
+        "textures": 127
+      },
+      "candidate": {
+        "calls": 186,
+        "triangles": 357740,
+        "outerTriangles": 337797,
+        "outerBatches": 231,
+        "active": 16,
+        "near": 7,
+        "far": 9,
+        "geometryObjects": 388,
+        "textures": 127
+      },
+      "exactGeometryTelemetry": true,
+      "difference": {
+        "calls": 0,
+        "triangles": 0,
+        "outerTriangles": 0,
+        "outerBatches": 0,
+        "active": 0,
+        "near": 0,
+        "far": 0
+      },
+      "note": "Prior recorded locked V5.8 runtime vs fresh V5.9 bundle, same north requested pose/quality/frozen 640x360 FAST. Excludes cache object count as strict equivalence criterion. Not a fresh baseline-browser rerun."
+    },
+    "bounce": {
+      "first": {
+        "calls": 124,
+        "triangles": 413124,
+        "outerTriangles": 459637,
+        "outerBatches": 249,
+        "active": 20,
+        "near": 10,
+        "far": 10,
+        "geometryObjects": 366,
+        "textures": 132
+      },
+      "return": {
+        "calls": 124,
+        "triangles": 413124,
+        "outerTriangles": 459637,
+        "outerBatches": 249,
+        "active": 20,
+        "near": 10,
+        "far": 10,
+        "geometryObjects": 387,
+        "textures": 155
+      },
+      "note": "One round-trip streaming smoke only; shared asset caches may grow first-use, not measured VRAM or leak proof."
+    }
+  },
+  "notes": [
+    "Prior V5.8 north gates matched against the previously recorded locked actual-runtime regression. This avoids repeating old browser sessions. Candidate default and explicit V5.8 both tested in fresh contexts. Arc gate additionally compares same-position V5.9 vs V5.8 and scene named material geometry."
+  ],
+  "lock": {
+    "candidate": {
+      "relative": "assets/index-DCfo0-Hg.js",
+      "sha256": "faaa7556cc78701df9337426b2be221acece2164a6bd5ff6389d04c388e96225"
+    },
+    "baseline": {
+      "relative": "assets/index-DsHsNlwA.js",
+      "sha256": "af6f38e86713aad2feb7ed710e40c1ea1bf5f5d2d8251bdab0abdfef10597f65"
+    }
+  },
+  "knownGeodata": [
+    {
+      "file": "data/v4/manifest.json",
+      "expected": "4b5cd1338ea8847d17baeb17dd6331cb665d4b6633664c1dc585191ae7052c0d",
+      "candidate": "4b5cd1338ea8847d17baeb17dd6331cb665d4b6633664c1dc585191ae7052c0d",
+      "baseline": "4b5cd1338ea8847d17baeb17dd6331cb665d4b6633664c1dc585191ae7052c0d"
+    },
+    {
+      "file": "data/city.json",
+      "expected": "47468e48f304ba416e4f01982406fd71d6761c6c8a2f5ded6784eb489e46eddd",
+      "candidate": "47468e48f304ba416e4f01982406fd71d6761c6c8a2f5ded6784eb489e46eddd",
+      "baseline": "47468e48f304ba416e4f01982406fd71d6761c6c8a2f5ded6784eb489e46eddd"
+    },
+    {
+      "file": "data/city.geojson",
+      "expected": "d823944b42dca93571ad90eca4c74ccc0fa5157917893c67e31a2bf7922b8b1d",
+      "candidate": "d823944b42dca93571ad90eca4c74ccc0fa5157917893c67e31a2bf7922b8b1d",
+      "baseline": "d823944b42dca93571ad90eca4c74ccc0fa5157917893c67e31a2bf7922b8b1d"
+    },
+    {
+      "file": "data/vegetation-index.json",
+      "expected": "2db248707344a8b9f9cf6274b22571ff4a1d5a73bd146429710a7925e2b03f30",
+      "candidate": "2db248707344a8b9f9cf6274b22571ff4a1d5a73bd146429710a7925e2b03f30",
+      "baseline": "2db248707344a8b9f9cf6274b22571ff4a1d5a73bd146429710a7925e2b03f30"
+    }
+  ],
+  "packagedTileBytes": {
+    "tested": 384,
+    "mismatches": []
+  },
+  "staticComparison": {
+    "legacyFiles": 1219,
+    "candidateFiles": 1219,
+    "identical": 1219,
+    "bytesIdentical": 416849008,
+    "changedOrMissing": [],
+    "newStaticFiles": []
+  },
+  "pass": true
+}
