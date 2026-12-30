@@ -1,0 +1,1128 @@
+{
+  "dateUTC": "2026-12-30T06:59:13.638Z",
+  "method": "Actual local Chromium WebGL2, LOW 640x360 viewport / 544x306 internal, frozen identical camera route across contexts. Not physical Android or phone FPS.",
+  "checks": {
+    "locked": true,
+    "oldStaticPreserved": true,
+    "geography": true,
+    "noRuntimeErrors": true,
+    "correctVersion": true,
+    "nonblackFrames": true,
+    "cameraStreaming": true
+  },
+  "runtime": {
+    "next511": {
+      "name": "next511",
+      "root": "next",
+      "version": "5.11",
+      "errors": [],
+      "aborts": [],
+      "rows": [
+        {
+          "position": [
+            196.7838,
+            5.546113500000003,
+            200.9275
+          ],
+          "camera": {
+            "position": [
+              196.7838,
+              5.546113500000003,
+              200.9275
+            ],
+            "fov": 53,
+            "yaw": 0.8263115367213842,
+            "pitch": 0
+          },
+          "floor": 3.866113500000003,
+          "stream": {
+            "active": 19,
+            "near": 9,
+            "far": 10,
+            "pending": 0,
+            "wanted": 19,
+            "total": 192,
+            "assetsLoaded": 26,
+            "disposed": 7,
+            "aborted": 0,
+            "peakActive": 19,
+            "mode": "local",
+            "buildings": 121,
+            "roads": 100,
+            "areas": 61,
+            "outerGeometryBytes": 15400645,
+            "outerTriangles": 209754,
+            "outerBatches": 193,
+            "errors": [],
+            "quality": "low"
+          },
+          "version": "5.11",
+          "calls": 903,
+          "triangles": 1924440,
+          "tree510": {
+            "enabled": true,
+            "active": true,
+            "sourceBatches": 353,
+            "unsupportedBatches": 0,
+            "totalSupercellBins": 147,
+            "sourceInstances": 426,
+            "bufferCapacityBytes": 25088,
+            "originalVisibleBatches": 316,
+            "pooledVisibleBatches": 126,
+            "selectedInstances": 380,
+            "selectedTriangles": 9472,
+            "avoidedBatches": 190,
+            "projectedExactFrustum": true,
+            "dirtyBins": 104,
+            "copiedInstances": 337,
+            "lastUpdateMs": 92.39999999850988,
+            "membershipChanges": 2,
+            "totalUpdates": 2
+          },
+          "terrain511": {
+            "enabled": true,
+            "active": true,
+            "sourceBatches": 246,
+            "unsupportedBatches": 0,
+            "singletonBatches": 24,
+            "totalBins": 88,
+            "sourceVertices": 112190,
+            "sourceTriangles": 57334,
+            "sourceAttributeBytes": 4936360,
+            "sourceIndexBytes": 187584,
+            "allocatedVertexBytes": 4932576,
+            "allocatedIndexBytes": 343800,
+            "precomputedIndexBytes": 343800,
+            "originalVisibleBatches": 237,
+            "pooledVisibleBatches": 86,
+            "selectedTriangles": 57007,
+            "avoidedBatches": 151,
+            "dirtyBins": 64,
+            "copiedIndices": 110058,
+            "membershipChanges": 2,
+            "totalUpdates": 2,
+            "lastUpdateMs": 82,
+            "exactSourceSphereCulling": true
+          },
+          "groundV4": {
+            "satellite": "Copernicus Sentinel-2, 10m apparent color only",
+            "classMask": "OSM + Sentinel-2 + ESA WorldCover, classified; not surveyed individual placement",
+            "worldBounds": [
+              -1118.033988749895,
+              -1118.033988749895,
+              1118.033988749895,
+              1118.033988749895
+            ],
+            "dimensions": [
+              512,
+              512
+            ],
+            "contactAO": "actual footprints / canopy distance, indirect diffuse only",
+            "loadedTreeModels": [
+              "tree4_lod2_optimized",
+              "pineMedium_lod2_optimized",
+              "tree3_lod2_optimized",
+              "V56-derived-tree3",
+              "V59-cypress_lod2_optimized"
+            ],
+            "conifer59": {
+              "enabled": true,
+              "loaded": true,
+              "failure": null,
+              "farFallback": "existing conifer albedo impostor"
+            },
+            "failed": [],
+            "mature56": {
+              "enabled": true,
+              "barkLoaded": true,
+              "barkFailure": null
+            },
+            "surface57": {
+              "enabled": true,
+              "referencePhotos": [
+                "1302720251831759",
+                "1624228485461011",
+                "1645530820086189"
+              ],
+              "observedBounds": [
+                261,
+                324,
+                379,
+                432
+              ],
+              "featheredBounds": [
+                245,
+                308,
+                396,
+                458
+              ],
+              "grassSource": "Poly Haven grass_bermuda_01 CC0 source grassTuft_lod2.glb",
+              "soilSource": "Poly Haven stadium_limestone_gravel_floor CC0; existing metric PBR",
+              "curbMapping": "world-space actual surface normal: top XZ / side tangent+height",
+              "rootMask": "actual active tree stems, representative inferred root wear",
+              "caps": {
+                "low": 180,
+                "medium": 660,
+                "high": 1050,
+                "ultra": 1500
+              },
+              "radii": {
+                "low": 8,
+                "medium": 14,
+                "high": 18,
+                "ultra": 22
+              },
+              "meshParts": 1,
+              "loadFailure": null,
+              "activeTiles": 4,
+              "activeTufts": 0,
+              "materialChanges": [
+                "grass",
+                "curb"
+              ]
+            },
+            "foliage511": {
+              "enabled": true,
+              "sourcePhotoID": "1625083775416780",
+              "materialPatches": 1,
+              "activeStudyTrees": []
+            },
+            "nearTreeCaps": {
+              "low": 7,
+              "medium": 14,
+              "high": 24,
+              "ultra": 36
+            },
+            "nearTreeDistances": {
+              "low": 25,
+              "medium": 43,
+              "high": 58,
+              "ultra": 76
+            },
+            "swV59": {
+              "enabled": true,
+              "source": "Existing Sentinel2C 2026 native NDVI, ESA WorldCover and actual OSM/derived building exclusions",
+              "bounds": [
+                -425,
+                287,
+                -218,
+                613
+              ],
+              "dimensions": [
+                104,
+                163
+              ],
+              "positiveTexels": 750,
+              "native10mPixels": 66,
+              "rasterSHA256": "042e3b5f1bdb4db66c2947f0c3ec451b21860ccc5c76bd953e47fb8d71006c8b",
+              "shaderApplied": true,
+              "activeCandidates": 1,
+              "activeNear": 0,
+              "activeFar": 1,
+              "activeIDs": [
+                59002
+              ],
+              "supportOnly": "existing ground mesh, exact road/sidewalk/building/parking geometry retained; inferred low vegetation contribution where NDVI supports",
+              "assetSource": "Existing CC0 scan leafy_grass plus soil/aggregate; no source-photo pixels"
+            }
+          },
+          "road510": {
+            "crossingNode": 4747731181,
+            "road": 1434925360,
+            "footway": 1392878423,
+            "center": [
+              106.924,
+              -31.96
+            ],
+            "sourceId": "953714054309572",
+            "actualRenderedRoadWidthM": 6,
+            "observedPhotoWidth": "Wider multi-lane roadway, exact current measured width unavailable; do not widen map or paint outside rendered asphalt.",
+            "estimatedCrossingLengthM": 3.3,
+            "stripes": 10,
+            "stripeWidthM": 0.51,
+            "gapM": 0.05,
+            "estimatedNotSurveyed": true,
+            "triangleCount": 96,
+            "paintedAreaM2": 16.828027807551962,
+            "desiredAreaM2": 16.828027807550598,
+            "assignedMarks": 10,
+            "marks": [
+              {
+                "id": "tehron-zebra-1",
+                "kind": "yellow",
+                "road": "1434925360",
+                "source": [
+                  "953714054309572"
+                ],
+                "desiredAreaM2": 1.6828027807550825,
+                "paintedAreaM2": 1.6828027807550825,
+                "triangleCount": 6
+              },
+              {
+                "id": "tehron-zebra-2",
+                "kind": "white",
+                "road": "1434925360",
+                "source": [
+                  "953714054309572"
+                ],
+                "desiredAreaM2": 1.6828027807550825,
+                "paintedAreaM2": 1.6828027807550825,
+                "triangleCount": 10
+              },
+              {
+                "id": "tehron-zebra-3",
+                "kind": "yellow",
+                "road": "1434925360",
+                "source": [
+                  "953714054309572"
+                ],
+                "desiredAreaM2": 1.6828027807548551,
+                "paintedAreaM2": 1.6828027807555372,
+                "triangleCount": 10
+              },
+              {
+                "id": "tehron-zebra-4",
+                "kind": "white",
+                "road": "1434925360",
+                "source": [
+                  "953714054309572"
+                ],
+                "desiredAreaM2": 1.6828027807550825,
+                "paintedAreaM2": 1.6828027807546277,
+                "triangleCount": 10
+              },
+              {
+                "id": "tehron-zebra-5",
+                "kind": "yellow",
+                "road": "1434925360",
+                "source": [
+                  "953714054309572"
+                ],
+                "desiredAreaM2": 1.6828027807550825,
+                "paintedAreaM2": 1.6828027807553099,
+                "triangleCount": 14
+              },
+              {
+                "id": "tehron-zebra-6",
+                "kind": "white",
+                "road": "1434925360",
+                "source": [
+                  "953714054309572"
+                ],
+                "desiredAreaM2": 1.6828027807550825,
+                "paintedAreaM2": 1.6828027807553099,
+                "triangleCount": 14
+              },
+              {
+                "id": "tehron-zebra-7",
+                "kind": "yellow",
+                "road": "1434925360",
+                "source": [
+                  "953714054309572"
+                ],
+                "desiredAreaM2": 1.6828027807550825,
+                "paintedAreaM2": 1.6828027807553099,
+                "triangleCount": 10
+              },
+              {
+                "id": "tehron-zebra-8",
+                "kind": "white",
+                "road": "1434925360",
+                "source": [
+                  "953714054309572"
+                ],
+                "desiredAreaM2": 1.6828027807548551,
+                "paintedAreaM2": 1.6828027807553099,
+                "triangleCount": 10
+              },
+              {
+                "id": "tehron-zebra-9",
+                "kind": "yellow",
+                "road": "1434925360",
+                "source": [
+                  "953714054309572"
+                ],
+                "desiredAreaM2": 1.6828027807550825,
+                "paintedAreaM2": 1.6828027807553099,
+                "triangleCount": 6
+              },
+              {
+                "id": "tehron-zebra-10",
+                "kind": "white",
+                "road": "1434925360",
+                "source": [
+                  "953714054309572"
+                ],
+                "desiredAreaM2": 1.6828027807553099,
+                "paintedAreaM2": 1.6828027807550825,
+                "triangleCount": 6
+              }
+            ],
+            "outOfAsphaltM2": 0,
+            "maxSurfaceLiftM": 0.006,
+            "priorPaintOverlapM2": 0,
+            "failure": null
+          },
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+          "resolution": [
+            544,
+            306
+          ],
+          "range": 230,
+          "mean": 84.41666666666663,
+          "imageSHA256": "495061c1c74ac0e2e793dd5184a1c314ea12979cac00f4d92c5d2925bf6b124f",
+          "id": "v58-independent-3330743437131623",
+          "request": {
+            "id": "v58-independent-3330743437131623",
+            "x": 196.7838,
+            "z": 200.9275,
+            "yaw": 0.8263115367213842,
+            "pitch": 0,
+            "height": 1.68
+          }
+        },
+        {
+          "position": [
+            642.2186,
+            20.351359523659834,
+            -767.8814
+          ],
+          "camera": {
+            "position": [
+              642.2186,
+              20.351359523659834,
+              -767.8814
+            ],
+            "fov": 53,
+            "yaw": -1.5522322245540903,
+            "pitch": 0
+          },
+          "floor": 18.671359523659834,
+          "stream": {
+            "active": 20,
+            "near": 10,
+            "far": 10,
+            "pending": 0,
+            "wanted": 20,
+            "total": 192,
+            "assetsLoaded": 46,
+            "disposed": 26,
+            "aborted": 0,
+            "peakActive": 20,
+            "mode": "local",
+            "buildings": 433,
+            "roads": 104,
+            "areas": 62,
+            "outerGeometryBytes": 24257498,
+            "outerTriangles": 459637,
+            "outerBatches": 249,
+            "errors": [],
+            "quality": "low"
+          },
+          "version": "5.11",
+          "calls": 124,
+          "triangles": 413124,
+          "tree510": {
+            "enabled": true,
+            "active": false,
+            "sourceBatches": 353,
+            "unsupportedBatches": 0,
+            "totalSupercellBins": 147,
+            "sourceInstances": 426,
+            "bufferCapacityBytes": 25088,
+            "originalVisibleBatches": 0,
+            "pooledVisibleBatches": 0,
+            "selectedInstances": 0,
+            "selectedTriangles": 0,
+            "avoidedBatches": 0,
+            "projectedExactFrustum": true,
+            "dirtyBins": 0,
+            "copiedInstances": 0,
+            "lastUpdateMs": 92.39999999850988,
+            "membershipChanges": 2,
+            "totalUpdates": 2
+          },
+          "terrain511": {
+            "enabled": true,
+            "active": false,
+            "sourceBatches": 246,
+            "unsupportedBatches": 0,
+            "singletonBatches": 24,
+            "totalBins": 88,
+            "sourceVertices": 112190,
+            "sourceTriangles": 57334,
+            "sourceAttributeBytes": 4936360,
+            "sourceIndexBytes": 187584,
+            "allocatedVertexBytes": 4932576,
+            "allocatedIndexBytes": 343800,
+            "precomputedIndexBytes": 343800,
+            "originalVisibleBatches": 0,
+            "pooledVisibleBatches": 0,
+            "selectedTriangles": 0,
+            "avoidedBatches": 0,
+            "dirtyBins": 0,
+            "copiedIndices": 0,
+            "membershipChanges": 2,
+            "totalUpdates": 2,
+            "lastUpdateMs": 82,
+            "exactSourceSphereCulling": true
+          },
+          "groundV4": {
+            "satellite": "Copernicus Sentinel-2, 10m apparent color only",
+            "classMask": "OSM + Sentinel-2 + ESA WorldCover, classified; not surveyed individual placement",
+            "worldBounds": [
+              -1118.033988749895,
+              -1118.033988749895,
+              1118.033988749895,
+              1118.033988749895
+            ],
+            "dimensions": [
+              512,
+              512
+            ],
+            "contactAO": "actual footprints / canopy distance, indirect diffuse only",
+            "loadedTreeModels": [
+              "tree4_lod2_optimized",
+              "pineMedium_lod2_optimized",
+              "tree3_lod2_optimized",
+              "V56-derived-tree3",
+              "V59-cypress_lod2_optimized"
+            ],
+            "conifer59": {
+              "enabled": true,
+              "loaded": true,
+              "failure": null,
+              "farFallback": "existing conifer albedo impostor"
+            },
+            "failed": [],
+            "mature56": {
+              "enabled": true,
+              "barkLoaded": true,
+              "barkFailure": null
+            },
+            "surface57": {
+              "enabled": true,
+              "referencePhotos": [
+                "1302720251831759",
+                "1624228485461011",
+                "1645530820086189"
+              ],
+              "observedBounds": [
+                261,
+                324,
+                379,
+                432
+              ],
+              "featheredBounds": [
+                245,
+                308,
+                396,
+                458
+              ],
+              "grassSource": "Poly Haven grass_bermuda_01 CC0 source grassTuft_lod2.glb",
+              "soilSource": "Poly Haven stadium_limestone_gravel_floor CC0; existing metric PBR",
+              "curbMapping": "world-space actual surface normal: top XZ / side tangent+height",
+              "rootMask": "actual active tree stems, representative inferred root wear",
+              "caps": {
+                "low": 180,
+                "medium": 660,
+                "high": 1050,
+                "ultra": 1500
+              },
+              "radii": {
+                "low": 8,
+                "medium": 14,
+                "high": 18,
+                "ultra": 22
+              },
+              "meshParts": 1,
+              "loadFailure": null,
+              "activeTiles": 0,
+              "activeTufts": 0,
+              "materialChanges": [
+                "grass",
+                "curb"
+              ]
+            },
+            "foliage511": {
+              "enabled": true,
+              "sourcePhotoID": "1625083775416780",
+              "materialPatches": 1,
+              "activeStudyTrees": []
+            },
+            "nearTreeCaps": {
+              "low": 7,
+              "medium": 14,
+              "high": 24,
+              "ultra": 36
+            },
+            "nearTreeDistances": {
+              "low": 25,
+              "medium": 43,
+              "high": 58,
+              "ultra": 76
+            },
+            "swV59": {
+              "enabled": true,
+              "source": "Existing Sentinel2C 2026 native NDVI, ESA WorldCover and actual OSM/derived building exclusions",
+              "bounds": [
+                -425,
+                287,
+                -218,
+                613
+              ],
+              "dimensions": [
+                104,
+                163
+              ],
+              "positiveTexels": 750,
+              "native10mPixels": 66,
+              "rasterSHA256": "042e3b5f1bdb4db66c2947f0c3ec451b21860ccc5c76bd953e47fb8d71006c8b",
+              "shaderApplied": true,
+              "activeCandidates": 0,
+              "activeNear": 0,
+              "activeFar": 0,
+              "activeIDs": [],
+              "supportOnly": "existing ground mesh, exact road/sidewalk/building/parking geometry retained; inferred low vegetation contribution where NDVI supports",
+              "assetSource": "Existing CC0 scan leafy_grass plus soil/aggregate; no source-photo pixels"
+            }
+          },
+          "road510": {
+            "crossingNode": 4747731181,
+            "road": 1434925360,
+            "footway": 1392878423,
+            "center": [
+              106.924,
+              -31.96
+            ],
+            "sourceId": "953714054309572",
+            "actualRenderedRoadWidthM": 6,
+            "observedPhotoWidth": "Wider multi-lane roadway, exact current measured width unavailable; do not widen map or paint outside rendered asphalt.",
+            "estimatedCrossingLengthM": 3.3,
+            "stripes": 10,
+            "stripeWidthM": 0.51,
+            "gapM": 0.05,
+            "estimatedNotSurveyed": true,
+            "triangleCount": 96,
+            "paintedAreaM2": 16.828027807551962,
+            "desiredAreaM2": 16.828027807550598,
+            "assignedMarks": 10,
+            "marks": [
+              {
+                "id": "tehron-zebra-1",
+                "kind": "yellow",
+                "road": "1434925360",
+                "source": [
+                  "953714054309572"
+                ],
+                "desiredAreaM2": 1.6828027807550825,
+                "paintedAreaM2": 1.6828027807550825,
+                "triangleCount": 6
+              },
+              {
+                "id": "tehron-zebra-2",
+                "kind": "white",
+                "road": "1434925360",
+                "source": [
+                  "953714054309572"
+                ],
+                "desiredAreaM2": 1.6828027807550825,
+                "paintedAreaM2": 1.6828027807550825,
+                "triangleCount": 10
+              },
+              {
+                "id": "tehron-zebra-3",
+                "kind": "yellow",
+                "road": "1434925360",
+                "source": [
+                  "953714054309572"
+                ],
+                "desiredAreaM2": 1.6828027807548551,
+                "paintedAreaM2": 1.6828027807555372,
+                "triangleCount": 10
+              },
+              {
+                "id": "tehron-zebra-4",
+                "kind": "white",
+                "road": "1434925360",
+                "source": [
+                  "953714054309572"
+                ],
+                "desiredAreaM2": 1.6828027807550825,
+                "paintedAreaM2": 1.6828027807546277,
+                "triangleCount": 10
+              },
+              {
+                "id": "tehron-zebra-5",
+                "kind": "yellow",
+                "road": "1434925360",
+                "source": [
+                  "953714054309572"
+                ],
+                "desiredAreaM2": 1.6828027807550825,
+                "paintedAreaM2": 1.6828027807553099,
+                "triangleCount": 14
+              },
+              {
+                "id": "tehron-zebra-6",
+                "kind": "white",
+                "road": "1434925360",
+                "source": [
+                  "953714054309572"
+                ],
+                "desiredAreaM2": 1.6828027807550825,
+                "paintedAreaM2": 1.6828027807553099,
+                "triangleCount": 14
+              },
+              {
+                "id": "tehron-zebra-7",
+                "kind": "yellow",
+                "road": "1434925360",
+                "source": [
+                  "953714054309572"
+                ],
+                "desiredAreaM2": 1.6828027807550825,
+                "paintedAreaM2": 1.6828027807553099,
+                "triangleCount": 10
+              },
+              {
+                "id": "tehron-zebra-8",
+                "kind": "white",
+                "road": "1434925360",
+                "source": [
+                  "953714054309572"
+                ],
+                "desiredAreaM2": 1.6828027807548551,
+                "paintedAreaM2": 1.6828027807553099,
+                "triangleCount": 10
+              },
+              {
+                "id": "tehron-zebra-9",
+                "kind": "yellow",
+                "road": "1434925360",
+                "source": [
+                  "953714054309572"
+                ],
+                "desiredAreaM2": 1.6828027807550825,
+                "paintedAreaM2": 1.6828027807553099,
+                "triangleCount": 6
+              },
+              {
+                "id": "tehron-zebra-10",
+                "kind": "white",
+                "road": "1434925360",
+                "source": [
+                  "953714054309572"
+                ],
+                "desiredAreaM2": 1.6828027807553099,
+                "paintedAreaM2": 1.6828027807550825,
+                "triangleCount": 6
+              }
+            ],
+            "outOfAsphaltM2": 0,
+            "maxSurfaceLiftM": 0.006,
+            "priorPaintOverlapM2": 0,
+            "failure": null
+          },
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+          "resolution": [
+            544,
+            306
+          ],
+          "range": 234.33333333333334,
+          "mean": 159.64120370370358,
+          "imageSHA256": "44d896f2dc8f99d0337d107387e8a32acf10dee07fa9f3397f6f6c413e7c3e04",
+          "id": "v59-arc-1612982863501395",
+          "request": {
+            "id": "v59-arc-1612982863501395",
+            "x": 642.2186,
+            "z": -767.8814,
+            "yaw": -1.5522322245540903,
+            "pitch": 0,
+            "height": 1.68
+          }
+        },
+        {
+          "position": [
+            196.7838,
+            5.546113500000003,
+            200.9275
+          ],
+          "camera": {
+            "position": [
+              196.7838,
+              5.546113500000003,
+              200.9275
+            ],
+            "fov": 53,
+            "yaw": 0.8263115367213842,
+            "pitch": 0
+          },
+          "floor": 3.866113500000003,
+          "stream": {
+            "active": 16,
+            "near": 8,
+            "far": 8,
+            "pending": 0,
+            "wanted": 16,
+            "total": 192,
+            "assetsLoaded": 62,
+            "disposed": 46,
+            "aborted": 0,
+            "peakActive": 20,
+            "mode": "local",
+            "buildings": 110,
+            "roads": 93,
+            "areas": 47,
+            "outerGeometryBytes": 14490867,
+            "outerTriangles": 198226,
+            "outerBatches": 171,
+            "errors": [],
+            "quality": "low"
+          },
+          "version": "5.11",
+          "calls": 897,
+          "triangles": 2068301,
+          "tree510": {
+            "enabled": true,
+            "active": true,
+            "sourceBatches": 353,
+            "unsupportedBatches": 0,
+            "totalSupercellBins": 147,
+            "sourceInstances": 426,
+            "bufferCapacityBytes": 25088,
+            "originalVisibleBatches": 316,
+            "pooledVisibleBatches": 126,
+            "selectedInstances": 380,
+            "selectedTriangles": 9472,
+            "avoidedBatches": 190,
+            "projectedExactFrustum": true,
+            "dirtyBins": 0,
+            "copiedInstances": 0,
+            "lastUpdateMs": 1.300000000745058,
+            "membershipChanges": 2,
+            "totalUpdates": 3
+          },
+          "terrain511": {
+            "enabled": true,
+            "active": true,
+            "sourceBatches": 246,
+            "unsupportedBatches": 0,
+            "singletonBatches": 24,
+            "totalBins": 88,
+            "sourceVertices": 112190,
+            "sourceTriangles": 57334,
+            "sourceAttributeBytes": 4936360,
+            "sourceIndexBytes": 187584,
+            "allocatedVertexBytes": 4932576,
+            "allocatedIndexBytes": 343800,
+            "precomputedIndexBytes": 343800,
+            "originalVisibleBatches": 237,
+            "pooledVisibleBatches": 86,
+            "selectedTriangles": 57007,
+            "avoidedBatches": 151,
+            "dirtyBins": 0,
+            "copiedIndices": 0,
+            "membershipChanges": 2,
+            "totalUpdates": 3,
+            "lastUpdateMs": 0.4000000022351742,
+            "exactSourceSphereCulling": true
+          },
+          "groundV4": {
+            "satellite": "Copernicus Sentinel-2, 10m apparent color only",
+            "classMask": "OSM + Sentinel-2 + ESA WorldCover, classified; not surveyed individual placement",
+            "worldBounds": [
+              -1118.033988749895,
+              -1118.033988749895,
+              1118.033988749895,
+              1118.033988749895
+            ],
+            "dimensions": [
+              512,
+              512
+            ],
+            "contactAO": "actual footprints / canopy distance, indirect diffuse only",
+            "loadedTreeModels": [
+              "tree4_lod2_optimized",
+              "pineMedium_lod2_optimized",
+              "tree3_lod2_optimized",
+              "V56-derived-tree3",
+              "V59-cypress_lod2_optimized"
+            ],
+            "conifer59": {
+              "enabled": true,
+              "loaded": true,
+              "failure": null,
+              "farFallback": "existing conifer albedo impostor"
+            },
+            "failed": [],
+            "mature56": {
+              "enabled": true,
+              "barkLoaded": true,
+              "barkFailure": null
+            },
+            "surface57": {
+              "enabled": true,
+              "referencePhotos": [
+                "1302720251831759",
+                "1624228485461011",
+                "1645530820086189"
+              ],
+              "observedBounds": [
+                261,
+                324,
+                379,
+                432
+              ],
+              "featheredBounds": [
+                245,
+                308,
+                396,
+                458
+              ],
+              "grassSource": "Poly Haven grass_bermuda_01 CC0 source grassTuft_lod2.glb",
+              "soilSource": "Poly Haven stadium_limestone_gravel_floor CC0; existing metric PBR",
+              "curbMapping": "world-space actual surface normal: top XZ / side tangent+height",
+              "rootMask": "actual active tree stems, representative inferred root wear",
+              "caps": {
+                "low": 180,
+                "medium": 660,
+                "high": 1050,
+                "ultra": 1500
+              },
+              "radii": {
+                "low": 8,
+                "medium": 14,
+                "high": 18,
+                "ultra": 22
+              },
+              "meshParts": 1,
+              "loadFailure": null,
+              "activeTiles": 4,
+              "activeTufts": 0,
+              "materialChanges": [
+                "grass",
+                "curb"
+              ]
+            },
+            "foliage511": {
+              "enabled": true,
+              "sourcePhotoID": "1625083775416780",
+              "materialPatches": 1,
+              "activeStudyTrees": []
+            },
+            "nearTreeCaps": {
+              "low": 7,
+              "medium": 14,
+              "high": 24,
+              "ultra": 36
+            },
+            "nearTreeDistances": {
+              "low": 25,
+              "medium": 43,
+              "high": 58,
+              "ultra": 76
+            },
+            "swV59": {
+              "enabled": true,
+              "source": "Existing Sentinel2C 2026 native NDVI, ESA WorldCover and actual OSM/derived building exclusions",
+              "bounds": [
+                -425,
+                287,
+                -218,
+                613
+              ],
+              "dimensions": [
+                104,
+                163
+              ],
+              "positiveTexels": 750,
+              "native10mPixels": 66,
+              "rasterSHA256": "042e3b5f1bdb4db66c2947f0c3ec451b21860ccc5c76bd953e47fb8d71006c8b",
+              "shaderApplied": true,
+              "activeCandidates": 0,
+              "activeNear": 0,
+              "activeFar": 0,
+              "activeIDs": [],
+              "supportOnly": "existing ground mesh, exact road/sidewalk/building/parking geometry retained; inferred low vegetation contribution where NDVI supports",
+              "assetSource": "Existing CC0 scan leafy_grass plus soil/aggregate; no source-photo pixels"
+            }
+          },
+          "road510": {
+            "crossingNode": 4747731181,
+            "road": 1434925360,
+            "footway": 1392878423,
+            "center": [
+              106.924,
+              -31.96
+            ],
+            "sourceId": "953714054309572",
+            "actualRenderedRoadWidthM": 6,
+            "observedPhotoWidth": "Wider multi-lane roadway, exact current measured width unavailable; do not widen map or paint outside rendered asphalt.",
+            "estimatedCrossingLengthM": 3.3,
+            "stripes": 10,
+            "stripeWidthM": 0.51,
+            "gapM": 0.05,
+            "estimatedNotSurveyed": true,
+            "triangleCount": 96,
+            "paintedAreaM2": 16.828027807551962,
+            "desiredAreaM2": 16.828027807550598,
+            "assignedMarks": 10,
+            "marks": [
+              {
+                "id": "tehron-zebra-1",
+                "kind": "yellow",
+                "road": "1434925360",
+                "source": [
+                  "953714054309572"
+                ],
+                "desiredAreaM2": 1.6828027807550825,
+                "paintedAreaM2": 1.6828027807550825,
+                "triangleCount": 6
+              },
+              {
+                "id": "tehron-zebra-2",
+                "kind": "white",
+                "road": "1434925360",
+                "source": [
+                  "953714054309572"
+                ],
+                "desiredAreaM2": 1.6828027807550825,
+                "paintedAreaM2": 1.6828027807550825,
+                "triangleCount": 10
+              },
+              {
+                "id": "tehron-zebra-3",
+                "kind": "yellow",
+                "road": "1434925360",
+                "source": [
+                  "953714054309572"
+                ],
+                "desiredAreaM2": 1.6828027807548551,
+                "paintedAreaM2": 1.6828027807555372,
+                "triangleCount": 10
+              },
+              {
+                "id": "tehron-zebra-4",
+                "kind": "white",
+                "road": "1434925360",
+                "source": [
+                  "953714054309572"
+                ],
+                "desiredAreaM2": 1.6828027807550825,
+                "paintedAreaM2": 1.6828027807546277,
+                "triangleCount": 10
+              },
+              {
+                "id": "tehron-zebra-5",
+                "kind": "yellow",
+                "road": "1434925360",
+                "source": [
+                  "953714054309572"
+                ],
+                "desiredAreaM2": 1.6828027807550825,
+                "paintedAreaM2": 1.6828027807553099,
+                "triangleCount": 14
+              },
+              {
+                "id": "tehron-zebra-6",
+                "kind": "white",
+                "road": "1434925360",
+                "source": [
+                  "953714054309572"
+                ],
+                "desiredAreaM2": 1.6828027807550825,
+                "paintedAreaM2": 1.6828027807553099,
+                "triangleCount": 14
+              },
+              {
+                "id": "tehron-zebra-7",
+                "kind": "yellow",
+                "road": "1434925360",
+                "source": [
+                  "953714054309572"
+                ],
+                "desiredAreaM2": 1.6828027807550825,
+                "paintedAreaM2": 1.6828027807553099,
+                "triangleCount": 10
+              },
+              {
+                "id": "tehron-zebra-8",
+                "kind": "white",
+                "road": "1434925360",
+                "source": [
+                  "953714054309572"
+                ],
+                "desiredAreaM2": 1.6828027807548551,
+                "paintedAreaM2": 1.6828027807553099,
+                "triangleCount": 10
+              },
+              {
+                "id": "tehron-zebra-9",
+                "kind": "yellow",
+                "road": "1434925360",
+                "source": [
+                  "953714054309572"
+                ],
+                "desiredAreaM2": 1.6828027807550825,
+                "paintedAreaM2": 1.6828027807553099,
+                "triangleCount": 6
+              },
+              {
+                "id": "tehron-zebra-10",
+                "kind": "white",
+                "road": "1434925360",
+                "source": [
+                  "953714054309572"
+                ],
+                "desiredAreaM2": 1.6828027807553099,
+                "paintedAreaM2": 1.6828027807550825,
+                "triangleCount": 6
+              }
+            ],
+            "outOfAsphaltM2": 0,
+            "maxSurfaceLiftM": 0.006,
+            "priorPaintOverlapM2": 0,
+            "failure": null
+          },
+          "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+          "resolution": [
+            544,
+            306
+          ],
+          "range": 230,
+          "mean": 84.4131944444444,
+          "imageSHA256": "47e4ced7cc8b3bd0f714c179051115ea142722e9a0f4499168089674a26424b8",
+          "id": "v58-independent-3330743437131623",
+          "request": {
+            "id": "v58-independent-3330743437131623",
+            "x": 196.7838,
+            "z": 200.9275,
+            "yaw": 0.8263115367213842,
+            "pitch": 0,
+            "height": 1.68
+          }
+        }
+      ]
+    }
+  },
+  "legacyComparison": [],
+  "lock": {
+    "old": {
+      "rel": "assets/index-BHKryUSz.js",
+      "sha": "9f638aa5a344207e7eeb5377cb13a1e468943b7e8face4f25f0473fa9d6e34d7"
+    },
+    "next": {
+      "rel": "assets/index-vccoemya.js",
+      "sha": "9d6e665f34d092cae002ebdb920ef03f45282c2291ec1f5c72c8add5cb33f473"
+    }
+  },
+  "static": {
+    "prior": 1219,
+    "next": 1219,
+    "changed": [],
+    "added": []
+  },
+  "mode": "FINAL ONLY: fresh context following prior explicit route timeout; no legacy retest",
+  "pass": true
+}

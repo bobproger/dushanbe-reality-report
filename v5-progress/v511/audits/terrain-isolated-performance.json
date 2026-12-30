@@ -1,0 +1,1240 @@
+{
+  "schema": "v511-core-terrain-runtime/1",
+  "scope": "Actual Chromium WebGL2 SwiftShader CPU, frozen LOW 640×360 internal 544×306. Same exact settled scene and camera, toggle only terrain pool. Compare actual submitted triangle material UUID and all Float32 position/normal/uv/color bit tuples + winding; no raster/LOD/shadow quality change, no Android FPS claim.",
+  "dateUTC": "2026-12-30T06:36:36.019Z",
+  "bundle": "assets/index-C9CgFMwl.js",
+  "expected": "12f6434ec5b6d0d29fdeac742b2bc7aa4a89fa9e13dee7206568f575d7070b32",
+  "actual": "12f6434ec5b6d0d29fdeac742b2bc7aa4a89fa9e13dee7206568f575d7070b32",
+  "checks": {
+    "lock": true,
+    "versions": true,
+    "exactSubmittedTriangleBitTuples": true,
+    "sameNonTerrainDraws": true,
+    "sameTriangleCount": true,
+    "actualHotspotSavings": true,
+    "unchangedShadowPass": true,
+    "originalCaptureMatches": true,
+    "cleanRuntime": true,
+    "allRestored": true,
+    "pixelsExact": true
+  },
+  "physicalPhone": false,
+  "candidate": {
+    "version": "5.11",
+    "quality": "low",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "webgl2": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "bounds": [
+      -1118.033988749895,
+      -1118.033988749895,
+      1118.033988749895,
+      1118.033988749895
+    ],
+    "area": 5000000,
+    "tiles": 192,
+    "coreTerrainV511": {
+      "enabled": true,
+      "active": true,
+      "sourceBatches": 246,
+      "unsupportedBatches": 0,
+      "singletonBatches": 24,
+      "totalBins": 88,
+      "sourceVertices": 112190,
+      "sourceTriangles": 57334,
+      "sourceAttributeBytes": 4936360,
+      "sourceIndexBytes": 187584,
+      "allocatedVertexBytes": 3527040,
+      "allocatedIndexBytes": 233148,
+      "precomputedIndexBytes": 233148,
+      "originalVisibleBatches": 97,
+      "pooledVisibleBatches": 44,
+      "selectedTriangles": 29249,
+      "avoidedBatches": 53,
+      "dirtyBins": 44,
+      "copiedIndices": 87747,
+      "membershipChanges": 1,
+      "totalUpdates": 1,
+      "lastUpdateMs": 16.199999999254942,
+      "exactSourceSphereCulling": true
+    },
+    "coreTreeV510": {
+      "enabled": true,
+      "active": true,
+      "sourceBatches": 353,
+      "unsupportedBatches": 0,
+      "totalSupercellBins": 147,
+      "sourceInstances": 426,
+      "bufferCapacityBytes": 8576,
+      "originalVisibleBatches": 78,
+      "pooledVisibleBatches": 43,
+      "selectedInstances": 89,
+      "selectedTriangles": 2190,
+      "avoidedBatches": 35,
+      "projectedExactFrustum": true,
+      "dirtyBins": 43,
+      "copiedInstances": 89,
+      "lastUpdateMs": 3.899999998509884,
+      "membershipChanges": 1,
+      "totalUpdates": 1
+    }
+  },
+  "pass": true,
+  "originalAuditSHA256": "9a8fa940618513c123fe52e14cf1b78decd74a94c3eed705487f8655af9226f5",
+  "stage": "Isolated terrain optimization pilot lock, not final combined visual binary",
+  "legacy": {
+    "version": "5.10",
+    "quality": "low",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "webgl2": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "bounds": [
+      -1118.033988749895,
+      -1118.033988749895,
+      1118.033988749895,
+      1118.033988749895
+    ],
+    "area": 5000000,
+    "tiles": 192,
+    "coreTerrainV511": null,
+    "coreTreeV510": {
+      "enabled": true,
+      "active": true,
+      "sourceBatches": 353,
+      "unsupportedBatches": 0,
+      "totalSupercellBins": 147,
+      "sourceInstances": 426,
+      "bufferCapacityBytes": 8576,
+      "originalVisibleBatches": 78,
+      "pooledVisibleBatches": 43,
+      "selectedInstances": 89,
+      "selectedTriangles": 2190,
+      "avoidedBatches": 35,
+      "projectedExactFrustum": true,
+      "dirtyBins": 43,
+      "copiedInstances": 89,
+      "lastUpdateMs": 15.299999997019768,
+      "membershipChanges": 1,
+      "totalUpdates": 1
+    },
+    "pose": {
+      "version": "5.10",
+      "calls": 1054,
+      "triangles": 1924440,
+      "stream": {
+        "active": 19,
+        "near": 9,
+        "far": 10,
+        "pending": 0,
+        "wanted": 19,
+        "total": 192,
+        "assetsLoaded": 26,
+        "disposed": 7,
+        "aborted": 0,
+        "peakActive": 19,
+        "mode": "local",
+        "buildings": 121,
+        "roads": 100,
+        "areas": 61,
+        "outerGeometryBytes": 15400645,
+        "outerTriangles": 209754,
+        "outerBatches": 193,
+        "errors": [],
+        "quality": "low"
+      },
+      "coreTerrainV511": null,
+      "coreTreeV510": {
+        "enabled": true,
+        "active": true,
+        "sourceBatches": 353,
+        "unsupportedBatches": 0,
+        "totalSupercellBins": 147,
+        "sourceInstances": 426,
+        "bufferCapacityBytes": 25088,
+        "originalVisibleBatches": 316,
+        "pooledVisibleBatches": 126,
+        "selectedInstances": 380,
+        "selectedTriangles": 9472,
+        "avoidedBatches": 190,
+        "projectedExactFrustum": true,
+        "dirtyBins": 104,
+        "copiedInstances": 337,
+        "lastUpdateMs": 2.100000001490116,
+        "membershipChanges": 2,
+        "totalUpdates": 2
+      },
+      "camera": {
+        "position": [
+          196.7838,
+          5.546113500000003,
+          200.9275
+        ],
+        "fov": 53,
+        "yaw": 0.8263115367213842,
+        "pitch": 0
+      },
+      "hash": "495061c1c74ac0e2e793dd5184a1c314ea12979cac00f4d92c5d2925bf6b124f"
+    },
+    "poseMatchesControlledOriginal": true
+  },
+  "views": [
+    {
+      "label": "3330743437131623",
+      "actualCamera": {
+        "position": [
+          196.7838,
+          5.546113500000003,
+          200.9275
+        ],
+        "fov": 53,
+        "yaw": 0.8263115367213842,
+        "pitch": 0
+      },
+      "sameBitTriangles": true,
+      "sameOther": true,
+      "restoredRenderMethod": true,
+      "diff": {
+        "width": 544,
+        "height": 306,
+        "meanAbsoluteRGB": 0,
+        "maxAbsoluteChannel": 0,
+        "changedPixels": 0,
+        "changedPct": 0,
+        "unequalChannels": 0
+      },
+      "hashes": {
+        "original": "495061c1c74ac0e2e793dd5184a1c314ea12979cac00f4d92c5d2925bf6b124f",
+        "old": "495061c1c74ac0e2e793dd5184a1c314ea12979cac00f4d92c5d2925bf6b124f",
+        "new": "495061c1c74ac0e2e793dd5184a1c314ea12979cac00f4d92c5d2925bf6b124f"
+      },
+      "sourcePhotoID": "3330743437131623",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=3330743437131623",
+      "oldFull": {
+        "totals": {
+          "frame": 58,
+          "calls": 1054,
+          "triangles": 1924440,
+          "points": 31350,
+          "lines": 0
+        },
+        "byPass": {
+          "main": {
+            "calls": 857,
+            "triangles": 1190492,
+            "lines": 0,
+            "points": 31350
+          },
+          "shadow": {
+            "calls": 197,
+            "triangles": 733948,
+            "lines": 0,
+            "points": 0
+          },
+          "other": {
+            "calls": 0,
+            "triangles": 0,
+            "lines": 0,
+            "points": 0
+          }
+        },
+        "surfaces": {
+          "calls": 237,
+          "triangles": 57007,
+          "lines": 0,
+          "points": 0
+        },
+        "triangleTupleCount": 57007,
+        "allIdentity": true,
+        "allCountMatch": true,
+        "terrainStats": {
+          "enabled": true,
+          "active": false,
+          "sourceBatches": 246,
+          "unsupportedBatches": 0,
+          "singletonBatches": 24,
+          "totalBins": 88,
+          "sourceVertices": 112190,
+          "sourceTriangles": 57334,
+          "sourceAttributeBytes": 4936360,
+          "sourceIndexBytes": 187584,
+          "allocatedVertexBytes": 4932576,
+          "allocatedIndexBytes": 343800,
+          "precomputedIndexBytes": 343800,
+          "originalVisibleBatches": 0,
+          "pooledVisibleBatches": 0,
+          "selectedTriangles": 0,
+          "avoidedBatches": 0,
+          "dirtyBins": 0,
+          "copiedIndices": 0,
+          "membershipChanges": 2,
+          "totalUpdates": 3,
+          "lastUpdateMs": 44,
+          "exactSourceSphereCulling": true
+        }
+      },
+      "newFull": {
+        "totals": {
+          "frame": 59,
+          "calls": 903,
+          "triangles": 1924440,
+          "points": 31350,
+          "lines": 0
+        },
+        "byPass": {
+          "main": {
+            "calls": 706,
+            "triangles": 1190492,
+            "lines": 0,
+            "points": 31350
+          },
+          "shadow": {
+            "calls": 197,
+            "triangles": 733948,
+            "lines": 0,
+            "points": 0
+          },
+          "other": {
+            "calls": 0,
+            "triangles": 0,
+            "lines": 0,
+            "points": 0
+          }
+        },
+        "surfaces": {
+          "calls": 86,
+          "triangles": 57007,
+          "lines": 0,
+          "points": 0
+        },
+        "triangleTupleCount": 57007,
+        "allIdentity": true,
+        "allCountMatch": true,
+        "terrainStats": {
+          "enabled": true,
+          "active": true,
+          "sourceBatches": 246,
+          "unsupportedBatches": 0,
+          "singletonBatches": 24,
+          "totalBins": 88,
+          "sourceVertices": 112190,
+          "sourceTriangles": 57334,
+          "sourceAttributeBytes": 4936360,
+          "sourceIndexBytes": 187584,
+          "allocatedVertexBytes": 4932576,
+          "allocatedIndexBytes": 343800,
+          "precomputedIndexBytes": 343800,
+          "originalVisibleBatches": 237,
+          "pooledVisibleBatches": 86,
+          "selectedTriangles": 57007,
+          "avoidedBatches": 151,
+          "dirtyBins": 0,
+          "copiedIndices": 0,
+          "membershipChanges": 2,
+          "totalUpdates": 4,
+          "lastUpdateMs": 29.800000000745058,
+          "exactSourceSphereCulling": true
+        }
+      },
+      "independentSavedPNGByteAndPixelCheck": true
+    },
+    {
+      "label": "330067028636375",
+      "actualCamera": {
+        "position": [
+          671.7498,
+          8.140449284174235,
+          224.1801
+        ],
+        "fov": 53,
+        "yaw": 1.8312299977240603,
+        "pitch": 0
+      },
+      "sameBitTriangles": true,
+      "sameOther": true,
+      "restoredRenderMethod": true,
+      "diff": {
+        "width": 544,
+        "height": 306,
+        "meanAbsoluteRGB": 0,
+        "maxAbsoluteChannel": 0,
+        "changedPixels": 0,
+        "changedPct": 0,
+        "unequalChannels": 0
+      },
+      "hashes": {
+        "original": "505c3740765f83565db1a518a9aaceeff0200df9d788b0f0532bb6466b984d12",
+        "old": "505c3740765f83565db1a518a9aaceeff0200df9d788b0f0532bb6466b984d12",
+        "new": "505c3740765f83565db1a518a9aaceeff0200df9d788b0f0532bb6466b984d12"
+      },
+      "sourcePhotoID": "330067028636375",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=330067028636375",
+      "oldFull": {
+        "totals": {
+          "frame": 61,
+          "calls": 945,
+          "triangles": 1193643,
+          "points": 31350,
+          "lines": 0
+        },
+        "byPass": {
+          "main": {
+            "calls": 919,
+            "triangles": 976449,
+            "lines": 0,
+            "points": 31350
+          },
+          "shadow": {
+            "calls": 26,
+            "triangles": 217194,
+            "lines": 0,
+            "points": 0
+          },
+          "other": {
+            "calls": 0,
+            "triangles": 0,
+            "lines": 0,
+            "points": 0
+          }
+        },
+        "surfaces": {
+          "calls": 198,
+          "triangles": 51261,
+          "lines": 0,
+          "points": 0
+        },
+        "triangleTupleCount": 51261,
+        "allIdentity": true,
+        "allCountMatch": true,
+        "terrainStats": {
+          "enabled": true,
+          "active": false,
+          "sourceBatches": 246,
+          "unsupportedBatches": 0,
+          "singletonBatches": 24,
+          "totalBins": 88,
+          "sourceVertices": 112190,
+          "sourceTriangles": 57334,
+          "sourceAttributeBytes": 4936360,
+          "sourceIndexBytes": 187584,
+          "allocatedVertexBytes": 4932576,
+          "allocatedIndexBytes": 343800,
+          "precomputedIndexBytes": 343800,
+          "originalVisibleBatches": 0,
+          "pooledVisibleBatches": 0,
+          "selectedTriangles": 0,
+          "avoidedBatches": 0,
+          "dirtyBins": 0,
+          "copiedIndices": 0,
+          "membershipChanges": 3,
+          "totalUpdates": 5,
+          "lastUpdateMs": 1.5,
+          "exactSourceSphereCulling": true
+        }
+      },
+      "newFull": {
+        "totals": {
+          "frame": 62,
+          "calls": 822,
+          "triangles": 1193643,
+          "points": 31350,
+          "lines": 0
+        },
+        "byPass": {
+          "main": {
+            "calls": 796,
+            "triangles": 976449,
+            "lines": 0,
+            "points": 31350
+          },
+          "shadow": {
+            "calls": 26,
+            "triangles": 217194,
+            "lines": 0,
+            "points": 0
+          },
+          "other": {
+            "calls": 0,
+            "triangles": 0,
+            "lines": 0,
+            "points": 0
+          }
+        },
+        "surfaces": {
+          "calls": 75,
+          "triangles": 51261,
+          "lines": 0,
+          "points": 0
+        },
+        "triangleTupleCount": 51261,
+        "allIdentity": true,
+        "allCountMatch": true,
+        "terrainStats": {
+          "enabled": true,
+          "active": true,
+          "sourceBatches": 246,
+          "unsupportedBatches": 0,
+          "singletonBatches": 24,
+          "totalBins": 88,
+          "sourceVertices": 112190,
+          "sourceTriangles": 57334,
+          "sourceAttributeBytes": 4936360,
+          "sourceIndexBytes": 187584,
+          "allocatedVertexBytes": 4932576,
+          "allocatedIndexBytes": 343800,
+          "precomputedIndexBytes": 343800,
+          "originalVisibleBatches": 198,
+          "pooledVisibleBatches": 75,
+          "selectedTriangles": 51261,
+          "avoidedBatches": 123,
+          "dirtyBins": 0,
+          "copiedIndices": 0,
+          "membershipChanges": 3,
+          "totalUpdates": 6,
+          "lastUpdateMs": 8.600000001490116,
+          "exactSourceSphereCulling": true
+        }
+      },
+      "independentSavedPNGByteAndPixelCheck": true
+    },
+    {
+      "label": "close-hero-paving",
+      "actualCamera": {
+        "position": [
+          -39,
+          0.9626809733174573,
+          45
+        ],
+        "fov": 53,
+        "yaw": 1.1,
+        "pitch": -0.58
+      },
+      "sameBitTriangles": true,
+      "sameOther": true,
+      "restoredRenderMethod": true,
+      "diff": {
+        "width": 544,
+        "height": 306,
+        "meanAbsoluteRGB": 0,
+        "maxAbsoluteChannel": 0,
+        "changedPixels": 0,
+        "changedPct": 0,
+        "unequalChannels": 0
+      },
+      "hashes": {
+        "original": "02e64eea1842294e6ece25eede9768ef2622997d928c5056997a1b917e4b0648",
+        "old": "02e64eea1842294e6ece25eede9768ef2622997d928c5056997a1b917e4b0648",
+        "new": "02e64eea1842294e6ece25eede9768ef2622997d928c5056997a1b917e4b0648"
+      },
+      "oldFull": {
+        "totals": {
+          "frame": 64,
+          "calls": 329,
+          "triangles": 855176,
+          "points": 29830,
+          "lines": 0
+        },
+        "byPass": {
+          "main": {
+            "calls": 188,
+            "triangles": 351571,
+            "lines": 0,
+            "points": 29830
+          },
+          "shadow": {
+            "calls": 141,
+            "triangles": 503605,
+            "lines": 0,
+            "points": 0
+          },
+          "other": {
+            "calls": 0,
+            "triangles": 0,
+            "lines": 0,
+            "points": 0
+          }
+        },
+        "surfaces": {
+          "calls": 84,
+          "triangles": 27697,
+          "lines": 0,
+          "points": 0
+        },
+        "triangleTupleCount": 27697,
+        "allIdentity": true,
+        "allCountMatch": true,
+        "terrainStats": {
+          "enabled": true,
+          "active": false,
+          "sourceBatches": 246,
+          "unsupportedBatches": 0,
+          "singletonBatches": 24,
+          "totalBins": 88,
+          "sourceVertices": 112190,
+          "sourceTriangles": 57334,
+          "sourceAttributeBytes": 4936360,
+          "sourceIndexBytes": 187584,
+          "allocatedVertexBytes": 4932576,
+          "allocatedIndexBytes": 343800,
+          "precomputedIndexBytes": 343800,
+          "originalVisibleBatches": 0,
+          "pooledVisibleBatches": 0,
+          "selectedTriangles": 0,
+          "avoidedBatches": 0,
+          "dirtyBins": 0,
+          "copiedIndices": 0,
+          "membershipChanges": 4,
+          "totalUpdates": 7,
+          "lastUpdateMs": 0.5,
+          "exactSourceSphereCulling": true
+        }
+      },
+      "newFull": {
+        "totals": {
+          "frame": 65,
+          "calls": 275,
+          "triangles": 855176,
+          "points": 29830,
+          "lines": 0
+        },
+        "byPass": {
+          "main": {
+            "calls": 134,
+            "triangles": 351571,
+            "lines": 0,
+            "points": 29830
+          },
+          "shadow": {
+            "calls": 141,
+            "triangles": 503605,
+            "lines": 0,
+            "points": 0
+          },
+          "other": {
+            "calls": 0,
+            "triangles": 0,
+            "lines": 0,
+            "points": 0
+          }
+        },
+        "surfaces": {
+          "calls": 30,
+          "triangles": 27697,
+          "lines": 0,
+          "points": 0
+        },
+        "triangleTupleCount": 27697,
+        "allIdentity": true,
+        "allCountMatch": true,
+        "terrainStats": {
+          "enabled": true,
+          "active": true,
+          "sourceBatches": 246,
+          "unsupportedBatches": 0,
+          "singletonBatches": 24,
+          "totalBins": 88,
+          "sourceVertices": 112190,
+          "sourceTriangles": 57334,
+          "sourceAttributeBytes": 4936360,
+          "sourceIndexBytes": 187584,
+          "allocatedVertexBytes": 4932576,
+          "allocatedIndexBytes": 343800,
+          "precomputedIndexBytes": 343800,
+          "originalVisibleBatches": 84,
+          "pooledVisibleBatches": 30,
+          "selectedTriangles": 27697,
+          "avoidedBatches": 54,
+          "dirtyBins": 0,
+          "copiedIndices": 0,
+          "membershipChanges": 4,
+          "totalUpdates": 8,
+          "lastUpdateMs": 20.800000000745058,
+          "exactSourceSphereCulling": true
+        }
+      },
+      "independentSavedPNGByteAndPixelCheck": true
+    },
+    {
+      "label": "close-tehron-asphalt",
+      "actualCamera": {
+        "position": [
+          113.1008,
+          7.735282,
+          -31.8508
+        ],
+        "fov": 53,
+        "yaw": 1.6110574962920214,
+        "pitch": -0.4
+      },
+      "sameBitTriangles": true,
+      "sameOther": true,
+      "restoredRenderMethod": true,
+      "diff": {
+        "width": 544,
+        "height": 306,
+        "meanAbsoluteRGB": 0,
+        "maxAbsoluteChannel": 0,
+        "changedPixels": 0,
+        "changedPct": 0,
+        "unequalChannels": 0
+      },
+      "hashes": {
+        "original": "46cc16a01944089f5e304d8ed5241ededac56a76b549de3a9bf37bbe10193257",
+        "old": "46cc16a01944089f5e304d8ed5241ededac56a76b549de3a9bf37bbe10193257",
+        "new": "46cc16a01944089f5e304d8ed5241ededac56a76b549de3a9bf37bbe10193257"
+      },
+      "oldFull": {
+        "totals": {
+          "frame": 67,
+          "calls": 599,
+          "triangles": 799713,
+          "points": 31350,
+          "lines": 0
+        },
+        "byPass": {
+          "main": {
+            "calls": 530,
+            "triangles": 528974,
+            "lines": 0,
+            "points": 31350
+          },
+          "shadow": {
+            "calls": 69,
+            "triangles": 270739,
+            "lines": 0,
+            "points": 0
+          },
+          "other": {
+            "calls": 0,
+            "triangles": 0,
+            "lines": 0,
+            "points": 0
+          }
+        },
+        "surfaces": {
+          "calls": 152,
+          "triangles": 42267,
+          "lines": 0,
+          "points": 0
+        },
+        "triangleTupleCount": 42267,
+        "allIdentity": true,
+        "allCountMatch": true,
+        "terrainStats": {
+          "enabled": true,
+          "active": false,
+          "sourceBatches": 246,
+          "unsupportedBatches": 0,
+          "singletonBatches": 24,
+          "totalBins": 88,
+          "sourceVertices": 112190,
+          "sourceTriangles": 57334,
+          "sourceAttributeBytes": 4936360,
+          "sourceIndexBytes": 187584,
+          "allocatedVertexBytes": 4932576,
+          "allocatedIndexBytes": 343800,
+          "precomputedIndexBytes": 343800,
+          "originalVisibleBatches": 0,
+          "pooledVisibleBatches": 0,
+          "selectedTriangles": 0,
+          "avoidedBatches": 0,
+          "dirtyBins": 0,
+          "copiedIndices": 0,
+          "membershipChanges": 5,
+          "totalUpdates": 9,
+          "lastUpdateMs": 1,
+          "exactSourceSphereCulling": true
+        }
+      },
+      "newFull": {
+        "totals": {
+          "frame": 68,
+          "calls": 506,
+          "triangles": 799713,
+          "points": 31350,
+          "lines": 0
+        },
+        "byPass": {
+          "main": {
+            "calls": 437,
+            "triangles": 528974,
+            "lines": 0,
+            "points": 31350
+          },
+          "shadow": {
+            "calls": 69,
+            "triangles": 270739,
+            "lines": 0,
+            "points": 0
+          },
+          "other": {
+            "calls": 0,
+            "triangles": 0,
+            "lines": 0,
+            "points": 0
+          }
+        },
+        "surfaces": {
+          "calls": 59,
+          "triangles": 42267,
+          "lines": 0,
+          "points": 0
+        },
+        "triangleTupleCount": 42267,
+        "allIdentity": true,
+        "allCountMatch": true,
+        "terrainStats": {
+          "enabled": true,
+          "active": true,
+          "sourceBatches": 246,
+          "unsupportedBatches": 0,
+          "singletonBatches": 24,
+          "totalBins": 88,
+          "sourceVertices": 112190,
+          "sourceTriangles": 57334,
+          "sourceAttributeBytes": 4936360,
+          "sourceIndexBytes": 187584,
+          "allocatedVertexBytes": 4932576,
+          "allocatedIndexBytes": 343800,
+          "precomputedIndexBytes": 343800,
+          "originalVisibleBatches": 152,
+          "pooledVisibleBatches": 59,
+          "selectedTriangles": 42267,
+          "avoidedBatches": 93,
+          "dirtyBins": 0,
+          "copiedIndices": 0,
+          "membershipChanges": 5,
+          "totalUpdates": 10,
+          "lastUpdateMs": 0.8000000007450581,
+          "exactSourceSphereCulling": true
+        }
+      },
+      "independentSavedPNGByteAndPixelCheck": true
+    },
+    {
+      "label": "return-south",
+      "actualCamera": {
+        "position": [
+          196.7838,
+          5.546113500000003,
+          200.9275
+        ],
+        "fov": 53,
+        "yaw": 0.8263115367213842,
+        "pitch": 0
+      },
+      "sameBitTriangles": true,
+      "sameOther": true,
+      "restoredRenderMethod": true,
+      "diff": {
+        "width": 544,
+        "height": 306,
+        "meanAbsoluteRGB": 0,
+        "maxAbsoluteChannel": 0,
+        "changedPixels": 0,
+        "changedPct": 0,
+        "unequalChannels": 0
+      },
+      "hashes": {
+        "original": "47e4ced7cc8b3bd0f714c179051115ea142722e9a0f4499168089674a26424b8",
+        "old": "47e4ced7cc8b3bd0f714c179051115ea142722e9a0f4499168089674a26424b8",
+        "new": "47e4ced7cc8b3bd0f714c179051115ea142722e9a0f4499168089674a26424b8"
+      },
+      "sourcePhotoID": "3330743437131623",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=3330743437131623",
+      "oldFull": {
+        "totals": {
+          "frame": 70,
+          "calls": 1052,
+          "triangles": 2046394,
+          "points": 31350,
+          "lines": 0
+        },
+        "byPass": {
+          "main": {
+            "calls": 853,
+            "triangles": 1250824,
+            "lines": 0,
+            "points": 31350
+          },
+          "shadow": {
+            "calls": 199,
+            "triangles": 795570,
+            "lines": 0,
+            "points": 0
+          },
+          "other": {
+            "calls": 0,
+            "triangles": 0,
+            "lines": 0,
+            "points": 0
+          }
+        },
+        "surfaces": {
+          "calls": 237,
+          "triangles": 57007,
+          "lines": 0,
+          "points": 0
+        },
+        "triangleTupleCount": 57007,
+        "allIdentity": true,
+        "allCountMatch": true,
+        "terrainStats": {
+          "enabled": true,
+          "active": false,
+          "sourceBatches": 246,
+          "unsupportedBatches": 0,
+          "singletonBatches": 24,
+          "totalBins": 88,
+          "sourceVertices": 112190,
+          "sourceTriangles": 57334,
+          "sourceAttributeBytes": 4936360,
+          "sourceIndexBytes": 187584,
+          "allocatedVertexBytes": 4932576,
+          "allocatedIndexBytes": 343800,
+          "precomputedIndexBytes": 343800,
+          "originalVisibleBatches": 0,
+          "pooledVisibleBatches": 0,
+          "selectedTriangles": 0,
+          "avoidedBatches": 0,
+          "dirtyBins": 0,
+          "copiedIndices": 0,
+          "membershipChanges": 6,
+          "totalUpdates": 11,
+          "lastUpdateMs": 1.8999999985098839,
+          "exactSourceSphereCulling": true
+        }
+      },
+      "newFull": {
+        "totals": {
+          "frame": 71,
+          "calls": 901,
+          "triangles": 2046394,
+          "points": 31350,
+          "lines": 0
+        },
+        "byPass": {
+          "main": {
+            "calls": 702,
+            "triangles": 1250824,
+            "lines": 0,
+            "points": 31350
+          },
+          "shadow": {
+            "calls": 199,
+            "triangles": 795570,
+            "lines": 0,
+            "points": 0
+          },
+          "other": {
+            "calls": 0,
+            "triangles": 0,
+            "lines": 0,
+            "points": 0
+          }
+        },
+        "surfaces": {
+          "calls": 86,
+          "triangles": 57007,
+          "lines": 0,
+          "points": 0
+        },
+        "triangleTupleCount": 57007,
+        "allIdentity": true,
+        "allCountMatch": true,
+        "terrainStats": {
+          "enabled": true,
+          "active": true,
+          "sourceBatches": 246,
+          "unsupportedBatches": 0,
+          "singletonBatches": 24,
+          "totalBins": 88,
+          "sourceVertices": 112190,
+          "sourceTriangles": 57334,
+          "sourceAttributeBytes": 4936360,
+          "sourceIndexBytes": 187584,
+          "allocatedVertexBytes": 4932576,
+          "allocatedIndexBytes": 343800,
+          "precomputedIndexBytes": 343800,
+          "originalVisibleBatches": 237,
+          "pooledVisibleBatches": 86,
+          "selectedTriangles": 57007,
+          "avoidedBatches": 151,
+          "dirtyBins": 0,
+          "copiedIndices": 0,
+          "membershipChanges": 6,
+          "totalUpdates": 12,
+          "lastUpdateMs": 5.300000000745058,
+          "exactSourceSphereCulling": true
+        }
+      },
+      "independentSavedPNGByteAndPixelCheck": false
+    }
+  ],
+  "independentSavedImagesVerified": 8,
+  "cpuAudit": {
+    "scope": "CPU-only actual production pool module, indexed & nonindexed fixture, exact Float32 attribute-bit/triangle tuples. No phone FPS or visual claim.",
+    "checks": {
+      "exactBitAttributesAndTriangleMembership": true,
+      "savings": true,
+      "noReupload": true,
+      "exclusions": true,
+      "fallback": true,
+      "returnExact": true,
+      "disposeRestoresOriginal": true,
+      "largeIndex": true
+    },
+    "views": [
+      {
+        "label": "east",
+        "quality": "low",
+        "coreVisible": true,
+        "expectedDraws": 97,
+        "actualDraws": 67,
+        "expectedTriangles": 1746,
+        "actualTriangles": 1746,
+        "exactBitTuples": true,
+        "excludedUnchanged": true,
+        "stats": {
+          "enabled": true,
+          "active": true,
+          "sourceBatches": 48,
+          "unsupportedBatches": 25,
+          "singletonBatches": 2,
+          "totalBins": 16,
+          "sourceVertices": 1680,
+          "sourceTriangles": 864,
+          "sourceAttributeBytes": 73920,
+          "sourceIndexBytes": 2592,
+          "allocatedVertexBytes": 73920,
+          "allocatedIndexBytes": 5184,
+          "precomputedIndexBytes": 5184,
+          "originalVisibleBatches": 46,
+          "pooledVisibleBatches": 16,
+          "selectedTriangles": 828,
+          "avoidedBatches": 30,
+          "dirtyBins": 16,
+          "copiedIndices": 2484,
+          "membershipChanges": 1,
+          "totalUpdates": 1,
+          "lastUpdateMs": 244.61331100000007,
+          "exactSourceSphereCulling": true
+        }
+      },
+      {
+        "label": "east repeat",
+        "quality": "low",
+        "coreVisible": true,
+        "expectedDraws": 97,
+        "actualDraws": 67,
+        "expectedTriangles": 1746,
+        "actualTriangles": 1746,
+        "exactBitTuples": true,
+        "excludedUnchanged": true,
+        "stats": {
+          "enabled": true,
+          "active": true,
+          "sourceBatches": 48,
+          "unsupportedBatches": 25,
+          "singletonBatches": 2,
+          "totalBins": 16,
+          "sourceVertices": 1680,
+          "sourceTriangles": 864,
+          "sourceAttributeBytes": 73920,
+          "sourceIndexBytes": 2592,
+          "allocatedVertexBytes": 73920,
+          "allocatedIndexBytes": 5184,
+          "precomputedIndexBytes": 5184,
+          "originalVisibleBatches": 46,
+          "pooledVisibleBatches": 16,
+          "selectedTriangles": 828,
+          "avoidedBatches": 30,
+          "dirtyBins": 0,
+          "copiedIndices": 0,
+          "membershipChanges": 1,
+          "totalUpdates": 2,
+          "lastUpdateMs": 29.75408200000038,
+          "exactSourceSphereCulling": true
+        }
+      },
+      {
+        "label": "west",
+        "quality": "low",
+        "coreVisible": true,
+        "expectedDraws": 97,
+        "actualDraws": 67,
+        "expectedTriangles": 1746,
+        "actualTriangles": 1746,
+        "exactBitTuples": true,
+        "excludedUnchanged": true,
+        "stats": {
+          "enabled": true,
+          "active": true,
+          "sourceBatches": 48,
+          "unsupportedBatches": 25,
+          "singletonBatches": 2,
+          "totalBins": 16,
+          "sourceVertices": 1680,
+          "sourceTriangles": 864,
+          "sourceAttributeBytes": 73920,
+          "sourceIndexBytes": 2592,
+          "allocatedVertexBytes": 73920,
+          "allocatedIndexBytes": 5184,
+          "precomputedIndexBytes": 5184,
+          "originalVisibleBatches": 46,
+          "pooledVisibleBatches": 16,
+          "selectedTriangles": 828,
+          "avoidedBatches": 30,
+          "dirtyBins": 4,
+          "copiedIndices": 540,
+          "membershipChanges": 2,
+          "totalUpdates": 3,
+          "lastUpdateMs": 0.9360059999999066,
+          "exactSourceSphereCulling": true
+        }
+      },
+      {
+        "label": "close paving",
+        "quality": "low",
+        "coreVisible": true,
+        "expectedDraws": 41,
+        "actualDraws": 29,
+        "expectedTriangles": 738,
+        "actualTriangles": 738,
+        "exactBitTuples": true,
+        "excludedUnchanged": true,
+        "stats": {
+          "enabled": true,
+          "active": true,
+          "sourceBatches": 48,
+          "unsupportedBatches": 25,
+          "singletonBatches": 2,
+          "totalBins": 16,
+          "sourceVertices": 1680,
+          "sourceTriangles": 864,
+          "sourceAttributeBytes": 73920,
+          "sourceIndexBytes": 2592,
+          "allocatedVertexBytes": 73920,
+          "allocatedIndexBytes": 5184,
+          "precomputedIndexBytes": 5184,
+          "originalVisibleBatches": 20,
+          "pooledVisibleBatches": 8,
+          "selectedTriangles": 360,
+          "avoidedBatches": 12,
+          "dirtyBins": 14,
+          "copiedIndices": 648,
+          "membershipChanges": 3,
+          "totalUpdates": 4,
+          "lastUpdateMs": 8.47959599999922,
+          "exactSourceSphereCulling": true
+        }
+      },
+      {
+        "label": "higher profile",
+        "quality": "medium",
+        "coreVisible": true,
+        "expectedDraws": 41,
+        "actualDraws": 41,
+        "expectedTriangles": 738,
+        "actualTriangles": 738,
+        "exactBitTuples": true,
+        "excludedUnchanged": true,
+        "stats": {
+          "enabled": true,
+          "active": false,
+          "sourceBatches": 48,
+          "unsupportedBatches": 25,
+          "singletonBatches": 2,
+          "totalBins": 16,
+          "sourceVertices": 1680,
+          "sourceTriangles": 864,
+          "sourceAttributeBytes": 73920,
+          "sourceIndexBytes": 2592,
+          "allocatedVertexBytes": 73920,
+          "allocatedIndexBytes": 5184,
+          "precomputedIndexBytes": 5184,
+          "originalVisibleBatches": 0,
+          "pooledVisibleBatches": 0,
+          "selectedTriangles": 0,
+          "avoidedBatches": 0,
+          "dirtyBins": 0,
+          "copiedIndices": 0,
+          "membershipChanges": 3,
+          "totalUpdates": 4,
+          "lastUpdateMs": 8.47959599999922,
+          "exactSourceSphereCulling": true
+        }
+      },
+      {
+        "label": "core hidden",
+        "quality": "low",
+        "coreVisible": false,
+        "expectedDraws": 0,
+        "actualDraws": 0,
+        "expectedTriangles": 0,
+        "actualTriangles": 0,
+        "exactBitTuples": true,
+        "excludedUnchanged": true,
+        "stats": {
+          "enabled": true,
+          "active": false,
+          "sourceBatches": 48,
+          "unsupportedBatches": 25,
+          "singletonBatches": 2,
+          "totalBins": 16,
+          "sourceVertices": 1680,
+          "sourceTriangles": 864,
+          "sourceAttributeBytes": 73920,
+          "sourceIndexBytes": 2592,
+          "allocatedVertexBytes": 73920,
+          "allocatedIndexBytes": 5184,
+          "precomputedIndexBytes": 5184,
+          "originalVisibleBatches": 0,
+          "pooledVisibleBatches": 0,
+          "selectedTriangles": 0,
+          "avoidedBatches": 0,
+          "dirtyBins": 0,
+          "copiedIndices": 0,
+          "membershipChanges": 3,
+          "totalUpdates": 4,
+          "lastUpdateMs": 8.47959599999922,
+          "exactSourceSphereCulling": true
+        }
+      },
+      {
+        "label": "return east",
+        "quality": "low",
+        "coreVisible": true,
+        "expectedDraws": 97,
+        "actualDraws": 67,
+        "expectedTriangles": 1746,
+        "actualTriangles": 1746,
+        "exactBitTuples": true,
+        "excludedUnchanged": true,
+        "stats": {
+          "enabled": true,
+          "active": true,
+          "sourceBatches": 48,
+          "unsupportedBatches": 25,
+          "singletonBatches": 2,
+          "totalBins": 16,
+          "sourceVertices": 1680,
+          "sourceTriangles": 864,
+          "sourceAttributeBytes": 73920,
+          "sourceIndexBytes": 2592,
+          "allocatedVertexBytes": 73920,
+          "allocatedIndexBytes": 5184,
+          "precomputedIndexBytes": 5184,
+          "originalVisibleBatches": 46,
+          "pooledVisibleBatches": 16,
+          "selectedTriangles": 828,
+          "avoidedBatches": 30,
+          "dirtyBins": 14,
+          "copiedIndices": 2052,
+          "membershipChanges": 4,
+          "totalUpdates": 5,
+          "lastUpdateMs": 0.49911100000008446,
+          "exactSourceSphereCulling": true
+        }
+      }
+    ],
+    "pass": true
+  }
+}

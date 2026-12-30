@@ -1,0 +1,128 @@
+{
+  "pass": true,
+  "finalBundleSHA256": "9d6e665f34d092cae002ebdb920ef03f45282c2291ec1f5c72c8add5cb33f473",
+  "finalBuildFingerprint": "d85a0e1a937c728f95640968041246b81cd331d5f011b5e4a6695b2a202055a8",
+  "scope": "Final combined architecture material revision; actual native PNG app pairs V5.10 to V5.11",
+  "uniqueNativePNGVerified": 4,
+  "verifiedJPEGProofPanelMaxMAE": 1.5756503986625514,
+  "pairs": [
+    {
+      "id": "v511-corner-1447150020430507",
+      "sourcePhotoID": "1447150020430507",
+      "cameraLimit": "Actual app camera exact. Same original GPS inspired position but yaw/pitch reframed to view entire tall building. Not calibrated source photo pose.",
+      "before": {
+        "version": "5.10",
+        "filename": "v511-corner-1447150020430507.png",
+        "sha256": "f3c182c817c264dbb3ccc78ddf113a81a365e44ab1ba9c904b96aaa1e185f550",
+        "nativeResolution": [
+          1920,
+          1080
+        ],
+        "actualCamera": {
+          "position": [
+            1027.5251,
+            5.829611808161534,
+            369.8663
+          ],
+          "fov": 53,
+          "yaw": 1.9578429912429103,
+          "pitch": 0.3560941976691563
+        },
+        "profile": "low",
+        "drawCalls": 158,
+        "triangles": 511384,
+        "buildFingerprint": "e6724acf13c033bc74f50d8fb9fc04e918a84dc83e767865964b5fee014d062e",
+        "sourcePhotoID": "1447150020430507",
+        "activeTiles": 16,
+        "errors": [],
+        "failedRequests": []
+      },
+      "after": {
+        "version": "5.11",
+        "filename": "v511-corner-1447150020430507.png",
+        "sha256": "175890598bc665e387ae5a86e303e690faa459725c0eea3332b70abe7895105c",
+        "nativeResolution": [
+          1920,
+          1080
+        ],
+        "actualCamera": {
+          "position": [
+            1027.5251,
+            5.829611808161534,
+            369.8663
+          ],
+          "fov": 53,
+          "yaw": 1.9578429912429103,
+          "pitch": 0.3560941976691563
+        },
+        "profile": "low",
+        "drawCalls": 178,
+        "triangles": 532028,
+        "buildFingerprint": "d85a0e1a937c728f95640968041246b81cd331d5f011b5e4a6695b2a202055a8",
+        "sourcePhotoID": "1447150020430507",
+        "activeTiles": 16,
+        "errors": [],
+        "failedRequests": []
+      }
+    },
+    {
+      "id": "v511-corner-26139224735755178",
+      "sourcePhotoID": "26139224735755178",
+      "cameraLimit": "Actual app camera exact. Same original GPS inspired position but yaw/pitch reframed to view entire tall building. Not calibrated source photo pose.",
+      "before": {
+        "version": "5.10",
+        "filename": "v511-corner-26139224735755178.png",
+        "sha256": "7c19422aea7e5247396b38f91f8fbb91f977f00ab9ffa8a8a2e7a5eba359b730",
+        "nativeResolution": [
+          1920,
+          1080
+        ],
+        "actualCamera": {
+          "position": [
+            1032.207,
+            5.806733032870726,
+            424.3383
+          ],
+          "fov": 53,
+          "yaw": 1.1846043804277522,
+          "pitch": 0.3339300852226093
+        },
+        "profile": "low",
+        "drawCalls": 207,
+        "triangles": 665516,
+        "buildFingerprint": "e6724acf13c033bc74f50d8fb9fc04e918a84dc83e767865964b5fee014d062e",
+        "sourcePhotoID": "26139224735755178",
+        "activeTiles": 16,
+        "errors": [],
+        "failedRequests": []
+      },
+      "after": {
+        "version": "5.11",
+        "filename": "v511-corner-26139224735755178.png",
+        "sha256": "8f5abb8621c52ccf81041b60c7621240329691cc5154bfbec82cd8a4726ee43b",
+        "nativeResolution": [
+          1920,
+          1080
+        ],
+        "actualCamera": {
+          "position": [
+            1032.207,
+            5.806733032870726,
+            424.3383
+          ],
+          "fov": 53,
+          "yaw": 1.1846043804277522,
+          "pitch": 0.3339300852226093
+        },
+        "profile": "low",
+        "drawCalls": 227,
+        "triangles": 686160,
+        "buildFingerprint": "d85a0e1a937c728f95640968041246b81cd331d5f011b5e4a6695b2a202055a8",
+        "sourcePhotoID": "26139224735755178",
+        "activeTiles": 16,
+        "errors": [],
+        "failedRequests": []
+      }
+    }
+  ]
+}

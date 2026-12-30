@@ -1,0 +1,41 @@
+{
+  "scope": "Interpretation of successful explicit V5.10 matched route rows in original combined release quick smoke; preserve the original timeout and false all-pass flag. Not a successful whole regression.",
+  "rawReportSHA256": "847d4213ecbb8704850f49edd34c1d9eb91794a1cbca667aaa1d4403e9c0f240",
+  "rawFullPass": false,
+  "rawError": "TimeoutError: page.waitForFunction: Timeout 180000ms exceeded.",
+  "sameRoute": [
+    {
+      "pose": "v58-independent-3330743437131623",
+      "sameCamera": true,
+      "sameActualPNG": true,
+      "sha256": "495061c1c74ac0e2e793dd5184a1c314ea12979cac00f4d92c5d2925bf6b124f",
+      "callsOld": 1054,
+      "callsNew": 1054,
+      "trianglesOld": 1924440,
+      "trianglesNew": 1924440,
+      "sameStreamActiveNearFar": true,
+      "activeTiles": 19,
+      "sameVersion": true,
+      "legacyV511PoolAbsent": true
+    },
+    {
+      "pose": "v59-arc-1612982863501395",
+      "sameCamera": true,
+      "sameActualPNG": true,
+      "sha256": "44d896f2dc8f99d0337d107387e8a32acf10dee07fa9f3397f6f6c413e7c3e04",
+      "callsOld": 124,
+      "callsNew": 124,
+      "trianglesOld": 413124,
+      "trianglesNew": 413124,
+      "sameStreamActiveNearFar": true,
+      "activeTiles": 20,
+      "sameVersion": true,
+      "legacyV511PoolAbsent": true
+    }
+  ],
+  "allCompletedLegacyPairsExact": true,
+  "observedLegacyErrors": [],
+  "candidate511Rows": 0,
+  "candidate511ErrorsBeforeTimeout": [],
+  "comment": "Final V5.11 build separately already passed two native FHD tower poses on same exact JS, so third context boot timeout on software renderer is not proof of app black screen. Fresh independent final-only context started with explicit 420s test rig timeout. No source/runtime changes and no physical phone tests. No claims about default V5.1/V5.9 in this root quick run."
+}

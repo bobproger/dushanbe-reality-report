@@ -1,0 +1,241 @@
+{
+  "passed": true,
+  "review": "Actual WebGL captures; source photo reference only. Pixel ROI is a diagnostic, not source similarity score. No Android GPU measurements.",
+  "frames": [
+    {
+      "frame": "v511-foliage-se-photo-1625083775416780",
+      "valid": true,
+      "exactCamera": true,
+      "camera": {
+        "position": [
+          825.1641,
+          -6.662222929703578,
+          991.4578
+        ],
+        "fov": 53,
+        "yaw": -2.4633105135322637,
+        "pitch": 0
+      },
+      "beforeSHA256": "4dddd6b8a0c469e6d72bf0c16a1347d1d1c59588ea46f51fd1c52136c5891786",
+      "afterSHA256": "068191dc54d3e47ce26b79995a69c70d88e1ddb2d44373cc075ccb9994855fb0",
+      "equalRGB": false,
+      "changedPixels": 252576,
+      "meanAbsoluteRGB": 3.7000950038580247,
+      "maxRGBDifference": 201,
+      "drawCallsBefore": 86,
+      "drawCallsAfter": 86,
+      "trianglesBefore": 343324,
+      "trianglesAfter": 343324,
+      "afterFoliage": {
+        "enabled": true,
+        "sourcePhotoID": "1625083775416780",
+        "materialPatches": 1,
+        "activeStudyTrees": [
+          {
+            "x": 829.757957710012,
+            "z": 982.3409362917811,
+            "id": 3702550128,
+            "height": 8.3,
+            "model": "tree4_lod2_optimized"
+          },
+          {
+            "x": 835.5315288910499,
+            "z": 989.2449840767756,
+            "id": 423276647,
+            "height": 10.600000000000001,
+            "model": "tree4_lod2_optimized"
+          },
+          {
+            "x": 823.984386528974,
+            "z": 975.4368885067865,
+            "id": 396514335,
+            "height": 9.8,
+            "model": "tree4_lod2_optimized"
+          },
+          {
+            "x": 841.3051000720878,
+            "z": 996.1490318617701,
+            "id": 2418797085,
+            "height": 12.8,
+            "model": "tree4_lod2_optimized"
+          },
+          {
+            "x": 837.8116516370771,
+            "z": 976.813929808366,
+            "id": 1038477815,
+            "height": 10.600000000000001,
+            "model": "tree4_lod2_optimized"
+          }
+        ]
+      },
+      "rendererMemoryGeometryCountBefore": 322,
+      "rendererMemoryGeometryCountAfter": 269,
+      "changedBoundsInclusiveXYXY": [
+        0,
+        0,
+        753,
+        622
+      ],
+      "changedNearWhiteBefore": 21130,
+      "changedNearWhiteAfter": 0,
+      "roi": {
+        "xywh": [
+          0,
+          0,
+          780,
+          620
+        ],
+        "nearWhiteBefore": 46197,
+        "nearWhiteAfter": 25067,
+        "changedPixels": 252567
+      },
+      "verifiedFrames": [
+        {
+          "side": "before",
+          "originalPNG": "v511-foliage-se-photo-1625083775416780.png",
+          "buildFingerprint": "912a56a2586ca9a9f20b014fdfe7fe1f8a15c53afe8a371b9cf574b65c802407",
+          "visualVersion": "5.10",
+          "quality": "low",
+          "sha256": "4dddd6b8a0c469e6d72bf0c16a1347d1d1c59588ea46f51fd1c52136c5891786",
+          "nativeResolution": [
+            1920,
+            1080
+          ],
+          "actualCamera": {
+            "position": [
+              825.1641,
+              -6.662222929703578,
+              991.4578
+            ],
+            "fov": 53,
+            "yaw": -2.4633105135322637,
+            "pitch": 0
+          }
+        },
+        {
+          "side": "after",
+          "originalPNG": "v511-foliage-se-photo-1625083775416780.png",
+          "buildFingerprint": "912a56a2586ca9a9f20b014fdfe7fe1f8a15c53afe8a371b9cf574b65c802407",
+          "visualVersion": "5.11",
+          "quality": "low",
+          "sha256": "068191dc54d3e47ce26b79995a69c70d88e1ddb2d44373cc075ccb9994855fb0",
+          "nativeResolution": [
+            1920,
+            1080
+          ],
+          "actualCamera": {
+            "position": [
+              825.1641,
+              -6.662222929703578,
+              991.4578
+            ],
+            "fov": 53,
+            "yaw": -2.4633105135322637,
+            "pitch": 0
+          }
+        }
+      ],
+      "publicPair": "comparison/foliage-photo-pilot.jpg"
+    },
+    {
+      "frame": "v511-foliage-se-distant-lod",
+      "valid": true,
+      "exactCamera": true,
+      "camera": {
+        "position": [
+          802.57567190932,
+          -5.418473208058149,
+          963.4263370272585
+        ],
+        "fov": 53,
+        "yaw": -2.4633105135322637,
+        "pitch": 0
+      },
+      "beforeSHA256": "35f2ff22bddda7d9c67660d8b9cbbb834e60b40713353ed0346a77189570071d",
+      "afterSHA256": "cd117d22abeb4f5f65292f806580a3dd9735321645675e0d3e74e6e7745cf1e9",
+      "equalRGB": false,
+      "changedPixels": 232852,
+      "meanAbsoluteRGB": 2.517077867798354,
+      "maxRGBDifference": 204,
+      "drawCallsBefore": 109,
+      "drawCallsAfter": 109,
+      "trianglesBefore": 418817,
+      "trianglesAfter": 418817,
+      "afterFoliage": {
+        "enabled": true,
+        "sourcePhotoID": "1625083775416780",
+        "materialPatches": 1,
+        "activeStudyTrees": [
+          {
+            "x": 818.2108153479361,
+            "z": 968.5328407217919,
+            "id": 2683659433,
+            "height": 10.8,
+            "model": "tree4_lod2_optimized"
+          }
+        ]
+      },
+      "rendererMemoryGeometryCountBefore": 333,
+      "rendererMemoryGeometryCountAfter": 280,
+      "changedBoundsInclusiveXYXY": [
+        0,
+        0,
+        688,
+        596
+      ],
+      "changedNearWhiteBefore": 5815,
+      "changedNearWhiteAfter": 0,
+      "roi": null,
+      "verifiedFrames": [
+        {
+          "side": "before",
+          "originalPNG": "v511-foliage-se-distant-lod.png",
+          "buildFingerprint": "912a56a2586ca9a9f20b014fdfe7fe1f8a15c53afe8a371b9cf574b65c802407",
+          "visualVersion": "5.10",
+          "quality": "low",
+          "sha256": "35f2ff22bddda7d9c67660d8b9cbbb834e60b40713353ed0346a77189570071d",
+          "nativeResolution": [
+            1920,
+            1080
+          ],
+          "actualCamera": {
+            "position": [
+              802.57567190932,
+              -5.418473208058149,
+              963.4263370272585
+            ],
+            "fov": 53,
+            "yaw": -2.4633105135322637,
+            "pitch": 0
+          }
+        },
+        {
+          "side": "after",
+          "originalPNG": "v511-foliage-se-distant-lod.png",
+          "buildFingerprint": "912a56a2586ca9a9f20b014fdfe7fe1f8a15c53afe8a371b9cf574b65c802407",
+          "visualVersion": "5.11",
+          "quality": "low",
+          "sha256": "cd117d22abeb4f5f65292f806580a3dd9735321645675e0d3e74e6e7745cf1e9",
+          "nativeResolution": [
+            1920,
+            1080
+          ],
+          "actualCamera": {
+            "position": [
+              802.57567190932,
+              -5.418473208058149,
+              963.4263370272585
+            ],
+            "fov": 53,
+            "yaw": -2.4633105135322637,
+            "pitch": 0
+          }
+        }
+      ],
+      "publicPair": "comparison/foliage-lod-pilot.jpg"
+    }
+  ],
+  "scope": "Isolated V5.11 foliage pilot lock; not final combined build. Both version gates on pilot, actual screenshots.",
+  "nativeAppImagesVerified": 4,
+  "jpegProofPanelMAE": 1.3346432934670782
+}

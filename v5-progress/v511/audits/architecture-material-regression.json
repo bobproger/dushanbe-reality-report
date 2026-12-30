@@ -1,0 +1,73 @@
+{
+  "schema": "v511-material-only-regression/1",
+  "scope": "identical actual emitted vertex/UV/normal flag and ordering, changed local palette/material keys only",
+  "pilotSourceSHA256": "cd119cb76133f70fea76994cf797d4063d3c3b7ec469efe3374e09b6cb9145aa",
+  "newSourceSHA256": "c89de491b13919339e07f4bce410aa43fda67ba17da11b80bae22970ca28cbcf",
+  "rows": [
+    {
+      "lod": "near",
+      "tile": "r09c12",
+      "pilot": {
+        "faces": 2998,
+        "shopFaces": 0,
+        "geometrySHA256": "5b7847a53fa7026500e74a63298518e1fca4a11798fb2188da1c6ce303f1f468",
+        "materialSHA256": "38d97e745d07c459bba5b7168cb7450671ecad5dead3ace1685ced0708f0e52a"
+      },
+      "final": {
+        "faces": 2998,
+        "shopFaces": 84,
+        "geometrySHA256": "5b7847a53fa7026500e74a63298518e1fca4a11798fb2188da1c6ce303f1f468",
+        "materialSHA256": "9910c57f8a0b155314d1dc897dcf5727b44afeaeae223cd9e58024777a98010c"
+      }
+    },
+    {
+      "lod": "near",
+      "tile": "r09c13",
+      "pilot": {
+        "faces": 9929,
+        "shopFaces": 0,
+        "geometrySHA256": "c4ffb8a2a44b6458384715b5256eafab9e13ac26c3732c9b92c348a669d79fff",
+        "materialSHA256": "46d4059fd5043e659fda144d46c69ffae5288b49db3c75b7e4615b5f39ff0096"
+      },
+      "final": {
+        "faces": 9929,
+        "shopFaces": 198,
+        "geometrySHA256": "c4ffb8a2a44b6458384715b5256eafab9e13ac26c3732c9b92c348a669d79fff",
+        "materialSHA256": "58f25ae38368ee066a06dac8b500c7bc4fc5531c5cb00d1d74d8ebe01243fff8"
+      }
+    },
+    {
+      "lod": "far",
+      "tile": "r09c12",
+      "pilot": {
+        "faces": 1772,
+        "shopFaces": 0,
+        "geometrySHA256": "455ef3f1c9d960666043c8552bc8aaad41b4913933f98ba7b79df98b7b65179b",
+        "materialSHA256": "f2a23153cf21f3875446de8c4df7367c25fe70fa2b78d1e322417e39e2780841"
+      },
+      "final": {
+        "faces": 1772,
+        "shopFaces": 42,
+        "geometrySHA256": "455ef3f1c9d960666043c8552bc8aaad41b4913933f98ba7b79df98b7b65179b",
+        "materialSHA256": "75afaa30d2791bfaec2ff786bafbba81180d5e9340438fb5a745253baadd5179"
+      }
+    },
+    {
+      "lod": "far",
+      "tile": "r09c13",
+      "pilot": {
+        "faces": 3839,
+        "shopFaces": 0,
+        "geometrySHA256": "552674ac6e8f7cbf0b66cb357e24c2834a8d73421185b45a148d8ff7d4947d28",
+        "materialSHA256": "d6a105ea0631ad6d40cbdc6e1082dcd54489aa5978536e6310c79f5f183a85fd"
+      },
+      "final": {
+        "faces": 3839,
+        "shopFaces": 69,
+        "geometrySHA256": "552674ac6e8f7cbf0b66cb357e24c2834a8d73421185b45a148d8ff7d4947d28",
+        "materialSHA256": "e83982d60a04e79dfcb2e1d65b17c1d381d229d811e525e1928a9d99812a6277"
+      }
+    }
+  ],
+  "pass": true
+}

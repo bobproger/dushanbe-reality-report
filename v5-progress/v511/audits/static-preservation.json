@@ -1,0 +1,15 @@
+{
+  "scope": "Compiled V511 final material revision vs locked V510; excluding generated entry index.html/bundle JS/CSS",
+  "prior": 1219,
+  "final": 1219,
+  "same": 1219,
+  "changedOrMissing": [],
+  "new": [],
+  "bytesPreserved": 416849008,
+  "priorBundleSHA256": "9f638aa5a344207e7eeb5377cb13a1e468943b7e8face4f25f0473fa9d6e34d7",
+  "finalBundleSHA256": "9d6e665f34d092cae002ebdb920ef03f45282c2291ec1f5c72c8add5cb33f473",
+  "tiles": 192,
+  "areaSqM": 5000000.0,
+  "tileFilesChecked": 384,
+  "tileMismatches": []
+}

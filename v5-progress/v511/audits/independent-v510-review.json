@@ -1,0 +1,1343 @@
+{
+  "scope": "Twenty individual source thumbnail reviews (separate v511-independent-source-review.json); exactly seven actual native FHD V5.10 comparisons verified in separate partial capture manifest. Fast=false LOW software CPU. Intentional scheduler stop to release browser to architecture, SIGINT exit130, no completed run claim. No provider requests, no app modifications, no source photo pixels redistributed; no calibrated photo extrinsics or mobile FPS claim. Remaining thirteen source-only reviews NOT counted as app pairs. IDs disjoint V57/58/59/510 independent sets and selection excludes known prior detailed/evidence IDs plus other agents reserved corridors.",
+  "summary": {
+    "sourceIdsIndividuallyReviewed": 20,
+    "newDetailedSourceIDs": 20,
+    "newProviderDownloads": 0,
+    "newBroadUniqueScreened": 0,
+    "previouslyBroadScreened": 20,
+    "originalSourceHashesPreviouslyVerified": 20,
+    "currentThumbnailHashesRechecked": 20,
+    "actualNativeFHDAppComparisons": 7,
+    "sourceOnlyNotAppPaired": 13,
+    "sourceOnlyIDs": [
+      "1614004448800982",
+      "769568467091711",
+      "528010825027373",
+      "830004835881462",
+      "1379176875797089",
+      "475066297055265",
+      "138779358294568",
+      "546357524630162",
+      "1973104483140210",
+      "1047950260338948",
+      "1965645927206586",
+      "1900013460494429",
+      "435483976223160"
+    ],
+    "actualPairedIDs": [
+      "540690861745160",
+      "886321419615285",
+      "3840446879397861",
+      "134056548762426",
+      "521789102186629",
+      "2128584277448987",
+      "304058161311923"
+    ],
+    "calibratedPhotoPairs": 0,
+    "sourceCaptureYears": {
+      "2019": 4,
+      "2020": 7,
+      "2024": 9
+    },
+    "runtimeVisualVersion": "5.10",
+    "gpu": "ANGLE SwiftShader CPU",
+    "nativePhoneTested": false,
+    "renderConfig": {
+      "quality": "low",
+      "viewport": {
+        "width": 1920,
+        "height": 1080,
+        "deviceScaleFactor": 1
+      },
+      "fastSoftwareCapture": false,
+      "renderer": "WebGL2 (ANGLE SwiftShader)",
+      "poseManifestSHA256": "540f662c52ca47a1b853e9ab71469773f7e8ddf2c6922b26d1740671a2f1eb20"
+    },
+    "entrypointSHA256": "9f638aa5a344207e7eeb5377cb13a1e468943b7e8face4f25f0473fa9d6e34d7",
+    "buildFingerprint": "e6724acf13c033bc74f50d8fb9fc04e918a84dc83e767865964b5fee014d062e",
+    "manifestSHA256": "4b5cd1338ea8847d17baeb17dd6331cb665d4b6633664c1dc585191ae7052c0d",
+    "captureManifestSHA256": "4085913a3dc7debaf3b689b18147e9e21710fd4621ee8e260ce9ecd7cac90c81",
+    "errorsObservedBeforeStop": 0,
+    "warningsObservedBeforeStop": 0,
+    "failedRequestsObservedBeforeStop": 0,
+    "externalRuntimeRequestsObservedBeforeStop": 0,
+    "runComplete": false,
+    "sessionLastCheckpointStatus": "running",
+    "stoppedIntentionally": true,
+    "processExitCode": 130,
+    "stoppedAfter7Before8Accepted": true,
+    "browserProcessVerifiedClosed": true,
+    "stopReason": "CPU contention and architecture browser queue; root requested stop at ~5–6, frame7 already PASS when stop received. Process stopped before #8 accepted. No fake completion status.",
+    "ranges": {
+      "triangles": [
+        289911,
+        1116367
+      ],
+      "drawCalls": [
+        74,
+        1083
+      ],
+      "activeTiles": [
+        11,
+        21
+      ],
+      "elapsedMs": [
+        23001,
+        98651
+      ]
+    },
+    "hardwarePerFrameTimeNotMeasured": true,
+    "sourceReviewFile": "v511-independent-source-review.json"
+  },
+  "nativePNGVerified": 7,
+  "contactSheetAppPanelMaxMAE": 3.010266666666667,
+  "records": [
+    {
+      "n": 1,
+      "sourceId": "540690861745160",
+      "sourceDate": "2024-09-22T03:05:13.517000Z",
+      "sourceGPS": {
+        "lat": 38.5656498429,
+        "lon": 68.7845903635
+      },
+      "sourceHeadingDeg": 170.908390227087,
+      "sourceLocalXZ": [
+        -140.2855,
+        949.1285
+      ],
+      "registration": {
+        "mode": "raw public coverage GPS, no snap",
+        "headingDeg": 170.908390227087,
+        "tileCoordinateQuantizationBoundM": 0.3302,
+        "nearestRoadId": "26325083",
+        "nearestRoadDistanceM": 0.41,
+        "nearestRoadHeadingDeviationDeg": 80.5,
+        "roadWidthEstimateM": 13.4,
+        "geometryRegistration": "review-georegistration",
+        "possibleFacades": [
+          "898415395",
+          "ms/eeb3fc7317c5f82f",
+          "947187422",
+          "671984944",
+          "104473458"
+        ]
+      },
+      "alignmentLimit": "Raw public coverage GPS and heading; ~0.33m coverage position quantization plus unknown provider GPS error. 1.68m eye/pitch0/FOV53 game assumptions, never calibrated. Several source images face a building/side street orthogonally to nearest OSM road; right-angle heading mismatch is a diagnostic not a claim of exact photographed road. Weather/date/aspect/crop differ.",
+      "sourceReview": {
+        "area": "S old residential",
+        "usability": "good historical2024 urban mass, silhouettes, crossing; upper-left holder and lower hood. Heading nearest-road ∆80.5°, at/near crossing, directional diagnostic.",
+        "source": "22.09.2024: тёплая охристо-бежевая низко-/среднеэтажная жилая застройка слева и справа, тёмно-красный цоколь, окна в глубоких вертикальных обрамлениях. С обеих сторон очень высокие взрослые стволы и кроны с осенней неоднородностью. Правый край — газон, светлый бордюр и пешеходный знак/сигнал; на полотне полосы зебры, флаговые полотнища на тонких опорах.",
+        "action": "Проверить фактическую ось пересечения OSM26325083 и кандидаты 898415395/ms/eeb3fc7317c5f82f/947187422/671984944/104473458 по соседним кадрам; низкие старые фасады, цвет цоколя, кроны, реальный переход. Если направление не то, отдельный explicitly aligned контроль без изменения raw GPS."
+      },
+      "comparison": {
+        "runtime": "На текущей V5.10 видны широкая дорога, штриховые полосы и зебра вдали, но сырой угол отчётливо отличается (nearest heading∆80.5°): слева высокий тёмный прямоугольный сетчатый корпус вместо тёплой невысокой жилой стены, справа голые светлые прямоугольные фронты; реальный ряд высоких стволов и зелёная кромка почти отсутствуют. Сравнение разных дат, геопривязка перекрёстка ещё требует подтверждения.",
+        "confidence": "high visual contrast, low exact directional/road correspondence; date 2024"
+      },
+      "sourceURL": "https://www.mapillary.com/app/?pKey=540690861745160",
+      "previouslyVerifiedOriginalSHA256": "87a863d03168e88a17542401c6bac4297db092df682e457250ac1ca2eeb53e3a",
+      "runtime": {
+        "status": "PASS",
+        "visualVersion": "5.10",
+        "sha256": "faad33892d2241283dceda6d8b346157d81d3f42f828970ff715be4e6114fbaa",
+        "size": [
+          1920,
+          1080
+        ],
+        "actualCamera": {
+          "position": [
+            -140.2855,
+            -9.398101618198812,
+            949.1285
+          ],
+          "fov": 53,
+          "yaw": -2.9829141287459677,
+          "pitch": 0
+        },
+        "eyeAboveGroundM": 1.6799999999999997,
+        "drawCalls": 74,
+        "triangles": 395480,
+        "activeTiles": 11,
+        "nearTiles": 10,
+        "farTiles": 1
+      }
+    },
+    {
+      "n": 2,
+      "sourceId": "886321419615285",
+      "sourceDate": "2024-09-22T03:04:37.520000Z",
+      "sourceGPS": {
+        "lat": 38.5685313436,
+        "lon": 68.7851053476
+      },
+      "sourceHeadingDeg": 237.29196809919628,
+      "sourceLocalXZ": [
+        -95.399,
+        629.2618
+      ],
+      "registration": {
+        "mode": "raw public coverage GPS, no snap",
+        "headingDeg": 237.29196809919628,
+        "tileCoordinateQuantizationBoundM": 0.3301,
+        "nearestRoadId": "1409955238",
+        "nearestRoadDistanceM": 2.66,
+        "nearestRoadHeadingDeviationDeg": 83.5,
+        "roadWidthEstimateM": 4.5,
+        "geometryRegistration": "review-georegistration",
+        "possibleFacades": [
+          "1076018838",
+          "1069594526",
+          "1069594527",
+          "1069594525"
+        ]
+      },
+      "alignmentLimit": "Raw public coverage GPS and heading; ~0.33m coverage position quantization plus unknown provider GPS error. 1.68m eye/pitch0/FOV53 game assumptions, never calibrated. Several source images face a building/side street orthogonally to nearest OSM road; right-angle heading mismatch is a diagnostic not a claim of exact photographed road. Weather/date/aspect/crop differ.",
+      "sourceReview": {
+        "area": "SW central retail approach",
+        "usability": "useful 2024 silhouettes/lower frontage, dark exposure, nearest mapped line ∆83.5° suggests side/adjacent road diagnostic.",
+        "source": "22.09.2024: тесная перспектива между высокими жилыми башнями, слева бежевый корпус с очень выраженным вертикальным стеклянным поясом и выпуклыми основаниями, справа тёмное высокое жилое здание с разными кондиционерами/окнами и длинным остеклённым торговым уровнем. Справа близкий ряд высоких деревьев, парковки; впереди светлая высокая архитектура.",
+        "action": "Проверить направленность проезда OSM1409955238 и соседние 1076018838/1069594526/1069594527/1069594525; индивидуальные вертикальные фасадные поля/торговый подиум, mature canopy и узкий curb edge. Не присваивать сторону по nearest line с ∆83.5°."
+      },
+      "comparison": {
+        "runtime": "Высокие массы по обеим сторонам тесного проезда присутствуют и общая вертикальная перспектива читается. Однако на переднем плане почти одинаковая плоская голубая сетка окон, нет близкого остеклённого коммерческого основания/стен AC и большого сомкнутого зрелого ряда правой стороны; обочины открытые, плитка и зелёный ковёр разделены плоско. Источник 2024 темнее и offset nearest heading∆83.5°, нельзя сравнивать экспозицию как альбедо или считать точным направлением mapped road.",
+        "confidence": "good source and output morphology, low exact nearest road attribution; source dusk affects material colors"
+      },
+      "sourceURL": "https://www.mapillary.com/app/?pKey=886321419615285",
+      "previouslyVerifiedOriginalSHA256": "4a699a31f124790bed5d2f17f80d479140747874b78d9f7809cad50ade10ffad",
+      "runtime": {
+        "status": "PASS",
+        "visualVersion": "5.10",
+        "sha256": "454825035c7e10d214ecb10124fe495ae7d3351744b7b5fc25e2f6c880f111c9",
+        "size": [
+          1920,
+          1080
+        ],
+        "actualCamera": {
+          "position": [
+            -95.399,
+            -5.9772142602233576,
+            629.2618
+          ],
+          "fov": 53,
+          "yaw": 2.1416591753112604,
+          "pitch": 0
+        },
+        "eyeAboveGroundM": 1.6799999999999997,
+        "drawCalls": 131,
+        "triangles": 679687,
+        "activeTiles": 20,
+        "nearTiles": 12,
+        "farTiles": 8
+      }
+    },
+    {
+      "n": 3,
+      "sourceId": "3840446879397861",
+      "sourceDate": "2020-03-02T09:23:18.867000Z",
+      "sourceGPS": {
+        "lat": 38.5700999722,
+        "lon": 68.783415556
+      },
+      "sourceHeadingDeg": 42.048453933702,
+      "sourceLocalXZ": [
+        -242.6592,
+        455.1295
+      ],
+      "registration": {
+        "mode": "raw public coverage GPS, no snap",
+        "headingDeg": 42.048453933702,
+        "tileCoordinateQuantizationBoundM": 0.3301,
+        "nearestRoadId": "1426411863",
+        "nearestRoadDistanceM": 3.11,
+        "nearestRoadHeadingDeviationDeg": 9.1,
+        "roadWidthEstimateM": 13.4,
+        "geometryRegistration": "near-road-aligned",
+        "possibleFacades": [
+          "793219319",
+          "1092558954"
+        ]
+      },
+      "alignmentLimit": "Raw public coverage GPS and heading; ~0.33m coverage position quantization plus unknown provider GPS error. 1.68m eye/pitch0/FOV53 game assumptions, never calibrated. Several source images face a building/side street orthogonally to nearest OSM road; right-angle heading mismatch is a diagnostic not a claim of exact photographed road. Weather/date/aspect/crop differ.",
+      "sourceReview": {
+        "area": "SW crossing",
+        "usability": "high for static marked crossing and street equipment, winter/early spring2020; tree trunks visible.",
+        "source": "02.03.2020: широкое пересечение со зеброй, два видимых светофора на ближней и дальней сторонах, зрелые светлые высокие стволы с обеих сторон; слева каменная ограда и маленький сторожевой павильон со скатной красноватой крышей, справа большой красно-белый/темно-серый фасад за оградой. Затенённые края, неровный асфальт.",
+        "action": "Уточнить текущую действительность OSM1426411863 и кандидатов 793219319/1092558954; переход, реальные светофорные стойки, восток/запад расположения участка и ограда/павильон. Сравнить с недавней V59 доработкой SW, не считать исторический павильон нынешним без подтверждения."
+      },
+      "comparison": {
+        "runtime": "В этом дополнительном сыром ракурсе существует непрерывная белая зебра и продольная дорога (частичное соответствие своему референсу и результат SW V59). Деревья и тёмная ограда частично присутствуют справа, но ближайший видимый ствол низко ветвится и ряд старых высоких стволов не смыкается. Отсутствует ближний малый сторожевой павильон/каменная ограда слева и подтверждённые светофоры в видимой перспективе; кромки газона чрезмерно открыты. Историческая фигура 2020 требует современной проверки. LOW в этом кадре 1.116m tris.",
+        "confidence": "high zebra class/visible partial improvement, medium remaining details and date"
+      },
+      "sourceURL": "https://www.mapillary.com/app/?pKey=3840446879397861",
+      "previouslyVerifiedOriginalSHA256": "27e377ea54f6eac948e1bff0ca3be72a50756395eacad0e796c525f8fc43800d",
+      "runtime": {
+        "status": "PASS",
+        "visualVersion": "5.10",
+        "sha256": "c5eaf4e0890f4bcb26e3e23de7b81aa2b827566fb2e89ea583b51eac2301a6c4",
+        "size": [
+          1920,
+          1080
+        ],
+        "actualCamera": {
+          "position": [
+            -242.6592,
+            -2.733259182946677,
+            455.1295
+          ],
+          "fov": 53,
+          "yaw": -0.7338839665162613,
+          "pitch": 0
+        },
+        "eyeAboveGroundM": 1.6799999999999997,
+        "drawCalls": 1083,
+        "triangles": 1116367,
+        "activeTiles": 17,
+        "nearTiles": 11,
+        "farTiles": 6
+      }
+    },
+    {
+      "n": 4,
+      "sourceId": "134056548762426",
+      "sourceDate": "2020-03-31T02:07:32.304000Z",
+      "sourceGPS": {
+        "lat": 38.5709178265,
+        "lon": 68.7840110064
+      },
+      "sourceHeadingDeg": 215.37230047833,
+      "sourceLocalXZ": [
+        -190.7646,
+        364.3431
+      ],
+      "registration": {
+        "mode": "raw public coverage GPS, no snap",
+        "headingDeg": 215.37230047833,
+        "tileCoordinateQuantizationBoundM": 0.3301,
+        "nearestRoadId": "23350643",
+        "nearestRoadDistanceM": 3.67,
+        "nearestRoadHeadingDeviationDeg": 1.8,
+        "roadWidthEstimateM": 7,
+        "geometryRegistration": "near-road-aligned",
+        "possibleFacades": [
+          "1092558954",
+          "793219319"
+        ]
+      },
+      "alignmentLimit": "Raw public coverage GPS and heading; ~0.33m coverage position quantization plus unknown provider GPS error. 1.68m eye/pitch0/FOV53 game assumptions, never calibrated. Several source images face a building/side street orthogonally to nearest OSM road; right-angle heading mismatch is a diagnostic not a claim of exact photographed road. Weather/date/aspect/crop differ.",
+      "sourceReview": {
+        "area": "SW marked avenue",
+        "usability": "high for 2020 roadway marking/patching, season/maintenance dated.",
+        "source": "31.03.2020: двойная сплошная осевая и длинные штриховые разделители; перед камерой крупная белая комбинированная стрелка прямо/налево, справа отдельная стрелка направо, потёртая краска. Асфальт местами неоднороден и залатан. Обе стороны тесно ограждены, вдоль правой кромки очень высокие голые стволы и низкая кирпичная/каменная стенка с металлическим ограждением; впереди реальные дорожные консоли.",
+        "action": "P1 локальный рисунок дороги OSM23350643: проверить chainage стрелок, осевой и асфальтовых ремонтов по соседним кэшированным кадрам; уточнить современное состояние, низкую ограду и tall tree rows. Не рисовать устаревшие стрелы повсеместно."
+      },
+      "comparison": {
+        "runtime": "Сырая камера близко к краю улицы: серая практически однотонная полоса без видимой двойной осевой, разделительных штрихов, стрелок и характерных заплат на фото. Деревья и тёмная ограда слева присутствуют, но справа очень широкая открытая зелёная полоса с низко разветвлённой кроной, вместо зрелых высоких стволов/низкой каменной стенки и металлической ограды. В нативном кадре заметна ровная повторяющаяся плитка у правой кромки.",
+        "confidence": "high absent road mark class and canopy/curb mismatch, source road marking condition 2020 not surveyed current"
+      },
+      "sourceURL": "https://www.mapillary.com/app/?pKey=134056548762426",
+      "previouslyVerifiedOriginalSHA256": "371c26fd7b5165694dd99cb8f8b7fcd56e13723253dd8a989fa82bc149064c16",
+      "runtime": {
+        "status": "PASS",
+        "visualVersion": "5.10",
+        "sha256": "ccbd65cd22c0bb91df3aec8b255745e08d6d442f324dc84fe7db866a1db68bd6",
+        "size": [
+          1920,
+          1080
+        ],
+        "actualCamera": {
+          "position": [
+            -190.7646,
+            0.40445735705296904,
+            364.3431
+          ],
+          "fov": 53,
+          "yaw": 2.5242295462381694,
+          "pitch": 0
+        },
+        "eyeAboveGroundM": 1.68,
+        "drawCalls": 126,
+        "triangles": 385843,
+        "activeTiles": 20,
+        "nearTiles": 9,
+        "farTiles": 11
+      }
+    },
+    {
+      "n": 5,
+      "sourceId": "521789102186629",
+      "sourceDate": "2020-02-08T05:12:00.811000Z",
+      "sourceGPS": {
+        "lat": 38.5748098466,
+        "lon": 68.7822300196
+      },
+      "sourceHeadingDeg": 3.3110295089155,
+      "sourceLocalXZ": [
+        -345.9539,
+        -67.7049
+      ],
+      "registration": {
+        "mode": "raw public coverage GPS, no snap",
+        "headingDeg": 3.3110295089155,
+        "tileCoordinateQuantizationBoundM": 0.3301,
+        "nearestRoadId": "1434918384",
+        "nearestRoadDistanceM": 2.97,
+        "nearestRoadHeadingDeviationDeg": 3.2,
+        "roadWidthEstimateM": 13.4,
+        "geometryRegistration": "near-road-aligned",
+        "possibleFacades": []
+      },
+      "alignmentLimit": "Raw public coverage GPS and heading; ~0.33m coverage position quantization plus unknown provider GPS error. 1.68m eye/pitch0/FOV53 game assumptions, never calibrated. Several source images face a building/side street orthogonally to nearest OSM road; right-angle heading mismatch is a diagnostic not a claim of exact photographed road. Weather/date/aspect/crop differ.",
+      "sourceReview": {
+        "area": "W park",
+        "usability": "clear winter2020 park morphology, compare tree silhouette not leaf color.",
+        "source": "08.02.2020: широкий бульвар с двойной белой осевой, длинными штрихами и небольшими дорожными участками. Слева ритмичная аллея узких стройных конических хвойных, справа низкая зелёная окантовка/цветочный край и стройные сезонно голые стволы. На обеих сторонах высокие чёрно-золотые декоративные многоплафонные светильники с объёмными подставками, чередующиеся жёлто-тёмные бордюры. Флаг и силуэт большого купольного здания вдали.",
+        "action": "После подтверждения современными фото OSM1434918384 восстановить стили уникальных фонарей, конические хвойные посадки, низкую изгородь и реальный цвет бордюров, сохранить сезонную неоднородность отдельно от постоянной геометрии. Новое фото 2020 corroborates уже наблюдавшуюся 2019 морфологию, не новое место."
+      },
+      "comparison": {
+        "runtime": "Флаг слева частично виден, ряд деревьев, широкая дорога, тротуар и зелёная ограда реально присутствуют, полосность штрихами. В отличие от конкретной аллеи узких стройных конических хвойных и повторяющихся чёрно-золотых фонарей из двух исторических источников, кроны в основном низко разветвлённые широколиственные, ярко-зелёные и однотипные; декоративные многоплафонные фонари и жёлто-чёрные бордюры не читаются. Двойная осевая не видна. Сезон/освещение разное; проверять тип и форму, не цвет листвы зимнего снимка.",
+        "confidence": "high persistent historical morphology corroboration, medium current individual element locations"
+      },
+      "sourceURL": "https://www.mapillary.com/app/?pKey=521789102186629",
+      "previouslyVerifiedOriginalSHA256": "32f7d1ba2b2bcdc4347ff13ddc1c3ade8b9ba40dc37a816c7792f12fc7278492",
+      "runtime": {
+        "status": "PASS",
+        "visualVersion": "5.10",
+        "sha256": "d02d725496c70c78ec8d2a1b670a57d92425fdb98ae54a17f0b160fc8f34bd81",
+        "size": [
+          1920,
+          1080
+        ],
+        "actualCamera": {
+          "position": [
+            -345.9539,
+            -0.7139805623185789,
+            -67.7049
+          ],
+          "fov": 53,
+          "yaw": -0.057788366561266624,
+          "pitch": 0
+        },
+        "eyeAboveGroundM": 1.68,
+        "drawCalls": 138,
+        "triangles": 289911,
+        "activeTiles": 19,
+        "nearTiles": 9,
+        "farTiles": 10
+      }
+    },
+    {
+      "n": 6,
+      "sourceId": "2128584277448987",
+      "sourceDate": "2019-06-21T13:56:16.248000Z",
+      "sourceGPS": {
+        "lat": 38.5744575603,
+        "lon": 68.782954216
+      },
+      "sourceHeadingDeg": 90.654483562727,
+      "sourceLocalXZ": [
+        -282.847,
+        -28.5961
+      ],
+      "registration": {
+        "mode": "raw public coverage GPS, no snap",
+        "headingDeg": 90.654483562727,
+        "tileCoordinateQuantizationBoundM": 0.3301,
+        "nearestRoadId": "322290329",
+        "nearestRoadDistanceM": 1.62,
+        "nearestRoadHeadingDeviationDeg": 0.7,
+        "roadWidthEstimateM": 7,
+        "geometryRegistration": "near-road-aligned",
+        "possibleFacades": []
+      },
+      "alignmentLimit": "Raw public coverage GPS and heading; ~0.33m coverage position quantization plus unknown provider GPS error. 1.68m eye/pitch0/FOV53 game assumptions, never calibrated. Several source images face a building/side street orthogonally to nearest OSM road; right-angle heading mismatch is a diagnostic not a claim of exact photographed road. Weather/date/aspect/crop differ.",
+      "sourceReview": {
+        "area": "W central civic",
+        "usability": "clear 2019 historic decorative spiral avenue, correct direction approximate heading ∆0.7°.",
+        "source": "21.06.2019: непрерывные белые спиралевидные ажурные скульптурные конструкции на высоких стойках с золотистыми основаниями, повторяются на обеих сторонах; на зелёном краю зрелые хвойные и цветущие кусты, жёлто-чёрные бордюры, красно-бело-зелёные цветные панели на столбах. Многополосная дорога с продольными штрихами и ясной перспективой.",
+        "action": "OSM322290329: подтвердить наличие спиралей в современном источнике и точную протяжённость/шаг. Это независимый противоположно-направленный/сезонный референс к уже известному civic corridor, не считать новым объектом. Реальная геометрия стойки/орнамента, посадок и бордюра после подтверждения."
+      },
+      "comparison": {
+        "runtime": "V5.10 показывает уже имеющиеся два продольных ряда высоких декоративных стоек с золотистыми основаниями, подтверждая общую ответственность за оформление этой центральной улицы. Но нативный кадр показывает тёмно-серые прямые столбы с небольшими последовательными горизонтальными кронштейнами; настоящие белые широкие винтовые спирали на фото 2019 не моделируются. Нет жёлто-тёмной окраски кромок, красно-бело-зелёных панелей на столбах и густых конических посадок/цветочных краёв. Памятник и голубые башни просматриваются справа за открытой площадью; точный фото-FOV не калиброван, поэтому не менять их положение по отличию видимости. Источник датирован 2019, проверка современного декора обязательна перед исправлением.",
+        "confidence": "high actual form difference from clear historic source and current model specific fixtures; medium current persistence and exact placement"
+      },
+      "sourceURL": "https://www.mapillary.com/app/?pKey=2128584277448987",
+      "previouslyVerifiedOriginalSHA256": "c1e87a926d0040380aabf262b295b4c0b8efb3a1a47f3e5a5867c3635a35beef",
+      "runtime": {
+        "status": "PASS",
+        "visualVersion": "5.10",
+        "sha256": "308a60491976939807c8bc29b6537fbecf6809f66c0e8393e20fb90547aaea5a",
+        "size": [
+          1920,
+          1080
+        ],
+        "actualCamera": {
+          "position": [
+            -282.847,
+            -1.6911681108228225,
+            -28.5961
+          ],
+          "fov": 53,
+          "yaw": -1.5822192198646654,
+          "pitch": 0
+        },
+        "eyeAboveGroundM": 1.68,
+        "drawCalls": 927,
+        "triangles": 962725,
+        "activeTiles": 15,
+        "nearTiles": 9,
+        "farTiles": 6
+      }
+    },
+    {
+      "n": 7,
+      "sourceId": "304058161311923",
+      "sourceDate": "2019-11-23T07:28:28.447000Z",
+      "sourceGPS": {
+        "lat": 38.5785968145,
+        "lon": 68.7850248814
+      },
+      "sourceHeadingDeg": 82.342834614003,
+      "sourceLocalXZ": [
+        -102.3974,
+        -488.0797
+      ],
+      "registration": {
+        "mode": "raw public coverage GPS, no snap",
+        "headingDeg": 82.342834614003,
+        "tileCoordinateQuantizationBoundM": 0.3301,
+        "nearestRoadId": "1234204047",
+        "nearestRoadDistanceM": 9.57,
+        "nearestRoadHeadingDeviationDeg": 0.8,
+        "roadWidthEstimateM": 4.5,
+        "geometryRegistration": "near-road-aligned",
+        "possibleFacades": [
+          "538944910",
+          "538944911"
+        ]
+      },
+      "alignmentLimit": "Raw public coverage GPS and heading; ~0.33m coverage position quantization plus unknown provider GPS error. 1.68m eye/pitch0/FOV53 game assumptions, never calibrated. Several source images face a building/side street orthogonally to nearest OSM road; right-angle heading mismatch is a diagnostic not a claim of exact photographed road. Weather/date/aspect/crop differ.",
+      "sourceReview": {
+        "area": "W-central historic arterial",
+        "usability": "usable 2019 hazy/overcast, raw GPS road distance9.57m; off-road diagnostic likely.",
+        "source": "23.11.2019: широкая улица с двойной линией и рядом парковок, слева близкая высокая светло-розово/бежёвая современная стена с глубокой вертикальной архитектурой; справа плотный взрослый древесный ряд и зелёный край тёмной ограды. Поперечная дорожная консоль вдалеке и жёлто-тёмные бордюры.",
+        "action": "Проверить OSM1234204047/кандидатов 538944910,538944911 по современным изображениям, отдельно road-aligned pose при обоснованном смещении. Уточнить фасадную детализацию, зрелую кромку и разметку; не предполагать сохранность рекламы/парковок 2019."
+      },
+      "comparison": {
+        "runtime": "Реальная сырая позиция XZ сохраняется, но из-за road offset9.57m игровой кадр на большой открытой бежёвой/мощёной площадке сбоку, а не в ряду движущегося транспорта на исходном фото. Слева высокие объёмы с тёмно-голубой стандартной сеткой вместо узнаваемого светло-тёплого фасада с индивидуальными вертикальными полями; справа редкие низкие посадки вместо длинного зрелого ряда. Видно простое низкое ограждение в кадре; дорожная линия рядом не сопоставима по ширине/разметке из-за разницы позиции. Исторический снимок 2019 не доказательство сегодняшнего фасада.",
+        "confidence": "high visible source/building and vegetation type gap; low exact road alignment and current architecture until newer reference"
+      },
+      "sourceURL": "https://www.mapillary.com/app/?pKey=304058161311923",
+      "previouslyVerifiedOriginalSHA256": "c7aa1a2bc788e9c6eb7a4483b88d3627af79d380bcd32fcc4ebb2c5bf295e692",
+      "runtime": {
+        "status": "PASS",
+        "visualVersion": "5.10",
+        "sha256": "e64dd5264bd4473584a532094365ade71852cf14c3dc7563484a9df641054d04",
+        "size": [
+          1920,
+          1080
+        ],
+        "actualCamera": {
+          "position": [
+            -102.3974,
+            9.881042535349112,
+            -488.0797
+          ],
+          "fov": 53,
+          "yaw": -1.4371535794395063,
+          "pitch": 0
+        },
+        "eyeAboveGroundM": 1.6799999999999997,
+        "drawCalls": 192,
+        "triangles": 408047,
+        "activeTiles": 21,
+        "nearTiles": 10,
+        "farTiles": 11
+      }
+    }
+  ],
+  "sourceObservations": [
+    {
+      "sourceId": "540690861745160",
+      "sourceDate": "2024-09-22T03:05:13.517000Z",
+      "provider": "Mapillary",
+      "sourceGPS": {
+        "lat": 38.5656498429,
+        "lon": 68.7845903635
+      },
+      "sourceHeadingDeg": 170.908390227087,
+      "sourceLocalXZ": [
+        -140.2855,
+        949.1285
+      ],
+      "geographicContext": {
+        "mode": "raw public coverage GPS, no snap",
+        "headingDeg": 170.908390227087,
+        "tileCoordinateQuantizationBoundM": 0.3302,
+        "nearestRoadId": "26325083",
+        "nearestRoadDistanceM": 0.41,
+        "nearestRoadHeadingDeviationDeg": 80.5,
+        "roadWidthEstimateM": 13.4,
+        "geometryRegistration": "review-georegistration",
+        "possibleFacades": [
+          "898415395",
+          "ms/eeb3fc7317c5f82f",
+          "947187422",
+          "671984944",
+          "104473458"
+        ]
+      },
+      "alignmentLimit": "Raw public coverage GPS and heading; ~0.33m coverage position quantization plus unknown provider GPS error. 1.68m eye/pitch0/FOV53 game assumptions, never calibrated. Several source images face a building/side street orthogonally to nearest OSM road; right-angle heading mismatch is a diagnostic not a claim of exact photographed road. Weather/date/aspect/crop differ.",
+      "review": {
+        "area": "S old residential",
+        "usability": "good historical2024 urban mass, silhouettes, crossing; upper-left holder and lower hood. Heading nearest-road ∆80.5°, at/near crossing, directional diagnostic.",
+        "source": "22.09.2024: тёплая охристо-бежевая низко-/среднеэтажная жилая застройка слева и справа, тёмно-красный цоколь, окна в глубоких вертикальных обрамлениях. С обеих сторон очень высокие взрослые стволы и кроны с осенней неоднородностью. Правый край — газон, светлый бордюр и пешеходный знак/сигнал; на полотне полосы зебры, флаговые полотнища на тонких опорах.",
+        "action": "Проверить фактическую ось пересечения OSM26325083 и кандидаты 898415395/ms/eeb3fc7317c5f82f/947187422/671984944/104473458 по соседним кадрам; низкие старые фасады, цвет цоколя, кроны, реальный переход. Если направление не то, отдельный explicitly aligned контроль без изменения raw GPS."
+      },
+      "sourceURL": "https://www.mapillary.com/app/?pKey=540690861745160",
+      "verifiedOriginalSHA256FromCheckpoint": "87a863d03168e88a17542401c6bac4297db092df682e457250ac1ca2eeb53e3a",
+      "applicationPairAvailableInSeparateAudit": true
+    },
+    {
+      "sourceId": "886321419615285",
+      "sourceDate": "2024-09-22T03:04:37.520000Z",
+      "provider": "Mapillary",
+      "sourceGPS": {
+        "lat": 38.5685313436,
+        "lon": 68.7851053476
+      },
+      "sourceHeadingDeg": 237.29196809919628,
+      "sourceLocalXZ": [
+        -95.399,
+        629.2618
+      ],
+      "geographicContext": {
+        "mode": "raw public coverage GPS, no snap",
+        "headingDeg": 237.29196809919628,
+        "tileCoordinateQuantizationBoundM": 0.3301,
+        "nearestRoadId": "1409955238",
+        "nearestRoadDistanceM": 2.66,
+        "nearestRoadHeadingDeviationDeg": 83.5,
+        "roadWidthEstimateM": 4.5,
+        "geometryRegistration": "review-georegistration",
+        "possibleFacades": [
+          "1076018838",
+          "1069594526",
+          "1069594527",
+          "1069594525"
+        ]
+      },
+      "alignmentLimit": "Raw public coverage GPS and heading; ~0.33m coverage position quantization plus unknown provider GPS error. 1.68m eye/pitch0/FOV53 game assumptions, never calibrated. Several source images face a building/side street orthogonally to nearest OSM road; right-angle heading mismatch is a diagnostic not a claim of exact photographed road. Weather/date/aspect/crop differ.",
+      "review": {
+        "area": "SW central retail approach",
+        "usability": "useful 2024 silhouettes/lower frontage, dark exposure, nearest mapped line ∆83.5° suggests side/adjacent road diagnostic.",
+        "source": "22.09.2024: тесная перспектива между высокими жилыми башнями, слева бежевый корпус с очень выраженным вертикальным стеклянным поясом и выпуклыми основаниями, справа тёмное высокое жилое здание с разными кондиционерами/окнами и длинным остеклённым торговым уровнем. Справа близкий ряд высоких деревьев, парковки; впереди светлая высокая архитектура.",
+        "action": "Проверить направленность проезда OSM1409955238 и соседние 1076018838/1069594526/1069594527/1069594525; индивидуальные вертикальные фасадные поля/торговый подиум, mature canopy и узкий curb edge. Не присваивать сторону по nearest line с ∆83.5°."
+      },
+      "sourceURL": "https://www.mapillary.com/app/?pKey=886321419615285",
+      "verifiedOriginalSHA256FromCheckpoint": "4a699a31f124790bed5d2f17f80d479140747874b78d9f7809cad50ade10ffad",
+      "applicationPairAvailableInSeparateAudit": true
+    },
+    {
+      "sourceId": "3840446879397861",
+      "sourceDate": "2020-03-02T09:23:18.867000Z",
+      "provider": "Mapillary",
+      "sourceGPS": {
+        "lat": 38.5700999722,
+        "lon": 68.783415556
+      },
+      "sourceHeadingDeg": 42.048453933702,
+      "sourceLocalXZ": [
+        -242.6592,
+        455.1295
+      ],
+      "geographicContext": {
+        "mode": "raw public coverage GPS, no snap",
+        "headingDeg": 42.048453933702,
+        "tileCoordinateQuantizationBoundM": 0.3301,
+        "nearestRoadId": "1426411863",
+        "nearestRoadDistanceM": 3.11,
+        "nearestRoadHeadingDeviationDeg": 9.1,
+        "roadWidthEstimateM": 13.4,
+        "geometryRegistration": "near-road-aligned",
+        "possibleFacades": [
+          "793219319",
+          "1092558954"
+        ]
+      },
+      "alignmentLimit": "Raw public coverage GPS and heading; ~0.33m coverage position quantization plus unknown provider GPS error. 1.68m eye/pitch0/FOV53 game assumptions, never calibrated. Several source images face a building/side street orthogonally to nearest OSM road; right-angle heading mismatch is a diagnostic not a claim of exact photographed road. Weather/date/aspect/crop differ.",
+      "review": {
+        "area": "SW crossing",
+        "usability": "high for static marked crossing and street equipment, winter/early spring2020; tree trunks visible.",
+        "source": "02.03.2020: широкое пересечение со зеброй, два видимых светофора на ближней и дальней сторонах, зрелые светлые высокие стволы с обеих сторон; слева каменная ограда и маленький сторожевой павильон со скатной красноватой крышей, справа большой красно-белый/темно-серый фасад за оградой. Затенённые края, неровный асфальт.",
+        "action": "Уточнить текущую действительность OSM1426411863 и кандидатов 793219319/1092558954; переход, реальные светофорные стойки, восток/запад расположения участка и ограда/павильон. Сравнить с недавней V59 доработкой SW, не считать исторический павильон нынешним без подтверждения."
+      },
+      "sourceURL": "https://www.mapillary.com/app/?pKey=3840446879397861",
+      "verifiedOriginalSHA256FromCheckpoint": "27e377ea54f6eac948e1bff0ca3be72a50756395eacad0e796c525f8fc43800d",
+      "applicationPairAvailableInSeparateAudit": true
+    },
+    {
+      "sourceId": "134056548762426",
+      "sourceDate": "2020-03-31T02:07:32.304000Z",
+      "provider": "Mapillary",
+      "sourceGPS": {
+        "lat": 38.5709178265,
+        "lon": 68.7840110064
+      },
+      "sourceHeadingDeg": 215.37230047833,
+      "sourceLocalXZ": [
+        -190.7646,
+        364.3431
+      ],
+      "geographicContext": {
+        "mode": "raw public coverage GPS, no snap",
+        "headingDeg": 215.37230047833,
+        "tileCoordinateQuantizationBoundM": 0.3301,
+        "nearestRoadId": "23350643",
+        "nearestRoadDistanceM": 3.67,
+        "nearestRoadHeadingDeviationDeg": 1.8,
+        "roadWidthEstimateM": 7,
+        "geometryRegistration": "near-road-aligned",
+        "possibleFacades": [
+          "1092558954",
+          "793219319"
+        ]
+      },
+      "alignmentLimit": "Raw public coverage GPS and heading; ~0.33m coverage position quantization plus unknown provider GPS error. 1.68m eye/pitch0/FOV53 game assumptions, never calibrated. Several source images face a building/side street orthogonally to nearest OSM road; right-angle heading mismatch is a diagnostic not a claim of exact photographed road. Weather/date/aspect/crop differ.",
+      "review": {
+        "area": "SW marked avenue",
+        "usability": "high for 2020 roadway marking/patching, season/maintenance dated.",
+        "source": "31.03.2020: двойная сплошная осевая и длинные штриховые разделители; перед камерой крупная белая комбинированная стрелка прямо/налево, справа отдельная стрелка направо, потёртая краска. Асфальт местами неоднороден и залатан. Обе стороны тесно ограждены, вдоль правой кромки очень высокие голые стволы и низкая кирпичная/каменная стенка с металлическим ограждением; впереди реальные дорожные консоли.",
+        "action": "P1 локальный рисунок дороги OSM23350643: проверить chainage стрелок, осевой и асфальтовых ремонтов по соседним кэшированным кадрам; уточнить современное состояние, низкую ограду и tall tree rows. Не рисовать устаревшие стрелы повсеместно."
+      },
+      "sourceURL": "https://www.mapillary.com/app/?pKey=134056548762426",
+      "verifiedOriginalSHA256FromCheckpoint": "371c26fd7b5165694dd99cb8f8b7fcd56e13723253dd8a989fa82bc149064c16",
+      "applicationPairAvailableInSeparateAudit": true
+    },
+    {
+      "sourceId": "521789102186629",
+      "sourceDate": "2020-02-08T05:12:00.811000Z",
+      "provider": "Mapillary",
+      "sourceGPS": {
+        "lat": 38.5748098466,
+        "lon": 68.7822300196
+      },
+      "sourceHeadingDeg": 3.3110295089155,
+      "sourceLocalXZ": [
+        -345.9539,
+        -67.7049
+      ],
+      "geographicContext": {
+        "mode": "raw public coverage GPS, no snap",
+        "headingDeg": 3.3110295089155,
+        "tileCoordinateQuantizationBoundM": 0.3301,
+        "nearestRoadId": "1434918384",
+        "nearestRoadDistanceM": 2.97,
+        "nearestRoadHeadingDeviationDeg": 3.2,
+        "roadWidthEstimateM": 13.4,
+        "geometryRegistration": "near-road-aligned",
+        "possibleFacades": []
+      },
+      "alignmentLimit": "Raw public coverage GPS and heading; ~0.33m coverage position quantization plus unknown provider GPS error. 1.68m eye/pitch0/FOV53 game assumptions, never calibrated. Several source images face a building/side street orthogonally to nearest OSM road; right-angle heading mismatch is a diagnostic not a claim of exact photographed road. Weather/date/aspect/crop differ.",
+      "review": {
+        "area": "W park",
+        "usability": "clear winter2020 park morphology, compare tree silhouette not leaf color.",
+        "source": "08.02.2020: широкий бульвар с двойной белой осевой, длинными штрихами и небольшими дорожными участками. Слева ритмичная аллея узких стройных конических хвойных, справа низкая зелёная окантовка/цветочный край и стройные сезонно голые стволы. На обеих сторонах высокие чёрно-золотые декоративные многоплафонные светильники с объёмными подставками, чередующиеся жёлто-тёмные бордюры. Флаг и силуэт большого купольного здания вдали.",
+        "action": "После подтверждения современными фото OSM1434918384 восстановить стили уникальных фонарей, конические хвойные посадки, низкую изгородь и реальный цвет бордюров, сохранить сезонную неоднородность отдельно от постоянной геометрии. Новое фото 2020 corroborates уже наблюдавшуюся 2019 морфологию, не новое место."
+      },
+      "sourceURL": "https://www.mapillary.com/app/?pKey=521789102186629",
+      "verifiedOriginalSHA256FromCheckpoint": "32f7d1ba2b2bcdc4347ff13ddc1c3ade8b9ba40dc37a816c7792f12fc7278492",
+      "applicationPairAvailableInSeparateAudit": true
+    },
+    {
+      "sourceId": "2128584277448987",
+      "sourceDate": "2019-06-21T13:56:16.248000Z",
+      "provider": "Mapillary",
+      "sourceGPS": {
+        "lat": 38.5744575603,
+        "lon": 68.782954216
+      },
+      "sourceHeadingDeg": 90.654483562727,
+      "sourceLocalXZ": [
+        -282.847,
+        -28.5961
+      ],
+      "geographicContext": {
+        "mode": "raw public coverage GPS, no snap",
+        "headingDeg": 90.654483562727,
+        "tileCoordinateQuantizationBoundM": 0.3301,
+        "nearestRoadId": "322290329",
+        "nearestRoadDistanceM": 1.62,
+        "nearestRoadHeadingDeviationDeg": 0.7,
+        "roadWidthEstimateM": 7,
+        "geometryRegistration": "near-road-aligned",
+        "possibleFacades": []
+      },
+      "alignmentLimit": "Raw public coverage GPS and heading; ~0.33m coverage position quantization plus unknown provider GPS error. 1.68m eye/pitch0/FOV53 game assumptions, never calibrated. Several source images face a building/side street orthogonally to nearest OSM road; right-angle heading mismatch is a diagnostic not a claim of exact photographed road. Weather/date/aspect/crop differ.",
+      "review": {
+        "area": "W central civic",
+        "usability": "clear 2019 historic decorative spiral avenue, correct direction approximate heading ∆0.7°.",
+        "source": "21.06.2019: непрерывные белые спиралевидные ажурные скульптурные конструкции на высоких стойках с золотистыми основаниями, повторяются на обеих сторонах; на зелёном краю зрелые хвойные и цветущие кусты, жёлто-чёрные бордюры, красно-бело-зелёные цветные панели на столбах. Многополосная дорога с продольными штрихами и ясной перспективой.",
+        "action": "OSM322290329: подтвердить наличие спиралей в современном источнике и точную протяжённость/шаг. Это независимый противоположно-направленный/сезонный референс к уже известному civic corridor, не считать новым объектом. Реальная геометрия стойки/орнамента, посадок и бордюра после подтверждения."
+      },
+      "sourceURL": "https://www.mapillary.com/app/?pKey=2128584277448987",
+      "verifiedOriginalSHA256FromCheckpoint": "c1e87a926d0040380aabf262b295b4c0b8efb3a1a47f3e5a5867c3635a35beef",
+      "applicationPairAvailableInSeparateAudit": true
+    },
+    {
+      "sourceId": "304058161311923",
+      "sourceDate": "2019-11-23T07:28:28.447000Z",
+      "provider": "Mapillary",
+      "sourceGPS": {
+        "lat": 38.5785968145,
+        "lon": 68.7850248814
+      },
+      "sourceHeadingDeg": 82.342834614003,
+      "sourceLocalXZ": [
+        -102.3974,
+        -488.0797
+      ],
+      "geographicContext": {
+        "mode": "raw public coverage GPS, no snap",
+        "headingDeg": 82.342834614003,
+        "tileCoordinateQuantizationBoundM": 0.3301,
+        "nearestRoadId": "1234204047",
+        "nearestRoadDistanceM": 9.57,
+        "nearestRoadHeadingDeviationDeg": 0.8,
+        "roadWidthEstimateM": 4.5,
+        "geometryRegistration": "near-road-aligned",
+        "possibleFacades": [
+          "538944910",
+          "538944911"
+        ]
+      },
+      "alignmentLimit": "Raw public coverage GPS and heading; ~0.33m coverage position quantization plus unknown provider GPS error. 1.68m eye/pitch0/FOV53 game assumptions, never calibrated. Several source images face a building/side street orthogonally to nearest OSM road; right-angle heading mismatch is a diagnostic not a claim of exact photographed road. Weather/date/aspect/crop differ.",
+      "review": {
+        "area": "W-central historic arterial",
+        "usability": "usable 2019 hazy/overcast, raw GPS road distance9.57m; off-road diagnostic likely.",
+        "source": "23.11.2019: широкая улица с двойной линией и рядом парковок, слева близкая высокая светло-розово/бежёвая современная стена с глубокой вертикальной архитектурой; справа плотный взрослый древесный ряд и зелёный край тёмной ограды. Поперечная дорожная консоль вдалеке и жёлто-тёмные бордюры.",
+        "action": "Проверить OSM1234204047/кандидатов 538944910,538944911 по современным изображениям, отдельно road-aligned pose при обоснованном смещении. Уточнить фасадную детализацию, зрелую кромку и разметку; не предполагать сохранность рекламы/парковок 2019."
+      },
+      "sourceURL": "https://www.mapillary.com/app/?pKey=304058161311923",
+      "verifiedOriginalSHA256FromCheckpoint": "c7aa1a2bc788e9c6eb7a4483b88d3627af79d380bcd32fcc4ebb2c5bf295e692",
+      "applicationPairAvailableInSeparateAudit": true
+    },
+    {
+      "sourceId": "1614004448800982",
+      "sourceDate": "2019-11-20T08:37:19.798000Z",
+      "provider": "Mapillary",
+      "sourceGPS": {
+        "lat": 38.5785800399,
+        "lon": 68.7856042385
+      },
+      "sourceHeadingDeg": 265.15476478858,
+      "sourceLocalXZ": [
+        -51.9134,
+        -486.2171
+      ],
+      "geographicContext": {
+        "mode": "raw public coverage GPS, no snap",
+        "headingDeg": 265.15476478858,
+        "tileCoordinateQuantizationBoundM": 0.3301,
+        "nearestRoadId": "709535954",
+        "nearestRoadDistanceM": 4.21,
+        "nearestRoadHeadingDeviationDeg": 3.2,
+        "roadWidthEstimateM": 13.4,
+        "geometryRegistration": "near-road-aligned",
+        "possibleFacades": [
+          "1288904135",
+          "528409619"
+        ]
+      },
+      "alignmentLimit": "Raw public coverage GPS and heading; ~0.33m coverage position quantization plus unknown provider GPS error. 1.68m eye/pitch0/FOV53 game assumptions, never calibrated. Several source images face a building/side street orthogonally to nearest OSM road; right-angle heading mismatch is a diagnostic not a claim of exact photographed road. Weather/date/aspect/crop differ.",
+      "review": {
+        "area": "W-central historic tower avenue",
+        "usability": "clear building silhouette and landscape, 2019 cloudy historic reference, not modern survey.",
+        "source": "20.11.2019: слева протяжённый тёмный зрелый ряд деревьев, справа высокая светлая угловая башня с округлённым/куполообразным завершением и глубокими вертикальными оконными рёбрами, рядом длинный светлый корпус с рядами выступающих балконов/лоджий и входом. Зелёная формованная крона/тротуар, знак парковки, разделительная осевая.",
+        "action": "OSM709535954: проверить узнаваемые архитектурные силуэты среди 1288904135/528409619, существование и вид 2026. Не выдумывать название гостиницы. Если подтвердится, моделировать верхнее округлённое завершение, объём лоджий и коммерческий/общественный вход, контур озеленения."
+      },
+      "sourceURL": "https://www.mapillary.com/app/?pKey=1614004448800982",
+      "verifiedOriginalSHA256FromCheckpoint": "97446d052e0e5cb19d5dd18ddb148d9edc44d2416622455a43e6c38a8bbf959b",
+      "applicationPairAvailableInSeparateAudit": false
+    },
+    {
+      "sourceId": "769568467091711",
+      "sourceDate": "2020-03-02T09:24:03.744000Z",
+      "provider": "Mapillary",
+      "sourceGPS": {
+        "lat": 38.5719831202,
+        "lon": 68.7850624323
+      },
+      "sourceHeadingDeg": 37.960052311325,
+      "sourceLocalXZ": [
+        -99.1343,
+        246.0893
+      ],
+      "geographicContext": {
+        "mode": "raw public coverage GPS, no snap",
+        "headingDeg": 37.960052311325,
+        "tileCoordinateQuantizationBoundM": 0.3301,
+        "nearestRoadId": "486285849",
+        "nearestRoadDistanceM": 7.23,
+        "nearestRoadHeadingDeviationDeg": 87.6,
+        "roadWidthEstimateM": 4.5,
+        "geometryRegistration": "review-georegistration",
+        "possibleFacades": [
+          "793219316",
+          "1375050314",
+          "1585898371"
+        ]
+      },
+      "alignmentLimit": "Raw public coverage GPS and heading; ~0.33m coverage position quantization plus unknown provider GPS error. 1.68m eye/pitch0/FOV53 game assumptions, never calibrated. Several source images face a building/side street orthogonally to nearest OSM road; right-angle heading mismatch is a diagnostic not a claim of exact photographed road. Weather/date/aspect/crop differ.",
+      "review": {
+        "area": "W-core older park street",
+        "usability": "useful winter2020 facade/trunks; raw nearest line ∆87.6° and road distance7.23m, directional diagnostic; actual view along other street line likely.",
+        "source": "02.03.2020: продольная улица с двойной белой осевой, очень высокие сезонно голые стволы по сторонам, тонкие фонари. Справа светлая выразительная архитектурная стенка с фасадными арочными проёмами/объёмным орнаментом за декоративной тёмной оградой и хвойными; слева низкая ограда, деревья и дорожная кромка.",
+        "action": "Идентифицировать фактическое направление относительно OSM486285849 и соседних 793219316/1375050314/1585898371; уточнить здание и ограду по другим ракурсам. Не считать 87.6° совпадением дороги; сохранять raw GPS и явно описать фото-ориентированную альтернативу если подтверждена."
+      },
+      "sourceURL": "https://www.mapillary.com/app/?pKey=769568467091711",
+      "verifiedOriginalSHA256FromCheckpoint": "bd9bd44dac52327fe73b8f176608e7d45b88a3383a671f6e232a6d7a1093b8a6",
+      "applicationPairAvailableInSeparateAudit": false
+    },
+    {
+      "sourceId": "528010825027373",
+      "sourceDate": "2020-07-24T09:06:17.102000Z",
+      "provider": "Mapillary",
+      "sourceGPS": {
+        "lat": 38.5702845145,
+        "lon": 68.7836837769
+      },
+      "sourceHeadingDeg": 142.04866681227,
+      "sourceLocalXZ": [
+        -219.2836,
+        434.6446
+      ],
+      "geographicContext": {
+        "mode": "raw public coverage GPS, no snap",
+        "headingDeg": 142.04866681227,
+        "tileCoordinateQuantizationBoundM": 0.3301,
+        "nearestRoadId": "26325500",
+        "nearestRoadDistanceM": 1.99,
+        "nearestRoadHeadingDeviationDeg": 18.1,
+        "roadWidthEstimateM": 6,
+        "geometryRegistration": "near-road-aligned",
+        "possibleFacades": [
+          "1076018841",
+          "1190900681",
+          "793219319"
+        ]
+      },
+      "alignmentLimit": "Raw public coverage GPS and heading; ~0.33m coverage position quantization plus unknown provider GPS error. 1.68m eye/pitch0/FOV53 game assumptions, never calibrated. Several source images face a building/side street orthogonally to nearest OSM road; right-angle heading mismatch is a diagnostic not a claim of exact photographed road. Weather/date/aspect/crop differ.",
+      "review": {
+        "area": "SW local green verge",
+        "usability": "clear historical2020 canopy and small yellow structure, relevant localized comparison after SW correction.",
+        "source": "24.07.2020: узкая местная улица с сильной пятнистой тенью от очень высоких взрослых стволов, справа густые низкие и средние кусты на травяной полосе, частично закрывающие маленький жёлтый низкий корпус. Хорошо виден знак запрета остановки на тонкой стойке; слева парковка, зрелые деревья и неглубокий тротуар. Широкая крона практически сомкнута над улицей.",
+        "action": "OSM26325500, возможные 1076018841/1190900681/793219319. Проверить как новые V59 SW изменения выглядят в другом сыром ракурсе, отдельно подтвердить текущую низкую постройку, кусты и положение знака. Не расширять существующий SW патч вслепую."
+      },
+      "sourceURL": "https://www.mapillary.com/app/?pKey=528010825027373",
+      "verifiedOriginalSHA256FromCheckpoint": "b53811ccc87ff5aa97bad5ff04f033423dc8b01927264190f30de76a8bf45953",
+      "applicationPairAvailableInSeparateAudit": false
+    },
+    {
+      "sourceId": "830004835881462",
+      "sourceDate": "2024-09-22T03:59:02.465000Z",
+      "provider": "Mapillary",
+      "sourceGPS": {
+        "lat": 38.5688584936,
+        "lon": 68.7861514091
+      },
+      "sourceHeadingDeg": 149.61578441956743,
+      "sourceLocalXZ": [
+        -4.2347,
+        592.9463
+      ],
+      "geographicContext": {
+        "mode": "raw public coverage GPS, no snap",
+        "headingDeg": 149.61578441956743,
+        "tileCoordinateQuantizationBoundM": 0.3301,
+        "nearestRoadId": "27390261",
+        "nearestRoadDistanceM": 0.12,
+        "nearestRoadHeadingDeviationDeg": 11.8,
+        "roadWidthEstimateM": 6,
+        "geometryRegistration": "near-road-aligned",
+        "possibleFacades": [
+          "1076253920",
+          "1069594520",
+          "1069594523",
+          "1076253921",
+          "1069594524"
+        ]
+      },
+      "alignmentLimit": "Raw public coverage GPS and heading; ~0.33m coverage position quantization plus unknown provider GPS error. 1.68m eye/pitch0/FOV53 game assumptions, never calibrated. Several source images face a building/side street orthogonally to nearest OSM road; right-angle heading mismatch is a diagnostic not a claim of exact photographed road. Weather/date/aspect/crop differ.",
+      "review": {
+        "area": "S high-rise court",
+        "usability": "strong 2024 close urban surface, camera raw nearest0.12m/heading∆11.8°; clear tactile asphalt evidence.",
+        "source": "22.09.2024: тесный проезд между высокими жилыми стенами. Слева кирпичный тёплый нижний ряд больших глубоких арочных проёмов и массивный светлый верхний фасад; справа длинная настоящая коммерческая галерея с витринами и аркадными/колонными входами. Красный светофор у переднего угла. Критично: неоднородная грубая серая брусчатка/асфальтовая поверхность с глубокими продольными следами ремонта, микрорельефом, металлическим круглым люком и мелкой крошкой.",
+        "action": "P1 OSM27390261; подтвердить соответствующие объёмы 1076253920/1069594520/1069594523/1076253921/1069594524. Адресно реконструировать глубокую терракотовую аркаду, коммерческий фронт и повреждённое полотно с люком/стыками. Это сильный близкий референс для модуля ground realism, сравнению по фото 2024."
+      },
+      "sourceURL": "https://www.mapillary.com/app/?pKey=830004835881462",
+      "verifiedOriginalSHA256FromCheckpoint": "13f1761dda5ca6b10b24428de0ae71a460d450ccde72e9b441b22497ad7acd0a",
+      "applicationPairAvailableInSeparateAudit": false
+    },
+    {
+      "sourceId": "1379176875797089",
+      "sourceDate": "2020-09-11T07:23:44.516000Z",
+      "provider": "Mapillary",
+      "sourceGPS": {
+        "lat": 38.5677512107,
+        "lon": 68.7838286161
+      },
+      "sourceHeadingDeg": 0.34420450700071,
+      "sourceLocalXZ": [
+        -206.6685,
+        715.8601
+      ],
+      "geographicContext": {
+        "mode": "raw public coverage GPS, no snap",
+        "headingDeg": 0.34420450700071,
+        "tileCoordinateQuantizationBoundM": 0.3302,
+        "nearestRoadId": "1426378553",
+        "nearestRoadDistanceM": 3.87,
+        "nearestRoadHeadingDeviationDeg": 73.3,
+        "roadWidthEstimateM": 7,
+        "geometryRegistration": "review-georegistration",
+        "possibleFacades": [
+          "1076018840",
+          "1076018838",
+          "1076018839",
+          "ms/4083562ff46e5fee",
+          "672846777"
+        ]
+      },
+      "alignmentLimit": "Raw public coverage GPS and heading; ~0.33m coverage position quantization plus unknown provider GPS error. 1.68m eye/pitch0/FOV53 game assumptions, never calibrated. Several source images face a building/side street orthogonally to nearest OSM road; right-angle heading mismatch is a diagnostic not a claim of exact photographed road. Weather/date/aspect/crop differ.",
+      "review": {
+        "area": "SW street corner",
+        "usability": "good historical2020 commercial building and tree shadow; nearest heading ∆73.3° means intersection approach/side street diagnostic.",
+        "source": "11.09.2020: справа высокая охристая жилая стена над округляющимся торговым фронтом, широкий красно-белый карниз/полоса, открытые витрины, выступающие навесы над парковочно-пешеходным краем. Два очень близких высоких ствола, тень и плотная зелень вдоль всей улицы; поперечный тонкий дорожный светильник/консоль сверху.",
+        "action": "По OSM1426378553 и кандидатам 1076018840/1076018838/1076018839/ms/4083562ff46e5fee/672846777 уточнить верную сторону и геометрию углового цоколя по свежим фото. Не копировать вывеску бренда и не утверждать 2020 рекламу постоянной. Зелёный/пешеходный край, подий и навес по подтверждению."
+      },
+      "sourceURL": "https://www.mapillary.com/app/?pKey=1379176875797089",
+      "verifiedOriginalSHA256FromCheckpoint": "18e41cd95fe9f14203682c5770e3c9f4a05c354e421184fe4e4137ea412ebd25",
+      "applicationPairAvailableInSeparateAudit": false
+    },
+    {
+      "sourceId": "475066297055265",
+      "sourceDate": "2020-09-11T07:22:06.464000Z",
+      "provider": "Mapillary",
+      "sourceGPS": {
+        "lat": 38.5661112263,
+        "lon": 68.7843972445
+      },
+      "sourceHeadingDeg": 339.96756198946,
+      "sourceLocalXZ": [
+        -157.1155,
+        897.9113
+      ],
+      "geographicContext": {
+        "mode": "raw public coverage GPS, no snap",
+        "headingDeg": 339.96756198946,
+        "tileCoordinateQuantizationBoundM": 0.3302,
+        "nearestRoadId": "23350630",
+        "nearestRoadDistanceM": 3.24,
+        "nearestRoadHeadingDeviationDeg": 4,
+        "roadWidthEstimateM": 13.4,
+        "geometryRegistration": "near-road-aligned",
+        "possibleFacades": [
+          "898415397",
+          "1069599831",
+          "ms/1e3aecd4077b2774",
+          "ms/6753b6c853f57f59",
+          "1375050331"
+        ]
+      },
+      "alignmentLimit": "Raw public coverage GPS and heading; ~0.33m coverage position quantization plus unknown provider GPS error. 1.68m eye/pitch0/FOV53 game assumptions, never calibrated. Several source images face a building/side street orthogonally to nearest OSM road; right-angle heading mismatch is a diagnostic not a claim of exact photographed road. Weather/date/aspect/crop differ.",
+      "review": {
+        "area": "S construction edge",
+        "usability": "good historic2020 street/trees and lower geometry; site under construction (do not assume same in present day).",
+        "source": "11.09.2020: обычная жилая улица, парковки по обе стороны, взрослые стволы с довольно высоким просветом. Справа строящийся многоэтажный каркас и временная зелёная строительная перегородка, слева невысокая остановочная/торговая конструкция с синей крышей и зеленью. Видимые тонкие Y/двойные фонари и воздушные линии. Полотно неоднородное старое.",
+        "action": "OSM23350630, кандидаты 898415397/1069599831/ms/1e3aecd4077b2774/ms/6753b6c853f57f59/1375050331: проверить, как изменилось строительство к 2024–26; не закреплять временную перегородку. Подтвердить существующую остановку, взрослые деревья, реальный тротуар и дорожное освещение."
+      },
+      "sourceURL": "https://www.mapillary.com/app/?pKey=475066297055265",
+      "verifiedOriginalSHA256FromCheckpoint": "afafd11afcd61039e33dbfba271d25c0eb3e737c750b2051bb2eaee4eddf6b80",
+      "applicationPairAvailableInSeparateAudit": false
+    },
+    {
+      "sourceId": "138779358294568",
+      "sourceDate": "2019-11-02T10:46:24.463000Z",
+      "provider": "Mapillary",
+      "sourceGPS": {
+        "lat": 38.56497454,
+        "lon": 68.7847995758
+      },
+      "sourceHeadingDeg": 348.86923863754,
+      "sourceLocalXZ": [
+        -122.0531,
+        1024.0923
+      ],
+      "geographicContext": {
+        "mode": "raw public coverage GPS, no snap",
+        "headingDeg": 348.86923863754,
+        "tileCoordinateQuantizationBoundM": 0.3302,
+        "nearestRoadId": "1426347983",
+        "nearestRoadDistanceM": 2.19,
+        "nearestRoadHeadingDeviationDeg": 4.8,
+        "roadWidthEstimateM": 13.4,
+        "geometryRegistration": "near-road-aligned",
+        "possibleFacades": [
+          "898415395",
+          "ms/eeb3fc7317c5f82f"
+        ]
+      },
+      "alignmentLimit": "Raw public coverage GPS and heading; ~0.33m coverage position quantization plus unknown provider GPS error. 1.68m eye/pitch0/FOV53 game assumptions, never calibrated. Several source images face a building/side street orthogonally to nearest OSM road; right-angle heading mismatch is a diagnostic not a claim of exact photographed road. Weather/date/aspect/crop differ.",
+      "review": {
+        "area": "S older apartment row",
+        "usability": "good historical2019 low-rise and mature trees; edge z1024 near AOI may truncate distant context.",
+        "source": "02.11.2019: узкая городская улица с охристо-жёлтым трёх-/четырёхэтажным жилым корпусом справа, ярко выраженным низким красным цоколем, белыми рамами и AC, отдельными выступающими балконами. Очень высокие стволы посажены сразу у кромки, маленькая зелёная полоса и тень. Слева ниже застройка, зрелая зелень, знак перехода, дальняя высотная масса.",
+        "action": "P1 если текущее состояние подтвердится: OSM1426347983 и кандидаты 898415395/ms/eeb3fc7317c5f82f. Восстановить низкую жилую этажность, цвет/объём цоколя, рам, балконов и выступающие AC, ряд взрослых стволов. Не считать незасвидетельствованную новую соседнюю застройку ошибкой."
+      },
+      "sourceURL": "https://www.mapillary.com/app/?pKey=138779358294568",
+      "verifiedOriginalSHA256FromCheckpoint": "3766739ef37dc3c7232041c30d1d9f14709d4eb3e69dd4b0db19e4fd020599cf",
+      "applicationPairAvailableInSeparateAudit": false
+    },
+    {
+      "sourceId": "546357524630162",
+      "sourceDate": "2024-09-22T03:04:25.459000Z",
+      "provider": "Mapillary",
+      "sourceGPS": {
+        "lat": 38.5691311174,
+        "lon": 68.7860870361
+      },
+      "sourceHeadingDeg": 237.25413037421393,
+      "sourceLocalXZ": [
+        -9.8447,
+        562.6831
+      ],
+      "geographicContext": {
+        "mode": "raw public coverage GPS, no snap",
+        "headingDeg": 237.25413037421393,
+        "tileCoordinateQuantizationBoundM": 0.3301,
+        "nearestRoadId": "592240469",
+        "nearestRoadDistanceM": 1.07,
+        "nearestRoadHeadingDeviationDeg": 8,
+        "roadWidthEstimateM": 7,
+        "geometryRegistration": "near-road-aligned",
+        "possibleFacades": [
+          "1069594520",
+          "1076018837",
+          "1069594521",
+          "1069594523"
+        ]
+      },
+      "alignmentLimit": "Raw public coverage GPS and heading; ~0.33m coverage position quantization plus unknown provider GPS error. 1.68m eye/pitch0/FOV53 game assumptions, never calibrated. Several source images face a building/side street orthogonally to nearest OSM road; right-angle heading mismatch is a diagnostic not a claim of exact photographed road. Weather/date/aspect/crop differ.",
+      "review": {
+        "area": "South-central mixed frontage",
+        "usability": "good 2024 darker exposure, lower road and architecture, clear signals; upper-left mount only.",
+        "source": "22.09.2024: плотный фронт высотных тепло-бежевых, серых и красноватых зданий слева с настоящим ритмом объёмных окон/балконов и длинным остеклённым торговым первым уровнем. Справа вплотную высокий сомкнутый древесный ряд/старые низкие фасады, перед камерой зелёный светофор и знак перехода; над дорогой поперечный подвес, парковки.",
+        "action": "OSM592240469; проверить объёмы 1069594520/1076018837/1069594521/1069594523, определить реальный порядок высоких и старых фасадов; повторить текущий городской край и сигнальные консоли. Не делать высокие корпуса однообразными сетками."
+      },
+      "sourceURL": "https://www.mapillary.com/app/?pKey=546357524630162",
+      "verifiedOriginalSHA256FromCheckpoint": "8407b4250fb562a8a182a0609b3ebf28fadc8a47039027399409d96f153b007a",
+      "applicationPairAvailableInSeparateAudit": false
+    },
+    {
+      "sourceId": "1973104483140210",
+      "sourceDate": "2024-09-22T03:03:47.995000Z",
+      "provider": "Mapillary",
+      "sourceGPS": {
+        "lat": 38.569290497,
+        "lon": 68.7862372398
+      },
+      "sourceHeadingDeg": 49.61732055595246,
+      "sourceLocalXZ": [
+        3.2454,
+        544.9908
+      ],
+      "geographicContext": {
+        "mode": "raw public coverage GPS, no snap",
+        "headingDeg": 49.61732055595246,
+        "tileCoordinateQuantizationBoundM": 0.3301,
+        "nearestRoadId": "592240469",
+        "nearestRoadDistanceM": 3.78,
+        "nearestRoadHeadingDeviationDeg": 0.4,
+        "roadWidthEstimateM": 7,
+        "geometryRegistration": "near-road-aligned",
+        "possibleFacades": [
+          "898360949",
+          "1076253918",
+          "1076253919"
+        ]
+      },
+      "alignmentLimit": "Raw public coverage GPS and heading; ~0.33m coverage position quantization plus unknown provider GPS error. 1.68m eye/pitch0/FOV53 game assumptions, never calibrated. Several source images face a building/side street orthogonally to nearest OSM road; right-angle heading mismatch is a diagnostic not a claim of exact photographed road. Weather/date/aspect/crop differ.",
+      "review": {
+        "area": "S-central older apartment close side",
+        "usability": "high 2024 static façade close side-on and mature bark; camera original looks across road, not assigning heading to facade manually.",
+        "source": "22.09.2024: почти фронтально виден старый серый четырёхэтажный многоквартирный фасад с разнообразными закрытыми остеклёнными балконами, отдельными оконными рамами и серыми плоскостями разных оттенков, узкий низкий зелёный металлический заборчик вдоль тротуара. Перед ним несколько огромных высоких пятнистых стволов; тротуарная плитка, бетонная дорожная кромка и отдельно стоящий фонарь.",
+        "action": "P1 OSM592240469: камерный фото-фасад проверить среди 898360949/1076253918/1076253919 (кандидаты не идентификация). Реальная геометрия закрытых лоджий, белые/старые рамы, вариативность серого материала, точка короткого низкого ограждения и зрелые стволы. Это сильный вид для low-rise modeling."
+      },
+      "sourceURL": "https://www.mapillary.com/app/?pKey=1973104483140210",
+      "verifiedOriginalSHA256FromCheckpoint": "d67d1150f7c69d08d26633715f2eee1231206e88bfaa6457f32595a37b208803",
+      "applicationPairAvailableInSeparateAudit": false
+    },
+    {
+      "sourceId": "1047950260338948",
+      "sourceDate": "2024-09-22T03:58:25.793000Z",
+      "provider": "Mapillary",
+      "sourceGPS": {
+        "lat": 38.5677637936,
+        "lon": 68.7840807438
+      },
+      "sourceHeadingDeg": 136.3093863126665,
+      "sourceLocalXZ": [
+        -184.6952,
+        714.4638
+      ],
+      "geographicContext": {
+        "mode": "raw public coverage GPS, no snap",
+        "headingDeg": 136.3093863126665,
+        "tileCoordinateQuantizationBoundM": 0.3302,
+        "nearestRoadId": "1426378553",
+        "nearestRoadDistanceM": 5.41,
+        "nearestRoadHeadingDeviationDeg": 87.2,
+        "roadWidthEstimateM": 7,
+        "geometryRegistration": "review-georegistration",
+        "possibleFacades": [
+          "1069599833",
+          "1069599834",
+          "1069599835",
+          "1069599832",
+          "1069599836"
+        ]
+      },
+      "alignmentLimit": "Raw public coverage GPS and heading; ~0.33m coverage position quantization plus unknown provider GPS error. 1.68m eye/pitch0/FOV53 game assumptions, never calibrated. Several source images face a building/side street orthogonally to nearest OSM road; right-angle heading mismatch is a diagnostic not a claim of exact photographed road. Weather/date/aspect/crop differ.",
+      "review": {
+        "area": "SW close retail façade",
+        "usability": "high for exact visual design/material class 2024, nearest heading ∆87.2° expected for side view; temporary piles of pavers are not fixed objects.",
+        "source": "22.09.2024: крупный фронтальный современный коммерческий цоколь: розово-персиковая полированная/каменная облицовка крупных панелей, белые тонкие вертикальные пилястры и декоративные капители у высоких тёмных окон, большой стеклянный объём в центре, витрины. Перед фасадом светлая плитка, узкий зелёный участок и молодые деревья, штабеля плитки вероятно ремонтные. Вывески в источнике — не постоянная архитектурная геометрия.",
+        "action": "OSM1426378553: идентифицировать конкретный видимый розовый торговый корпус среди 1069599833/1069599834/1069599835/1069599832/1069599836, подтвердить ориентацию фасада. Воссоздать реальные глубокие оконные поля, тонкие каменные пилястры, качественное стекло и пешеходный край, без вывесок и временного складирования плитки. Подпись raw heading diagnostic."
+      },
+      "sourceURL": "https://www.mapillary.com/app/?pKey=1047950260338948",
+      "verifiedOriginalSHA256FromCheckpoint": "dedba03d0dc42e85957d1d55042443249f49437706cce418fe13d129e7f9501b",
+      "applicationPairAvailableInSeparateAudit": false
+    },
+    {
+      "sourceId": "1965645927206586",
+      "sourceDate": "2024-09-22T03:04:43.457000Z",
+      "provider": "Mapillary",
+      "sourceGPS": {
+        "lat": 38.5682251634,
+        "lon": 68.7845957279
+      },
+      "sourceHeadingDeg": 239.16759876289086,
+      "sourceLocalXZ": [
+        -139.813,
+        663.2493
+      ],
+      "geographicContext": {
+        "mode": "raw public coverage GPS, no snap",
+        "headingDeg": 239.16759876289086,
+        "tileCoordinateQuantizationBoundM": 0.3302,
+        "nearestRoadId": "592240469",
+        "nearestRoadDistanceM": 5.43,
+        "nearestRoadHeadingDeviationDeg": 9,
+        "roadWidthEstimateM": 7,
+        "geometryRegistration": "near-road-aligned",
+        "possibleFacades": [
+          "1076018838",
+          "1076018840",
+          "1069599835",
+          "1076018839",
+          "1069599834"
+        ]
+      },
+      "alignmentLimit": "Raw public coverage GPS and heading; ~0.33m coverage position quantization plus unknown provider GPS error. 1.68m eye/pitch0/FOV53 game assumptions, never calibrated. Several source images face a building/side street orthogonally to nearest OSM road; right-angle heading mismatch is a diagnostic not a claim of exact photographed road. Weather/date/aspect/crop differ.",
+      "review": {
+        "area": "SW-central neighborhood entry",
+        "usability": "good 2024 building mass/trees/signal with car mount darkening upper-left only.",
+        "source": "22.09.2024: перекрёсточная перспектива, слева и в конце несколько новых высоких светлых жилых объёмов и торговые/сигнальные элементы; справа массивная близкая зрелая крона с наклоненными высокими стволами, парковки. Зелёный сигнал на поперечной консоли, пешеходная зона и локальные магазины, сложный дальний архитектурный фронт.",
+        "action": "OSM592240469, кандидаты 1076018838/1076018840/1069599835/1076018839/1069599834. Подтвердить фактические массы новых зданий, положение близких взрослых деревьев, поперечного сигнала и улицы, различить временные работы. Высокое качество уличного узла важнее фона."
+      },
+      "sourceURL": "https://www.mapillary.com/app/?pKey=1965645927206586",
+      "verifiedOriginalSHA256FromCheckpoint": "d8c149b1caccb60a8b8a7ae0a419db3241cedad1b85daa458d19bd72f61dc4a1",
+      "applicationPairAvailableInSeparateAudit": false
+    },
+    {
+      "sourceId": "1900013460494429",
+      "sourceDate": "2024-09-22T03:04:38.813000Z",
+      "provider": "Mapillary",
+      "sourceGPS": {
+        "lat": 38.568434876,
+        "lon": 68.784981966
+      },
+      "sourceHeadingDeg": 320.0544959480652,
+      "sourceLocalXZ": [
+        -106.1519,
+        639.9702
+      ],
+      "geographicContext": {
+        "mode": "raw public coverage GPS, no snap",
+        "headingDeg": 320.0544959480652,
+        "tileCoordinateQuantizationBoundM": 0.3301,
+        "nearestRoadId": "592240469",
+        "nearestRoadDistanceM": 1.78,
+        "nearestRoadHeadingDeviationDeg": 89.8,
+        "roadWidthEstimateM": 7,
+        "geometryRegistration": "review-georegistration",
+        "possibleFacades": [
+          "1076018838",
+          "1076018837",
+          "912899772"
+        ]
+      },
+      "alignmentLimit": "Raw public coverage GPS and heading; ~0.33m coverage position quantization plus unknown provider GPS error. 1.68m eye/pitch0/FOV53 game assumptions, never calibrated. Several source images face a building/side street orthogonally to nearest OSM road; right-angle heading mismatch is a diagnostic not a claim of exact photographed road. Weather/date/aspect/crop differ.",
+      "review": {
+        "area": "SW old apartment commercial base",
+        "usability": "high 2024 static facade/podium, deliberately side-facing heading ∆89.8°; broadside diagnostic.",
+        "source": "22.09.2024: прямо напротив камеры старая высокая серо-коричневая жилая стена с очень неодинаковыми окнами, балконами/жалюзи и большим количеством кондиционеров. На первом и втором уровне настоящая широкая стеклянная торговая галерея с отдельными входами, перед ней грубая мощёная зона подъезда и пешеходный край. Справа близкий высокий зрелый ствол, низкая бетонная/металлическая периметральная стенка и провода.",
+        "action": "OSM592240469, подтвердить точный фасад среди 1076018838/1076018837/912899772 по другим уже кэшированным углам. Моделировать различие окон/AC и двойного торгового цоколя, физическую ограду, брусчатую зону с неровными стыками и зрелый ствол; side-oriented source не точное направление продольной оси."
+      },
+      "sourceURL": "https://www.mapillary.com/app/?pKey=1900013460494429",
+      "verifiedOriginalSHA256FromCheckpoint": "c1747eb1bf4c97d85284873f3ae63c2a613ff250bd5585b40921d85b6d867da1",
+      "applicationPairAvailableInSeparateAudit": false
+    },
+    {
+      "sourceId": "435483976223160",
+      "sourceDate": "2024-09-22T03:58:39.074000Z",
+      "provider": "Mapillary",
+      "sourceGPS": {
+        "lat": 38.5684935954,
+        "lon": 68.7852072716
+      },
+      "sourceHeadingDeg": 151.09327921201157,
+      "sourceLocalXZ": [
+        -86.5164,
+        633.4522
+      ],
+      "geographicContext": {
+        "mode": "raw public coverage GPS, no snap",
+        "headingDeg": 151.09327921201157,
+        "tileCoordinateQuantizationBoundM": 0.3301,
+        "nearestRoadId": "592240469",
+        "nearestRoadDistanceM": 5.74,
+        "nearestRoadHeadingDeviationDeg": 79.1,
+        "roadWidthEstimateM": 7,
+        "geometryRegistration": "review-georegistration",
+        "possibleFacades": [
+          "1069594522",
+          "1069594526",
+          "1069594521",
+          "ms/3e67cabe26a3fc3e",
+          "1069594527"
+        ]
+      },
+      "alignmentLimit": "Raw public coverage GPS and heading; ~0.33m coverage position quantization plus unknown provider GPS error. 1.68m eye/pitch0/FOV53 game assumptions, never calibrated. Several source images face a building/side street orthogonally to nearest OSM road; right-angle heading mismatch is a diagnostic not a claim of exact photographed road. Weather/date/aspect/crop differ.",
+      "review": {
+        "area": "S-central close storefront planting",
+        "usability": "excellent 2024 close façade and landscaped texture; deliberately side-facing heading ∆79.1°/offset5.74m, camera position relative to facade not calibrated.",
+        "source": "22.09.2024: очень близкий фасад из тёмно-серо-голубоватой каменной облицовки с рядом больших настоящих арочных стеклянных проёмов, плиточные швы и отражения растений; справа вертикальная металлическая решётка/ограждение и кондиционер. Перед фасадом мощная многослойная густая посадка: низкие мелколистные кусты, разные тёмные хвойные, широкие крупные листья и небольшая бетонная подпорная кромка. Кадр конкретно показывает микромасштаб городской растительности/стекла, не общую географию.",
+        "action": "P1 только после точной фасадной привязки OSM592240469/кандидатов 1069594522/1069594526/1069594521/ms/3e67cabe26a3fc3e/1069594527. Воссоздать арочные глубоко остеклённые проёмы, каменный профиль, разновысотные густые растения и металлическую решётку; не копировать вывеску или неизвестную конкретную породу по одному кадру. Это подходящий детальный benchmark для окружения рядом с камерой."
+      },
+      "sourceURL": "https://www.mapillary.com/app/?pKey=435483976223160",
+      "verifiedOriginalSHA256FromCheckpoint": "c9090d97b684edca7894cc2d52c230af7e2ac8024171862e2537279622de5f9c",
+      "applicationPairAvailableInSeparateAudit": false
+    }
+  ]
+}

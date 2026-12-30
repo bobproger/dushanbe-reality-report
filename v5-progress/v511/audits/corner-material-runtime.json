@@ -1,0 +1,260 @@
+{
+  "schema": "v511-final-runtime-validation/1",
+  "scope": "two exact before/pilot/final application cameras, six native FHD WebGL2 captures, no source-photo pixels or calibrated source lens comparison",
+  "oldEntrySHA256": "9f638aa5a344207e7eeb5377cb13a1e468943b7e8face4f25f0473fa9d6e34d7",
+  "pilotEntrySHA256": "dfa16f0d6fa7c6e2c7dbc39aa7ebc3376dd52a17da7dee984af11bc94af526bd",
+  "finalEntrySHA256": "9d6e665f34d092cae002ebdb920ef03f45282c2291ec1f5c72c8add5cb33f473",
+  "finalSourceSHA256": "c89de491b13919339e07f4bce410aa43fda67ba17da11b80bae22970ca28cbcf",
+  "nativeFrames": 6,
+  "uniqueHashes": 6,
+  "exactBeforeFinalPairs": 2,
+  "exactPilotFinalPairs": 2,
+  "quality": "low",
+  "actualNativeResolution": [
+    1920,
+    1080
+  ],
+  "sourcePhotoPixelsRedistributed": 0,
+  "renderer": "SwiftShader software only; no phone FPS benchmark",
+  "rows": [
+    {
+      "sourceId": "1447150020430507",
+      "exactAppCamera": {
+        "position": [
+          1027.5251,
+          5.829611808161534,
+          369.8663
+        ],
+        "fov": 53,
+        "yaw": 1.9578429912429103,
+        "pitch": 0.3560941976691563
+      },
+      "frames": [
+        {
+          "stage": "V5.10 locked before",
+          "path": "docs/screenshots-v511-corner-before/v511-corner-1447150020430507.png",
+          "sha256": "f3c182c817c264dbb3ccc78ddf113a81a365e44ab1ba9c904b96aaa1e185f550",
+          "resolution": [
+            1920,
+            1080
+          ],
+          "version": "5.10",
+          "triangles": 511384,
+          "drawCalls": 158,
+          "activeTiles": 16,
+          "buildFingerprint": "e6724acf13c033bc74f50d8fb9fc04e918a84dc83e767865964b5fee014d062e",
+          "errors": [],
+          "failedRequests": [],
+          "elapsedSoftwareMs": 147732
+        },
+        {
+          "stage": "V5.11 first pilot",
+          "path": "docs/screenshots-v511-corner-after/v511-corner-1447150020430507.png",
+          "sha256": "8ad70100dd7106b1dd48086190af2f829bd5544fa749852a817a37765c9fc1d8",
+          "resolution": [
+            1920,
+            1080
+          ],
+          "version": "5.11",
+          "triangles": 532028,
+          "drawCalls": 176,
+          "activeTiles": 16,
+          "buildFingerprint": "f967a6c19c4914b5781fceac51c1d3adacb2624621c06b310bf2855d4c4d918f",
+          "errors": [],
+          "failedRequests": [],
+          "elapsedSoftwareMs": 97833
+        },
+        {
+          "stage": "V5.11 final material",
+          "path": "docs/screenshots-v511-corner-final/v511-corner-1447150020430507.png",
+          "sha256": "175890598bc665e387ae5a86e303e690faa459725c0eea3332b70abe7895105c",
+          "resolution": [
+            1920,
+            1080
+          ],
+          "version": "5.11",
+          "triangles": 532028,
+          "drawCalls": 178,
+          "activeTiles": 16,
+          "buildFingerprint": "d85a0e1a937c728f95640968041246b81cd331d5f011b5e4a6695b2a202055a8",
+          "errors": [],
+          "failedRequests": [],
+          "elapsedSoftwareMs": 95956
+        }
+      ],
+      "materialPixelROIs": {
+        "shopGlazing": {
+          "rectanglePixelsXY": [
+            1015,
+            850,
+            1084,
+            891
+          ],
+          "pilot": {
+            "medianSRGB8": [
+              125,
+              163,
+              191
+            ],
+            "weightedMedianRGBLumaProxy": 156.94
+          },
+          "final": {
+            "medianSRGB8": [
+              41,
+              69,
+              84
+            ],
+            "weightedMedianRGBLumaProxy": 64.13
+          },
+          "scope": "same app pixels, fixed camera, illustrative luminance change only; not photo-calibrated material measurement"
+        },
+        "stonePier": {
+          "rectanglePixelsXY": [
+            957,
+            455,
+            973,
+            590
+          ],
+          "pilot": {
+            "medianSRGB8": [
+              243.0,
+              234.0,
+              217.0
+            ],
+            "weightedMedianRGBLumaProxy": 234.69
+          },
+          "final": {
+            "medianSRGB8": [
+              232.0,
+              216.0,
+              188.0
+            ],
+            "weightedMedianRGBLumaProxy": 217.38
+          },
+          "scope": "same app pixels, fixed camera, illustrative luminance change only; not photo-calibrated material measurement"
+        }
+      }
+    },
+    {
+      "sourceId": "26139224735755178",
+      "exactAppCamera": {
+        "position": [
+          1032.207,
+          5.806733032870726,
+          424.3383
+        ],
+        "fov": 53,
+        "yaw": 1.1846043804277522,
+        "pitch": 0.3339300852226093
+      },
+      "frames": [
+        {
+          "stage": "V5.10 locked before",
+          "path": "docs/screenshots-v511-corner-before/v511-corner-26139224735755178.png",
+          "sha256": "7c19422aea7e5247396b38f91f8fbb91f977f00ab9ffa8a8a2e7a5eba359b730",
+          "resolution": [
+            1920,
+            1080
+          ],
+          "version": "5.10",
+          "triangles": 665516,
+          "drawCalls": 207,
+          "activeTiles": 16,
+          "buildFingerprint": "e6724acf13c033bc74f50d8fb9fc04e918a84dc83e767865964b5fee014d062e",
+          "errors": [],
+          "failedRequests": [],
+          "elapsedSoftwareMs": 18135
+        },
+        {
+          "stage": "V5.11 first pilot",
+          "path": "docs/screenshots-v511-corner-after/v511-corner-26139224735755178.png",
+          "sha256": "2063de25f6f8397683271a4749981098c23a8c14cab7d539cb615e9673d882fb",
+          "resolution": [
+            1920,
+            1080
+          ],
+          "version": "5.11",
+          "triangles": 686160,
+          "drawCalls": 225,
+          "activeTiles": 16,
+          "buildFingerprint": "f967a6c19c4914b5781fceac51c1d3adacb2624621c06b310bf2855d4c4d918f",
+          "errors": [],
+          "failedRequests": [],
+          "elapsedSoftwareMs": 53920
+        },
+        {
+          "stage": "V5.11 final material",
+          "path": "docs/screenshots-v511-corner-final/v511-corner-26139224735755178.png",
+          "sha256": "8f5abb8621c52ccf81041b60c7621240329691cc5154bfbec82cd8a4726ee43b",
+          "resolution": [
+            1920,
+            1080
+          ],
+          "version": "5.11",
+          "triangles": 686160,
+          "drawCalls": 227,
+          "activeTiles": 16,
+          "buildFingerprint": "d85a0e1a937c728f95640968041246b81cd331d5f011b5e4a6695b2a202055a8",
+          "errors": [],
+          "failedRequests": [],
+          "elapsedSoftwareMs": 16405
+        }
+      ],
+      "materialPixelROIs": {
+        "shopGlazing": {
+          "rectanglePixelsXY": [
+            860,
+            845,
+            904,
+            873
+          ],
+          "pilot": {
+            "medianSRGB8": [
+              192.0,
+              221.0,
+              239.0
+            ],
+            "weightedMedianRGBLumaProxy": 216.13
+          },
+          "final": {
+            "medianSRGB8": [
+              79.0,
+              107.0,
+              119.0
+            ],
+            "weightedMedianRGBLumaProxy": 101.91
+          },
+          "scope": "same app pixels, fixed camera, illustrative luminance change only; not photo-calibrated material measurement"
+        },
+        "stonePier": {
+          "rectanglePixelsXY": [
+            844,
+            266,
+            851,
+            347
+          ],
+          "pilot": {
+            "medianSRGB8": [
+              251,
+              241,
+              222
+            ],
+            "weightedMedianRGBLumaProxy": 241.75
+          },
+          "final": {
+            "medianSRGB8": [
+              250,
+              234,
+              204
+            ],
+            "weightedMedianRGBLumaProxy": 235.24
+          },
+          "scope": "same app pixels, fixed camera, illustrative luminance change only; not photo-calibrated material measurement"
+        }
+      }
+    }
+  ],
+  "finalFinding": "Actual final images independently inspected at both approaches: recognizable building composition retained, previously unrealistic bright cyan podium reduced to dark coherent blue-gray glass and darker stone, upper stone warm pale beige. Adjacent towers, street greenery, road climate and absent left construction still not faithful; imagery not photorealistic. Material-only emitted vertex/UV/order equality separately verified.",
+  "finalComparison": "docs/v511-corner-final-comparison.jpg",
+  "pilotFinalComparison": "docs/v511-corner-material-comparison.jpg"
+}

@@ -1,0 +1,563 @@
+{
+  "schema": "v511-validated-corner-evidence/1",
+  "osmWay": 1076293813,
+  "osmTags": {
+    "building": "yes",
+    "building:levels": "16"
+  },
+  "retainedHeightM": 58.75,
+  "basisXZ": [
+    962.96211,
+    396.18261
+  ],
+  "boundsXZ": [
+    943.70349,
+    378.38843,
+    978.47503,
+    414.51095
+  ],
+  "sourceTiles": [
+    "r09c12",
+    "r09c13"
+  ],
+  "streetWay": 1595929209,
+  "sourceRoadSide": "completed corner on northwest side; heading southwest it is on right; opposite approach from southeast it is on left",
+  "verifiedFrontEdgesXZ": [
+    [
+      [
+        962.34567,
+        411.25765
+      ],
+      [
+        978.47503,
+        397.5574
+      ]
+    ],
+    [
+      [
+        978.47503,
+        397.5574
+      ],
+      [
+        962.05413,
+        378.38843
+      ]
+    ]
+  ],
+  "disambiguation": [
+    {
+      "id": 1076293812,
+      "reason": "separate further west tower, not the immediate mapped street corner"
+    },
+    {
+      "id": 1584806102,
+      "reason": "different southeastern/unfinished construction side; no inferred contemporary height or completion"
+    },
+    {
+      "id": 415125254,
+      "reason": "road not pavilion ID; separate photo series shows dark cover/hoarding along existing residential frontage. Exact independent building identity unproven."
+    }
+  ],
+  "confidence": "High for mapped completed corner identity, correspondence of two dates, tonal/architectural motif and orientations. Individual bay dimensions, roof screen details, step count and floor divisions approximate; no measured contemporary height or occupancy claim.",
+  "newIndividualVisualReviewsThisRun": [
+    "949247471433889",
+    "954064590693967",
+    "1448673676540577",
+    "968507562285239",
+    "3615016571981715",
+    "2839534633047276",
+    "1391460186182806",
+    "1769743447474759",
+    "1447150020430507",
+    "26139224735755178",
+    "927462506952576",
+    "1997992800789766",
+    "1535531987904481",
+    "1661692888472904",
+    "1513825412912199",
+    "2057506745148297",
+    "3233620256839165"
+  ],
+  "previousDetailedReuse": [
+    "1478515977013872",
+    "835162396127915"
+  ],
+  "positiveMainFacadeReferenceIDs": [
+    "2839534633047276",
+    "1447150020430507",
+    "26139224735755178",
+    "927462506952576",
+    "1997992800789766",
+    "1535531987904481",
+    "1513825412912199"
+  ],
+  "newProviderDownloads": 0,
+  "sourcePixelsUsedInRuntime": false,
+  "newIndividualThumbnailReviewsIncludingProvisional": [
+    "949247471433889",
+    "1249060260633203",
+    "954064590693967",
+    "1448673676540577",
+    "968507562285239",
+    "3615016571981715",
+    "2839534633047276",
+    "1391460186182806",
+    "1769743447474759",
+    "1447150020430507",
+    "26139224735755178",
+    "927462506952576",
+    "1997992800789766",
+    "1535531987904481",
+    "1661692888472904",
+    "1513825412912199",
+    "2057506745148297",
+    "3233620256839165"
+  ],
+  "provisionalThumbnailOnlyExcludedFromVerifiedOriginalTotals": [
+    "1249060260633203"
+  ],
+  "verifiedOriginalDetailedNewCount": 17,
+  "positiveReferenceOriginalByteSHAConfirmed": true,
+  "sourceRecords": [
+    {
+      "sourceId": "1478515977013872",
+      "cameraGPS": [
+        38.5775567812,
+        68.7936884165
+      ],
+      "localXZ": [
+        652.5342,
+        -372.6541
+      ],
+      "cameraHeadingDeg": 178.63690523800062,
+      "captured": "2026-04-23T09:54:02.099000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "alternative-reused",
+      "visualFinding": "Dark long screen/roofed walkway in front of a residential frontage at separate location; not a positively identified standalone mapped pavilion.",
+      "targetCenterDistanceM": 829.141,
+      "targetCenterBearingDeg": 158.013,
+      "targetBearingMinusSourceHeadingDeg": -20.624,
+      "verifiedOriginalByteSHAAvailable": true,
+      "verifiedOriginalSourceSHA256": "fdd9a0ac3bc9b061dbf1ba53fbee6844a8aade22ef87af562cfb125f9c18083d",
+      "primarySource": "https://www.mapillary.com/app/?pKey=1478515977013872"
+    },
+    {
+      "sourceId": "949247471433889",
+      "cameraGPS": [
+        38.5773932262,
+        68.7936991453
+      ],
+      "localXZ": [
+        653.4706,
+        -354.4984
+      ],
+      "cameraHeadingDeg": 180.13418281132277,
+      "captured": "2026-04-23T09:54:05.101000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "alternative",
+      "visualFinding": "Continuing dark screen and aperture/covered wall alongside one long residential frontage; not an independent mapped pavilion.",
+      "targetCenterDistanceM": 811.977,
+      "targetCenterBearingDeg": 157.595,
+      "targetBearingMinusSourceHeadingDeg": -22.54,
+      "verifiedOriginalByteSHAAvailable": true,
+      "verifiedOriginalSourceSHA256": "8502bdfd6e8db229b00016767f7a1b3015dce3f8ce6625b769a3e3321e9ebd1c",
+      "primarySource": "https://www.mapillary.com/app/?pKey=949247471433889"
+    },
+    {
+      "sourceId": "1249060260633203",
+      "cameraGPS": [
+        38.5771499899,
+        68.7936830521
+      ],
+      "localXZ": [
+        652.0705,
+        -327.4972
+      ],
+      "cameraHeadingDeg": 179.9221213298199,
+      "captured": "2026-04-23T09:54:08.100000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "alternative",
+      "visualFinding": "Continued linear dark panelled canopy, older building visible above. No building-specific mapped pavilion proposed.",
+      "targetCenterDistanceM": 787.633,
+      "targetCenterBearingDeg": 156.752,
+      "targetBearingMinusSourceHeadingDeg": -23.17,
+      "verifiedOriginalByteSHAAvailable": false,
+      "verifiedOriginalSourceSHA256": null,
+      "primarySource": "https://www.mapillary.com/app/?pKey=1249060260633203"
+    },
+    {
+      "sourceId": "954064590693967",
+      "cameraGPS": [
+        38.5780097008,
+        68.7936830521
+      ],
+      "localXZ": [
+        652.0627,
+        -422.9316
+      ],
+      "cameraHeadingDeg": 177.81933744719674,
+      "captured": "2026-04-23T09:53:56.094000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "alternative-context",
+      "visualFinding": "Earlier approach shows more ordinary residential fabric and mature trees, not standalone pavilion.",
+      "targetCenterDistanceM": 876.132,
+      "targetCenterBearingDeg": 159.215,
+      "targetBearingMinusSourceHeadingDeg": -18.604,
+      "verifiedOriginalByteSHAAvailable": true,
+      "verifiedOriginalSourceSHA256": "e79e0111af81168e8d275401b02fa45cb5a0e7f867767a6ff341870b0b93ec8a",
+      "primarySource": "https://www.mapillary.com/app/?pKey=954064590693967"
+    },
+    {
+      "sourceId": "1448673676540577",
+      "cameraGPS": [
+        38.5770954713,
+        68.7936776876
+      ],
+      "localXZ": [
+        651.6035,
+        -321.4452
+      ],
+      "cameraHeadingDeg": 179.77009028046098,
+      "captured": "2026-04-23T09:54:09.100000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "alternative",
+      "visualFinding": "Long canopy/screen follows same street and building, not proven independent structure.",
+      "targetCenterDistanceM": 782.262,
+      "targetCenterBearingDeg": 156.545,
+      "targetBearingMinusSourceHeadingDeg": -23.225,
+      "verifiedOriginalByteSHAAvailable": true,
+      "verifiedOriginalSourceSHA256": "1a2dda8e64e46a342b6a503f397543c3ea92a8aa4cc61d9d76ba64885ecb73f8",
+      "primarySource": "https://www.mapillary.com/app/?pKey=1448673676540577"
+    },
+    {
+      "sourceId": "968507562285239",
+      "cameraGPS": [
+        38.5770535339,
+        68.7936776876
+      ],
+      "localXZ": [
+        651.6039,
+        -316.7899
+      ],
+      "cameraHeadingDeg": 179.77696002573327,
+      "captured": "2026-04-23T09:54:10.099000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "alternative",
+      "visualFinding": "Dark covering decorated with panels in front of existing residential structure, uncertain temporal use.",
+      "targetCenterDistanceM": 777.993,
+      "targetCenterBearingDeg": 156.409,
+      "targetBearingMinusSourceHeadingDeg": -23.368,
+      "verifiedOriginalByteSHAAvailable": true,
+      "verifiedOriginalSourceSHA256": "e330ec290d3e82e8a0e44cf10eafa376b695b5e293c1d0fd4e7e96de3e4008b0",
+      "primarySource": "https://www.mapillary.com/app/?pKey=968507562285239"
+    },
+    {
+      "sourceId": "835162396127915",
+      "cameraGPS": [
+        38.5705739094,
+        68.7975883484
+      ],
+      "localXZ": [
+        992.467,
+        402.4612
+      ],
+      "cameraHeadingDeg": 218.5449846814009,
+      "captured": "2026-06-19T11:34:51.083000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "context-reused",
+      "visualFinding": "June main boulevard; completed right corner cropped, distinct unfinished slab volumes on left, lower podium steps.",
+      "targetCenterDistanceM": 30.166,
+      "targetCenterBearingDeg": 282.013,
+      "targetBearingMinusSourceHeadingDeg": 63.468,
+      "verifiedOriginalByteSHAAvailable": true,
+      "verifiedOriginalSourceSHA256": "e0f21f14c488b64273c0dfb0fca65fa750f10cda8c803481084d4f52e04e8462",
+      "primarySource": "https://www.mapillary.com/app/?pKey=835162396127915"
+    },
+    {
+      "sourceId": "3615016571981715",
+      "cameraGPS": [
+        38.5705361623,
+        68.7975347042
+      ],
+      "localXZ": [
+        987.7926,
+        406.6519
+      ],
+      "cameraHeadingDeg": 218.52545184369671,
+      "captured": "2026-06-19T11:34:52.084000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "context",
+      "visualFinding": "June continued street, completed mass on right partly off-screen; unfinished left towers not assigned.",
+      "targetCenterDistanceM": 26.947,
+      "targetCenterBearingDeg": 292.862,
+      "targetBearingMinusSourceHeadingDeg": 74.336,
+      "verifiedOriginalByteSHAAvailable": true,
+      "verifiedOriginalSourceSHA256": "8a18e561712be0adcb71895c3a6a72414a4f503973f64283cb87e8e06021a9b5",
+      "primarySource": "https://www.mapillary.com/app/?pKey=3615016571981715"
+    },
+    {
+      "sourceId": "2839534633047276",
+      "cameraGPS": [
+        38.5706452095,
+        68.7976741791
+      ],
+      "localXZ": [
+        999.946,
+        394.5454
+      ],
+      "cameraHeadingDeg": 221.21821856259834,
+      "captured": "2026-06-19T11:34:49.080000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "partial",
+      "visualFinding": "June approaching near corner; completed dark shop arches & lighter tower at right, cropped.",
+      "targetCenterDistanceM": 37.02,
+      "targetCenterBearingDeg": 267.465,
+      "targetBearingMinusSourceHeadingDeg": 46.247,
+      "verifiedOriginalByteSHAAvailable": true,
+      "verifiedOriginalSourceSHA256": "22a1cd6df4f504e18663de0c10005f0b59b3cef3a1ef47ad7ac34b47534233b5",
+      "primarySource": "https://www.mapillary.com/app/?pKey=2839534633047276"
+    },
+    {
+      "sourceId": "1391460186182806",
+      "cameraGPS": [
+        38.5703809796,
+        68.7973308563
+      ],
+      "localXZ": [
+        970.0298,
+        423.8805
+      ],
+      "cameraHeadingDeg": 223.60646515357436,
+      "captured": "2026-06-19T11:34:55.082000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "context",
+      "visualFinding": "June after corner, further different right building and unfinished left slabs.",
+      "targetCenterDistanceM": 28.585,
+      "targetCenterBearingDeg": 345.685,
+      "targetBearingMinusSourceHeadingDeg": 122.079,
+      "verifiedOriginalByteSHAAvailable": true,
+      "verifiedOriginalSourceSHA256": "1d2c82e3f8b9445ed4d69a17f5f89d67ce459dd3522862b073fd8f856f4549e6",
+      "primarySource": "https://www.mapillary.com/app/?pKey=1391460186182806"
+    },
+    {
+      "sourceId": "1769743447474759",
+      "cameraGPS": [
+        38.5703264559,
+        68.7972503901
+      ],
+      "localXZ": [
+        963.0181,
+        429.9339
+      ],
+      "cameraHeadingDeg": 225.34506732618797,
+      "captured": "2026-06-19T11:34:56.084000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "context",
+      "visualFinding": "June following road; unrelated neighboring building visible.",
+      "targetCenterDistanceM": 33.751,
+      "targetCenterBearingDeg": 359.905,
+      "targetBearingMinusSourceHeadingDeg": 134.56,
+      "verifiedOriginalByteSHAAvailable": true,
+      "verifiedOriginalSourceSHA256": "005e1be6989825fe02125ce4009453ca4c7af0189104e7104bd8e4ec5c2e47a2",
+      "primarySource": "https://www.mapillary.com/app/?pKey=1769743447474759"
+    },
+    {
+      "sourceId": "1447150020430507",
+      "cameraGPS": [
+        38.5708674973,
+        68.7979906797
+      ],
+      "localXZ": [
+        1027.5251,
+        369.8663
+      ],
+      "cameraHeadingDeg": 225.39121288778003,
+      "captured": "2026-06-19T11:34:43.084000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "primary",
+      "visualFinding": "June northeast approach; completed pale corner mass, triple arched balcony stacks, dark arched commercial level, pale open rooftop lattice and visible public steps.",
+      "targetCenterDistanceM": 69.72,
+      "targetCenterBearingDeg": 247.824,
+      "targetBearingMinusSourceHeadingDeg": 22.433,
+      "verifiedOriginalByteSHAAvailable": true,
+      "verifiedOriginalSourceSHA256": "6bf0d0b4cb914964c513c4e063b307b8ce51c82e160848d300670412ddbab0dc",
+      "primarySource": "https://www.mapillary.com/app/?pKey=1447150020430507"
+    },
+    {
+      "sourceId": "26139224735755178",
+      "cameraGPS": [
+        38.5703767855,
+        68.7980443239
+      ],
+      "localXZ": [
+        1032.207,
+        424.3383
+      ],
+      "cameraHeadingDeg": 317.9496733726405,
+      "captured": "2026-04-23T10:51:26.090000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "primary",
+      "visualFinding": "April southeast/other approach, same recognizable pale corner tower to left, triple vertical arch stack, dark commercial base and white roof screen.",
+      "targetCenterDistanceM": 74.75,
+      "targetCenterBearingDeg": 292.127,
+      "targetBearingMinusSourceHeadingDeg": -25.823,
+      "verifiedOriginalByteSHAAvailable": true,
+      "verifiedOriginalSourceSHA256": "6b9dcf77a0ae1143d2f3a058c8922a17d4bd50d365fbfaccad0fae500b44d72a",
+      "primarySource": "https://www.mapillary.com/app/?pKey=26139224735755178"
+    },
+    {
+      "sourceId": "927462506952576",
+      "cameraGPS": [
+        38.5702970969,
+        68.7981301546
+      ],
+      "localXZ": [
+        1039.6881,
+        433.1834
+      ],
+      "cameraHeadingDeg": 318.7146302225946,
+      "captured": "2026-04-23T10:51:09.094000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "primary",
+      "visualFinding": "April earlier southeast approach; same corner tower ahead left, roof lattice and balcony repetition.",
+      "targetCenterDistanceM": 85.182,
+      "targetCenterBearingDeg": 295.745,
+      "targetBearingMinusSourceHeadingDeg": -22.969,
+      "verifiedOriginalByteSHAAvailable": true,
+      "verifiedOriginalSourceSHA256": "b166571518f0fd1b33f58117e1d4bec5cb197de9048e2427c651c359cea2635b",
+      "primarySource": "https://www.mapillary.com/app/?pKey=927462506952576"
+    },
+    {
+      "sourceId": "1997992800789766",
+      "cameraGPS": [
+        38.5702761262,
+        68.7981516123
+      ],
+      "localXZ": [
+        1041.5584,
+        435.511
+      ],
+      "cameraHeadingDeg": 318.67480605917837,
+      "captured": "2026-04-23T10:51:08.085000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "primary",
+      "visualFinding": "April neighboring frame, confirms same distinctive complete corner tower visible from other street.",
+      "targetCenterDistanceM": 87.887,
+      "targetCenterBearingDeg": 296.583,
+      "targetBearingMinusSourceHeadingDeg": -22.092,
+      "verifiedOriginalByteSHAAvailable": true,
+      "verifiedOriginalSourceSHA256": "72bd2a46c547381a69ba3959887ffbefce5e6846b435ecb131ef4a4066183d96",
+      "primarySource": "https://www.mapillary.com/app/?pKey=1997992800789766"
+    },
+    {
+      "sourceId": "1535531987904481",
+      "cameraGPS": [
+        38.5710142908,
+        68.7982213497
+      ],
+      "localXZ": [
+        1047.6252,
+        353.5686
+      ],
+      "cameraHeadingDeg": 228.65716584557646,
+      "captured": "2026-06-19T11:34:20.076000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "partial",
+      "visualFinding": "June farther approach; selected completed pale corner tower farther on right, nearest other right commercial face not assigned.",
+      "targetCenterDistanceM": 94.783,
+      "targetCenterBearingDeg": 243.282,
+      "targetBearingMinusSourceHeadingDeg": 14.625,
+      "verifiedOriginalByteSHAAvailable": true,
+      "verifiedOriginalSourceSHA256": "237d838ad4dbecd2a2e9621dc26064e0805c1e00c29271f503ec09bd6efa1900",
+      "primarySource": "https://www.mapillary.com/app/?pKey=1535531987904481"
+    },
+    {
+      "sourceId": "1661692888472904",
+      "cameraGPS": [
+        38.5702132141,
+        68.7970679998
+      ],
+      "localXZ": [
+        947.1246,
+        442.5065
+      ],
+      "cameraHeadingDeg": 226.35373858629526,
+      "captured": "2026-06-19T11:34:58.091000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "context",
+      "visualFinding": "June after corner, left unfinished tower; right selected corner no longer visible.",
+      "targetCenterDistanceM": 48.956,
+      "targetCenterBearingDeg": 18.875,
+      "targetBearingMinusSourceHeadingDeg": 152.521,
+      "verifiedOriginalByteSHAAvailable": true,
+      "verifiedOriginalSourceSHA256": "8f2397b471327a1e9b2189af837d98ee052124b7a416a4bf0dce360c08bd4a38",
+      "primarySource": "https://www.mapillary.com/app/?pKey=1661692888472904"
+    },
+    {
+      "sourceId": "1513825412912199",
+      "cameraGPS": [
+        38.5709639616,
+        68.7981408834
+      ],
+      "localXZ": [
+        1040.6135,
+        359.1564
+      ],
+      "cameraHeadingDeg": 226.724395956972,
+      "captured": "2026-06-19T11:34:22.084000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "partial",
+      "visualFinding": "June preceding view, selected tower farther right; nearby separate facade and unfinished left towers distinguish.",
+      "targetCenterDistanceM": 86.027,
+      "targetCenterBearingDeg": 244.507,
+      "targetBearingMinusSourceHeadingDeg": 17.783,
+      "verifiedOriginalByteSHAAvailable": true,
+      "verifiedOriginalSourceSHA256": "d8f92932c8e5f814ec607b736799b99c719247fb0f2cbc01e3727104f4e431e4",
+      "primarySource": "https://www.mapillary.com/app/?pKey=1513825412912199"
+    },
+    {
+      "sourceId": "2057506745148297",
+      "cameraGPS": [
+        38.5710772022,
+        68.7983340025
+      ],
+      "localXZ": [
+        1057.4416,
+        346.5837
+      ],
+      "cameraHeadingDeg": 229.72520216709808,
+      "captured": "2026-06-19T11:34:18.078000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "context",
+      "visualFinding": "June broader preceding boulevard perspective; completed selected corner partly distant beyond other right buildings.",
+      "targetCenterDistanceM": 106.707,
+      "targetCenterBearingDeg": 242.302,
+      "targetBearingMinusSourceHeadingDeg": 12.577,
+      "verifiedOriginalByteSHAAvailable": true,
+      "verifiedOriginalSourceSHA256": "bf7af326d48058d8ca2773b143f64e212571d03b5e94f32b6ecad0df42cd9d52",
+      "primarySource": "https://www.mapillary.com/app/?pKey=2057506745148297"
+    },
+    {
+      "sourceId": "3233620256839165",
+      "cameraGPS": [
+        38.571165278,
+        68.7984734774
+      ],
+      "localXZ": [
+        1069.5951,
+        336.805
+      ],
+      "cameraHeadingDeg": 226.13488764495904,
+      "captured": "2026-06-19T11:34:16.075000Z",
+      "license": "CC BY-SA 4.0",
+      "role": "context",
+      "visualFinding": "June even farther approach; unrelated preceding commercial street fronts, no additional exact tower detail.",
+      "targetCenterDistanceM": 122.05,
+      "targetCenterBearingDeg": 240.889,
+      "targetBearingMinusSourceHeadingDeg": 14.754,
+      "verifiedOriginalByteSHAAvailable": true,
+      "verifiedOriginalSourceSHA256": "e9f974133442bc86d1c1ea3aa6aa01ca2dad0ef3bd6b85df3a369d0a4ca0e4ee",
+      "primarySource": "https://www.mapillary.com/app/?pKey=3233620256839165"
+    }
+  ]
+}
