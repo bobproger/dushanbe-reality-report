@@ -1,0 +1,2455 @@
+{
+  "schema": "v512-next-geo-evidence/1",
+  "scope": "Research only. Select one bounded north Rudaki street corridor: local source photos already decoded, exact existing GIS and macro terrain only. No new provider requests, app source edits or raw imagery publishing.",
+  "decision": "North Rudaki / OSM643299334. More impactful and better bounded than central median: V5.11 north shot lacks right grass and near foliage/wires. Central 1657595288813307 already shows raised green median/trees/markings in V5.11; curbside parking and facade exact identity/slots not studied for this final pass.",
+  "sourceCounts": {
+    "hashVerifiedCachedReferences": 13,
+    "individualDetailedNow": 4,
+    "individualDetailedReusedIds": [
+      "1059565250062575",
+      "1948961739121927"
+    ],
+    "twoSupplementalIndividualForensicObservationsInLocalRegistry": [
+      "1690507938923485",
+      "27422485277413916"
+    ],
+    "contactSheetOnlyNow": 9,
+    "newSourceDownloads": 0,
+    "newUniqueDecodedOrBroadScreened": 0,
+    "unique5000FrameTargetIncrement": 0,
+    "allPreviouslyBroadScreened": true,
+    "sourceDates": "2026-06-19 northbound sequence; two April 23 images only confirm approach farther north, not detailed strip."
+  },
+  "sources": {
+    "OSM": {
+      "dataLicense": "OpenStreetMap contributors, ODbL 1.0",
+      "timestamp": "2026-12-28T21:21:02Z",
+      "localRuntimeTile": "public/data/v4/tiles/r01c07.json",
+      "adjacentV4Tiles": [
+        "r00c06",
+        "r00c07",
+        "r00c08",
+        "r01c06",
+        "r01c07",
+        "r01c08",
+        "r02c06",
+        "r02c07",
+        "r02c08"
+      ],
+      "sourceWays": [
+        {
+          "id": 643299334,
+          "osmType": "way",
+          "osmId": 643299334,
+          "tags": {
+            "highway": "trunk",
+            "name": "хиёбони Рӯдакӣ",
+            "name:ru": "проспект Рудаки",
+            "oneway": "yes",
+            "sidewalk:left": "no",
+            "sidewalk:right": "separate",
+            "surface": "asphalt"
+          },
+          "width": 10.2,
+          "widthSource": "estimated by highway class",
+          "points": [
+            [
+              40.00381,
+              -798.59571
+            ],
+            [
+              43.08718,
+              -954.25347
+            ],
+            [
+              43.16749,
+              -958.31485
+            ]
+          ]
+        },
+        {
+          "id": 1425281645,
+          "osmType": "way",
+          "osmId": 1425281645,
+          "tags": {
+            "highway": "trunk",
+            "name": "хиёбони Абуабдуллои Рӯдакӣ",
+            "name:ru": "проспект Рудаки",
+            "oneway": "yes",
+            "sidewalk:left": "no",
+            "sidewalk:right": "separate",
+            "surface": "asphalt"
+          },
+          "width": 10.2,
+          "widthSource": "estimated by highway class",
+          "points": [
+            [
+              34.08929,
+              -958.31485
+            ],
+            [
+              31.18939,
+              -798.59571
+            ]
+          ]
+        },
+        {
+          "id": 1597373424,
+          "osmType": "way",
+          "osmId": 1597373424,
+          "tags": {
+            "highway": "footway"
+          },
+          "width": 2,
+          "widthSource": "estimated by highway class",
+          "points": [
+            [
+              54.60649,
+              -958.31485
+            ],
+            [
+              51.91473,
+              -800.20839
+            ]
+          ]
+        },
+        {
+          "id": 486304828,
+          "osmType": "way",
+          "osmId": 486304828,
+          "tags": {
+            "highway": "footway"
+          },
+          "width": 2,
+          "widthSource": "estimated by highway class",
+          "points": [
+            [
+              19.31465,
+              -798.59571
+            ],
+            [
+              20.36327,
+              -823.07579
+            ],
+            [
+              19.83142,
+              -957.4726
+            ],
+            [
+              5.7072,
+              -957.9055
+            ],
+            [
+              0,
+              -958.02801
+            ]
+          ]
+        }
+      ],
+      "nearestMappedSignal": {
+        "id": 252791453,
+        "osmType": "node",
+        "osmId": 252791453,
+        "tags": {
+          "highway": "traffic_signals"
+        },
+        "x": 43.08718,
+        "z": -954.25347
+      },
+      "note": "No individual streetlamp/utility pole/drain/tree tags or mapped trolley_wire line in the study corridor; no mapped grass polygon. Opposing trunks default 10.2m each, centerlines 8.8–9.0m apart; combined asphalt overlap is existing inferred rendering, not evidence of surveyed width or exact lane count."
+    },
+    "photos": "Mapillary CC BY-SA 4.0 canonical URLs only. Source pixels kept private and not used as runtime textures. Pose/GPS quantization ~0.33m plus unknown actual GPS/camera/lens error; dates/camera not independently surveyed.",
+    "satellite": {
+      "id": "S2C_42SVH_20261022_0_L2A",
+      "date": "2026-10-22",
+      "nativePixelM": 10,
+      "worldcoverDate": 2021,
+      "worldcoverLicense": "CC BY 4.0",
+      "ndviSource": "public/data/v4-geo/ndvi-encoded.png",
+      "classSource": "public/data/v4-geo/worldcover-class.png",
+      "localUniqueSampledNDVIPixels": 20,
+      "range": [
+        0.1843,
+        0.3725
+      ],
+      "limitation": "5.4–5.7m verge narrower than 10m pixels; mixed road/path vegetation. All sampled WorldCover class 50 (built-up). Low-to-moderate NDVI consistent with mixed narrow grassy border but streetscape photo is the primary verification. Do not infer exact tree positions or species from raster."
+    }
+  },
+  "sourceObservations": [
+    {
+      "sourceId": "1054293747162952",
+      "canonicalURL": "https://www.mapillary.com/app/?pKey=1054293747162952",
+      "date": "2026-06-19T12:48:19.477000Z",
+      "cameraGPS": [
+        38.581452635,
+        68.7865644693
+      ],
+      "cameraLocalXZ": [
+        31.7578,
+        -805.0965
+      ],
+      "headingDeg": 24.509291479004673,
+      "license": "CC BY-SA 4.0",
+      "originalSourceSHA256": "ac71d5b82fe5f0428c0cc034fa6035f792d545de6a6086ac345ca38202edab04",
+      "localReviewDepth": "contact-sheet",
+      "observation": "Southern approach. Right boundary near plaza, overhead cables and streetmast arms; no precise match for individual fixtures.",
+      "alreadyDecodedAndPreviouslyBroadScreened": true
+    },
+    {
+      "sourceId": "1295049055944637",
+      "canonicalURL": "https://www.mapillary.com/app/?pKey=1295049055944637",
+      "date": "2026-06-19T12:48:24.093000Z",
+      "cameraGPS": [
+        38.5815113438,
+        68.786585927
+      ],
+      "cameraLocalXZ": [
+        33.6275,
+        -811.6136
+      ],
+      "headingDeg": 6.741148409202253,
+      "license": "CC BY-SA 4.0",
+      "originalSourceSHA256": "e7194abe1db7774ded54310eaaaf873c91680c74dd11e96247bd2c763c47ca92",
+      "localReviewDepth": "contact-sheet",
+      "observation": "Oblique continuation approaching from south; cars obscure right base; overhead parallel conductors/cross-support, mature canopy across left.",
+      "alreadyDecodedAndPreviouslyBroadScreened": true
+    },
+    {
+      "sourceId": "1551909509655053",
+      "canonicalURL": "https://www.mapillary.com/app/?pKey=1551909509655053",
+      "date": "2026-06-19T12:48:32.094000Z",
+      "cameraGPS": [
+        38.5816077938,
+        68.7866127491
+      ],
+      "cameraLocalXZ": [
+        35.9646,
+        -822.3203
+      ],
+      "headingDeg": 12.223720858954948,
+      "license": "CC BY-SA 4.0",
+      "originalSourceSHA256": "a90e577c133b2b64697c7aad942b438f1a3c5e16ed50ecacbb76b24c1f539a7c",
+      "localReviewDepth": "contact-sheet",
+      "observation": "Right masts near low green strip, pale walking surface parallel, overhead cables and transverse attachment hardware.",
+      "alreadyDecodedAndPreviouslyBroadScreened": true
+    },
+    {
+      "sourceId": "1042780821742350",
+      "canonicalURL": "https://www.mapillary.com/app/?pKey=1042780821742350",
+      "date": "2026-06-19T12:48:34.096000Z",
+      "cameraGPS": [
+        38.5816539221,
+        68.7866342068
+      ],
+      "cameraLocalXZ": [
+        37.8343,
+        -827.4409
+      ],
+      "headingDeg": 13.76665661930258,
+      "license": "CC BY-SA 4.0",
+      "originalSourceSHA256": "6ecdb30b969478feb11a96c1ee052e88b97aee5518dbf439459f39b8dacedb50",
+      "localReviewDepth": "contact-sheet",
+      "observation": "Right green strip and near support; young leafy trees, pale pedestrian paving, multiple overhead support wires. Previously cited tower evidence.",
+      "alreadyDecodedAndPreviouslyBroadScreened": true
+    },
+    {
+      "sourceId": "2149543639110114",
+      "canonicalURL": "https://www.mapillary.com/app/?pKey=2149543639110114",
+      "date": "2026-06-19T12:48:35.095000Z",
+      "cameraGPS": [
+        38.5816832764,
+        68.7866449356
+      ],
+      "cameraLocalXZ": [
+        38.7691,
+        -830.6995
+      ],
+      "headingDeg": 13.068582006076724,
+      "license": "CC BY-SA 4.0",
+      "originalSourceSHA256": "9457fc9fd4929188bf29b94d9ca032c73f98e3c8ed797d14919d5d0a0ea8fec9",
+      "localReviewDepth": "contact-sheet",
+      "observation": "Right green strip, strip trees, separate pale pedestrian paving, roadside utility box. Left mature leafy canopy; wires cross street. Previously cited tower evidence.",
+      "alreadyDecodedAndPreviouslyBroadScreened": true
+    },
+    {
+      "sourceId": "1690507938923485",
+      "canonicalURL": "https://www.mapillary.com/app/?pKey=1690507938923485",
+      "date": "2026-06-19T12:48:41.093000Z",
+      "cameraGPS": [
+        38.5819390777,
+        68.7866610289
+      ],
+      "cameraLocalXZ": [
+        40.1712,
+        -859.0953
+      ],
+      "headingDeg": 355.62314823168066,
+      "license": "CC BY-SA 4.0",
+      "originalSourceSHA256": "8db14a086c98177b4d381bc3c7a242b63652414d06c6cf62ab163a25d85457d2",
+      "localReviewDepth": "individual",
+      "observation": "Northbound continuation; right continuous close-cut grass, small/medium broadleaf trees along path edge, simple narrow lamp arm projecting over road on support mast, parallel lines overhead.",
+      "alreadyDecodedAndPreviouslyBroadScreened": true
+    },
+    {
+      "sourceId": "1948961739121927",
+      "canonicalURL": "https://www.mapillary.com/app/?pKey=1948961739121927",
+      "date": "2026-06-19T12:48:42.099000Z",
+      "cameraGPS": [
+        38.5819893992,
+        68.7866610289
+      ],
+      "cameraLocalXZ": [
+        40.1712,
+        -864.6814
+      ],
+      "headingDeg": 355.1564300051779,
+      "license": "CC BY-SA 4.0",
+      "originalSourceSHA256": "fe1c438cc329b08913407b7e45413236f8f378c0581bc58c2f72eac36b254156",
+      "localReviewDepth": "individual",
+      "observation": "Northbound 5.586 m later; same near right arm/pole/strip arrangement, rectangular dark road grating in right lane near curb, pale path; overhead pair and cross support. V57 independent review already counted.",
+      "alreadyDecodedAndPreviouslyBroadScreened": true
+    },
+    {
+      "sourceId": "27422485277413916",
+      "canonicalURL": "https://www.mapillary.com/app/?pKey=27422485277413916",
+      "date": "2026-06-19T12:48:45.095000Z",
+      "cameraGPS": [
+        38.5821655241,
+        68.7866610289
+      ],
+      "cameraLocalXZ": [
+        40.1711,
+        -884.2326
+      ],
+      "headingDeg": 353.82960466767196,
+      "license": "CC BY-SA 4.0",
+      "originalSourceSHA256": "22f7d120570f66cc7ded8933e9cc3d0bc1085e373f8f74419c0c094bee4bb948",
+      "localReviewDepth": "individual",
+      "observation": "Northbound 19.56m farther; plain tapered round pale gray utility pole close on right, support wire clamp, young trees/one sparsely leafed tree, grass and pale path. Source shows other lamps ahead.",
+      "alreadyDecodedAndPreviouslyBroadScreened": true
+    },
+    {
+      "sourceId": "1059565250062575",
+      "canonicalURL": "https://www.mapillary.com/app/?pKey=1059565250062575",
+      "date": "2026-06-19T12:48:46.096000Z",
+      "cameraGPS": [
+        38.5822284257,
+        68.7866610289
+      ],
+      "cameraLocalXZ": [
+        40.1711,
+        -891.2151
+      ],
+      "headingDeg": 354.17653579308865,
+      "license": "CC BY-SA 4.0",
+      "originalSourceSHA256": "c3963cf5cf7a6fc0985acf88cf0dbf532f5f4f8c1b8ccec9b308ec5d2028bfa4",
+      "localReviewDepth": "individual",
+      "observation": "Primary; close plain pale cylindrical mast on right within green strip, farther curved lamp/support, parallel conductors plus cross span, distinct rectangular grate near right road edge, small broadleaf trees and pale path, mature left leafy canopy. Already independently compared in V512.",
+      "alreadyDecodedAndPreviouslyBroadScreened": true
+    },
+    {
+      "sourceId": "1349690893752859",
+      "canonicalURL": "https://www.mapillary.com/app/?pKey=1349690893752859",
+      "date": "2026-06-19T12:48:53.097000Z",
+      "cameraGPS": [
+        38.58272325,
+        68.7866824865
+      ],
+      "cameraLocalXZ": [
+        42.0405,
+        -946.1444
+      ],
+      "headingDeg": 357.4808388255038,
+      "license": "CC BY-SA 4.0",
+      "originalSourceSHA256": "71df95b77266f98f60b2b895a2abb9ca99f271531807bc4e026b7559bc4a8669",
+      "localReviewDepth": "contact-sheet",
+      "observation": "55m further north: foreground/right grass narrows near plaza, then paved edge/bollards ahead. Exclude from verge extension without measured transition. Previously analyzed bollard study.",
+      "alreadyDecodedAndPreviouslyBroadScreened": true
+    },
+    {
+      "sourceId": "27626193227011356",
+      "canonicalURL": "https://www.mapillary.com/app/?pKey=27626193227011356",
+      "date": "2026-06-19T12:48:54.098000Z",
+      "cameraGPS": [
+        38.5827987313,
+        68.786687851
+      ],
+      "cameraLocalXZ": [
+        42.5078,
+        -954.5234
+      ],
+      "headingDeg": 355.8023489602222,
+      "license": "CC BY-SA 4.0",
+      "originalSourceSHA256": "0b4ee991dd8f8182d882dad718edc6a4523a20a5d93ae86b870cdd0df0065e52",
+      "localReviewDepth": "contact-sheet",
+      "observation": "At north junction approach, right side transitions to paved plaza and pale spherical stone bollards. No grass proposal in this zone.",
+      "alreadyDecodedAndPreviouslyBroadScreened": true
+    },
+    {
+      "sourceId": "2134418987414297",
+      "canonicalURL": "https://www.mapillary.com/app/?pKey=2134418987414297",
+      "date": "2026-04-23T09:47:02.094000Z",
+      "cameraGPS": [
+        38.5827567972,
+        68.7866610289
+      ],
+      "cameraLocalXZ": [
+        40.1708,
+        -949.8684
+      ],
+      "headingDeg": 357.53022141921724,
+      "license": "CC BY-SA 4.0",
+      "originalSourceSHA256": "2332c0c7f95d78593cb114f2d92403c7404afda01af0149b46677410bebb3e45",
+      "localReviewDepth": "contact-sheet",
+      "observation": "April date, farther junction approach. Paved plaza and distant vegetation; not confirmation of exact proposed grass strip.",
+      "alreadyDecodedAndPreviouslyBroadScreened": true
+    },
+    {
+      "sourceId": "995827730066678",
+      "canonicalURL": "https://www.mapillary.com/app/?pKey=995827730066678",
+      "date": "2026-04-23T09:47:24.090000Z",
+      "cameraGPS": [
+        38.582857439,
+        68.7866610289
+      ],
+      "cameraLocalXZ": [
+        40.1707,
+        -961.0403
+      ],
+      "headingDeg": 358.9310832660019,
+      "license": "CC BY-SA 4.0",
+      "originalSourceSHA256": "64741594449527c0e2f6320543ec9a2846d1a18666e81371a91f22d5b7e3d89d",
+      "localReviewDepth": "contact-sheet",
+      "observation": "April date, much nearer cross street/plaza; do not extrapolate green strip across intersection.",
+      "alreadyDecodedAndPreviouslyBroadScreened": true
+    }
+  ],
+  "runtimeComparison": {
+    "sourcePhotoId": "1059565250062575",
+    "appVersion": "5.11",
+    "appPath": "../screenshots/independent-v511/v512-independent-1059565250062575.png",
+    "appSha256": "52f0e2c56e4f01c87ed3ee1afe4260128cc2ddbc814b2e4adba7ab015fe33ef2",
+    "appNativeSize": [
+      1920,
+      1080
+    ],
+    "actualPose": {
+      "position": [
+        40.1711,
+        13.997392487181791,
+        -891.2151
+      ],
+      "fov": 53,
+      "yaw": 0.1016386242826437,
+      "pitch": 0
+    },
+    "quality": "low",
+    "rawRegistration": {
+      "mode": "raw public coverage GPS, no snap",
+      "headingDeg": 354.17653579308865,
+      "tileCoordinateQuantizationBoundM": 0.34,
+      "nearestRoadId": "643299334",
+      "nearestRoadDistanceM": 1.67,
+      "nearestRoadHeadingDeviationDeg": 7,
+      "roadWidthEstimateM": 10.2,
+      "geometryRegistration": "near-road-aligned",
+      "possibleFacades": [
+        "41537341"
+      ]
+    },
+    "observedDiffs": [
+      "Actual strip right of road bright green continuous; runtime right ground blank beige and far sparse foliage.",
+      "Primary real source has pale tall support and curved lamp, parallel overhead lines and transverse cables; runtime generic traffic-signal mast further ahead, no nearby wires.",
+      "Real grating in road near camera; absent from current image.",
+      "Existing asphalt road surfaces and curbs have correct general direction, but no lane marks visible in runtime. Neither width nor number of exact lanes supported sufficiently by current OSM.",
+      "Left facade not photo-perfect; no facade expansion in this proposal. Existing 5km AOI ends beyond junction; absent further buildings outside AOI not repaired here."
+    ],
+    "cameraCalibration": "same raw GPS orientation approximation for before/after, not source photograph exact projection or surveyed coordinates",
+    "frameCountIncrease": 0
+  },
+  "proposal": {
+    "extent": {
+      "tile": "r01c07",
+      "zNorthSouthM": [
+        -928,
+        -830
+      ],
+      "bounds": [
+        45.81690470439314,
+        -928,
+        53.0602308925637,
+        -830
+      ],
+      "noOverlapV512BollardZone": "Nearest V5.12 square bollard locations start z≈−990, and junction signal z−954.25. Corridor stops at z−928 (>26m before signal); avoid modeled junction and open square.",
+      "surveyStatus": "all individual fixture/plant/drain placements estimates. Exact centerline and path polygons from mapped OSM; do not amend source GIS."
+    },
+    "eastGreenVerge": {
+      "ring": [
+        [
+          47.75815,
+          -928
+        ],
+        [
+          45.8169,
+          -830
+        ],
+        [
+          51.39178,
+          -830
+        ],
+        [
+          53.06023,
+          -928
+        ]
+      ],
+      "areaM2": 532.97086,
+      "roadSideOffsetFromOSMAxisM": 5.19,
+      "footwaySideOffsetFromPathAxisM": 1.03,
+      "widthRangeM": [
+        5.30208,
+        5.57488
+      ],
+      "existingRoadEstimatedHalfWidthM": 5.1,
+      "oldCurbHalfWidthM": 0.065,
+      "minCurbGapM": 0.025,
+      "minFootpathGapM": 0.03,
+      "geometryOverlapM2": {
+        "roadPavement": 0,
+        "mappedFootpath": 0,
+        "buildingIncludingMS": 0,
+        "mappedSiteArea": 0,
+        "waterFountain": 0
+      },
+      "clearanceM": {
+        "roadPavement": 0.09,
+        "mappedFootpath": 0.03,
+        "buildingIncludingMS": 5.39686,
+        "mappedSiteArea": 15.80029,
+        "waterFountain": 15.80029,
+        "mappedPropPoint": 26.66576,
+        "treeRowBarrierOrUtilityLine": 155.45333
+      },
+      "implementation": "Preserve original road widths, curbs, source footway and building/water geometry. Add only one convex turf strip within ring using existing licensed PBR grass. If using surfacePolygons(), current turf surface is floor+.20, original road+.125/curb+.230/footway+.078; add terrain-conforming closed bevel/skirt to base/path edge or use material support near boundary to avoid floating sheet and abrupt raised sidewalk barrier. Tree roots anchor to macro floor (+0.15 optional) within strip, pole base seated into surface. Do not extend to plaza or across roads."
+    },
+    "representativeTrees": [
+      {
+        "id": "eastTree1",
+        "kind": "young broadleaf",
+        "x": 50.27589,
+        "z": -842,
+        "baseYMacro": 10.85075,
+        "radiusFootprintM": 0.6,
+        "clearanceAfterFootprintM": {
+          "roadPavement": 3.71057,
+          "mappedFootpath": 0.75009,
+          "buildingIncludingMS": 12.8203,
+          "mappedSiteArea": 16.65554,
+          "waterFountain": 16.65554,
+          "mappedPropPoint": 57.36246,
+          "treeRowBarrierOrUtilityLine": 234.61117
+        },
+        "spectral": {
+          "nativePixel": [
+            117,
+            27
+          ],
+          "ndviApprox": 0.3725,
+          "worldcoverClass2021": 50,
+          "mixedLandcoverMaskRGBA": [
+            30,
+            35,
+            190,
+            0
+          ]
+        },
+        "side": "east",
+        "height": 6.2,
+        "species": 0,
+        "treeId": 51310,
+        "positionConfidence": "representative planting; individual trees not mapped or inferred by precise photo triangulation",
+        "nearestPoleCenterM": 8.55086
+      },
+      {
+        "id": "eastTree2",
+        "kind": "young broadleaf",
+        "x": 50.83772,
+        "z": -875,
+        "baseYMacro": 12.02394,
+        "radiusFootprintM": 0.6,
+        "clearanceAfterFootprintM": {
+          "roadPavement": 3.61873,
+          "mappedFootpath": 0.75009,
+          "buildingIncludingMS": 35.78547,
+          "mappedSiteArea": 18.32022,
+          "waterFountain": 18.32022,
+          "mappedPropPoint": 79.03155,
+          "treeRowBarrierOrUtilityLine": 203.98526
+        },
+        "spectral": {
+          "nativePixel": [
+            117,
+            24
+          ],
+          "ndviApprox": 0.3255,
+          "worldcoverClass2021": 50,
+          "mixedLandcoverMaskRGBA": [
+            30,
+            35,
+            190,
+            0
+          ]
+        },
+        "side": "east",
+        "height": 7.2,
+        "species": 1,
+        "treeId": 51311,
+        "positionConfidence": "representative planting; individual trees not mapped or inferred by precise photo triangulation",
+        "nearestPoleCenterM": 12.37098
+      },
+      {
+        "id": "eastTree3",
+        "kind": "young broadleaf",
+        "x": 50.99094,
+        "z": -884,
+        "baseYMacro": 12.34913,
+        "radiusFootprintM": 0.6,
+        "clearanceAfterFootprintM": {
+          "roadPavement": 3.59368,
+          "mappedFootpath": 0.75009,
+          "buildingIncludingMS": 35.78905,
+          "mappedSiteArea": 16.53568,
+          "waterFountain": 16.53568,
+          "mappedPropPoint": 70.09673,
+          "treeRowBarrierOrUtilityLine": 195.76687
+        },
+        "spectral": {
+          "nativePixel": [
+            117,
+            23
+          ],
+          "ndviApprox": 0.349,
+          "worldcoverClass2021": 50,
+          "mixedLandcoverMaskRGBA": [
+            29,
+            34,
+            192,
+            0
+          ]
+        },
+        "side": "east",
+        "height": 5.7,
+        "species": 0,
+        "treeId": 51312,
+        "positionConfidence": "representative planting; individual trees not mapped or inferred by precise photo triangulation",
+        "nearestPoleCenterM": 12.25896
+      },
+      {
+        "id": "eastTree4",
+        "kind": "young broadleaf",
+        "x": 51.39954,
+        "z": -908,
+        "baseYMacro": 12.8272,
+        "radiusFootprintM": 0.6,
+        "clearanceAfterFootprintM": {
+          "roadPavement": 3.52689,
+          "mappedFootpath": 0.75009,
+          "buildingIncludingMS": 35.79859,
+          "mappedSiteArea": 16.85876,
+          "waterFountain": 16.85876,
+          "mappedPropPoint": 46.39456,
+          "treeRowBarrierOrUtilityLine": 174.22824
+        },
+        "spectral": {
+          "nativePixel": [
+            117,
+            21
+          ],
+          "ndviApprox": 0.302,
+          "worldcoverClass2021": 50,
+          "mixedLandcoverMaskRGBA": [
+            17,
+            20,
+            218,
+            0
+          ]
+        },
+        "side": "east",
+        "height": 6.6,
+        "species": 1,
+        "treeId": 51313,
+        "positionConfidence": "representative planting; individual trees not mapped or inferred by precise photo triangulation",
+        "nearestPoleCenterM": 12.34898
+      },
+      {
+        "id": "eastTree5",
+        "kind": "young broadleaf",
+        "x": 51.53574,
+        "z": -916,
+        "baseYMacro": 12.80989,
+        "radiusFootprintM": 0.6,
+        "clearanceAfterFootprintM": {
+          "roadPavement": 3.50462,
+          "mappedFootpath": 0.75009,
+          "buildingIncludingMS": 35.8315,
+          "mappedSiteArea": 18.3207,
+          "waterFountain": 18.3207,
+          "mappedPropPoint": 38.57546,
+          "treeRowBarrierOrUtilityLine": 167.19727
+        },
+        "spectral": {
+          "nativePixel": [
+            117,
+            20
+          ],
+          "ndviApprox": 0.3098,
+          "worldcoverClass2021": 50,
+          "mixedLandcoverMaskRGBA": [
+            17,
+            20,
+            219,
+            0
+          ]
+        },
+        "side": "east",
+        "height": 5.4,
+        "species": 0,
+        "treeId": 51314,
+        "positionConfidence": "representative planting; individual trees not mapped or inferred by precise photo triangulation",
+        "nearestPoleCenterM": 7.43855
+      },
+      {
+        "id": "westTree1",
+        "kind": "mature broadleaf",
+        "x": 24.0306,
+        "z": -845,
+        "baseYMacro": 11.53174,
+        "radiusFootprintM": 0.7,
+        "clearanceAfterFootprintM": {
+          "roadPavement": 2.20012,
+          "mappedFootpath": 2.05407,
+          "buildingIncludingMS": 9.38916,
+          "mappedSiteArea": 31.38178,
+          "waterFountain": 42.88299,
+          "mappedPropPoint": 57.37556,
+          "treeRowBarrierOrUtilityLine": 224.23819
+        },
+        "spectral": {
+          "nativePixel": [
+            114,
+            27
+          ],
+          "ndviApprox": 0.3569,
+          "worldcoverClass2021": 50,
+          "mixedLandcoverMaskRGBA": [
+            32,
+            38,
+            184,
+            0
+          ]
+        },
+        "side": "west",
+        "height": 11.5,
+        "species": 3,
+        "treeId": 51320,
+        "positionConfidence": "representative mature canopy evidenced left in June photos, not individual tree coordinates",
+        "nearestPoleCenterM": 11.07085
+      },
+      {
+        "id": "westTree2",
+        "kind": "mature broadleaf",
+        "x": 24.62976,
+        "z": -878,
+        "baseYMacro": 12.12123,
+        "radiusFootprintM": 0.7,
+        "clearanceAfterFootprintM": {
+          "roadPavement": 2.20012,
+          "mappedFootpath": 2.78381,
+          "buildingIncludingMS": 9.43127,
+          "mappedSiteArea": 41.94385,
+          "waterFountain": 43.26485,
+          "mappedPropPoint": 77.75611,
+          "treeRowBarrierOrUtilityLine": 192.43354
+        },
+        "spectral": {
+          "nativePixel": [
+            114,
+            24
+          ],
+          "ndviApprox": 0.2392,
+          "worldcoverClass2021": 50,
+          "mixedLandcoverMaskRGBA": [
+            21,
+            25,
+            210,
+            0
+          ]
+        },
+        "side": "west",
+        "height": 12.1,
+        "species": 3,
+        "treeId": 51321,
+        "positionConfidence": "representative mature canopy evidenced left in June photos, not individual tree coordinates",
+        "nearestPoleCenterM": 15.04618
+      },
+      {
+        "id": "westTree3",
+        "kind": "mature broadleaf",
+        "x": 25.21076,
+        "z": -910,
+        "baseYMacro": 12.82815,
+        "radiusFootprintM": 0.7,
+        "clearanceAfterFootprintM": {
+          "roadPavement": 2.20012,
+          "mappedFootpath": 3.49144,
+          "buildingIncludingMS": 9.4827,
+          "mappedSiteArea": 43.00201,
+          "waterFountain": 43.00201,
+          "mappedPropPoint": 47.02776,
+          "treeRowBarrierOrUtilityLine": 162.0507
+        },
+        "spectral": {
+          "nativePixel": [
+            114,
+            20
+          ],
+          "ndviApprox": 0.3882,
+          "worldcoverClass2021": 50,
+          "mixedLandcoverMaskRGBA": [
+            45,
+            53,
+            157,
+            0
+          ]
+        },
+        "side": "west",
+        "height": 10.9,
+        "species": 3,
+        "treeId": 51322,
+        "positionConfidence": "representative mature canopy evidenced left in June photos, not individual tree coordinates",
+        "nearestPoleCenterM": 13.10891
+      }
+    ],
+    "overheadMasts": [
+      {
+        "id": "northspan1-east",
+        "kind": "right concrete/metal mast + slim curved light arm",
+        "x": 47.25641,
+        "z": -834,
+        "baseYMacro": 10.90243,
+        "radiusFootprintM": 0.31,
+        "clearanceAfterFootprintM": {
+          "roadPavement": 1.14006,
+          "mappedFootpath": 3.92291,
+          "buildingIncludingMS": 9.93145,
+          "mappedSiteArea": 21.43358,
+          "waterFountain": 21.43358,
+          "mappedPropPoint": 49.10359,
+          "treeRowBarrierOrUtilityLine": 241.50965
+        },
+        "spectral": {
+          "nativePixel": [
+            116,
+            28
+          ],
+          "ndviApprox": 0.2784,
+          "worldcoverClass2021": 50,
+          "mixedLandcoverMaskRGBA": [
+            0,
+            0,
+            255,
+            0
+          ]
+        },
+        "side": "east",
+        "spanIndex": 1,
+        "lamp": true,
+        "photoVisibleType": true,
+        "positionConfidence": "approximate 2D anchor; east locations unmeasured, west counterparts inferred for suspension only",
+        "heightAboveGroundM": 8.2,
+        "baseInsetIntoGroundM": 0.03
+      },
+      {
+        "id": "northspan1-west",
+        "kind": "representative overhead support mast",
+        "x": 25.28112,
+        "z": -834,
+        "baseYMacro": 11.52782,
+        "radiusFootprintM": 0.31,
+        "clearanceAfterFootprintM": {
+          "roadPavement": 1.14005,
+          "mappedFootpath": 3.65104,
+          "buildingIncludingMS": 11.02966,
+          "mappedSiteArea": 33.02231,
+          "waterFountain": 42.7437,
+          "mappedPropPoint": 46.69494,
+          "treeRowBarrierOrUtilityLine": 235.62424
+        },
+        "spectral": {
+          "nativePixel": [
+            114,
+            28
+          ],
+          "ndviApprox": 0.3725,
+          "worldcoverClass2021": 50,
+          "mixedLandcoverMaskRGBA": [
+            40,
+            47,
+            168,
+            0
+          ]
+        },
+        "side": "west",
+        "spanIndex": 1,
+        "lamp": false,
+        "photoVisibleType": false,
+        "positionConfidence": "approximate 2D anchor; east locations unmeasured, west counterparts inferred for suspension only",
+        "heightAboveGroundM": 7.7,
+        "baseInsetIntoGroundM": 0.03
+      },
+      {
+        "id": "northspan2-east",
+        "kind": "right concrete/metal mast + slim curved light arm",
+        "x": 47.83086,
+        "z": -863,
+        "baseYMacro": 11.5914,
+        "radiusFootprintM": 0.31,
+        "clearanceAfterFootprintM": {
+          "roadPavement": 1.14006,
+          "mappedFootpath": 3.8422,
+          "buildingIncludingMS": 33.58213,
+          "mappedSiteArea": 19.87436,
+          "waterFountain": 19.87436,
+          "mappedPropPoint": 77.20031,
+          "treeRowBarrierOrUtilityLine": 214.32842
+        },
+        "spectral": {
+          "nativePixel": [
+            116,
+            25
+          ],
+          "ndviApprox": 0.2706,
+          "worldcoverClass2021": 50,
+          "mixedLandcoverMaskRGBA": [
+            0,
+            0,
+            255,
+            0
+          ]
+        },
+        "side": "east",
+        "spanIndex": 2,
+        "lamp": true,
+        "photoVisibleType": true,
+        "positionConfidence": "approximate 2D anchor; east locations unmeasured, west counterparts inferred for suspension only",
+        "heightAboveGroundM": 8.2,
+        "baseInsetIntoGroundM": 0.03
+      },
+      {
+        "id": "northspan2-west",
+        "kind": "representative overhead support mast",
+        "x": 25.80765,
+        "z": -863,
+        "baseYMacro": 11.77926,
+        "radiusFootprintM": 0.31,
+        "clearanceAfterFootprintM": {
+          "roadPavement": 1.14005,
+          "mappedFootpath": 4.29233,
+          "buildingIncludingMS": 12.26948,
+          "mappedSiteArea": 35.74635,
+          "waterFountain": 41.89374,
+          "mappedPropPoint": 75.52457,
+          "treeRowBarrierOrUtilityLine": 207.60216
+        },
+        "spectral": {
+          "nativePixel": [
+            114,
+            25
+          ],
+          "ndviApprox": 0.1451,
+          "worldcoverClass2021": 50,
+          "mixedLandcoverMaskRGBA": [
+            0,
+            0,
+            255,
+            0
+          ]
+        },
+        "side": "west",
+        "spanIndex": 2,
+        "lamp": false,
+        "photoVisibleType": false,
+        "positionConfidence": "approximate 2D anchor; east locations unmeasured, west counterparts inferred for suspension only",
+        "heightAboveGroundM": 7.7,
+        "baseInsetIntoGroundM": 0.03
+      },
+      {
+        "id": "northspan3-east",
+        "kind": "representative overhead support mast",
+        "x": 48.48454,
+        "z": -896,
+        "baseYMacro": 12.63242,
+        "radiusFootprintM": 0.31,
+        "clearanceAfterFootprintM": {
+          "roadPavement": 1.14006,
+          "mappedFootpath": 3.75035,
+          "buildingIncludingMS": 33.37346,
+          "mappedSiteArea": 21.32047,
+          "waterFountain": 21.32047,
+          "mappedPropPoint": 58.19298,
+          "treeRowBarrierOrUtilityLine": 184.07544
+        },
+        "spectral": {
+          "nativePixel": [
+            116,
+            22
+          ],
+          "ndviApprox": 0.2235,
+          "worldcoverClass2021": 50,
+          "mixedLandcoverMaskRGBA": [
+            20,
+            24,
+            212,
+            0
+          ]
+        },
+        "side": "east",
+        "spanIndex": 3,
+        "lamp": false,
+        "photoVisibleType": true,
+        "positionConfidence": "approximate 2D anchor; east locations unmeasured, west counterparts inferred for suspension only",
+        "heightAboveGroundM": 7.7,
+        "baseInsetIntoGroundM": 0.03
+      },
+      {
+        "id": "northspan3-west",
+        "kind": "representative overhead support mast",
+        "x": 26.40681,
+        "z": -896,
+        "baseYMacro": 12.58534,
+        "radiusFootprintM": 0.31,
+        "clearanceAfterFootprintM": {
+          "roadPavement": 1.14005,
+          "mappedFootpath": 5.02207,
+          "buildingIncludingMS": 11.29877,
+          "mappedSiteArea": 42.97916,
+          "waterFountain": 42.97916,
+          "mappedPropPoint": 60.28461,
+          "treeRowBarrierOrUtilityLine": 176.10161
+        },
+        "spectral": {
+          "nativePixel": [
+            114,
+            22
+          ],
+          "ndviApprox": 0.3412,
+          "worldcoverClass2021": 50,
+          "mixedLandcoverMaskRGBA": [
+            0,
+            0,
+            255,
+            0
+          ]
+        },
+        "side": "west",
+        "spanIndex": 3,
+        "lamp": false,
+        "photoVisibleType": false,
+        "positionConfidence": "approximate 2D anchor; east locations unmeasured, west counterparts inferred for suspension only",
+        "heightAboveGroundM": 7.7,
+        "baseInsetIntoGroundM": 0.03
+      },
+      {
+        "id": "northspan4-east",
+        "kind": "right concrete/metal mast + slim curved light arm",
+        "x": 49.01938,
+        "z": -923,
+        "baseYMacro": 12.71897,
+        "radiusFootprintM": 0.31,
+        "clearanceAfterFootprintM": {
+          "roadPavement": 1.14006,
+          "mappedFootpath": 3.6752,
+          "buildingIncludingMS": 33.51878,
+          "mappedSiteArea": 20.00746,
+          "waterFountain": 20.00746,
+          "mappedPropPoint": 31.50149,
+          "treeRowBarrierOrUtilityLine": 160.13238
+        },
+        "spectral": {
+          "nativePixel": [
+            116,
+            19
+          ],
+          "ndviApprox": 0.1843,
+          "worldcoverClass2021": 50,
+          "mixedLandcoverMaskRGBA": [
+            6,
+            8,
+            241,
+            0
+          ]
+        },
+        "side": "east",
+        "spanIndex": 4,
+        "lamp": true,
+        "photoVisibleType": true,
+        "positionConfidence": "approximate 2D anchor; east locations unmeasured, west counterparts inferred for suspension only",
+        "heightAboveGroundM": 8.2,
+        "baseInsetIntoGroundM": 0.03
+      },
+      {
+        "id": "northspan4-west",
+        "kind": "representative overhead support mast",
+        "x": 26.89703,
+        "z": -923,
+        "baseYMacro": 12.83655,
+        "radiusFootprintM": 0.31,
+        "clearanceAfterFootprintM": {
+          "roadPavement": 1.14005,
+          "mappedFootpath": 5.61913,
+          "buildingIncludingMS": 11.39812,
+          "mappedSiteArea": 41.96792,
+          "waterFountain": 41.96792,
+          "mappedPropPoint": 34.88804,
+          "treeRowBarrierOrUtilityLine": 150.80718
+        },
+        "spectral": {
+          "nativePixel": [
+            114,
+            19
+          ],
+          "ndviApprox": 0.3176,
+          "worldcoverClass2021": 50,
+          "mixedLandcoverMaskRGBA": [
+            0,
+            0,
+            255,
+            0
+          ]
+        },
+        "side": "west",
+        "spanIndex": 4,
+        "lamp": false,
+        "photoVisibleType": false,
+        "positionConfidence": "approximate 2D anchor; east locations unmeasured, west counterparts inferred for suspension only",
+        "heightAboveGroundM": 7.7,
+        "baseInsetIntoGroundM": 0.03
+      }
+    ],
+    "crossSpans": [
+      {
+        "spanIndex": 1,
+        "z": -834,
+        "west": [
+          25.28112,
+          -834
+        ],
+        "east": [
+          47.25641,
+          -834
+        ],
+        "representativeCrossSupportY": 18.25282,
+        "minimumCrossSpanClearanceM": 6.6,
+        "scope": "photographed transverse suspended wiring, not exact network; clamp into actual support geometry and retain clearance"
+      },
+      {
+        "spanIndex": 2,
+        "z": -863,
+        "west": [
+          25.80765,
+          -863
+        ],
+        "east": [
+          47.83086,
+          -863
+        ],
+        "representativeCrossSupportY": 18.50426,
+        "minimumCrossSpanClearanceM": 6.6,
+        "scope": "photographed transverse suspended wiring, not exact network; clamp into actual support geometry and retain clearance"
+      },
+      {
+        "spanIndex": 3,
+        "z": -896,
+        "west": [
+          26.40681,
+          -896
+        ],
+        "east": [
+          48.48454,
+          -896
+        ],
+        "representativeCrossSupportY": 19.35742,
+        "minimumCrossSpanClearanceM": 6.6,
+        "scope": "photographed transverse suspended wiring, not exact network; clamp into actual support geometry and retain clearance"
+      },
+      {
+        "spanIndex": 4,
+        "z": -923,
+        "west": [
+          26.89703,
+          -923
+        ],
+        "east": [
+          49.01938,
+          -923
+        ],
+        "representativeCrossSupportY": 19.56155,
+        "minimumCrossSpanClearanceM": 6.6,
+        "scope": "photographed transverse suspended wiring, not exact network; clamp into actual support geometry and retain clearance"
+      }
+    ],
+    "longitudinalWires": {
+      "sourceVisible": "thin paired conductors longitudinal and transverse cables in June photos, likely trolley contact system; not official route inventory",
+      "eastWireWay": 643299334,
+      "approximateProfile": "If implemented, one visible pair above north carriageway only; use span-to-span samples and same floor. Pair offsets ±0.38m from 643299334 axis, nominal conductor height 5.65m above generated asphalt, sag ≤.10m cosmetic, cross-suspension hangers at four masts z−834/−863/−896/−923 and terminate visibly at actual suspension supports. No engineering/network or operating voltage claims. Avoid ornate lattice banner, its exact location and form unverified.",
+      "fallback": "If west anchors cannot be visually validated as connected or collision/clearance fails, omit all overhead span preview and keep strongly evidenced green verge + right masts only."
+    },
+    "roadGrillesOptional": [
+      {
+        "id": "roadsideGrille1",
+        "x": 46.41433,
+        "z": -895,
+        "ring": [
+          [
+            45.95897,
+            -894.73397
+          ],
+          [
+            45.96987,
+            -895.28386
+          ],
+          [
+            46.86969,
+            -895.26603
+          ],
+          [
+            46.8588,
+            -894.71614
+          ]
+        ],
+        "dimensionsM": {
+          "parallel": 0.55,
+          "transverse": 0.9
+        },
+        "areaM2": 0.495,
+        "outsideRoadAreaM2": 0,
+        "clearanceToRoadEdgeM": 0.15,
+        "buildingOverlapM2": 0,
+        "footpathOverlapM2": 0,
+        "sourceIds": [
+          "1059565250062575",
+          "1948961739121927"
+        ],
+        "status": "representative grating placement only, physical source dimensions/type and exact hydraulic routing unknown; no DEM hole",
+        "surfacing": "clip onto actual rendered asphalt triangles, max +0.006m; use dark metal drain-cover slot detail and no deep fake cavity; omit if existing paint overlap"
+      },
+      {
+        "id": "roadsideGrille2",
+        "x": 45.95873,
+        "z": -872,
+        "ring": [
+          [
+            45.50337,
+            -871.73397
+          ],
+          [
+            45.51427,
+            -872.28386
+          ],
+          [
+            46.41409,
+            -872.26603
+          ],
+          [
+            46.4032,
+            -871.71614
+          ]
+        ],
+        "dimensionsM": {
+          "parallel": 0.55,
+          "transverse": 0.9
+        },
+        "areaM2": 0.495,
+        "outsideRoadAreaM2": 0,
+        "clearanceToRoadEdgeM": 0.15,
+        "buildingOverlapM2": 0,
+        "footpathOverlapM2": 0,
+        "sourceIds": [
+          "1059565250062575",
+          "1948961739121927"
+        ],
+        "status": "representative grating placement only, physical source dimensions/type and exact hydraulic routing unknown; no DEM hole",
+        "surfacing": "clip onto actual rendered asphalt triangles, max +0.006m; use dark metal drain-cover slot detail and no deep fake cavity; omit if existing paint overlap"
+      }
+    ],
+    "laneMarksDecision": "Observed white dashed marks but source OSM lane tags absent; optional painted correction requires exact clipping and lane layout corroboration. Do not set lane count based on one car photo, do not widen road. This proposal omits paint pending independent mapping check.",
+    "crossSections": [
+      {
+        "z": -928,
+        "eastRoadCenter": [
+          42.56713,
+          -928
+        ],
+        "eastRoadEdge": [
+          47.66813,
+          -928
+        ],
+        "eastTurfRoadsideLimit": [
+          47.75815,
+          -928
+        ],
+        "eastTurfPathsideLimit": [
+          53.06023,
+          -928
+        ],
+        "eastFootwayCenter": [
+          54.09038,
+          -928
+        ],
+        "westNorthboundOppositeRoadCenter": [
+          33.53889,
+          -928
+        ],
+        "westFootwayCenter": [
+          19.94805,
+          -928
+        ],
+        "turfWidthM": 5.30208,
+        "terrainCenterY": 12.69852,
+        "ndviSamples": {
+          "5.4": {
+            "nativePixel": [
+              116,
+              19
+            ],
+            "ndviApprox": 0.1843,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              0,
+              0,
+              255,
+              0
+            ]
+          },
+          "7.7": {
+            "nativePixel": [
+              117,
+              19
+            ],
+            "ndviApprox": 0.2471,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              4,
+              4,
+              247,
+              0
+            ]
+          },
+          "10.0": {
+            "nativePixel": [
+              117,
+              19
+            ],
+            "ndviApprox": 0.2471,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              0,
+              0,
+              255,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "z": -921,
+        "eastRoadCenter": [
+          42.42847,
+          -921
+        ],
+        "eastRoadEdge": [
+          47.52947,
+          -921
+        ],
+        "eastTurfRoadsideLimit": [
+          47.61949,
+          -921
+        ],
+        "eastTurfPathsideLimit": [
+          52.94106,
+          -921
+        ],
+        "eastFootwayCenter": [
+          53.97121,
+          -921
+        ],
+        "westNorthboundOppositeRoadCenter": [
+          33.41179,
+          -921
+        ],
+        "westFootwayCenter": [
+          19.97575,
+          -921
+        ],
+        "turfWidthM": 5.32156,
+        "terrainCenterY": 12.6854,
+        "ndviSamples": {
+          "5.4": {
+            "nativePixel": [
+              116,
+              19
+            ],
+            "ndviApprox": 0.1843,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              0,
+              0,
+              255,
+              0
+            ]
+          },
+          "7.7": {
+            "nativePixel": [
+              117,
+              19
+            ],
+            "ndviApprox": 0.2471,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              11,
+              14,
+              230,
+              0
+            ]
+          },
+          "10.0": {
+            "nativePixel": [
+              117,
+              19
+            ],
+            "ndviApprox": 0.2471,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              0,
+              0,
+              255,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "z": -914,
+        "eastRoadCenter": [
+          42.28981,
+          -914
+        ],
+        "eastRoadEdge": [
+          47.39081,
+          -914
+        ],
+        "eastTurfRoadsideLimit": [
+          47.48083,
+          -914
+        ],
+        "eastTurfPathsideLimit": [
+          52.82188,
+          -914
+        ],
+        "eastFootwayCenter": [
+          53.85203,
+          -914
+        ],
+        "westNorthboundOppositeRoadCenter": [
+          33.2847,
+          -914
+        ],
+        "westFootwayCenter": [
+          20.00345,
+          -914
+        ],
+        "turfWidthM": 5.34105,
+        "terrainCenterY": 12.66067,
+        "ndviSamples": {
+          "5.4": {
+            "nativePixel": [
+              116,
+              20
+            ],
+            "ndviApprox": 0.2235,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              0,
+              0,
+              255,
+              0
+            ]
+          },
+          "7.7": {
+            "nativePixel": [
+              117,
+              20
+            ],
+            "ndviApprox": 0.3098,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              17,
+              20,
+              219,
+              0
+            ]
+          },
+          "10.0": {
+            "nativePixel": [
+              117,
+              20
+            ],
+            "ndviApprox": 0.3098,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              17,
+              20,
+              219,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "z": -907,
+        "eastRoadCenter": [
+          42.15115,
+          -907
+        ],
+        "eastRoadEdge": [
+          47.25215,
+          -907
+        ],
+        "eastTurfRoadsideLimit": [
+          47.34217,
+          -907
+        ],
+        "eastTurfPathsideLimit": [
+          52.70271,
+          -907
+        ],
+        "eastFootwayCenter": [
+          53.73286,
+          -907
+        ],
+        "westNorthboundOppositeRoadCenter": [
+          33.1576,
+          -907
+        ],
+        "westFootwayCenter": [
+          20.03116,
+          -907
+        ],
+        "turfWidthM": 5.36054,
+        "terrainCenterY": 12.58657,
+        "ndviSamples": {
+          "5.4": {
+            "nativePixel": [
+              116,
+              21
+            ],
+            "ndviApprox": 0.2078,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              0,
+              0,
+              255,
+              0
+            ]
+          },
+          "7.7": {
+            "nativePixel": [
+              116,
+              21
+            ],
+            "ndviApprox": 0.2078,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              17,
+              20,
+              218,
+              0
+            ]
+          },
+          "10.0": {
+            "nativePixel": [
+              117,
+              21
+            ],
+            "ndviApprox": 0.302,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              17,
+              20,
+              218,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "z": -900,
+        "eastRoadCenter": [
+          42.01249,
+          -900
+        ],
+        "eastRoadEdge": [
+          47.11349,
+          -900
+        ],
+        "eastTurfRoadsideLimit": [
+          47.20351,
+          -900
+        ],
+        "eastTurfPathsideLimit": [
+          52.58353,
+          -900
+        ],
+        "eastFootwayCenter": [
+          53.61368,
+          -900
+        ],
+        "westNorthboundOppositeRoadCenter": [
+          33.03051,
+          -900
+        ],
+        "westFootwayCenter": [
+          20.05886,
+          -900
+        ],
+        "turfWidthM": 5.38002,
+        "terrainCenterY": 12.52722,
+        "ndviSamples": {
+          "5.4": {
+            "nativePixel": [
+              116,
+              21
+            ],
+            "ndviApprox": 0.2078,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              0,
+              0,
+              255,
+              0
+            ]
+          },
+          "7.7": {
+            "nativePixel": [
+              116,
+              21
+            ],
+            "ndviApprox": 0.2078,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              17,
+              20,
+              217,
+              0
+            ]
+          },
+          "10.0": {
+            "nativePixel": [
+              117,
+              21
+            ],
+            "ndviApprox": 0.302,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              17,
+              20,
+              217,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "z": -893,
+        "eastRoadCenter": [
+          41.87383,
+          -893
+        ],
+        "eastRoadEdge": [
+          46.97483,
+          -893
+        ],
+        "eastTurfRoadsideLimit": [
+          47.06485,
+          -893
+        ],
+        "eastTurfPathsideLimit": [
+          52.46436,
+          -893
+        ],
+        "eastFootwayCenter": [
+          53.49451,
+          -893
+        ],
+        "westNorthboundOppositeRoadCenter": [
+          32.90342,
+          -893
+        ],
+        "westFootwayCenter": [
+          20.08656,
+          -893
+        ],
+        "turfWidthM": 5.39951,
+        "terrainCenterY": 12.39942,
+        "ndviSamples": {
+          "5.4": {
+            "nativePixel": [
+              116,
+              22
+            ],
+            "ndviApprox": 0.2235,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              0,
+              0,
+              255,
+              0
+            ]
+          },
+          "7.7": {
+            "nativePixel": [
+              116,
+              22
+            ],
+            "ndviApprox": 0.2235,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              23,
+              27,
+              206,
+              0
+            ]
+          },
+          "10.0": {
+            "nativePixel": [
+              117,
+              22
+            ],
+            "ndviApprox": 0.3333,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              23,
+              27,
+              206,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "z": -886,
+        "eastRoadCenter": [
+          41.73517,
+          -886
+        ],
+        "eastRoadEdge": [
+          46.83617,
+          -886
+        ],
+        "eastTurfRoadsideLimit": [
+          46.92619,
+          -886
+        ],
+        "eastTurfPathsideLimit": [
+          52.34518,
+          -886
+        ],
+        "eastFootwayCenter": [
+          53.37533,
+          -886
+        ],
+        "westNorthboundOppositeRoadCenter": [
+          32.77632,
+          -886
+        ],
+        "westFootwayCenter": [
+          20.11426,
+          -886
+        ],
+        "turfWidthM": 5.41899,
+        "terrainCenterY": 12.24313,
+        "ndviSamples": {
+          "5.4": {
+            "nativePixel": [
+              116,
+              23
+            ],
+            "ndviApprox": 0.2706,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              0,
+              0,
+              255,
+              0
+            ]
+          },
+          "7.7": {
+            "nativePixel": [
+              116,
+              23
+            ],
+            "ndviApprox": 0.2706,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              29,
+              34,
+              192,
+              0
+            ]
+          },
+          "10.0": {
+            "nativePixel": [
+              117,
+              23
+            ],
+            "ndviApprox": 0.349,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              29,
+              34,
+              192,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "z": -879,
+        "eastRoadCenter": [
+          41.59651,
+          -879
+        ],
+        "eastRoadEdge": [
+          46.69751,
+          -879
+        ],
+        "eastTurfRoadsideLimit": [
+          46.78753,
+          -879
+        ],
+        "eastTurfPathsideLimit": [
+          52.22601,
+          -879
+        ],
+        "eastFootwayCenter": [
+          53.25616,
+          -879
+        ],
+        "westNorthboundOppositeRoadCenter": [
+          32.64923,
+          -879
+        ],
+        "westFootwayCenter": [
+          20.14196,
+          -879
+        ],
+        "turfWidthM": 5.43848,
+        "terrainCenterY": 12.10918,
+        "ndviSamples": {
+          "5.4": {
+            "nativePixel": [
+              116,
+              23
+            ],
+            "ndviApprox": 0.2706,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              0,
+              0,
+              255,
+              0
+            ]
+          },
+          "7.7": {
+            "nativePixel": [
+              116,
+              23
+            ],
+            "ndviApprox": 0.2706,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              29,
+              35,
+              191,
+              0
+            ]
+          },
+          "10.0": {
+            "nativePixel": [
+              117,
+              23
+            ],
+            "ndviApprox": 0.349,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              29,
+              35,
+              191,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "z": -872,
+        "eastRoadCenter": [
+          41.45785,
+          -872
+        ],
+        "eastRoadEdge": [
+          46.55885,
+          -872
+        ],
+        "eastTurfRoadsideLimit": [
+          46.64887,
+          -872
+        ],
+        "eastTurfPathsideLimit": [
+          52.10683,
+          -872
+        ],
+        "eastFootwayCenter": [
+          53.13698,
+          -872
+        ],
+        "westNorthboundOppositeRoadCenter": [
+          32.52214,
+          -872
+        ],
+        "westFootwayCenter": [
+          20.16966,
+          -872
+        ],
+        "turfWidthM": 5.45796,
+        "terrainCenterY": 11.91482,
+        "ndviSamples": {
+          "5.4": {
+            "nativePixel": [
+              116,
+              24
+            ],
+            "ndviApprox": 0.2941,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              0,
+              0,
+              255,
+              0
+            ]
+          },
+          "7.7": {
+            "nativePixel": [
+              116,
+              24
+            ],
+            "ndviApprox": 0.2941,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              29,
+              35,
+              191,
+              0
+            ]
+          },
+          "10.0": {
+            "nativePixel": [
+              117,
+              24
+            ],
+            "ndviApprox": 0.3255,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              29,
+              35,
+              191,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "z": -865,
+        "eastRoadCenter": [
+          41.31919,
+          -865
+        ],
+        "eastRoadEdge": [
+          46.42019,
+          -865
+        ],
+        "eastTurfRoadsideLimit": [
+          46.51021,
+          -865
+        ],
+        "eastTurfPathsideLimit": [
+          51.98766,
+          -865
+        ],
+        "eastFootwayCenter": [
+          53.01781,
+          -865
+        ],
+        "westNorthboundOppositeRoadCenter": [
+          32.39504,
+          -865
+        ],
+        "westFootwayCenter": [
+          20.19736,
+          -865
+        ],
+        "turfWidthM": 5.47745,
+        "terrainCenterY": 11.75488,
+        "ndviSamples": {
+          "5.4": {
+            "nativePixel": [
+              116,
+              25
+            ],
+            "ndviApprox": 0.2706,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              0,
+              0,
+              255,
+              0
+            ]
+          },
+          "7.7": {
+            "nativePixel": [
+              116,
+              25
+            ],
+            "ndviApprox": 0.2706,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              28,
+              33,
+              194,
+              0
+            ]
+          },
+          "10.0": {
+            "nativePixel": [
+              117,
+              25
+            ],
+            "ndviApprox": 0.3255,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              28,
+              33,
+              194,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "z": -858,
+        "eastRoadCenter": [
+          41.18053,
+          -858
+        ],
+        "eastRoadEdge": [
+          46.28153,
+          -858
+        ],
+        "eastTurfRoadsideLimit": [
+          46.37155,
+          -858
+        ],
+        "eastTurfPathsideLimit": [
+          51.86848,
+          -858
+        ],
+        "eastFootwayCenter": [
+          52.89863,
+          -858
+        ],
+        "westNorthboundOppositeRoadCenter": [
+          32.26795,
+          -858
+        ],
+        "westFootwayCenter": [
+          20.22506,
+          -858
+        ],
+        "turfWidthM": 5.49694,
+        "terrainCenterY": 11.57868,
+        "ndviSamples": {
+          "5.4": {
+            "nativePixel": [
+              116,
+              26
+            ],
+            "ndviApprox": 0.2471,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              0,
+              0,
+              255,
+              0
+            ]
+          },
+          "7.7": {
+            "nativePixel": [
+              116,
+              26
+            ],
+            "ndviApprox": 0.2471,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              28,
+              33,
+              195,
+              0
+            ]
+          },
+          "10.0": {
+            "nativePixel": [
+              117,
+              26
+            ],
+            "ndviApprox": 0.3647,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              28,
+              33,
+              195,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "z": -851,
+        "eastRoadCenter": [
+          41.04187,
+          -851
+        ],
+        "eastRoadEdge": [
+          46.14287,
+          -851
+        ],
+        "eastTurfRoadsideLimit": [
+          46.23289,
+          -851
+        ],
+        "eastTurfPathsideLimit": [
+          51.74931,
+          -851
+        ],
+        "eastFootwayCenter": [
+          52.77946,
+          -851
+        ],
+        "westNorthboundOppositeRoadCenter": [
+          32.14086,
+          -851
+        ],
+        "westFootwayCenter": [
+          20.25277,
+          -851
+        ],
+        "turfWidthM": 5.51642,
+        "terrainCenterY": 11.39747,
+        "ndviSamples": {
+          "5.4": {
+            "nativePixel": [
+              116,
+              26
+            ],
+            "ndviApprox": 0.2471,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              0,
+              0,
+              255,
+              0
+            ]
+          },
+          "7.7": {
+            "nativePixel": [
+              116,
+              26
+            ],
+            "ndviApprox": 0.2471,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              29,
+              35,
+              191,
+              0
+            ]
+          },
+          "10.0": {
+            "nativePixel": [
+              117,
+              26
+            ],
+            "ndviApprox": 0.3647,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              29,
+              35,
+              191,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "z": -844,
+        "eastRoadCenter": [
+          40.90321,
+          -844
+        ],
+        "eastRoadEdge": [
+          46.00421,
+          -844
+        ],
+        "eastTurfRoadsideLimit": [
+          46.09423,
+          -844
+        ],
+        "eastTurfPathsideLimit": [
+          51.63013,
+          -844
+        ],
+        "eastFootwayCenter": [
+          52.66028,
+          -844
+        ],
+        "westNorthboundOppositeRoadCenter": [
+          32.01376,
+          -844
+        ],
+        "westFootwayCenter": [
+          20.28047,
+          -844
+        ],
+        "turfWidthM": 5.53591,
+        "terrainCenterY": 11.3128,
+        "ndviSamples": {
+          "5.4": {
+            "nativePixel": [
+              116,
+              27
+            ],
+            "ndviApprox": 0.2549,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              0,
+              0,
+              255,
+              0
+            ]
+          },
+          "7.7": {
+            "nativePixel": [
+              116,
+              27
+            ],
+            "ndviApprox": 0.2549,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              30,
+              36,
+              189,
+              0
+            ]
+          },
+          "10.0": {
+            "nativePixel": [
+              117,
+              27
+            ],
+            "ndviApprox": 0.3725,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              30,
+              36,
+              189,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "z": -837,
+        "eastRoadCenter": [
+          40.76455,
+          -837
+        ],
+        "eastRoadEdge": [
+          45.86555,
+          -837
+        ],
+        "eastTurfRoadsideLimit": [
+          45.95557,
+          -837
+        ],
+        "eastTurfPathsideLimit": [
+          51.51096,
+          -837
+        ],
+        "eastFootwayCenter": [
+          52.54111,
+          -837
+        ],
+        "westNorthboundOppositeRoadCenter": [
+          31.88667,
+          -837
+        ],
+        "westFootwayCenter": [
+          20.30817,
+          -837
+        ],
+        "turfWidthM": 5.55539,
+        "terrainCenterY": 11.22261,
+        "ndviSamples": {
+          "5.4": {
+            "nativePixel": [
+              116,
+              28
+            ],
+            "ndviApprox": 0.2784,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              0,
+              0,
+              255,
+              0
+            ]
+          },
+          "7.7": {
+            "nativePixel": [
+              116,
+              28
+            ],
+            "ndviApprox": 0.2784,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              29,
+              34,
+              192,
+              0
+            ]
+          },
+          "10.0": {
+            "nativePixel": [
+              117,
+              28
+            ],
+            "ndviApprox": 0.3333,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              29,
+              34,
+              192,
+              0
+            ]
+          }
+        }
+      },
+      {
+        "z": -830,
+        "eastRoadCenter": [
+          40.62589,
+          -830
+        ],
+        "eastRoadEdge": [
+          45.72689,
+          -830
+        ],
+        "eastTurfRoadsideLimit": [
+          45.8169,
+          -830
+        ],
+        "eastTurfPathsideLimit": [
+          51.39178,
+          -830
+        ],
+        "eastFootwayCenter": [
+          52.42193,
+          -830
+        ],
+        "westNorthboundOppositeRoadCenter": [
+          31.75957,
+          -830
+        ],
+        "westFootwayCenter": [
+          20.33587,
+          -830
+        ],
+        "turfWidthM": 5.57488,
+        "terrainCenterY": 11.23687,
+        "ndviSamples": {
+          "5.4": {
+            "nativePixel": [
+              116,
+              28
+            ],
+            "ndviApprox": 0.2784,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              0,
+              0,
+              255,
+              0
+            ]
+          },
+          "7.7": {
+            "nativePixel": [
+              116,
+              28
+            ],
+            "ndviApprox": 0.2784,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              27,
+              32,
+              195,
+              0
+            ]
+          },
+          "10.0": {
+            "nativePixel": [
+              117,
+              28
+            ],
+            "ndviApprox": 0.3333,
+            "worldcoverClass2021": 50,
+            "mixedLandcoverMaskRGBA": [
+              27,
+              32,
+              195,
+              0
+            ]
+          }
+        }
+      }
+    ],
+    "collisionTests": {
+      "projection": "AEQD local x east,z south. Shapely exact existing projected polygons flat line buffers using current renderer-width estimates, tested 9 V4 tiles incl supplemental Microsoft footprints, no raw GIS changes. No actual live 3D collision proof; implementation must CPU-test emitted meshes on same 12.5m triangle floor.",
+      "allPolesAndTreesDisjointRoadPathBuildingMappedWaterAreas": true,
+      "allTurfOverlapM2Zero": true,
+      "allGrillesInsideOwnAsphaltEstimate": true,
+      "minimumTreePoleCenterDistanceM": 7.43855,
+      "mappedIndividualFeaturesWithinRegion": false
+    },
+    "renderingGuard": "Implement only V5.13 gate preserving old V5.12. Near-only merged batches/masts/slots with existing material reuse and LOD canopy instancing not per-tree drawcalls; tile r01c07 receives bounded turf in near/far, existing suppression for generated mask positions only within <4m of explicit trees. Existing source water/fountain/other footprints remain unchanged. Validate fit of poles and tree crowns with actual model, no deletion of mapped features. CPU audit + true FHD before/after primary1059565250062575 and corroborating 1948961739121927 or 27422485277413916. Do not claim measured locations, traffic regulation or utility design."
+  },
+  "noAppEdits": true,
+  "noProviderRequests": true,
+  "noRawImages": true
+}

@@ -1,0 +1,389 @@
+{
+  "schema": "v512-legacy-regression/1",
+  "scope": "Actual native 1920×1080 WebGL2 ANGLE SwiftShader capture with explicit 5.11 on new V5.12 binary. Same fresh route and capture configuration as previous locked real V5.11 baseline. No phone FPS claim or new provider requests.",
+  "dateUTC": "2026-12-30T07:33:18.288Z",
+  "checks": {
+    "lockedBundles": true,
+    "baselineActualIdenticalRoute": true,
+    "correctVersionAndGeography": true,
+    "newArtAbsentAtBoot": true,
+    "exactLegacyFrames": true,
+    "cleanNetwork": true
+  },
+  "route": [
+    "v512-953714054309572",
+    "v512-1758867871954214"
+  ],
+  "views": [
+    {
+      "position": [
+        113.1008,
+        7.735282,
+        -31.8508
+      ],
+      "camera": {
+        "position": [
+          113.1008,
+          7.735282,
+          -31.8508
+        ],
+        "fov": 53,
+        "yaw": -4.672127810887565,
+        "pitch": 0
+      },
+      "floor": 6.055282,
+      "stream": {
+        "active": 20,
+        "near": 6,
+        "far": 14,
+        "pending": 0,
+        "wanted": 20,
+        "total": 192,
+        "assetsLoaded": 28,
+        "disposed": 8,
+        "aborted": 0,
+        "peakActive": 20,
+        "mode": "local",
+        "buildings": 97,
+        "roads": 79,
+        "areas": 56,
+        "outerGeometryBytes": 2933309,
+        "outerTriangles": 50153,
+        "outerBatches": 152,
+        "errors": [],
+        "quality": "low"
+      },
+      "version": "5.11",
+      "calls": 521,
+      "triangles": 800048,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "terrain511": {
+        "enabled": true,
+        "active": true,
+        "sourceBatches": 246,
+        "unsupportedBatches": 0,
+        "singletonBatches": 24,
+        "totalBins": 88,
+        "sourceVertices": 112190,
+        "sourceTriangles": 57334,
+        "sourceAttributeBytes": 4936360,
+        "sourceIndexBytes": 187584,
+        "allocatedVertexBytes": 4269144,
+        "allocatedIndexBytes": 288132,
+        "precomputedIndexBytes": 288132,
+        "originalVisibleBatches": 156,
+        "pooledVisibleBatches": 59,
+        "selectedTriangles": 42520,
+        "avoidedBatches": 97,
+        "dirtyBins": 37,
+        "copiedIndices": 66597,
+        "membershipChanges": 2,
+        "totalUpdates": 2,
+        "lastUpdateMs": 77.60000000149012,
+        "exactSourceSphereCulling": true
+      },
+      "coreTreeV510": {
+        "enabled": true,
+        "active": true,
+        "sourceBatches": 353,
+        "unsupportedBatches": 0,
+        "totalSupercellBins": 147,
+        "sourceInstances": 426,
+        "bufferCapacityBytes": 18176,
+        "originalVisibleBatches": 236,
+        "pooledVisibleBatches": 87,
+        "selectedInstances": 276,
+        "selectedTriangles": 7074,
+        "avoidedBatches": 149,
+        "projectedExactFrustum": true,
+        "dirtyBins": 65,
+        "copiedInstances": 233,
+        "lastUpdateMs": 12.5,
+        "membershipChanges": 2,
+        "totalUpdates": 2
+      },
+      "tehron512": null,
+      "bollards512": null,
+      "roadWidth": 6,
+      "roadMarks": 10,
+      "roadPaintTriangles": 96,
+      "id": "v512-953714054309572",
+      "elapsedMs": 63190,
+      "imageSHA256": "0032a70792cec0019aaa8c1cd36430d01e390c696bd111b52f95aa379c5f04f1",
+      "size": [
+        1920,
+        1080
+      ],
+      "ref": {
+        "camera": {
+          "position": [
+            113.1008,
+            7.735282,
+            -31.8508
+          ],
+          "fov": 53,
+          "yaw": -4.672127810887565,
+          "pitch": 0
+        },
+        "calls": 521,
+        "triangles": 800048,
+        "active": 20,
+        "near": 6,
+        "far": 14,
+        "outerTriangles": 50153,
+        "outerBatches": 152,
+        "imageSHA256": "0032a70792cec0019aaa8c1cd36430d01e390c696bd111b52f95aa379c5f04f1"
+      },
+      "checks": {
+        "samePNG": true,
+        "nativeFHD": true,
+        "sameCamera": true,
+        "sameCalls": true,
+        "sameTriangles": true,
+        "sameTiles": true,
+        "legacyGateAbsent": true,
+        "settled": true
+      }
+    },
+    {
+      "position": [
+        42.975,
+        16.16247284069694,
+        -996.4182
+      ],
+      "camera": {
+        "position": [
+          42.975,
+          16.16247284069694,
+          -996.4182
+        ],
+        "fov": 53,
+        "yaw": -6.160238902473894,
+        "pitch": 0
+      },
+      "floor": 14.482472840696937,
+      "stream": {
+        "active": 10,
+        "near": 6,
+        "far": 4,
+        "pending": 0,
+        "wanted": 10,
+        "total": 192,
+        "assetsLoaded": 38,
+        "disposed": 28,
+        "aborted": 0,
+        "peakActive": 20,
+        "mode": "local",
+        "buildings": 78,
+        "roads": 80,
+        "areas": 30,
+        "outerGeometryBytes": 16246936,
+        "outerTriangles": 286036,
+        "outerBatches": 193,
+        "errors": [],
+        "quality": "low"
+      },
+      "version": "5.11",
+      "calls": 74,
+      "triangles": 187540,
+      "resolution": [
+        1920,
+        1080
+      ],
+      "terrain511": {
+        "enabled": true,
+        "active": false,
+        "sourceBatches": 246,
+        "unsupportedBatches": 0,
+        "singletonBatches": 24,
+        "totalBins": 88,
+        "sourceVertices": 112190,
+        "sourceTriangles": 57334,
+        "sourceAttributeBytes": 4936360,
+        "sourceIndexBytes": 187584,
+        "allocatedVertexBytes": 4269144,
+        "allocatedIndexBytes": 288132,
+        "precomputedIndexBytes": 288132,
+        "originalVisibleBatches": 0,
+        "pooledVisibleBatches": 0,
+        "selectedTriangles": 0,
+        "avoidedBatches": 0,
+        "dirtyBins": 0,
+        "copiedIndices": 0,
+        "membershipChanges": 2,
+        "totalUpdates": 2,
+        "lastUpdateMs": 77.60000000149012,
+        "exactSourceSphereCulling": true
+      },
+      "coreTreeV510": {
+        "enabled": true,
+        "active": false,
+        "sourceBatches": 353,
+        "unsupportedBatches": 0,
+        "totalSupercellBins": 147,
+        "sourceInstances": 426,
+        "bufferCapacityBytes": 18176,
+        "originalVisibleBatches": 0,
+        "pooledVisibleBatches": 0,
+        "selectedInstances": 0,
+        "selectedTriangles": 0,
+        "avoidedBatches": 0,
+        "projectedExactFrustum": true,
+        "dirtyBins": 0,
+        "copiedInstances": 0,
+        "lastUpdateMs": 12.5,
+        "membershipChanges": 2,
+        "totalUpdates": 2
+      },
+      "tehron512": null,
+      "bollards512": null,
+      "roadWidth": 6,
+      "roadMarks": 10,
+      "roadPaintTriangles": 96,
+      "id": "v512-1758867871954214",
+      "elapsedMs": 13584,
+      "imageSHA256": "74bd1089145115eb36f47e3ae5beca5264eb59dc72f7a8b1f255f26630075384",
+      "size": [
+        1920,
+        1080
+      ],
+      "ref": {
+        "camera": {
+          "position": [
+            42.975,
+            16.16247284069694,
+            -996.4182
+          ],
+          "fov": 53,
+          "yaw": -6.160238902473894,
+          "pitch": 0
+        },
+        "calls": 74,
+        "triangles": 187540,
+        "active": 10,
+        "near": 6,
+        "far": 4,
+        "outerTriangles": 286036,
+        "outerBatches": 193,
+        "imageSHA256": "74bd1089145115eb36f47e3ae5beca5264eb59dc72f7a8b1f255f26630075384"
+      },
+      "checks": {
+        "samePNG": true,
+        "nativeFHD": true,
+        "sameCamera": true,
+        "sameCalls": true,
+        "sameTriangles": true,
+        "sameTiles": true,
+        "legacyGateAbsent": true,
+        "settled": true
+      }
+    }
+  ],
+  "network": {
+    "js": [],
+    "console": [],
+    "warnings": [],
+    "http": [],
+    "requestErrors": [],
+    "external": [],
+    "intentionalAborts": []
+  },
+  "physicalPhone": false,
+  "lock": {
+    "candidate": {
+      "rel": "assets/index-CDf4CQSO.js",
+      "sha256": "a55f0e4eaa72b5815ea91897fc04e93830c147b7bf5ff7ef3772984d6d89530a"
+    },
+    "baseline": {
+      "rel": "assets/index-vccoemya.js",
+      "sha256": "9d6e665f34d092cae002ebdb920ef03f45282c2291ec1f5c72c8add5cb33f473"
+    }
+  },
+  "baselineEvidence": {
+    "actualEntrySHA": [
+      "9d6e665f34d092cae002ebdb920ef03f45282c2291ec1f5c72c8add5cb33f473"
+    ],
+    "manifestSHA": "4b5cd1338ea8847d17baeb17dd6331cb665d4b6633664c1dc585191ae7052c0d",
+    "route": [
+      "v512-953714054309572",
+      "v512-1758867871954214",
+      "v512-north-close",
+      "v512-tehron-upper",
+      "v512-tehron-transition"
+    ],
+    "buildFingerprint": "d85a0e1a937c728f95640968041246b81cd331d5f011b5e4a6695b2a202055a8",
+    "captureManifestSHA256": "ae2a67800a1da76c4a35d968a23d91aa43bb7013248f559814ab01febd53a89f"
+  },
+  "bootMs": 171746,
+  "initial": {
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "webgl2": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "version": "5.11",
+    "profile": "low",
+    "resolution": [
+      1920,
+      1080
+    ],
+    "tiles": 192,
+    "area": 5000000,
+    "manifestPath": "data/v4/manifest.json",
+    "terrain511": {
+      "enabled": true,
+      "active": true,
+      "sourceBatches": 246,
+      "unsupportedBatches": 0,
+      "singletonBatches": 24,
+      "totalBins": 88,
+      "sourceVertices": 112190,
+      "sourceTriangles": 57334,
+      "sourceAttributeBytes": 4936360,
+      "sourceIndexBytes": 187584,
+      "allocatedVertexBytes": 3527040,
+      "allocatedIndexBytes": 233148,
+      "precomputedIndexBytes": 233148,
+      "originalVisibleBatches": 97,
+      "pooledVisibleBatches": 44,
+      "selectedTriangles": 29249,
+      "avoidedBatches": 53,
+      "dirtyBins": 44,
+      "copiedIndices": 87747,
+      "membershipChanges": 1,
+      "totalUpdates": 1,
+      "lastUpdateMs": 59.5,
+      "exactSourceSphereCulling": true
+    },
+    "coreTreeV510": {
+      "enabled": true,
+      "active": true,
+      "sourceBatches": 353,
+      "unsupportedBatches": 0,
+      "totalSupercellBins": 147,
+      "sourceInstances": 426,
+      "bufferCapacityBytes": 8576,
+      "originalVisibleBatches": 78,
+      "pooledVisibleBatches": 43,
+      "selectedInstances": 89,
+      "selectedTriangles": 2190,
+      "avoidedBatches": 35,
+      "projectedExactFrustum": true,
+      "dirtyBins": 43,
+      "copiedInstances": 89,
+      "lastUpdateMs": 3.399999998509884,
+      "membershipChanges": 1,
+      "totalUpdates": 1
+    },
+    "tehron512": null,
+    "bollards512": null,
+    "roadWidth": 6,
+    "src": [
+      "http://127.0.0.1:46813/assets/index-CDf4CQSO.js"
+    ],
+    "servedBundleSHAs": [
+      "a55f0e4eaa72b5815ea91897fc04e93830c147b7bf5ff7ef3772984d6d89530a"
+    ]
+  },
+  "pass": true
+}

@@ -1,0 +1,213 @@
+{
+  "test": "Actual WebGL screenshots, same game camera pose & FOV, source photos not republished, no calibrated source pose guarantee",
+  "count": 5,
+  "expected": 5,
+  "rows": [
+    {
+      "id": "v512-953714054309572",
+      "description": "Tehron westbound, yellow-white zebra",
+      "sourcePhotoID": "953714054309572",
+      "alignmentLimit": "Raw GPS/heading plus assumed 1.68m eye, pitch zero and 53\u00b0 vertical game FOV, not calibrated source image.",
+      "camera": [
+        113.1008,
+        7.735282,
+        -31.8508
+      ],
+      "orientation": {
+        "yaw": -4.672127810887565,
+        "pitch": 0,
+        "fov": 53
+      },
+      "actualImageSHA256": [
+        "0032a70792cec0019aaa8c1cd36430d01e390c696bd111b52f95aa379c5f04f1",
+        "8cc944e842784fd566978d4ff397c388c2bc99cf8b1012f4bd7c83a017ef79c3"
+      ],
+      "matchingPose": true,
+      "changedPixels": 274022,
+      "changeBoundsXYXY": [
+        0,
+        351,
+        1919,
+        1079
+      ],
+      "meanAbsoluteRGBDifference": 10.3764066696167,
+      "calls": [
+        521,
+        521
+      ],
+      "triangles": [
+        800048,
+        802132
+      ],
+      "activeTiles": [
+        20,
+        20
+      ]
+    },
+    {
+      "id": "v512-1758867871954214",
+      "description": "North square original source facing bollard row",
+      "sourcePhotoID": "1758867871954214",
+      "alignmentLimit": "Raw GPS/heading plus assumed 1.68m eye, pitch zero and 53\u00b0 vertical game FOV, not calibrated source image.",
+      "camera": [
+        42.975,
+        16.16247284069694,
+        -996.4182
+      ],
+      "orientation": {
+        "yaw": -6.160238902473894,
+        "pitch": 0,
+        "fov": 53
+      },
+      "actualImageSHA256": [
+        "74bd1089145115eb36f47e3ae5beca5264eb59dc72f7a8b1f255f26630075384",
+        "825b7d1d9117c31d6849e421ca01960c67e5f951bd9170e4374cc4dd03ab5ef3"
+      ],
+      "matchingPose": true,
+      "changedPixels": 33589,
+      "changeBoundsXYXY": [
+        1318,
+        522,
+        1919,
+        733
+      ],
+      "meanAbsoluteRGBDifference": 1.0318933725357056,
+      "calls": [
+        74,
+        77
+      ],
+      "triangles": [
+        187540,
+        242340
+      ],
+      "activeTiles": [
+        10,
+        10
+      ]
+    },
+    {
+      "id": "v512-north-close",
+      "description": "North square study row, technical eye-level close oblique",
+      "sourcePhotoID": null,
+      "alignmentLimit": "Technical pose, not photo position.",
+      "camera": [
+        45.4,
+        16.527080265066765,
+        -1004.6
+      ],
+      "orientation": {
+        "yaw": -1.5707963267948966,
+        "pitch": -0.13,
+        "fov": 53
+      },
+      "actualImageSHA256": [
+        "19158c56b8ef813c803cbde8d2a1613e69b8c8c2c16a7245a1eb0bd37b27f72b",
+        "64d33e0aedb4d5edd08702b4ba4b49c7bdba0462cc1373381b94dd07a34be85b"
+      ],
+      "matchingPose": true,
+      "changedPixels": 463503,
+      "changeBoundsXYXY": [
+        0,
+        637,
+        1919,
+        1079
+      ],
+      "meanAbsoluteRGBDifference": 15.28050708770752,
+      "calls": [
+        131,
+        134
+      ],
+      "triangles": [
+        251863,
+        306663
+      ],
+      "activeTiles": [
+        16,
+        16
+      ]
+    },
+    {
+      "id": "v512-tehron-upper",
+      "description": "Tehron estimated width, technical overhead at crossing",
+      "sourcePhotoID": null,
+      "alignmentLimit": "Technical pose, not photo position.",
+      "camera": [
+        112,
+        24.085,
+        -26
+      ],
+      "orientation": {
+        "yaw": 1.5707963267948966,
+        "pitch": -1.1,
+        "fov": 53
+      },
+      "actualImageSHA256": [
+        "700602f7dd0ef40acbd59fffad57dfa46f9136b6358764179b53ee1592964816",
+        "88f05c95ba36e1ef01e968d2c41453efe56450bca58ed0b473893e0d0a06c6f1"
+      ],
+      "matchingPose": true,
+      "changedPixels": 301369,
+      "changeBoundsXYXY": [
+        893,
+        0,
+        1723,
+        1079
+      ],
+      "meanAbsoluteRGBDifference": 7.868947982788086,
+      "calls": [
+        144,
+        144
+      ],
+      "triangles": [
+        615286,
+        617370
+      ],
+      "activeTiles": [
+        10,
+        10
+      ]
+    },
+    {
+      "id": "v512-tehron-transition",
+      "description": "Tehron east transition, technical oblique ground-level",
+      "sourcePhotoID": null,
+      "alignmentLimit": "Technical pose, not photo position.",
+      "camera": [
+        217,
+        8.875,
+        -31.5
+      ],
+      "orientation": {
+        "yaw": 1.5707963267948966,
+        "pitch": -0.04,
+        "fov": 53
+      },
+      "actualImageSHA256": [
+        "334824abd770eecf6ecbbcb0c23928df7132a2e9b538b2c7b6d4c860c4709d82",
+        "f862e3601cc827b67d0d23c9db8f1a0371c005ac55232b4705f5c4c22cd95d71"
+      ],
+      "matchingPose": true,
+      "changedPixels": 283448,
+      "changeBoundsXYXY": [
+        0,
+        406,
+        1919,
+        1079
+      ],
+      "meanAbsoluteRGBDifference": 16.11799430847168,
+      "calls": [
+        675,
+        679
+      ],
+      "triangles": [
+        935928,
+        940244
+      ],
+      "activeTiles": [
+        17,
+        17
+      ]
+    }
+  ],
+  "allPairsPresent": true
+}

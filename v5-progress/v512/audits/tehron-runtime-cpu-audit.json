@@ -1,0 +1,806 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "desc": "exact original ground and OSM-derived city hashes",
+      "pass": true,
+      "detail": {
+        "sourceHash": "ccf5c03b11b6414b481bb0dcc009e6096154eb4a806a69f3959bff5705aeb767",
+        "cityHash": "47468e48f304ba416e4f01982406fd71d6761c6c8a2f5ded6784eb489e46eddd"
+      }
+    },
+    {
+      "desc": "raw source object untouched in memory; only selected records replaced",
+      "pass": true,
+      "detail": {
+        "total": 215,
+        "unchanged": 205,
+        "replaced": 10,
+        "new": 2
+      }
+    },
+    {
+      "desc": "every unaffected original wall preserved exactly and order retained",
+      "pass": true,
+      "detail": {
+        "old": 14218,
+        "untouched": 14198,
+        "removed": 20,
+        "added": 971
+      }
+    },
+    {
+      "desc": "all patched and unchanged actual input triangles finite upward",
+      "pass": true,
+      "detail": {
+        "triangles": 49579,
+        "minAreaM2": 1.0324712314872867e-7
+      }
+    },
+    {
+      "desc": "actual factory never mutates CityData, default gate unchanged",
+      "pass": true
+    },
+    {
+      "desc": "unchanged real built vertex/index data bit-exact in all unaffected mesh batches",
+      "pass": true,
+      "detail": {
+        "untouchedBatches": 205
+      }
+    },
+    {
+      "desc": "new runtime surface vertices conform original unmodified piecewise terrain elevation",
+      "pass": true,
+      "detail": {
+        "maxYErrorM": 7.438659657965641e-7,
+        "addedVerts": 1751
+      }
+    },
+    {
+      "desc": "V5.11 fallback exact 10 original stripes",
+      "pass": true,
+      "detail": {
+        "paint": {
+          "crossingNode": 4747731181,
+          "road": 1434925360,
+          "footway": 1392878423,
+          "center": [
+            106.924,
+            -31.96
+          ],
+          "sourceId": "953714054309572",
+          "actualRenderedRoadWidthM": 6,
+          "observedPhotoWidth": "Wider multi-lane roadway, exact current measured width unavailable; do not widen map or paint outside rendered asphalt.",
+          "estimatedCrossingLengthM": 3.3,
+          "stripes": 10,
+          "stripeWidthM": 0.51,
+          "gapM": 0.05,
+          "estimatedNotSurveyed": true,
+          "triangleCount": 96,
+          "paintedAreaM2": 16.828027807551962,
+          "desiredAreaM2": 16.828027807550598,
+          "assignedMarks": 10,
+          "marks": [
+            {
+              "id": "tehron-zebra-1",
+              "kind": "yellow",
+              "road": "1434925360",
+              "source": [
+                "953714054309572"
+              ],
+              "desiredAreaM2": 1.6828027807550825,
+              "paintedAreaM2": 1.6828027807550825,
+              "triangleCount": 6
+            },
+            {
+              "id": "tehron-zebra-2",
+              "kind": "white",
+              "road": "1434925360",
+              "source": [
+                "953714054309572"
+              ],
+              "desiredAreaM2": 1.6828027807550825,
+              "paintedAreaM2": 1.6828027807550825,
+              "triangleCount": 10
+            },
+            {
+              "id": "tehron-zebra-3",
+              "kind": "yellow",
+              "road": "1434925360",
+              "source": [
+                "953714054309572"
+              ],
+              "desiredAreaM2": 1.6828027807548551,
+              "paintedAreaM2": 1.6828027807555372,
+              "triangleCount": 10
+            },
+            {
+              "id": "tehron-zebra-4",
+              "kind": "white",
+              "road": "1434925360",
+              "source": [
+                "953714054309572"
+              ],
+              "desiredAreaM2": 1.6828027807550825,
+              "paintedAreaM2": 1.6828027807546277,
+              "triangleCount": 10
+            },
+            {
+              "id": "tehron-zebra-5",
+              "kind": "yellow",
+              "road": "1434925360",
+              "source": [
+                "953714054309572"
+              ],
+              "desiredAreaM2": 1.6828027807550825,
+              "paintedAreaM2": 1.6828027807553099,
+              "triangleCount": 14
+            },
+            {
+              "id": "tehron-zebra-6",
+              "kind": "white",
+              "road": "1434925360",
+              "source": [
+                "953714054309572"
+              ],
+              "desiredAreaM2": 1.6828027807550825,
+              "paintedAreaM2": 1.6828027807553099,
+              "triangleCount": 14
+            },
+            {
+              "id": "tehron-zebra-7",
+              "kind": "yellow",
+              "road": "1434925360",
+              "source": [
+                "953714054309572"
+              ],
+              "desiredAreaM2": 1.6828027807550825,
+              "paintedAreaM2": 1.6828027807553099,
+              "triangleCount": 10
+            },
+            {
+              "id": "tehron-zebra-8",
+              "kind": "white",
+              "road": "1434925360",
+              "source": [
+                "953714054309572"
+              ],
+              "desiredAreaM2": 1.6828027807548551,
+              "paintedAreaM2": 1.6828027807553099,
+              "triangleCount": 10
+            },
+            {
+              "id": "tehron-zebra-9",
+              "kind": "yellow",
+              "road": "1434925360",
+              "source": [
+                "953714054309572"
+              ],
+              "desiredAreaM2": 1.6828027807550825,
+              "paintedAreaM2": 1.6828027807553099,
+              "triangleCount": 6
+            },
+            {
+              "id": "tehron-zebra-10",
+              "kind": "white",
+              "road": "1434925360",
+              "source": [
+                "953714054309572"
+              ],
+              "desiredAreaM2": 1.6828027807553099,
+              "paintedAreaM2": 1.6828027807550825,
+              "triangleCount": 6
+            }
+          ],
+          "outOfAsphaltM2": 0,
+          "maxSurfaceLiftM": 0.006,
+          "priorPaintOverlapM2": 0,
+          "failure": null
+        },
+        "actualSurfaceLiftErrorM": 4.145469934043605e-7,
+        "minNormalY": 0.9982895255088806
+      }
+    },
+    {
+      "desc": "rebuilt observed crossing exact 18 stripes inside actual new asphalt; +6mm flush offset, no old paint overlap",
+      "pass": true,
+      "detail": {
+        "paint": {
+          "crossingNode": 4747731181,
+          "road": 1434925360,
+          "footway": 1392878423,
+          "center": [
+            106.924,
+            -31.96
+          ],
+          "sourceId": "953714054309572",
+          "actualRenderedRoadWidthM": 10.2,
+          "observedPhotoWidth": "Photo-constrained conservative 10.2m modeled width, not measured. 18 approximate alternating stripes clipped to actual rebuilt deck; keep real mapped crossing node and axis.",
+          "estimatedCrossingLengthM": 3.3,
+          "stripes": 18,
+          "stripeWidthM": 0.5,
+          "gapM": 0.05,
+          "estimatedNotSurveyed": true,
+          "triangleCount": 572,
+          "paintedAreaM2": 29.69642190399759,
+          "desiredAreaM2": 29.696519660384183,
+          "assignedMarks": 18,
+          "marks": [
+            {
+              "id": "tehron-zebra-1",
+              "kind": "yellow",
+              "road": "1434925360",
+              "source": [
+                "953714054309572"
+              ],
+              "desiredAreaM2": 1.6498066477993234,
+              "paintedAreaM2": 1.649806647799096,
+              "triangleCount": 54
+            },
+            {
+              "id": "tehron-zebra-2",
+              "kind": "white",
+              "road": "1434925360",
+              "source": [
+                "953714054309572"
+              ],
+              "desiredAreaM2": 1.649806647799096,
+              "paintedAreaM2": 1.6498066477986413,
+              "triangleCount": 62
+            },
+            {
+              "id": "tehron-zebra-3",
+              "kind": "yellow",
+              "road": "1434925360",
+              "source": [
+                "953714054309572"
+              ],
+              "desiredAreaM2": 1.649806647799096,
+              "paintedAreaM2": 1.649806647799096,
+              "triangleCount": 66
+            },
+            {
+              "id": "tehron-zebra-4",
+              "kind": "white",
+              "road": "1434925360",
+              "source": [
+                "953714054309572"
+              ],
+              "desiredAreaM2": 1.6498066477988687,
+              "paintedAreaM2": 1.6499318342389415,
+              "triangleCount": 60
+            },
+            {
+              "id": "tehron-zebra-5",
+              "kind": "yellow",
+              "road": "1434925360",
+              "source": [
+                "953714054309572"
+              ],
+              "desiredAreaM2": 1.6498066477988687,
+              "paintedAreaM2": 1.649806647799096,
+              "triangleCount": 6
+            },
+            {
+              "id": "tehron-zebra-6",
+              "kind": "white",
+              "road": "1434925360",
+              "source": [
+                "953714054309572"
+              ],
+              "desiredAreaM2": 1.649806647799096,
+              "paintedAreaM2": 1.6498066477993234,
+              "triangleCount": 10
+            },
+            {
+              "id": "tehron-zebra-7",
+              "kind": "yellow",
+              "road": "1434925360",
+              "source": [
+                "953714054309572"
+              ],
+              "desiredAreaM2": 1.6498066477993234,
+              "paintedAreaM2": 1.6498066477988687,
+              "triangleCount": 10
+            },
+            {
+              "id": "tehron-zebra-8",
+              "kind": "white",
+              "road": "1434925360",
+              "source": [
+                "953714054309572"
+              ],
+              "desiredAreaM2": 1.649806647799096,
+              "paintedAreaM2": 1.6498066477993234,
+              "triangleCount": 10
+            },
+            {
+              "id": "tehron-zebra-9",
+              "kind": "yellow",
+              "road": "1434925360",
+              "source": [
+                "953714054309572"
+              ],
+              "desiredAreaM2": 1.6498066477993234,
+              "paintedAreaM2": 1.6498066477988687,
+              "triangleCount": 14
+            },
+            {
+              "id": "tehron-zebra-10",
+              "kind": "white",
+              "road": "1434925360",
+              "source": [
+                "953714054309572"
+              ],
+              "desiredAreaM2": 1.649806647799096,
+              "paintedAreaM2": 1.6498066477995508,
+              "triangleCount": 14
+            },
+            {
+              "id": "tehron-zebra-11",
+              "kind": "yellow",
+              "road": "1434925360",
+              "source": [
+                "953714054309572"
+              ],
+              "desiredAreaM2": 1.649806647799096,
+              "paintedAreaM2": 1.649806647799096,
+              "triangleCount": 10
+            },
+            {
+              "id": "tehron-zebra-12",
+              "kind": "white",
+              "road": "1434925360",
+              "source": [
+                "953714054309572"
+              ],
+              "desiredAreaM2": 1.649806647799096,
+              "paintedAreaM2": 1.649806647799096,
+              "triangleCount": 10
+            },
+            {
+              "id": "tehron-zebra-13",
+              "kind": "yellow",
+              "road": "1434925360",
+              "source": [
+                "953714054309572"
+              ],
+              "desiredAreaM2": 1.649806647799096,
+              "paintedAreaM2": 1.6498066477986413,
+              "triangleCount": 6
+            },
+            {
+              "id": "tehron-zebra-14",
+              "kind": "white",
+              "road": "1434925360",
+              "source": [
+                "953714054309572"
+              ],
+              "desiredAreaM2": 1.649806647799096,
+              "paintedAreaM2": 1.6498066477993234,
+              "triangleCount": 6
+            },
+            {
+              "id": "tehron-zebra-15",
+              "kind": "yellow",
+              "road": "1434925360",
+              "source": [
+                "953714054309572"
+              ],
+              "desiredAreaM2": 1.6498066477993234,
+              "paintedAreaM2": 1.6495837049731108,
+              "triangleCount": 60
+            },
+            {
+              "id": "tehron-zebra-16",
+              "kind": "white",
+              "road": "1434925360",
+              "source": [
+                "953714054309572"
+              ],
+              "desiredAreaM2": 1.649806647799096,
+              "paintedAreaM2": 1.6498066477995508,
+              "triangleCount": 66
+            },
+            {
+              "id": "tehron-zebra-17",
+              "kind": "yellow",
+              "road": "1434925360",
+              "source": [
+                "953714054309572"
+              ],
+              "desiredAreaM2": 1.649806647799096,
+              "paintedAreaM2": 1.649806647798414,
+              "triangleCount": 54
+            },
+            {
+              "id": "tehron-zebra-18",
+              "kind": "white",
+              "road": "1434925360",
+              "source": [
+                "953714054309572"
+              ],
+              "desiredAreaM2": 1.649806647799096,
+              "paintedAreaM2": 1.6498066477995508,
+              "triangleCount": 54
+            }
+          ],
+          "outOfAsphaltM2": 0,
+          "maxSurfaceLiftM": 0.006,
+          "priorPaintOverlapM2": 0,
+          "failure": null
+        },
+        "actualSurfaceLiftErrorM": 4.249906020489108e-7,
+        "minNormalY": 0.9982673525810242
+      }
+    },
+    {
+      "desc": "estimated width taper retained and unrelated way width unaffected",
+      "pass": true
+    }
+  ],
+  "oldPaint": {
+    "crossingNode": 4747731181,
+    "road": 1434925360,
+    "footway": 1392878423,
+    "center": [
+      106.924,
+      -31.96
+    ],
+    "sourceId": "953714054309572",
+    "actualRenderedRoadWidthM": 6,
+    "observedPhotoWidth": "Wider multi-lane roadway, exact current measured width unavailable; do not widen map or paint outside rendered asphalt.",
+    "estimatedCrossingLengthM": 3.3,
+    "stripes": 10,
+    "stripeWidthM": 0.51,
+    "gapM": 0.05,
+    "estimatedNotSurveyed": true,
+    "triangleCount": 96,
+    "paintedAreaM2": 16.828027807551962,
+    "desiredAreaM2": 16.828027807550598,
+    "assignedMarks": 10,
+    "marks": [
+      {
+        "id": "tehron-zebra-1",
+        "kind": "yellow",
+        "road": "1434925360",
+        "source": [
+          "953714054309572"
+        ],
+        "desiredAreaM2": 1.6828027807550825,
+        "paintedAreaM2": 1.6828027807550825,
+        "triangleCount": 6
+      },
+      {
+        "id": "tehron-zebra-2",
+        "kind": "white",
+        "road": "1434925360",
+        "source": [
+          "953714054309572"
+        ],
+        "desiredAreaM2": 1.6828027807550825,
+        "paintedAreaM2": 1.6828027807550825,
+        "triangleCount": 10
+      },
+      {
+        "id": "tehron-zebra-3",
+        "kind": "yellow",
+        "road": "1434925360",
+        "source": [
+          "953714054309572"
+        ],
+        "desiredAreaM2": 1.6828027807548551,
+        "paintedAreaM2": 1.6828027807555372,
+        "triangleCount": 10
+      },
+      {
+        "id": "tehron-zebra-4",
+        "kind": "white",
+        "road": "1434925360",
+        "source": [
+          "953714054309572"
+        ],
+        "desiredAreaM2": 1.6828027807550825,
+        "paintedAreaM2": 1.6828027807546277,
+        "triangleCount": 10
+      },
+      {
+        "id": "tehron-zebra-5",
+        "kind": "yellow",
+        "road": "1434925360",
+        "source": [
+          "953714054309572"
+        ],
+        "desiredAreaM2": 1.6828027807550825,
+        "paintedAreaM2": 1.6828027807553099,
+        "triangleCount": 14
+      },
+      {
+        "id": "tehron-zebra-6",
+        "kind": "white",
+        "road": "1434925360",
+        "source": [
+          "953714054309572"
+        ],
+        "desiredAreaM2": 1.6828027807550825,
+        "paintedAreaM2": 1.6828027807553099,
+        "triangleCount": 14
+      },
+      {
+        "id": "tehron-zebra-7",
+        "kind": "yellow",
+        "road": "1434925360",
+        "source": [
+          "953714054309572"
+        ],
+        "desiredAreaM2": 1.6828027807550825,
+        "paintedAreaM2": 1.6828027807553099,
+        "triangleCount": 10
+      },
+      {
+        "id": "tehron-zebra-8",
+        "kind": "white",
+        "road": "1434925360",
+        "source": [
+          "953714054309572"
+        ],
+        "desiredAreaM2": 1.6828027807548551,
+        "paintedAreaM2": 1.6828027807553099,
+        "triangleCount": 10
+      },
+      {
+        "id": "tehron-zebra-9",
+        "kind": "yellow",
+        "road": "1434925360",
+        "source": [
+          "953714054309572"
+        ],
+        "desiredAreaM2": 1.6828027807550825,
+        "paintedAreaM2": 1.6828027807553099,
+        "triangleCount": 6
+      },
+      {
+        "id": "tehron-zebra-10",
+        "kind": "white",
+        "road": "1434925360",
+        "source": [
+          "953714054309572"
+        ],
+        "desiredAreaM2": 1.6828027807553099,
+        "paintedAreaM2": 1.6828027807550825,
+        "triangleCount": 6
+      }
+    ],
+    "outOfAsphaltM2": 0,
+    "maxSurfaceLiftM": 0.006,
+    "priorPaintOverlapM2": 0,
+    "failure": null
+  },
+  "newPaint": {
+    "crossingNode": 4747731181,
+    "road": 1434925360,
+    "footway": 1392878423,
+    "center": [
+      106.924,
+      -31.96
+    ],
+    "sourceId": "953714054309572",
+    "actualRenderedRoadWidthM": 10.2,
+    "observedPhotoWidth": "Photo-constrained conservative 10.2m modeled width, not measured. 18 approximate alternating stripes clipped to actual rebuilt deck; keep real mapped crossing node and axis.",
+    "estimatedCrossingLengthM": 3.3,
+    "stripes": 18,
+    "stripeWidthM": 0.5,
+    "gapM": 0.05,
+    "estimatedNotSurveyed": true,
+    "triangleCount": 572,
+    "paintedAreaM2": 29.69642190399759,
+    "desiredAreaM2": 29.696519660384183,
+    "assignedMarks": 18,
+    "marks": [
+      {
+        "id": "tehron-zebra-1",
+        "kind": "yellow",
+        "road": "1434925360",
+        "source": [
+          "953714054309572"
+        ],
+        "desiredAreaM2": 1.6498066477993234,
+        "paintedAreaM2": 1.649806647799096,
+        "triangleCount": 54
+      },
+      {
+        "id": "tehron-zebra-2",
+        "kind": "white",
+        "road": "1434925360",
+        "source": [
+          "953714054309572"
+        ],
+        "desiredAreaM2": 1.649806647799096,
+        "paintedAreaM2": 1.6498066477986413,
+        "triangleCount": 62
+      },
+      {
+        "id": "tehron-zebra-3",
+        "kind": "yellow",
+        "road": "1434925360",
+        "source": [
+          "953714054309572"
+        ],
+        "desiredAreaM2": 1.649806647799096,
+        "paintedAreaM2": 1.649806647799096,
+        "triangleCount": 66
+      },
+      {
+        "id": "tehron-zebra-4",
+        "kind": "white",
+        "road": "1434925360",
+        "source": [
+          "953714054309572"
+        ],
+        "desiredAreaM2": 1.6498066477988687,
+        "paintedAreaM2": 1.6499318342389415,
+        "triangleCount": 60
+      },
+      {
+        "id": "tehron-zebra-5",
+        "kind": "yellow",
+        "road": "1434925360",
+        "source": [
+          "953714054309572"
+        ],
+        "desiredAreaM2": 1.6498066477988687,
+        "paintedAreaM2": 1.649806647799096,
+        "triangleCount": 6
+      },
+      {
+        "id": "tehron-zebra-6",
+        "kind": "white",
+        "road": "1434925360",
+        "source": [
+          "953714054309572"
+        ],
+        "desiredAreaM2": 1.649806647799096,
+        "paintedAreaM2": 1.6498066477993234,
+        "triangleCount": 10
+      },
+      {
+        "id": "tehron-zebra-7",
+        "kind": "yellow",
+        "road": "1434925360",
+        "source": [
+          "953714054309572"
+        ],
+        "desiredAreaM2": 1.6498066477993234,
+        "paintedAreaM2": 1.6498066477988687,
+        "triangleCount": 10
+      },
+      {
+        "id": "tehron-zebra-8",
+        "kind": "white",
+        "road": "1434925360",
+        "source": [
+          "953714054309572"
+        ],
+        "desiredAreaM2": 1.649806647799096,
+        "paintedAreaM2": 1.6498066477993234,
+        "triangleCount": 10
+      },
+      {
+        "id": "tehron-zebra-9",
+        "kind": "yellow",
+        "road": "1434925360",
+        "source": [
+          "953714054309572"
+        ],
+        "desiredAreaM2": 1.6498066477993234,
+        "paintedAreaM2": 1.6498066477988687,
+        "triangleCount": 14
+      },
+      {
+        "id": "tehron-zebra-10",
+        "kind": "white",
+        "road": "1434925360",
+        "source": [
+          "953714054309572"
+        ],
+        "desiredAreaM2": 1.649806647799096,
+        "paintedAreaM2": 1.6498066477995508,
+        "triangleCount": 14
+      },
+      {
+        "id": "tehron-zebra-11",
+        "kind": "yellow",
+        "road": "1434925360",
+        "source": [
+          "953714054309572"
+        ],
+        "desiredAreaM2": 1.649806647799096,
+        "paintedAreaM2": 1.649806647799096,
+        "triangleCount": 10
+      },
+      {
+        "id": "tehron-zebra-12",
+        "kind": "white",
+        "road": "1434925360",
+        "source": [
+          "953714054309572"
+        ],
+        "desiredAreaM2": 1.649806647799096,
+        "paintedAreaM2": 1.649806647799096,
+        "triangleCount": 10
+      },
+      {
+        "id": "tehron-zebra-13",
+        "kind": "yellow",
+        "road": "1434925360",
+        "source": [
+          "953714054309572"
+        ],
+        "desiredAreaM2": 1.649806647799096,
+        "paintedAreaM2": 1.6498066477986413,
+        "triangleCount": 6
+      },
+      {
+        "id": "tehron-zebra-14",
+        "kind": "white",
+        "road": "1434925360",
+        "source": [
+          "953714054309572"
+        ],
+        "desiredAreaM2": 1.649806647799096,
+        "paintedAreaM2": 1.6498066477993234,
+        "triangleCount": 6
+      },
+      {
+        "id": "tehron-zebra-15",
+        "kind": "yellow",
+        "road": "1434925360",
+        "source": [
+          "953714054309572"
+        ],
+        "desiredAreaM2": 1.6498066477993234,
+        "paintedAreaM2": 1.6495837049731108,
+        "triangleCount": 60
+      },
+      {
+        "id": "tehron-zebra-16",
+        "kind": "white",
+        "road": "1434925360",
+        "source": [
+          "953714054309572"
+        ],
+        "desiredAreaM2": 1.649806647799096,
+        "paintedAreaM2": 1.6498066477995508,
+        "triangleCount": 66
+      },
+      {
+        "id": "tehron-zebra-17",
+        "kind": "yellow",
+        "road": "1434925360",
+        "source": [
+          "953714054309572"
+        ],
+        "desiredAreaM2": 1.649806647799096,
+        "paintedAreaM2": 1.649806647798414,
+        "triangleCount": 54
+      },
+      {
+        "id": "tehron-zebra-18",
+        "kind": "white",
+        "road": "1434925360",
+        "source": [
+          "953714054309572"
+        ],
+        "desiredAreaM2": 1.649806647799096,
+        "paintedAreaM2": 1.6498066477995508,
+        "triangleCount": 54
+      }
+    ],
+    "outOfAsphaltM2": 0,
+    "maxSurfaceLiftM": 0.006,
+    "priorPaintOverlapM2": 0,
+    "failure": null
+  },
+  "noNewOSMOrProviderRequests": true,
+  "notes": "CPU actual buildGround and paint factory. Original source polygons remain immutable. Expanded width is visual 10.2m estimate; no mobile GPU tested."
+}

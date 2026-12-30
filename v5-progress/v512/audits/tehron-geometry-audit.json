@@ -1,0 +1,60 @@
+{
+  "passed": true,
+  "sourceGroundSHA256": "ccf5c03b11b6414b481bb0dcc009e6096154eb4a806a69f3959bff5705aeb767",
+  "sourceCitySHA256": "47468e48f304ba416e4f01982406fd71d6761c6c8a2f5ded6784eb489e46eddd",
+  "evidenceSHA256": "6530f651345be87ec109601a524e638a185e40e0c193f5058ee1fb0032530ef1",
+  "deckCandidateAreaM2": 1567.5411743964498,
+  "newAsphaltM2": 568.0632812199647,
+  "actualNewAsphaltAssignedM2": 568.0583049133608,
+  "newCurbBandAreaM2": 50.83165621579964,
+  "transferredAreasM2": {
+    "grass_inferred->asphalt": 31.586192507510933,
+    "grass_inferred->road_curb": 2.5613950432875185,
+    "hardscape_inferred->asphalt": 124.8008270951726,
+    "hardscape_inferred->road_curb": 12.251758958185142,
+    "paving->asphalt": 7.760611112371937,
+    "road_curb->asphalt": 0.9595611145528146,
+    "soil->asphalt": 402.95111308375243,
+    "soil->road_curb": 27.69843195005965,
+    "hardscape_inferred->curb_gold": 0.7680064814220697,
+    "hardscape_inferred->curb_black": 0.8326596837557508,
+    "soil->curb_gold": 3.4560291894256427,
+    "soil->curb_black": 3.2633749096640976
+  },
+  "clippedTriangles": 153,
+  "emittedTriangles": 2091,
+  "changedSurfaceCount": 10,
+  "newSurfaceCount": 2,
+  "originalWallSegmentsReplaced": 20,
+  "replacementWallSegments": 971,
+  "maxPerTrianglePartitionErrorM2": 4.618527782440651e-14,
+  "originalIntersectingTriangleAreaM2": 1096.3028475000003,
+  "replacementTriangleAreaM2": 1096.3028475000012,
+  "conflicts": {
+    "buildingOverlapM2": 0.0,
+    "buildingClearanceM": 9.163818275982942,
+    "parallelSidewalks": [
+      {
+        "id": 1168007084,
+        "clearanceM": 3.252548083470657
+      },
+      {
+        "id": 1168007096,
+        "clearanceM": 2.8297890633428384
+      },
+      {
+        "id": 1168007097,
+        "clearanceM": 2.8511421196926117
+      },
+      {
+        "id": 1392878421,
+        "clearanceM": 2.6279526999377785
+      }
+    ],
+    "treeRowsIntersect": false,
+    "treeBarrierPointsIntersect": 0,
+    "curbAsphaltOverlapM2": 0.0,
+    "curbCrossOpeningOverlapM2": 0.0
+  },
+  "newAsphaltAssignedVsDesignM2": -0.0049763066039076875
+}

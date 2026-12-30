@@ -1,0 +1,94 @@
+{
+  "passed": true,
+  "checks": {
+    "originalSourceHashRetained": true,
+    "overlapDoesNotIncrease": true,
+    "gapUnchangedWithinSourceQuantization": true,
+    "noWallsInsideWidenedRoad": true,
+    "crossingWidth10_2": true,
+    "westAndEastBlendTo6m": true,
+    "pavingClippedOnlyApprox7_76m2": true,
+    "exactPavingOutsideDeckPreserved": true
+  },
+  "studyROI": [
+    67,
+    -40,
+    238,
+    -24
+  ],
+  "surfaceLayersBefore": {
+    "overlapM2": 0.006855289570314071,
+    "gapM2": 0.0054272160632800725
+  },
+  "surfaceLayersAfter": {
+    "overlapM2": 0.006656273026590233,
+    "gapM2": 0.005427360816678763
+  },
+  "verticalWallPenetrationsIntoSixMmErodedAsphalt": [],
+  "sections": [
+    {
+      "x": 70,
+      "beforeM": 6.000613450477655,
+      "afterM": 6.001361922434928,
+      "caution": "rendered asphalt measure, not surveyed width"
+    },
+    {
+      "x": 75,
+      "beforeM": 6.000999999999998,
+      "afterM": 6.438340150000002,
+      "caution": "rendered asphalt measure, not surveyed width"
+    },
+    {
+      "x": 90,
+      "beforeM": 6.000863853488767,
+      "afterM": 9.76357610436932,
+      "caution": "rendered asphalt measure, not surveyed width"
+    },
+    {
+      "x": 95,
+      "beforeM": 10.031191970546985,
+      "afterM": 12.130634472139736,
+      "caution": "Existing service junction preserved, this slice includes that access, not only carriageway"
+    },
+    {
+      "x": 106.924,
+      "beforeM": 6.000111592219451,
+      "afterM": 10.200095078041848,
+      "caution": "rendered asphalt measure, not surveyed width"
+    },
+    {
+      "x": 125,
+      "beforeM": 6.0000000000000036,
+      "afterM": 10.200082300000002,
+      "caution": "rendered asphalt measure, not surveyed width"
+    },
+    {
+      "x": 175,
+      "beforeM": 6.0,
+      "afterM": 10.200082300000002,
+      "caution": "rendered asphalt measure, not surveyed width"
+    },
+    {
+      "x": 205,
+      "beforeM": 5.999980555296876,
+      "afterM": 10.19993892651657,
+      "caution": "rendered asphalt measure, not surveyed width"
+    },
+    {
+      "x": 225,
+      "beforeM": 6.0,
+      "afterM": 7.089018850000002,
+      "caution": "rendered asphalt measure, not surveyed width"
+    },
+    {
+      "x": 235,
+      "beforeM": 6.000374748723399,
+      "afterM": 6.000522713447356,
+      "caution": "rendered asphalt measure, not surveyed width"
+    }
+  ],
+  "crossingPavingRemovedM2": 7.760611109237468,
+  "crossingRetainedPavingSliceWKT": "MULTILINESTRING ((106.924 -40, 106.924 -37.06007227986336), (106.924 -26.859975020166235, 106.924 -24))",
+  "originalSourceHash": "ccf5c03b11b6414b481bb0dcc009e6096154eb4a806a69f3959bff5705aeb767",
+  "patchHash": "4a2b34cc5cf56230ed63098c1c39c0a528b26c42c4631cfef7bf4eaca7234ee9"
+}

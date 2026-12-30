@@ -1,0 +1,102 @@
+{
+  "schema": "v512-bollard-evidence-reuse/1",
+  "newProviderRequests": 0,
+  "newDecodedFrames": 0,
+  "newIndividualDetailedFrames": 0,
+  "reusedVerifiedThumbnails": [
+    {
+      "id": "1758867871954214",
+      "dateUTC": "2026-06-19T12:48:59.094000Z",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=1758867871954214",
+      "localXZ": [
+        42.975,
+        -996.4182
+      ],
+      "gpsLatLon": [
+        38.583176137,
+        68.7866932154
+      ],
+      "headingDeg": 352.9556899040565,
+      "license": "CC BY-SA 4.0",
+      "cachedThumbnailSHA256Verified": "c616ebcd7ffb259f81cfed4d55ca123cc8d3e6f19e59addf1f80ae250820ca46",
+      "originalPreviouslyDecodedSHA256": "ec18c914e4eb67f503411a7212261b660c1fcb1c87175e96a4f8d18aef23f35f",
+      "observation": "Earlier detailed primary: multiple round pale spheres on short bases, tall gold mast in square."
+    },
+    {
+      "id": "1419810033250462",
+      "dateUTC": "2026-06-19T12:49:02.093000Z",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=1419810033250462",
+      "localXZ": [
+        42.9749,
+        -1021.5551
+      ],
+      "gpsLatLon": [
+        38.5834025794,
+        68.7866932154
+      ],
+      "headingDeg": 354.1984957936179,
+      "license": "CC BY-SA 4.0",
+      "cachedThumbnailSHA256Verified": "1bd3ff86623fa6fcf8b2011fc0ac0f9be8ce06507c4c1c483afee859d6a03f13",
+      "originalPreviouslyDecodedSHA256": "9cdc0f675af9f9f40b56d91193e114cf9d6e81de6f74de6b1a8f30a474ba84f2",
+      "observation": "Four visible terminal spheres at grass transition: centers about 357.7, 374, 398.5, 445.7 horizontal pixels. Conditional correspondence."
+    },
+    {
+      "id": "988103587337202",
+      "dateUTC": "2026-06-19T12:49:03.094000Z",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=988103587337202",
+      "localXZ": [
+        42.9748,
+        -1029.934
+      ],
+      "gpsLatLon": [
+        38.5834780601,
+        68.7866932154
+      ],
+      "headingDeg": 354.9575595292775,
+      "license": "CC BY-SA 4.0",
+      "cachedThumbnailSHA256Verified": "c46ea3e4e087cc04c31afb47d1017e31c1404c2f6721bfe10d06020f97343281",
+      "originalPreviouslyDecodedSHA256": "b14ca515f1cad23c4478c62a8a257f66650f3afcc10007132dbcb9c8e1b8c722",
+      "observation": "One last visible sphere at x460 horizontal pixel just before grass. Likely same terminal sphere as prior frame."
+    },
+    {
+      "id": "27626193227011356",
+      "dateUTC": "2026-06-19T12:48:54.098000Z",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=27626193227011356",
+      "localXZ": [
+        42.5078,
+        -954.5234
+      ],
+      "gpsLatLon": [
+        38.5827987313,
+        68.786687851
+      ],
+      "headingDeg": 355.8023489602222,
+      "license": "CC BY-SA 4.0",
+      "cachedThumbnailSHA256Verified": "7f35a35e3702b83c3e4a4b9522f3c4af0262b5de4ed906d7d3bea34b18d43167",
+      "originalPreviouslyDecodedSHA256": "0b4ee991dd8f8182d882dad718edc6a4523a20a5d93ae86b870cdd0df0065e52",
+      "observation": "June northbound before road start; many stone spheres on right paved square edge."
+    },
+    {
+      "id": "995827730066678",
+      "dateUTC": "2026-04-23T09:47:24.090000Z",
+      "sourceURL": "https://www.mapillary.com/app/?pKey=995827730066678",
+      "localXZ": [
+        40.1707,
+        -961.0403
+      ],
+      "gpsLatLon": [
+        38.582857439,
+        68.7866610289
+      ],
+      "headingDeg": 358.9310832660019,
+      "license": "CC BY-SA 4.0",
+      "cachedThumbnailSHA256Verified": "bb38d903936467138a16d4598b320355639327f046cb4e44be3767bb528e4de0",
+      "originalPreviouslyDecodedSHA256": "64741594449527c0e2f6320543ec9a2846d1a18666e81371a91f22d5b7e3d89d",
+      "observation": "April northbound: same white spheres along right square edge; condition confirmed across two dates."
+    }
+  ],
+  "sourceStudy": "docs/v511-road-width-bollard-evidence.json",
+  "sourceStudySHA256": "6530f651345be87ec109601a524e638a185e40e0c193f5058ee1fb0032530ef1",
+  "photoPixelsBundled": false,
+  "note": "Re-viewed these previously verified/counted local cached images for implementation; no new counts."
+}

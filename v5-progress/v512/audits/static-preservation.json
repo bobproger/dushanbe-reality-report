@@ -1,0 +1,16 @@
+{
+  "scope": "Full locked V5.11 versus actual V5.12 Vite build; generated entry files excluded",
+  "prior": 1219,
+  "final": 1219,
+  "same": 1219,
+  "changedOrMissing": [],
+  "new": [],
+  "bytesPreserved": 416849008,
+  "priorBundleSHA256": "9d6e665f34d092cae002ebdb920ef03f45282c2291ec1f5c72c8add5cb33f473",
+  "finalBundleSHA256": "a55f0e4eaa72b5815ea91897fc04e93830c147b7bf5ff7ef3772984d6d89530a",
+  "tiles": 192,
+  "areaSqM": 5000000.0,
+  "tileFilesChecked": 384,
+  "tileMismatches": [],
+  "pass": true
+}

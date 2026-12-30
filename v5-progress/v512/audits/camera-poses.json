@@ -1,0 +1,102 @@
+{
+  "expectedCount": 5,
+  "categories": {
+    "actual-reference": 2,
+    "technical": 3
+  },
+  "poses": [
+    {
+      "id": "v512-953714054309572",
+      "number": 1,
+      "category": "actual-reference",
+      "description": "Tehron westbound, yellow-white zebra",
+      "x": 113.1008,
+      "z": -31.8508,
+      "heightAboveGroundM": 1.68,
+      "yawRad": -4.672127810887565,
+      "pitchRad": 0,
+      "vFovDeg": 53,
+      "sourceFeatures": [
+        1434925360,
+        4747731181
+      ],
+      "sourcePhotoID": "953714054309572",
+      "originalGPS": {
+        "lat": 38.5744869176,
+        "lon": 68.7874978781
+      },
+      "referencePhotoDate": "2026-04-23T10:28:23.082000Z",
+      "referenceURL": "https://www.mapillary.com/app/?pKey=953714054309572",
+      "alignmentLimit": "Raw GPS/heading plus assumed 1.68m eye, pitch zero and 53\u00b0 vertical game FOV, not calibrated source image."
+    },
+    {
+      "id": "v512-1758867871954214",
+      "number": 2,
+      "category": "actual-reference",
+      "description": "North square original source facing bollard row",
+      "x": 42.975,
+      "z": -996.4182,
+      "heightAboveGroundM": 1.68,
+      "yawRad": -6.160238902473894,
+      "pitchRad": 0,
+      "vFovDeg": 53,
+      "sourceFeatures": [
+        661943994
+      ],
+      "sourcePhotoID": "1758867871954214",
+      "originalGPS": {
+        "lat": 38.583176137,
+        "lon": 68.7866932154
+      },
+      "referencePhotoDate": "2026-06-19T12:48:59.094000Z",
+      "referenceURL": "https://www.mapillary.com/app/?pKey=1758867871954214",
+      "alignmentLimit": "Raw GPS/heading plus assumed 1.68m eye, pitch zero and 53\u00b0 vertical game FOV, not calibrated source image."
+    },
+    {
+      "id": "v512-north-close",
+      "number": 3,
+      "category": "technical",
+      "description": "North square study row, technical eye-level close oblique",
+      "x": 45.4,
+      "z": -1004.6,
+      "heightAboveGroundM": 1.68,
+      "yawRad": -1.5707963267948966,
+      "pitchRad": -0.13,
+      "vFovDeg": 53,
+      "sourceFeatures": [
+        661943994
+      ]
+    },
+    {
+      "id": "v512-tehron-upper",
+      "number": 4,
+      "category": "technical",
+      "description": "Tehron estimated width, technical overhead at crossing",
+      "x": 112,
+      "z": -26,
+      "heightAboveGroundM": 18,
+      "yawRad": 1.5707963267948966,
+      "pitchRad": -1.1,
+      "vFovDeg": 53,
+      "sourceFeatures": [
+        1434925360,
+        4747731181
+      ]
+    },
+    {
+      "id": "v512-tehron-transition",
+      "number": 5,
+      "category": "technical",
+      "description": "Tehron east transition, technical oblique ground-level",
+      "x": 217,
+      "z": -31.5,
+      "heightAboveGroundM": 2.0,
+      "yawRad": 1.5707963267948966,
+      "pitchRad": -0.04,
+      "vFovDeg": 53,
+      "sourceFeatures": [
+        1434925360
+      ]
+    }
+  ]
+}

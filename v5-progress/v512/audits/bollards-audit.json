@@ -1,0 +1,197 @@
+{
+  "schema": "v512-square-bollard-geometry-audit/1",
+  "status": "pass",
+  "roadID": "661943994",
+  "tile": "r00c07",
+  "sourceSHA256": "3055e3a4e9bf9eb81149f4ff94d4a03bb962f61051ad3f4a9ebd956a47eb19a6",
+  "sourceEvidenceSHA256": "6530f651345be87ec109601a524e638a185e40e0c193f5058ee1fb0032530ef1",
+  "manifestSHA256": "4b5cd1338ea8847d17baeb17dd6331cb665d4b6633664c1dc585191ae7052c0d",
+  "representativeCount": 15,
+  "exactStudyCenters": [
+    [
+      48.87252,
+      -989.94405
+    ],
+    [
+      48.90077,
+      -992.54405
+    ],
+    [
+      48.92902,
+      -995.14405
+    ],
+    [
+      48.95727,
+      -997.74405
+    ],
+    [
+      48.98552,
+      -1000.34405
+    ],
+    [
+      49.01377,
+      -1002.94405
+    ],
+    [
+      49.04201,
+      -1005.54405
+    ],
+    [
+      49.07026,
+      -1008.14405
+    ],
+    [
+      49.09851,
+      -1010.74405
+    ],
+    [
+      49.12676,
+      -1013.34405
+    ],
+    [
+      49.15501,
+      -1015.94405
+    ],
+    [
+      49.18326,
+      -1018.54405
+    ],
+    [
+      49.21151,
+      -1021.14405
+    ],
+    [
+      49.23976,
+      -1023.74405
+    ],
+    [
+      49.26801,
+      -1026.34405
+    ]
+  ],
+  "spacingM": 2.6,
+  "diameterM": 0.65,
+  "dimensionsNotSurveyed": true,
+  "stripCornersXZ": [
+    [
+      47.78769473080378,
+      -989.5058101851573
+    ],
+    [
+      50.08755898461749,
+      -989.4808219073072
+    ],
+    [
+      50.492827006384886,
+      -1026.7807687892343
+    ],
+    [
+      48.19296275257118,
+      -1026.8057570670844
+    ]
+  ],
+  "stripWidthM": 2.3,
+  "stripLengthM": 37.302148457750384,
+  "supportSurfaceLiftM": 0.016,
+  "photoIdsReused": [
+    "1758867871954214",
+    "1419810033250462",
+    "988103587337202",
+    "27626193227011356",
+    "995827730066678"
+  ],
+  "newDetailedPhotoCount": 0,
+  "rawPhotoPublished": false,
+  "details": {
+    "near": {
+      "tileFile": "data/v4/tiles/r00c07.json",
+      "staticSourceSHA256": "0a113d94bea19b02da4dea901da7e7da107081b14b7c8cac7b05152e17565deb",
+      "instanceCount": 15,
+      "instanceMatrixBytes": 960,
+      "instanceColorBytes": 180,
+      "actualTrianglesAdded": 27920,
+      "drawCallsAdded": 2,
+      "tileGeometryBytesAdded": 98900,
+      "sharedSphereGeometry": {
+        "vertices": 1056,
+        "triangles": 1792,
+        "invalid": 0,
+        "degenerate": 0,
+        "normalError": 0,
+        "downwardFaces": 0,
+        "gpuBufferBytes": 57216
+      },
+      "supportGeometry": {
+        "vertices": 2080,
+        "triangles": 1040,
+        "invalid": 0,
+        "degenerate": 0,
+        "normalError": 0,
+        "downwardFaces": 0,
+        "gpuBufferBytes": 97760
+      },
+      "maxCoordinateErrorM": 0.0000017724995121848036,
+      "maxFootClearanceM": -0.015948553832236798,
+      "minFootClearanceM": -0.054052054142298175,
+      "supportMinLiftM": 0.0039994455595184775,
+      "supportMaxLiftM": 0.01600057275941147,
+      "mappedRoadDiskClearanceM": 0.749995382770757,
+      "mappedFootpathDiskClearanceM": 4.871552501528729,
+      "buildingDiskClearanceM": 33.94720369766437,
+      "waterDiskClearanceM": 19.39862458480635,
+      "mappedObstacleDiskClearanceM": 6.625070516066047,
+      "bandMinRoadClearanceM": 0.07000092324616869,
+      "bandMinFootpathClearanceM": 4.048804193854416,
+      "bandMinBuildingClearanceM": 33.26702161151762,
+      "bandMinWaterClearanceM": 18.53187551967398,
+      "parkedCarCandidates": 0
+    },
+    "far": {
+      "tileFile": "data/v4/overview/r00c07.json",
+      "staticSourceSHA256": "51d0670878e93c98361d29d6800461695512a8425f3a9d5596fd6b4fb37bb5b7",
+      "instanceCount": 15,
+      "instanceMatrixBytes": 960,
+      "instanceColorBytes": 180,
+      "actualTrianglesAdded": 8772,
+      "drawCallsAdded": 2,
+      "tileGeometryBytesAdded": 13548,
+      "sharedSphereGeometry": {
+        "vertices": 374,
+        "triangles": 576,
+        "invalid": 0,
+        "degenerate": 0,
+        "normalError": 0,
+        "downwardFaces": 0,
+        "gpuBufferBytes": 19912
+      },
+      "supportGeometry": {
+        "vertices": 264,
+        "triangles": 132,
+        "invalid": 0,
+        "degenerate": 0,
+        "normalError": 0,
+        "downwardFaces": 0,
+        "gpuBufferBytes": 12408
+      },
+      "maxCoordinateErrorM": 0.0000017724995121848036,
+      "maxFootClearanceM": -0.015948553832236798,
+      "minFootClearanceM": -0.054052054142298175,
+      "supportMinLiftM": 0.015999094061447394,
+      "supportMaxLiftM": 0.016000550518265655,
+      "mappedRoadDiskClearanceM": 0.7474969290589945,
+      "mappedFootpathDiskClearanceM": null,
+      "buildingDiskClearanceM": 33.94720369766437,
+      "waterDiskClearanceM": 19.39862458480635,
+      "mappedObstacleDiskClearanceM": null,
+      "bandMinRoadClearanceM": 0.06747154726531601,
+      "bandMinFootpathClearanceM": null,
+      "bandMinBuildingClearanceM": 33.26702161151762,
+      "bandMinWaterClearanceM": 18.53187551967398,
+      "parkedCarCandidates": 0
+    }
+  },
+  "unrelatedTileLODDelegations": 382,
+  "baseDetailCalls": 386,
+  "reloadedSameSharedGeometry": true,
+  "scope": "Direct actual geometry + immutable map/terrain callbacks. No surveyed locations or raster/device-performance assertion."
+}
