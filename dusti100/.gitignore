@@ -1,0 +1,5 @@
+__pycache__/
+*.blend[0-9]*
+_stage/
+qa/temp/
+.pytest_cache/

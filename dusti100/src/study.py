@@ -45,67 +45,72 @@ slab(0,-8,100,100,-.32,.32,pale)
 for k in range(4):
  slab(0,1.7,46.6-k*4.12,35.4-k*4.0,k*1.42,1.42,red,6.65-.56*k)
 for i in range(13):
- a=.46*i+(i//5)*1.45
- if i>=9 and i<10:a+=1.45
- slab(0,-22.7+a*.5,35.6-2*a,29.4-a,0,.16*(i+1),red,7-.55*a,.008)
-slab(0,-14,25,24,2.08,.09,red,2.5)
+ a=.424*i+1.6*(int(i>=5)+int(i>=9))
+
+ slab(0,-22.7+a*.5,34.78-1.54*a,29.4-a,0,.173*(i+1),red,7.05-.537*a,.008)
+slab(0,-15,19.1,23,0,2.255,red,2.5)
 for sign in [-1,1]:
  for j in range(12):
-  slab(sign*6.75,-12.8+.19*j,4.1,12-.38*j,2.17,.266*(j+1),red,.0,.008)
- slab(sign*11.15,-17.5,3.7,9.35,0,2.98,red)
- slab(sign*11.15,-18.8,3.08,6.24,2.98,.24,stone,b=.03)
- slab(sign*11.15,-18.8,2.92,6.1,3.22,.16,dark,b=.03)
- slab(sign*9.54,-13.85,1.47,7.22,1.4,2.5,red)
- slab(sign*8.82,-11.88,1.8,4.9,4.23,1.15,red)
- slab(sign*7.43,0,3.86,6.36,5.68,1.47,red,.09)
- slab(sign*11.62,0,4.35,6.48,5.68,.34,red,.13)
- for cx in [10.6,12.72]:
+  slab(sign*5.56,-12.8+.19*j,3.6,12-.38*j,2.25,.248*(j+1),red,.0,.008)
+ slab(sign*9.20,-17.5,3.5,10.7,0,2.76,red)
+ slab(sign*9.20,-18.8,3.08,6.24,2.76,.16,stone,b=.03)
+ slab(sign*9.20,-18.8,2.92,6.1,2.92,.16,dark,b=.03)
+ slab(sign*8.14,-13.85,1.47,7.22,1.4,2.5,red)
+ slab(sign*8.04,-11.88,1.8,4.9,4.23,1.15,red)
+ slab(sign*7.08,0,3.68,5.64,5.68,.92,red,.09)
+ slab(sign*10.4,0,3.4,5.6,5.68,.34,red,.13)
+ for cx in [9.66,11.17]:
   for cy in [-2.3,0,2.3]:
    for z,t,r in [(6.02,.18,.295),(6.2,4.65,.165),(10.85,.34,.28)]:
     bpy.ops.mesh.primitive_cylinder_add(vertices=32,radius=r,depth=t,location=(cx*sign,cy,z+t*.5))
     bpy.context.object.data.materials.append(stone)
- for z,t,w,d in [(11.19,.18,4.54,6.47),(11.37,.58,4.26,6.3),(11.95,.18,4.64,6.7)]:
-  slab(sign*11.6,0,w,d,z,t,stone,.1)
+ for z,t,w,d in [(11.19,.18,3.15,5.11),(11.37,.58,3.00,5.0),(11.95,.18,3.26,5.25)]:
+  slab(sign*10.4,0,w,d,z,t,stone,.1)
  for j in range(10):
-  a=sign*(6.14+2.64*(j//5));b=-2.24+j%5*1.121
-  for z,t,r,m in [(7.15,.49,.195,stone),(7.64,22.35,.139,gold),(29.99,1.25,.189,dark)]:
+  a=sign*(5.87+2.54*(j//5));b=-2.24+j%5*1.121
+  for z,t,r,m in [(6.60,.49,.195,stone),(7.09,22.90,.139,gold),(29.99,1.25,.189,dark)]:
    bpy.ops.mesh.primitive_cylinder_add(vertices=24,radius=r,depth=t,location=(a,b,z+t/2))
    bpy.context.object.data.materials.append(m)
-for i,(w,d,t) in enumerate([(8.8,8.68,3.42),(7.6,7.52,.42),(6.6,6.44,.59),(5.72,5.66,.38)]):
- slab(0,-13.94,w,d,[2.17,5.59,6.01,6.6][i],t,red if i<3 else dark,.14)
+for i,(w,d,t) in enumerate([(6.27,6.51,2.856),(5.36,5.4,.21),(4.22,4.55,.32),(3.36,3.9,.46)]):
+ slab(0,-13.79,w,d,[2.25,5.106,5.316,5.636][i],t,red if i<3 else dark,.047)
 for i in range(4):
- slab(0,-18.35-i*.17,8.16-i*.56,.28,2.17,3.10-i*.263,red,b=.02)
-slab(0,-20.27,2.07,1.6,2.17,.33,red,.13)
+ slab(0,-17.116+i*.042,5.96-i*.58,.096,2.254,2.709-i*.271,red,b=.013)
+slab(0,-18.21,1.89,1.41,2.25,.34,red,.05)
+# Rear map terrace
+for j in range(7):
+ slab(0,35.7-j*.19,20-j*.72,17-j*.38,0,.156*(j+1),red,b=.015)
+slab(0,36,8.05,8.05,1.092,.005,stone,b=.001)
+for j in range(12):slab(0,11+j*.175,6.5,7.65+j*.35,0,5.72-.387*j,red,b=.016)
 def arc(r):
- return [(r,7.15)]+[(r*cos(i*pi/96),31.25+r*sin(i*pi/96)) for i in range(97)]+[(-r,7.15)]
+ return [(r,6.60)]+[(r*cos(i*pi/96),31.22+r*sin(i*pi/96)) for i in range(97)]+[(-r,6.60)]
 def band(r1,r2,depth,m):
  return sweep('Archivolt',arc(r2)+arc(r1)[::-1],-depth,depth,m,.018,True)
-band(5.65,8.82,2.45,stone)
-for r,d,w,m in [(8.74,2.89,.26,gold),(8.56,2.75,.2,red),(8.37,2.55,.21,gold),(6.25,2.64,.19,gold),(6.03,2.86,.24,red),(5.85,2.72,.2,gold),(5.65,2.55,.22,dark)]:band(r,r+w,d,m)
+band(5.29,8.57,2.11,stone)
+for r,d,w,m in [(8.48,2.45,.26,gold),(8.31,2.37,.2,red),(8.16,2.25,.21,gold),(5.93,2.28,.19,gold),(5.7,2.45,.24,red),(5.48,2.34,.2,gold),(5.28,2.26,.22,dark)]:band(r,r+w,d,m)
 # stepped gold pendentives on the soffit
 def facet(n,va,vb,m):
  N=len(va)
  f=[tuple(reversed(range(N))),tuple(range(N,2*N))]+[(j,(j+1)%N,(j+1)%N+N,j+N) for j in range(N)]
  return mesh(n,va+vb,f,m,.01)
 for j in range(7):
- r=5.66-.395*j
+ r=5.28-.36*j
  a=2.33-j*.332
- sweep('Inner band',arc(r)+arc(r-.395)[::-1],-a,a,gold,.022,True)
+ sweep('Inner band',arc(r)+arc(r-.36)[::-1],-a,a,gold,.022,True)
 for j in range(7):
- r=5.66-j*.385
+ r=5.29-j*.353
  for k in range(20):
   a=pi*(k+.5*(j%2))/20;b=a+.975*pi/20
   if b>pi:b=pi
   def sect(rad,y0,y1,l,u):
-   return [(rad*cos(t),y,31.25+rad*sin(t)) for t,y in [(l,y0),(l,y1),(u,y1),(u,y0)]]
+   return [(rad*cos(t),y,31.22+rad*sin(t)) for t,y in [(l,y0),(l,y1),(u,y1),(u,y0)]]
   y0=-2.35+j*.335;y1=2.35-j*.335
   facet('Muqarnas',sect(r+.05,y0,y1,a,b),sect(r-.59,y0+.05,y1-.05,a+.01,b-.01),gold)
 for sign in [-1,1]:
  for i in range(8):
-  x=sign*(3.03+i*.348)
+  x=sign*(2.913+i*.314)
   for yy in range(-2,3):
-   z0=18.65-1.69*i+abs(yy)*.28
-   slab(x,yy*.172*(i+1),.341,.169*(i+1),z0,31.25-z0,gold,b=.012)
+   z0=19.41-1.69*i+abs(yy)*.28
+   slab(x,yy*.172*(i+1),.311,.169*(i+1),z0,31.22-z0,gold,b=.012)
 for j in range(6):
  bpy.ops.mesh.primitive_cylinder_add(vertices=96,radius=[.92,1.26,1.68,2.12,2.25,2.27][j],depth=.35,location=(0,0,40.38+.344*j))
  bpy.context.object.data.materials.append(dark if j<4 else gold)
@@ -120,9 +125,19 @@ bpy.ops.object.light_add(type='SUN',location=(16,-38,55))
 sun=bpy.context.object;sun.rotation_euler=Vector((.6,.58,-1)).to_track_quat('-Z','Y').to_euler();sun.data.energy=3.8;sun.data.angle=.033
 bpy.ops.object.camera_add()
 cam=s.camera=bpy.context.object
-folder='/workspace/scratch/progress/02/'
-for i,(p,t,f) in enumerate([((5,-22,129),(0,-8,2),24),((3.5,-82,1.61),(0,-1,19.8),37),((6,-37.6,1.61),(12,-31,1.4),48)]):
- cam.location=p;cam.rotation_euler=(Vector(t)-Vector(p)).to_track_quat('-Z','Y').to_euler();cam.data.lens=f
- s.render.filepath=folder+'study'+str(i)+'.png'
- if i==1:bpy.ops.wm.save_as_mainfile(filepath=folder+'study.blend')
+import sys,os
+from pathlib import Path
+folder=os.environ.get('PROGRESS',str(Path(__file__).resolve().parents[1]/"qa"/"survey"))+"/"
+Path(folder).mkdir(parents=True,exist_ok=True)
+sys.path.insert(0,str(Path(__file__).parent/'measure'))
+import cameras
+frames=cameras.cameras(Path(__file__).resolve().parents[1]/'survey'/'frames.json')
+cameras.select('A00')
+bpy.ops.wm.save_as_mainfile(filepath=folder+'study.blend')
+for key,scale in [('A00',.87),('P09',.33),('F07',.68)]:
+ cameras.select(key,scale);s.render.filepath=folder+key+'.png'
  bpy.ops.render.render(write_still=True)
+cam.location=(10,-28.5,2.7);cam.rotation_euler=(Vector((9,-21.6,3.09))-cam.location).to_track_quat('-Z','Y').to_euler()
+cam.data.lens=57;s.camera=cam;s.render.resolution_x=712;s.render.resolution_y=474
+s.render.filepath=folder+'detail.png'
+bpy.ops.render.render(write_still=True)

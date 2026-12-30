@@ -1,0 +1,50 @@
+{
+ "0": {
+  "registered": [
+   "wiki_00.jpg",
+   "wiki_02.jpg",
+   "wiki_07.jpg",
+   "wiki_08.jpg",
+   "wiki_10.jpg",
+   "wiki_36.jpg",
+   "wiki_46.jpg",
+   "wiki_47.jpg"
+  ],
+  "summary": "Reconstruction:\n\tnum_rigs = 6\n\tnum_cameras = 6\n\tnum_frames = 8\n\tnum_reg_frames = 8\n\tnum_images = 8\n\tnum_points3D = 703\n\tnum_observations = 2858\n\tmean_track_length = 4.06543\n\tmean_observations_per_image = 357.25\n\tmean_reprojection_error = 0.356871"
+ },
+ "1": {
+  "registered": [
+   "wiki_09.jpg",
+   "wiki_20.jpg",
+   "wiki_39.jpg",
+   "wiki_40.jpg"
+  ],
+  "summary": "Reconstruction:\n\tnum_rigs = 4\n\tnum_cameras = 4\n\tnum_frames = 4\n\tnum_reg_frames = 4\n\tnum_images = 4\n\tnum_points3D = 2\n\tnum_observations = 6\n\tmean_track_length = 3\n\tmean_observations_per_image = 1.5\n\tmean_reprojection_error = 1.06557e-05"
+ },
+ "2": {
+  "registered": [
+   "wiki_04.jpg",
+   "wiki_03.jpg",
+   "wiki_05.jpg",
+   "wiki_06.jpg",
+   "wiki_13.jpg"
+  ],
+  "summary": "Reconstruction:\n\tnum_rigs = 3\n\tnum_cameras = 3\n\tnum_frames = 5\n\tnum_reg_frames = 5\n\tnum_images = 5\n\tnum_points3D = 313\n\tnum_observations = 919\n\tmean_track_length = 2.9361\n\tmean_observations_per_image = 183.8\n\tmean_reprojection_error = 0.628638"
+ },
+ "3": {
+  "registered": [
+   "wiki_11.jpg",
+   "wiki_16.jpg",
+   "wiki_17.jpg"
+  ],
+  "summary": "Reconstruction:\n\tnum_rigs = 2\n\tnum_cameras = 2\n\tnum_frames = 3\n\tnum_reg_frames = 3\n\tnum_images = 3\n\tnum_points3D = 52\n\tnum_observations = 149\n\tmean_track_length = 2.86538\n\tmean_observations_per_image = 49.6667\n\tmean_reprojection_error = 0.457536"
+ },
+ "4": {
+  "registered": [
+   "wiki_59.jpg",
+   "wiki_60.jpg",
+   "wiki_61.jpg"
+  ],
+  "summary": "Reconstruction:\n\tnum_rigs = 1\n\tnum_cameras = 1\n\tnum_frames = 3\n\tnum_reg_frames = 3\n\tnum_images = 3\n\tnum_points3D = 174\n\tnum_observations = 514\n\tmean_track_length = 2.95402\n\tmean_observations_per_image = 171.333\n\tmean_reprojection_error = 0.35484"
+ }
+}
