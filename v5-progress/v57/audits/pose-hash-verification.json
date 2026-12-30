@@ -1,0 +1,692 @@
+{
+  "scope": "V5.6 to local V5.7 actual Three.js/WebGL2 native 1920x1080 PNG captures (not source-photo pixels). Every original SHA/decode/record/virtual pose rechecked and every JPEG comparison panel matched to the corresponding original; camera is not calibrated to street photographs. V5.1 remains deployed. V5.8 excluded.",
+  "sixStreetPairs": 6,
+  "technicalClosePairs": 2,
+  "originalPngsRechecked": 16,
+  "uniqueOriginalPngSHA256WithinSet": 16,
+  "phoneTested": false,
+  "records": [
+    {
+      "frameId": "v57-facade-1321252600174149",
+      "category": "facade",
+      "sourceId": "1321252600174149",
+      "sourceUrl": "https://www.mapillary.com/app/?pKey=1321252600174149",
+      "sameVirtualCamera": true,
+      "before": {
+        "version": 5.6,
+        "nativeSize": [
+          1920,
+          1080
+        ],
+        "originalPngSHA256": "9aa7926e5058b76ab8f9b1c7552eec2a14ae74fb88e5441a7c969c3281ec5bf4",
+        "originalPngBytes": 2747184,
+        "actualCamera": {
+          "position": [
+            -100.0541,
+            14.071631207962719,
+            -971.2819
+          ],
+          "fov": 53,
+          "yaw": -1.5954104323156884,
+          "pitch": 0
+        },
+        "profile": "low",
+        "buildFingerprint": "61667ae93b3dc35ddf87433d84d1e5b119a6ba38b7db48fbb98c416ef88aab0f",
+        "drawCalls": 153,
+        "triangles": 297568,
+        "status": "PASS",
+        "publishedJPEG": {
+          "pathRelativeV57": "screenshots/v57-facade-1321252600174149-before.jpg",
+          "sha256": "bb07b1657d06584705f98360865fddaea95e4c57ecf263e8aedb9ce7a8f12250",
+          "gitBlobSHA": "6d2febc34c72b77704e24de04bbf57b24ef7ae69",
+          "bytes": 521570,
+          "width": 1920,
+          "height": 1080,
+          "quality": 95,
+          "subsampling": "4:4:4",
+          "resized": false
+        }
+      },
+      "after": {
+        "version": 5.7,
+        "nativeSize": [
+          1920,
+          1080
+        ],
+        "originalPngSHA256": "8ec1b00aefeeb03bf1d8fca79c746bdab17db69c0d9e35f1388856185c85367d",
+        "originalPngBytes": 2524590,
+        "actualCamera": {
+          "position": [
+            -100.0541,
+            14.071631207962719,
+            -971.2819
+          ],
+          "fov": 53,
+          "yaw": -1.5954104323156884,
+          "pitch": 0
+        },
+        "profile": "low",
+        "buildFingerprint": "57aa7afd6f6c4f828eb58dd5849b1acf9996149a2b000b8db1ed8cb686aa738d",
+        "drawCalls": 157,
+        "triangles": 332660,
+        "status": "PASS",
+        "publishedJPEG": {
+          "pathRelativeV57": "screenshots/v57-facade-1321252600174149-after.jpg",
+          "sha256": "62e9603e695ecfbf7242cc4b96961be24d75751ee395a06871233de174712eeb",
+          "gitBlobSHA": "8860fc5be8cff5e835bd6773e88e1c36aa86fa44",
+          "bytes": 506745,
+          "width": 1920,
+          "height": 1080,
+          "quality": 95,
+          "subsampling": "4:4:4",
+          "resized": false
+        }
+      }
+    },
+    {
+      "frameId": "v57-facade-1337573655018803",
+      "category": "facade",
+      "sourceId": "1337573655018803",
+      "sourceUrl": "https://www.mapillary.com/app/?pKey=1337573655018803",
+      "sameVirtualCamera": true,
+      "before": {
+        "version": 5.6,
+        "nativeSize": [
+          1920,
+          1080
+        ],
+        "originalPngSHA256": "9bd6839782dfde131fc7a61bfebba749f68cea327e95f4a028726677f881f092",
+        "originalPngBytes": 2882466,
+        "actualCamera": {
+          "position": [
+            -89.3036,
+            14.30638270651855,
+            -967.5577
+          ],
+          "fov": 53,
+          "yaw": -2.033055530187654,
+          "pitch": 0
+        },
+        "profile": "low",
+        "buildFingerprint": "61667ae93b3dc35ddf87433d84d1e5b119a6ba38b7db48fbb98c416ef88aab0f",
+        "drawCalls": 159,
+        "triangles": 344210,
+        "status": "PASS",
+        "publishedJPEG": {
+          "pathRelativeV57": "screenshots/v57-facade-1337573655018803-before.jpg",
+          "sha256": "175c18d75ce229ba58a9b55cdaa9f4e91ea6d12c13e9eccfd785494a3ef9a481",
+          "gitBlobSHA": "7ba1da51b44d8bb7f923f28a723d128058e831d2",
+          "bytes": 534870,
+          "width": 1920,
+          "height": 1080,
+          "quality": 95,
+          "subsampling": "4:4:4",
+          "resized": false
+        }
+      },
+      "after": {
+        "version": 5.7,
+        "nativeSize": [
+          1920,
+          1080
+        ],
+        "originalPngSHA256": "a0afad212bac049a61cf3d1659eb18334344ae008ebd55c3ac92f19ff9a76054",
+        "originalPngBytes": 2380234,
+        "actualCamera": {
+          "position": [
+            -89.3036,
+            14.30638270651855,
+            -967.5577
+          ],
+          "fov": 53,
+          "yaw": -2.033055530187654,
+          "pitch": 0
+        },
+        "profile": "low",
+        "buildFingerprint": "57aa7afd6f6c4f828eb58dd5849b1acf9996149a2b000b8db1ed8cb686aa738d",
+        "drawCalls": 165,
+        "triangles": 379318,
+        "status": "PASS",
+        "publishedJPEG": {
+          "pathRelativeV57": "screenshots/v57-facade-1337573655018803-after.jpg",
+          "sha256": "8a3ce41d4419043644ceeb9c8edbb85665a7418fabd67754edeba1646bf20084",
+          "gitBlobSHA": "9f3b6f9be8c4ee90bd17743609c3c470def47470",
+          "bytes": 470564,
+          "width": 1920,
+          "height": 1080,
+          "quality": 95,
+          "subsampling": "4:4:4",
+          "resized": false
+        }
+      }
+    },
+    {
+      "frameId": "v57-facade-2190056618516515",
+      "category": "facade",
+      "sourceId": "2190056618516515",
+      "sourceUrl": "https://www.mapillary.com/app/?pKey=2190056618516515",
+      "sameVirtualCamera": true,
+      "before": {
+        "version": 5.6,
+        "nativeSize": [
+          1920,
+          1080
+        ],
+        "originalPngSHA256": "8d921f602de68438078d786d686d65cb10c980f567a0df9ebdefdfb08baa794a",
+        "originalPngBytes": 2768268,
+        "actualCamera": {
+          "position": [
+            -92.1081,
+            14.306593039105408,
+            -969.4198
+          ],
+          "fov": 53,
+          "yaw": -1.795383811521422,
+          "pitch": 0
+        },
+        "profile": "low",
+        "buildFingerprint": "61667ae93b3dc35ddf87433d84d1e5b119a6ba38b7db48fbb98c416ef88aab0f",
+        "drawCalls": 160,
+        "triangles": 298743,
+        "status": "PASS",
+        "publishedJPEG": {
+          "pathRelativeV57": "screenshots/v57-facade-2190056618516515-before.jpg",
+          "sha256": "40d2ef5a87ca0f4dae15279ba6621f8c4907d58a6aa27416599e3c46dab8861c",
+          "gitBlobSHA": "2242acfe47e74cccdbbd635e6347efdb6fbabc3f",
+          "bytes": 515749,
+          "width": 1920,
+          "height": 1080,
+          "quality": 95,
+          "subsampling": "4:4:4",
+          "resized": false
+        }
+      },
+      "after": {
+        "version": 5.7,
+        "nativeSize": [
+          1920,
+          1080
+        ],
+        "originalPngSHA256": "09b82c9b61c0a524ea6bdc16aef448d1f1e242a4c7bdb357be3308885ab7dea0",
+        "originalPngBytes": 2411401,
+        "actualCamera": {
+          "position": [
+            -92.1081,
+            14.306593039105408,
+            -969.4198
+          ],
+          "fov": 53,
+          "yaw": -1.795383811521422,
+          "pitch": 0
+        },
+        "profile": "low",
+        "buildFingerprint": "57aa7afd6f6c4f828eb58dd5849b1acf9996149a2b000b8db1ed8cb686aa738d",
+        "drawCalls": 165,
+        "triangles": 333843,
+        "status": "PASS",
+        "publishedJPEG": {
+          "pathRelativeV57": "screenshots/v57-facade-2190056618516515-after.jpg",
+          "sha256": "1446807a8458eb13a4180283fb35f5e58458c6639864ee12e5efd02d8a1bcdac",
+          "gitBlobSHA": "d0d475b6faf56710c23ea3ce85a199d162b9b93b",
+          "bytes": 483220,
+          "width": 1920,
+          "height": 1080,
+          "quality": 95,
+          "subsampling": "4:4:4",
+          "resized": false
+        }
+      }
+    },
+    {
+      "frameId": "v56-rudaki-trees-1302720251831759",
+      "category": "turf",
+      "sourceId": "1302720251831759",
+      "sourceUrl": "https://www.mapillary.com/app/?pKey=1302720251831759",
+      "sameVirtualCamera": true,
+      "before": {
+        "version": 5.6,
+        "nativeSize": [
+          1920,
+          1080
+        ],
+        "originalPngSHA256": "3f3517936d57899b993842809b2e992a5f2aab1c241e16e482c899508fb968aa",
+        "originalPngBytes": 3462678,
+        "actualCamera": {
+          "position": [
+            277.663,
+            -0.06924858060551298,
+            340.131
+          ],
+          "fov": 53,
+          "yaw": -2.427056098667901,
+          "pitch": 0
+        },
+        "profile": "low",
+        "buildFingerprint": "61667ae93b3dc35ddf87433d84d1e5b119a6ba38b7db48fbb98c416ef88aab0f",
+        "drawCalls": 193,
+        "triangles": 476017,
+        "status": "PASS",
+        "publishedJPEG": {
+          "pathRelativeV57": "screenshots/v56-rudaki-trees-1302720251831759-before.jpg",
+          "sha256": "831815f554e998f7c43657db9e56a8c0a4c6f989db14978fdbd6c421bfdaec1a",
+          "gitBlobSHA": "6c7277e3ee7895e1f4ec68a00d22706394e7e6c9",
+          "bytes": 778283,
+          "width": 1920,
+          "height": 1080,
+          "quality": 95,
+          "subsampling": "4:4:4",
+          "resized": false
+        }
+      },
+      "after": {
+        "version": 5.7,
+        "nativeSize": [
+          1920,
+          1080
+        ],
+        "originalPngSHA256": "a848a010eaff911ab61cbf7c9de307db1227c79a78c31fb3f6beaa1528afcfa5",
+        "originalPngBytes": 3436147,
+        "actualCamera": {
+          "position": [
+            277.663,
+            -0.06924858060551298,
+            340.131
+          ],
+          "fov": 53,
+          "yaw": -2.427056098667901,
+          "pitch": 0
+        },
+        "profile": "low",
+        "buildFingerprint": "57aa7afd6f6c4f828eb58dd5849b1acf9996149a2b000b8db1ed8cb686aa738d",
+        "drawCalls": 194,
+        "triangles": 478906,
+        "status": "PASS",
+        "publishedJPEG": {
+          "pathRelativeV57": "screenshots/v56-rudaki-trees-1302720251831759-after.jpg",
+          "sha256": "f284a50d88b1705994e968bda3d0df274b6adc20e19ae8e892bb1e51e1264610",
+          "gitBlobSHA": "e337c4c462b3b8dbac1b6550db41044b12f56909",
+          "bytes": 769625,
+          "width": 1920,
+          "height": 1080,
+          "quality": 95,
+          "subsampling": "4:4:4",
+          "resized": false
+        }
+      }
+    },
+    {
+      "frameId": "v56-rudaki-trees-1624228485461011",
+      "category": "turf",
+      "sourceId": "1624228485461011",
+      "sourceUrl": "https://www.mapillary.com/app/?pKey=1624228485461011",
+      "sameVirtualCamera": true,
+      "before": {
+        "version": 5.6,
+        "nativeSize": [
+          1920,
+          1080
+        ],
+        "originalPngSHA256": "21b24ac02144fad9cbf0059c21e887a9578d6b18b66d55c92df0cd5d17aebc72",
+        "originalPngBytes": 3074569,
+        "actualCamera": {
+          "position": [
+            298.234,
+            0.7636765912544127,
+            364.34
+          ],
+          "fov": 53,
+          "yaw": -2.4295469598782424,
+          "pitch": 0
+        },
+        "profile": "low",
+        "buildFingerprint": "61667ae93b3dc35ddf87433d84d1e5b119a6ba38b7db48fbb98c416ef88aab0f",
+        "drawCalls": 178,
+        "triangles": 393835,
+        "status": "PASS",
+        "publishedJPEG": {
+          "pathRelativeV57": "screenshots/v56-rudaki-trees-1624228485461011-before.jpg",
+          "sha256": "f05a0e9bf1b249e034272f5bf914aeeb5c46ef062f005812a77b91eb589bf7f6",
+          "gitBlobSHA": "6cb19c79404e33e13945552f7363115aa40743f3",
+          "bytes": 633015,
+          "width": 1920,
+          "height": 1080,
+          "quality": 95,
+          "subsampling": "4:4:4",
+          "resized": false
+        }
+      },
+      "after": {
+        "version": 5.7,
+        "nativeSize": [
+          1920,
+          1080
+        ],
+        "originalPngSHA256": "e8be2a4d4bf458ff4d2664d0f26d5a9338d40b601d08301945b6e94b23428101",
+        "originalPngBytes": 3041534,
+        "actualCamera": {
+          "position": [
+            298.234,
+            0.7636765912544127,
+            364.34
+          ],
+          "fov": 53,
+          "yaw": -2.4295469598782424,
+          "pitch": 0
+        },
+        "profile": "low",
+        "buildFingerprint": "57aa7afd6f6c4f828eb58dd5849b1acf9996149a2b000b8db1ed8cb686aa738d",
+        "drawCalls": 179,
+        "triangles": 410634,
+        "status": "PASS",
+        "publishedJPEG": {
+          "pathRelativeV57": "screenshots/v56-rudaki-trees-1624228485461011-after.jpg",
+          "sha256": "99f112a6d13ac38e814b07bf43118671f29b390324f40e6cd565fc302627be69",
+          "gitBlobSHA": "0508a376bc0f7d46ac7d729e975da6f12c9b1ba5",
+          "bytes": 624517,
+          "width": 1920,
+          "height": 1080,
+          "quality": 95,
+          "subsampling": "4:4:4",
+          "resized": false
+        }
+      }
+    },
+    {
+      "frameId": "v56-rudaki-trees-1645530820086189",
+      "category": "turf",
+      "sourceId": "1645530820086189",
+      "sourceUrl": "https://www.mapillary.com/app/?pKey=1645530820086189",
+      "sameVirtualCamera": true,
+      "before": {
+        "version": 5.6,
+        "nativeSize": [
+          1920,
+          1080
+        ],
+        "originalPngSHA256": "eac7c91bf2651d1ae8e3bb5a505cc74bb489e3e2b2ac17dc06467f2ef3b99917",
+        "originalPngBytes": 3262874,
+        "actualCamera": {
+          "position": [
+            323.012,
+            0.7742104049268816,
+            394.136
+          ],
+          "fov": 53,
+          "yaw": -2.432635694792122,
+          "pitch": 0
+        },
+        "profile": "low",
+        "buildFingerprint": "61667ae93b3dc35ddf87433d84d1e5b119a6ba38b7db48fbb98c416ef88aab0f",
+        "drawCalls": 184,
+        "triangles": 503521,
+        "status": "PASS",
+        "publishedJPEG": {
+          "pathRelativeV57": "screenshots/v56-rudaki-trees-1645530820086189-before.jpg",
+          "sha256": "89bab14c9356863b5e37fc4812ca6eab300178e401b8c3235d21d95364c0d028",
+          "gitBlobSHA": "208fa09f7542b537e548a72fe0e09c479a904f68",
+          "bytes": 793039,
+          "width": 1920,
+          "height": 1080,
+          "quality": 95,
+          "subsampling": "4:4:4",
+          "resized": false
+        }
+      },
+      "after": {
+        "version": 5.7,
+        "nativeSize": [
+          1920,
+          1080
+        ],
+        "originalPngSHA256": "1a23f72ad0b21d59e8b1a9de428f413fb905ea44b1351b95598e32ec0b96b63d",
+        "originalPngBytes": 3239338,
+        "actualCamera": {
+          "position": [
+            323.012,
+            0.7742104049268816,
+            394.136
+          ],
+          "fov": 53,
+          "yaw": -2.432635694792122,
+          "pitch": 0
+        },
+        "profile": "low",
+        "buildFingerprint": "57aa7afd6f6c4f828eb58dd5849b1acf9996149a2b000b8db1ed8cb686aa738d",
+        "drawCalls": 185,
+        "triangles": 516789,
+        "status": "PASS",
+        "publishedJPEG": {
+          "pathRelativeV57": "screenshots/v56-rudaki-trees-1645530820086189-after.jpg",
+          "sha256": "1f1ef5d258148de02d44a2ec92b8959feed631c496cd93045922963c777c1b40",
+          "gitBlobSHA": "49325aa3c4fa82b201af7bb901796a006e4d39f2",
+          "bytes": 787351,
+          "width": 1920,
+          "height": 1080,
+          "quality": 95,
+          "subsampling": "4:4:4",
+          "resized": false
+        }
+      }
+    },
+    {
+      "frameId": "rudaki-technical-curb-close-A",
+      "category": "technical close (not photo camera)",
+      "sourceId": null,
+      "sourceUrl": null,
+      "sameVirtualCamera": true,
+      "before": {
+        "version": 5.6,
+        "nativeSize": [
+          1920,
+          1080
+        ],
+        "originalPngSHA256": "f7d321f493ca15a0d2738019bd6bf03cdfb67de85e0a7912e79b5a0384df5aca",
+        "originalPngBytes": 4537114,
+        "actualCamera": {
+          "position": [
+            301.45,
+            -0.24022612918630648,
+            361.66
+          ],
+          "fov": 53,
+          "yaw": -0.8552113335,
+          "pitch": -0.26
+        },
+        "profile": "medium",
+        "buildFingerprint": "57aa7afd6f6c4f828eb58dd5849b1acf9996149a2b000b8db1ed8cb686aa738d",
+        "drawCalls": 468,
+        "triangles": 1122140,
+        "status": "PASS",
+        "eyeAboveGroundM": 0.64
+      },
+      "after": {
+        "version": 5.7,
+        "nativeSize": [
+          1920,
+          1080
+        ],
+        "originalPngSHA256": "f61de78683ebd540bdc14da66516943305672a7f00ca02e19522740527f451a5",
+        "originalPngBytes": 4543963,
+        "actualCamera": {
+          "position": [
+            301.45,
+            -0.24022612918630648,
+            361.66
+          ],
+          "fov": 53,
+          "yaw": -0.8552113335,
+          "pitch": -0.26
+        },
+        "profile": "medium",
+        "buildFingerprint": "57aa7afd6f6c4f828eb58dd5849b1acf9996149a2b000b8db1ed8cb686aa738d",
+        "drawCalls": 469,
+        "triangles": 1192760,
+        "status": "PASS",
+        "eyeAboveGroundM": 0.64
+      },
+      "deltaDrawCalls": 1,
+      "deltaTriangles": 70620,
+      "publication": "technical original PNG proof retained, comparison sheet only"
+    },
+    {
+      "frameId": "rudaki-technical-lawn-close-B",
+      "category": "technical close (not photo camera)",
+      "sourceId": null,
+      "sourceUrl": null,
+      "sameVirtualCamera": true,
+      "before": {
+        "version": 5.6,
+        "nativeSize": [
+          1920,
+          1080
+        ],
+        "originalPngSHA256": "907c5c64cb7e18868c8184de13ee7b435320714307e24fe42e60d0d6691a6bad",
+        "originalPngBytes": 4515903,
+        "actualCamera": {
+          "position": [
+            304.2,
+            -0.38930274343832155,
+            359.52
+          ],
+          "fov": 53,
+          "yaw": 2.16,
+          "pitch": -0.34
+        },
+        "profile": "medium",
+        "buildFingerprint": "57aa7afd6f6c4f828eb58dd5849b1acf9996149a2b000b8db1ed8cb686aa738d",
+        "drawCalls": 371,
+        "triangles": 1051797,
+        "status": "PASS",
+        "eyeAboveGroundM": 0.43
+      },
+      "after": {
+        "version": 5.7,
+        "nativeSize": [
+          1920,
+          1080
+        ],
+        "originalPngSHA256": "e52dcb53b1b97782ed7aa7a9bbc80fc312f568039861d97e91d20666274ef9a8",
+        "originalPngBytes": 4557052,
+        "actualCamera": {
+          "position": [
+            304.2,
+            -0.38930274343832155,
+            359.52
+          ],
+          "fov": 53,
+          "yaw": 2.16,
+          "pitch": -0.34
+        },
+        "profile": "medium",
+        "buildFingerprint": "57aa7afd6f6c4f828eb58dd5849b1acf9996149a2b000b8db1ed8cb686aa738d",
+        "drawCalls": 372,
+        "triangles": 1122417,
+        "status": "PASS",
+        "eyeAboveGroundM": 0.43
+      },
+      "deltaDrawCalls": 1,
+      "deltaTriangles": 70620,
+      "publication": "technical original PNG proof retained, comparison sheet only"
+    }
+  ],
+  "comparisonSheets": [
+    {
+      "file": "v57-facade-local-comparison.jpg",
+      "size": [
+        1920,
+        1725
+      ],
+      "bytes": 734431,
+      "sha256": "687c0f20a34cae3bf3626f3d8e9359dc35b42fd77d179f13a6dbaf4ccbe25411",
+      "panelsIndependentlyMatchedToAuditedOriginals": [
+        {
+          "frameId": "v57-facade-1321252600174149",
+          "panelMAE8BitBeforeAfter": [
+            0.283,
+            0.308
+          ]
+        },
+        {
+          "frameId": "v57-facade-1337573655018803",
+          "panelMAE8BitBeforeAfter": [
+            0.278,
+            0.326
+          ]
+        },
+        {
+          "frameId": "v57-facade-2190056618516515",
+          "panelMAE8BitBeforeAfter": [
+            0.284,
+            0.323
+          ]
+        }
+      ],
+      "publishedPathRelativeV57": "comparisons/facade.jpg",
+      "gitBlobSHA": "212af8a0190f21d5e0c086b3a3575460df10f72d"
+    },
+    {
+      "file": "v57-ground-local-comparison.jpg",
+      "size": [
+        1920,
+        1725
+      ],
+      "bytes": 979637,
+      "sha256": "822035d72afb2a6c806fc98ed8007a0377318b3b79c1f5a2b4eeb00a8bc5c920",
+      "panelsIndependentlyMatchedToAuditedOriginals": [
+        {
+          "frameId": "v56-rudaki-trees-1302720251831759",
+          "panelMAE8BitBeforeAfter": [
+            0.286,
+            0.285
+          ]
+        },
+        {
+          "frameId": "v56-rudaki-trees-1624228485461011",
+          "panelMAE8BitBeforeAfter": [
+            0.269,
+            0.273
+          ]
+        },
+        {
+          "frameId": "v56-rudaki-trees-1645530820086189",
+          "panelMAE8BitBeforeAfter": [
+            0.323,
+            0.32
+          ]
+        }
+      ],
+      "publishedPathRelativeV57": "comparisons/turf.jpg",
+      "gitBlobSHA": "7e23ab12c7e893cfba471a0d083a4fc55f590b6e"
+    },
+    {
+      "file": "v57-ground-close-comparison.jpg",
+      "size": [
+        1920,
+        1144
+      ],
+      "bytes": 712724,
+      "sha256": "999815ed42394430c8a57ba479584a26fbd9dc4f15a2defaa6193c3558065f8d",
+      "panelsIndependentlyMatchedToAuditedOriginals": [
+        {
+          "frameId": "rudaki-technical-curb-close-A",
+          "panelMAE8BitBeforeAfter": [
+            0.285,
+            0.282
+          ]
+        },
+        {
+          "frameId": "rudaki-technical-lawn-close-B",
+          "panelMAE8BitBeforeAfter": [
+            0.249,
+            0.253
+          ]
+        }
+      ],
+      "publishedPathRelativeV57": "comparisons/technical-close.jpg",
+      "gitBlobSHA": "bc7b1262711b9299ce0f6e51d8f884525da51090"
+    }
+  ],
+  "publicPathScope": "All published paths in this audit relative to v5-progress/v57; no local machine paths",
+  "publishedFullHDJPEGCount": 12,
+  "fullHDJPEGEncoding": "quality95, RGB 4:4:4; no resize; lossy conversion of independently verified original native FHD PNG"
+}

@@ -1,0 +1,357 @@
+{
+  "schema": "v57-photo-facade-audit/1",
+  "sourceOSMID": "41537341",
+  "scope": "Actual geometry callbacks; no raster/phone performance test",
+  "manifestHash": "4b5cd1338ea8847d17baeb17dd6331cb665d4b6633664c1dc585191ae7052c0d",
+  "previousCodeHash": "7bbe4cf756ec30c66d3ac8ffa5a9cfe0b3b12631315320a0c22158befce201df",
+  "newSourceHash": "785c7614872f6f673d4397f256b997feafbeb985abec1851d3b4425c47a2c96a",
+  "details": {
+    "near": {
+      "allUniqueMappedIDs": 1839,
+      "targetFragments": 2,
+      "sourcePlanAreaSqM": 1697.9914839166065,
+      "oldTriangles": 9168,
+      "newTriangles": 26668,
+      "delta": 17500,
+      "oldPeakY": 13.350000000000001,
+      "newPeakY": 13.375,
+      "frontTriangles": 9272,
+      "streetGlazingTriangles": 130,
+      "invalid": 0,
+      "unchangedActualSampleIDs": 60,
+      "otherIDsByConstruction": "Direct return addV51Building",
+      "tiles": [
+        {
+          "tile": "r01c06",
+          "footprint": [
+            [
+              [
+                -1.34185,
+                -951.53367
+              ],
+              [
+                -1.38541,
+                -949.45783
+              ],
+              [
+                -45.61405,
+                -950.31272
+              ],
+              [
+                -78.96851,
+                -950.86801
+              ],
+              [
+                -79.14287,
+                -940.58872
+              ],
+              [
+                0,
+                -939.27504
+              ],
+              [
+                0,
+                -950.25444
+              ]
+            ]
+          ],
+          "before": {
+            "tri": 4533,
+            "invalid": 0,
+            "degenerate": 2,
+            "faces": 2270,
+            "minY": -0.13,
+            "maxY": 12.043214124409031,
+            "extentXZ": [
+              -79.23585662398544,
+              -951.5356211081628,
+              0,
+              -939.1820528091056
+            ],
+            "frontTriangles": 2249,
+            "neutralGlazing": 192,
+            "kinds": {
+              "facadeRoofMetal": 11,
+              "facadeStone": 1532,
+              "wall": 2096,
+              "glass": 392,
+              "metal": 502
+            }
+          },
+          "after": {
+            "tri": 14719,
+            "invalid": 0,
+            "degenerate": 0,
+            "faces": 7362,
+            "minY": -0.12,
+            "maxY": 13.375,
+            "extentXZ": [
+              -79.33215165511172,
+              -951.6366899756587,
+              0.09491344332614532,
+              -939.0858959969341
+            ],
+            "frontTriangles": 9190,
+            "neutralGlazing": 130,
+            "kinds": {
+              "facadeFlatRoof": 5,
+              "v57FacadePaint": 1438,
+              "v57FacadeTrim": 9884,
+              "glass": 306,
+              "metal": 3086
+            }
+          }
+        },
+        {
+          "tile": "r01c07",
+          "footprint": [
+            [
+              [
+                2.62273,
+                -868.35573
+              ],
+              [
+                14.3335,
+                -868.15593
+              ],
+              [
+                15.02178,
+                -909.55064
+              ],
+              [
+                15.34412,
+                -935.62631
+              ],
+              [
+                0,
+                -950.25444
+              ],
+              [
+                0,
+                -939.27504
+              ],
+              [
+                3.80771,
+                -939.21183
+              ]
+            ]
+          ],
+          "before": {
+            "tri": 4635,
+            "invalid": 0,
+            "degenerate": 2,
+            "faces": 2321,
+            "minY": -0.13,
+            "maxY": 13.350000000000001,
+            "extentXZ": [
+              -0.0015436365090560067,
+              -950.3217526525655,
+              15.670880163057772,
+              -868.0479038715695
+            ],
+            "frontTriangles": 34,
+            "neutralGlazing": 0,
+            "kinds": {
+              "facadeRoofMetal": 13,
+              "facadeStone": 1582,
+              "wall": 2134,
+              "metal": 512,
+              "glass": 394
+            }
+          },
+          "after": {
+            "tri": 11949,
+            "invalid": 0,
+            "degenerate": 0,
+            "faces": 5977,
+            "minY": -0.12,
+            "maxY": 13.375,
+            "extentXZ": [
+              0,
+              -950.357459560162,
+              15.533487445995801,
+              -867.9668105838255
+            ],
+            "frontTriangles": 82,
+            "neutralGlazing": 0,
+            "kinds": {
+              "facadeFlatRoof": 5,
+              "v57FacadePaint": 1672,
+              "v57FacadeTrim": 9802,
+              "glass": 376,
+              "metal": 94
+            }
+          }
+        }
+      ]
+    },
+    "far": {
+      "allUniqueMappedIDs": 1836,
+      "targetFragments": 2,
+      "sourcePlanAreaSqM": 1693.7120518516083,
+      "oldTriangles": 98,
+      "newTriangles": 5476,
+      "delta": 5378,
+      "oldPeakY": 13.349999999999998,
+      "newPeakY": 13.375,
+      "frontTriangles": 1819,
+      "streetGlazingTriangles": 132,
+      "invalid": 0,
+      "unchangedActualSampleIDs": 60,
+      "otherIDsByConstruction": "Direct return addV51Building",
+      "tiles": [
+        {
+          "tile": "r01c06",
+          "footprint": [
+            [
+              [
+                -1.34185,
+                -951.53367
+              ],
+              [
+                -1.38541,
+                -949.45783
+              ],
+              [
+                -78.96851,
+                -950.86801
+              ],
+              [
+                -79.14287,
+                -940.58872
+              ],
+              [
+                0,
+                -939.27504
+              ],
+              [
+                0,
+                -950.25444
+              ]
+            ]
+          ],
+          "before": {
+            "tri": 42,
+            "invalid": 0,
+            "degenerate": 2,
+            "faces": 24,
+            "minY": -0.13,
+            "maxY": 12.043214124409031,
+            "extentXZ": [
+              -79.14287,
+              -951.53367,
+              0,
+              -939.27504
+            ],
+            "frontTriangles": 22,
+            "neutralGlazing": 0,
+            "kinds": {
+              "facadeRoofMetal": 8,
+              "facadeStone": 10,
+              "wall": 18,
+              "facadeLod": 6
+            }
+          },
+          "after": {
+            "tri": 2928,
+            "invalid": 0,
+            "degenerate": 0,
+            "faces": 1466,
+            "minY": -0.12,
+            "maxY": 13.375,
+            "extentXZ": [
+              -79.3319946815903,
+              -951.6366899756587,
+              0.09491344332614532,
+              -939.0858959969341
+            ],
+            "frontTriangles": 1799,
+            "neutralGlazing": 132,
+            "kinds": {
+              "facadeFlatRoof": 4,
+              "v57FacadePaint": 1388,
+              "v57FacadeTrim": 928,
+              "glass": 308,
+              "metal": 300
+            }
+          }
+        },
+        {
+          "tile": "r01c07",
+          "footprint": [
+            [
+              [
+                2.62273,
+                -868.35573
+              ],
+              [
+                14.3335,
+                -868.15593
+              ],
+              [
+                15.34412,
+                -935.62631
+              ],
+              [
+                0,
+                -950.25444
+              ],
+              [
+                0,
+                -939.27504
+              ],
+              [
+                3.80771,
+                -939.21183
+              ]
+            ]
+          ],
+          "before": {
+            "tri": 56,
+            "invalid": 0,
+            "degenerate": 2,
+            "faces": 31,
+            "minY": -0.13,
+            "maxY": 13.349999999999998,
+            "extentXZ": [
+              0,
+              -950.25444,
+              15.34412,
+              -868.15593
+            ],
+            "frontTriangles": 0,
+            "neutralGlazing": 0,
+            "kinds": {
+              "facadeRoofMetal": 8,
+              "facadeStone": 10,
+              "wall": 30,
+              "facadeLod": 8
+            }
+          },
+          "after": {
+            "tri": 2548,
+            "invalid": 0,
+            "degenerate": 0,
+            "faces": 1276,
+            "minY": -0.12,
+            "maxY": 13.375,
+            "extentXZ": [
+              0,
+              -950.357459560162,
+              15.533349837138628,
+              -867.9668105838255
+            ],
+            "frontTriangles": 20,
+            "neutralGlazing": 0,
+            "kinds": {
+              "facadeFlatRoof": 4,
+              "v57FacadePaint": 1676,
+              "v57FacadeTrim": 484,
+              "glass": 384
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "scope": "Verified source-photo metadata and canonical source links; no photo bytes, thumbnails, signed URLs, contributor accounts or private data. Geographic interpretation approximate.",
+  "facade": {
+    "osmWayID": 41537341,
+    "osmLevels": 4,
+    "retainedExistingHeightEstimateM": 13.35,
+    "confidence": "strong association of visible exterior northern street wall by multiple adjacent frames, contour and level count; no surveyed detail",
+    "sourceRecords": [
+      {
+        "sourceId": "1337573655018803",
+        "canonicalUrl": "https://www.mapillary.com/app/?pKey=1337573655018803",
+        "sourceDate": "2026-06-19T12:47:02.094000Z",
+        "cameraGPS": [
+          38.5829161466,
+          68.7851750851
+        ],
+        "localXZ": [
+          -89.3036,
+          -967.5577
+        ],
+        "cameraHeadingDeg": 116.4855013954845,
+        "sourceImageLicense": "CC BY-SA 4.0"
+      },
+      {
+        "sourceId": "2674362326279390",
+        "canonicalUrl": "https://www.mapillary.com/app/?pKey=2674362326279390",
+        "sourceDate": "2026-06-19T12:47:01.895000Z",
+        "cameraGPS": [
+          38.58292034,
+          68.7851697206
+        ],
+        "localXZ": [
+          -89.771,
+          -968.0232
+        ],
+        "cameraHeadingDeg": 113.55288353374584,
+        "sourceImageLicense": "CC BY-SA 4.0"
+      },
+      {
+        "sourceId": "2190056618516515",
+        "canonicalUrl": "https://www.mapillary.com/app/?pKey=2190056618516515",
+        "sourceDate": "2026-06-19T12:47:01.094000Z",
+        "cameraGPS": [
+          38.5829329202,
+          68.7851428986
+        ],
+        "localXZ": [
+          -92.1081,
+          -969.4198
+        ],
+        "cameraHeadingDeg": 102.86791500628874,
+        "sourceImageLicense": "CC BY-SA 4.0"
+      },
+      {
+        "sourceId": "1037179165404216",
+        "canonicalUrl": "https://www.mapillary.com/app/?pKey=1037179165404216",
+        "sourceDate": "2026-06-19T12:47:00.088000Z",
+        "cameraGPS": [
+          38.5829455004,
+          68.7851053476
+        ],
+        "localXZ": [
+          -95.3799,
+          -970.8163
+        ],
+        "cameraHeadingDeg": 94.80305299966267,
+        "sourceImageLicense": "CC BY-SA 4.0"
+      },
+      {
+        "sourceId": "1321252600174149",
+        "canonicalUrl": "https://www.mapillary.com/app/?pKey=1321252600174149",
+        "sourceDate": "2026-06-19T12:46:58.094000Z",
+        "cameraGPS": [
+          38.5829496938,
+          68.7850517035
+        ],
+        "localXZ": [
+          -100.0541,
+          -971.2819
+        ],
+        "cameraHeadingDeg": 91.41028436283102,
+        "sourceImageLicense": "CC BY-SA 4.0"
+      }
+    ],
+    "sourceNote": "Five views from the same June 19, 2026 sequence; not five independent dates."
+  },
+  "turf": {
+    "osmRoadID": 592240468,
+    "osmGrassID": 1561506564,
+    "sourceRecords": [
+      {
+        "sourceId": "1302720251831759",
+        "canonicalUrl": "https://www.mapillary.com/app/?pKey=1302720251831759",
+        "sourceDate": "2026-04-23T10:32:46Z",
+        "localXZ": [
+          277.663,
+          340.131
+        ],
+        "cameraHeadingDeg": 139.06,
+        "sourceImageLicense": "CC BY-SA 4.0"
+      },
+      {
+        "sourceId": "1624228485461011",
+        "canonicalUrl": "https://www.mapillary.com/app/?pKey=1624228485461011",
+        "sourceDate": "2026-04-23T10:32:49Z",
+        "localXZ": [
+          298.234,
+          364.34
+        ],
+        "cameraHeadingDeg": 139.203,
+        "sourceImageLicense": "CC BY-SA 4.0"
+      },
+      {
+        "sourceId": "1645530820086189",
+        "canonicalUrl": "https://www.mapillary.com/app/?pKey=1645530820086189",
+        "sourceDate": "2026-04-23T10:32:52Z",
+        "localXZ": [
+          323.012,
+          394.136
+        ],
+        "cameraHeadingDeg": 139.38,
+        "sourceImageLicense": "CC BY-SA 4.0"
+      }
+    ],
+    "sourceNote": "Three prior April 23, 2026 views, not new provider downloads; approximate position."
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "scope": "actual OSM V5.6 terrain triangle meshes with V5.7 CPU surface sampler; no GPU/phone claim",
+  "tiles": [
+    {
+      "id": "r08c08",
+      "meshGrass": 1,
+      "trees": 15
+    },
+    {
+      "id": "r08c09",
+      "meshGrass": 0,
+      "trees": 0
+    },
+    {
+      "id": "r09c08",
+      "meshGrass": 1,
+      "trees": 13
+    },
+    {
+      "id": "r09c09",
+      "meshGrass": 1,
+      "trees": 34
+    },
+    {
+      "id": "r10c08",
+      "meshGrass": 0,
+      "trees": 0
+    },
+    {
+      "id": "r10c09",
+      "meshGrass": 1,
+      "trees": 24
+    }
+  ],
+  "activeIndexedTiles": 4,
+  "rootCount": 40,
+  "results": [
+    {
+      "id": "1302720251831759",
+      "x": 277.663,
+      "z": 340.131,
+      "counts": {
+        "low": 27,
+        "medium": 228,
+        "high": 499,
+        "ultra": 907
+      },
+      "maxYerr": 0,
+      "deterministic": true,
+      "aerialCount": 0
+    },
+    {
+      "id": "1624228485461011",
+      "x": 298.234,
+      "z": 364.34,
+      "counts": {
+        "low": 157,
+        "medium": 660,
+        "high": 1050,
+        "ultra": 1500
+      },
+      "maxYerr": 0,
+      "deterministic": true,
+      "aerialCount": 0
+    },
+    {
+      "id": "1645530820086189",
+      "x": 323.012,
+      "z": 394.136,
+      "counts": {
+        "low": 124,
+        "medium": 660,
+        "high": 1050,
+        "ultra": 1500
+      },
+      "maxYerr": 0,
+      "deterministic": true,
+      "aerialCount": 0
+    }
+  ],
+  "sourceGeometryMutations": 0,
+  "overlaps": 0,
+  "disposedTilesRemaining": 0,
+  "pass": true
+}
