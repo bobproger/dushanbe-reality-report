@@ -1,0 +1,211 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "desc": "exact source evidence polygon and tile",
+      "pass": true,
+      "detail": {
+        "areaM2": 532.9710399999967,
+        "tile": "r01c07",
+        "bounds": [
+          45.8169,
+          -928,
+          53.06023,
+          -830
+        ]
+      }
+    },
+    {
+      "desc": "analytic support is exactly zero outside source polygon, continuous inside edge/end feather",
+      "pass": true,
+      "detail": {
+        "samplesInside": 34054,
+        "samplesOutside": 39476,
+        "minInterior": 1,
+        "maxOutside": 0,
+        "integratedFeatherSupportM2": 510.6922554940385
+      }
+    },
+    {
+      "desc": "actual V4 copied shader anchors present for material-only hook",
+      "pass": true
+    },
+    {
+      "desc": "ground only old shader wrapper called and changed exact weights",
+      "pass": true
+    },
+    {
+      "desc": "ground repeat wrapper call does not double-inject shared shader or cache key",
+      "pass": true
+    },
+    {
+      "desc": "ground shader anchors correctly substituted, no vertex displacement",
+      "pass": true
+    },
+    {
+      "desc": "farTerrain only old shader wrapper called and changed exact weights",
+      "pass": true
+    },
+    {
+      "desc": "farTerrain repeat wrapper call does not double-inject shared shader or cache key",
+      "pass": true
+    },
+    {
+      "desc": "farTerrain shader anchors correctly substituted, no vertex displacement",
+      "pass": true
+    },
+    {
+      "desc": "road/curb/walk/other materials unaffected",
+      "pass": true
+    },
+    {
+      "desc": "near source tile unchanged prior",
+      "pass": true
+    },
+    {
+      "desc": "near source tile unchanged new",
+      "pass": true
+    },
+    {
+      "desc": "near actual geometry digest and draw batches unchanged by material correction",
+      "pass": true,
+      "detail": {
+        "triangles": 62711,
+        "batches": 20,
+        "geometryDigest": "0bd344272a892af1eef5c46b64843b0cccb15b2c73becd20dbcd3891b321bcbe"
+      }
+    },
+    {
+      "desc": "near actual original base terrain covers entire evidence polygon; no new floating sheet/height",
+      "pass": true,
+      "detail": {
+        "lod": "near",
+        "terrainAreaM2": 532.9710399999894,
+        "terrainTriangleCount": 34,
+        "actualProjectedOverlapM2": {
+          "ground": 532.9710399999894
+        },
+        "baseRaySamples": 1505,
+        "baseRayMisses": 0,
+        "baseVertexErrorVsExistingGridM": 4.585484951746821e-7,
+        "baseRayErrorVsExistingGridM": 4.122958205954319e-7,
+        "triangles": 62711,
+        "batches": 20,
+        "geometryDigest": "0bd344272a892af1eef5c46b64843b0cccb15b2c73becd20dbcd3891b321bcbe"
+      }
+    },
+    {
+      "desc": "near no existing visible road/curb/path/building/area triangles overlap turf support",
+      "pass": true,
+      "detail": []
+    },
+    {
+      "desc": "far source tile unchanged prior",
+      "pass": true
+    },
+    {
+      "desc": "far source tile unchanged new",
+      "pass": true
+    },
+    {
+      "desc": "far actual geometry digest and draw batches unchanged by material correction",
+      "pass": true,
+      "detail": {
+        "triangles": 18948,
+        "batches": 14,
+        "geometryDigest": "85c054da3143be85fe1609f261702cf0dd70b488844846bb6222ef09d9822554"
+      }
+    },
+    {
+      "desc": "far actual original base terrain covers entire evidence polygon; no new floating sheet/height",
+      "pass": true,
+      "detail": {
+        "lod": "far",
+        "terrainAreaM2": 532.9710399999894,
+        "terrainTriangleCount": 34,
+        "actualProjectedOverlapM2": {
+          "farTerrain": 532.9710399999894
+        },
+        "baseRaySamples": 1505,
+        "baseRayMisses": 0,
+        "baseVertexErrorVsExistingGridM": 4.585484951746821e-7,
+        "baseRayErrorVsExistingGridM": 4.122958205954319e-7,
+        "triangles": 18948,
+        "batches": 14,
+        "geometryDigest": "85c054da3143be85fe1609f261702cf0dd70b488844846bb6222ef09d9822554"
+      }
+    },
+    {
+      "desc": "far no existing visible road/curb/path/building/area triangles overlap turf support",
+      "pass": true,
+      "detail": []
+    }
+  ],
+  "source": "actual V512 near/far mesh factories, material-only wrapper; no source photos, no networking, no new foliage/fixtures included in isolated grass geometry comparison",
+  "result": {
+    "near": {
+      "before": {
+        "lod": "near",
+        "terrainAreaM2": 532.9710399999894,
+        "terrainTriangleCount": 34,
+        "actualProjectedOverlapM2": {
+          "ground": 532.9710399999894
+        },
+        "baseRaySamples": 1505,
+        "baseRayMisses": 0,
+        "baseVertexErrorVsExistingGridM": 4.585484951746821e-7,
+        "baseRayErrorVsExistingGridM": 4.122958205954319e-7,
+        "triangles": 62711,
+        "batches": 20,
+        "geometryDigest": "0bd344272a892af1eef5c46b64843b0cccb15b2c73becd20dbcd3891b321bcbe"
+      },
+      "after": {
+        "lod": "near",
+        "terrainAreaM2": 532.9710399999894,
+        "terrainTriangleCount": 34,
+        "actualProjectedOverlapM2": {
+          "ground": 532.9710399999894
+        },
+        "baseRaySamples": 1505,
+        "baseRayMisses": 0,
+        "baseVertexErrorVsExistingGridM": 4.585484951746821e-7,
+        "baseRayErrorVsExistingGridM": 4.122958205954319e-7,
+        "triangles": 62711,
+        "batches": 20,
+        "geometryDigest": "0bd344272a892af1eef5c46b64843b0cccb15b2c73becd20dbcd3891b321bcbe"
+      }
+    },
+    "far": {
+      "before": {
+        "lod": "far",
+        "terrainAreaM2": 532.9710399999894,
+        "terrainTriangleCount": 34,
+        "actualProjectedOverlapM2": {
+          "farTerrain": 532.9710399999894
+        },
+        "baseRaySamples": 1505,
+        "baseRayMisses": 0,
+        "baseVertexErrorVsExistingGridM": 4.585484951746821e-7,
+        "baseRayErrorVsExistingGridM": 4.122958205954319e-7,
+        "triangles": 18948,
+        "batches": 14,
+        "geometryDigest": "85c054da3143be85fe1609f261702cf0dd70b488844846bb6222ef09d9822554"
+      },
+      "after": {
+        "lod": "far",
+        "terrainAreaM2": 532.9710399999894,
+        "terrainTriangleCount": 34,
+        "actualProjectedOverlapM2": {
+          "farTerrain": 532.9710399999894
+        },
+        "baseRaySamples": 1505,
+        "baseRayMisses": 0,
+        "baseVertexErrorVsExistingGridM": 4.585484951746821e-7,
+        "baseRayErrorVsExistingGridM": 4.122958205954319e-7,
+        "triangles": 18948,
+        "batches": 14,
+        "geometryDigest": "85c054da3143be85fe1609f261702cf0dd70b488844846bb6222ef09d9822554"
+      }
+    }
+  }
+}

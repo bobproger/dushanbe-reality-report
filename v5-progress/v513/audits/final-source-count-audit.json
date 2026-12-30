@@ -1,0 +1,78 @@
+{
+  "scope": "Final scheduled source audit of existing verified decoded checkpoints, no source downloads. Counts are distinct original byte hashes, not unique physical locations and not all individually reviewed.",
+  "utc": "2026-12-30T08:26:40.643138+00:00",
+  "metadataGeographicallyMatched": 15033,
+  "goalOriginals": 5000,
+  "sources": {
+    "MapillaryBulk": {
+      "records": 1315,
+      "uniqueIds": 1315,
+      "uniqueOriginalHashes": 1315
+    },
+    "MapillaryIndependent": {
+      "records": 11,
+      "uniqueIds": 11,
+      "uniqueOriginalHashes": 11
+    },
+    "KartaView": {
+      "records": 1012,
+      "uniqueIds": 1012,
+      "uniqueOriginalHashes": 1012
+    }
+  },
+  "allUniqueOriginalSHA256": 2338,
+  "crossSourceOrWithinHashDuplicates": 0,
+  "remainingTo5000": 2662,
+  "providerStops": {
+    "Mapillary": "prior workspace policy denial, no retry or alternative",
+    "KartaView": "repeat HTTP503, paused, no retries"
+  },
+  "unknownOriginalProvisionalThumbsExcluded": 17,
+  "checkpointHashes": {
+    "mapillary-decoded-checkpoint.json": "cdae7276cd065bd9bac45d064f051414d17714c0a58a1550f2c3c54b7e36852a",
+    "mapillary-selected-samples.json": "349ddc1a9ff9e4e9570e5f5bbc07dccca65c9a0e2eeab8d117fd314de6f49bb3",
+    "kartaview-pixel-check.jsonl": "17db749563410bdce988cb6adaf9edb08247dcc4d64da49801831b92af56088e",
+    "v57-provider-policy-stop.json": "14f123ad2559028b5ffba7f2bcf2ea1e60ddb918173eeee11c2f1425c06fdb21"
+  },
+  "allPreviouslyScreenedAnyLevel": 1747,
+  "priorIndividualDetailed": 259,
+  "finalIndividualDetailed": 284,
+  "newFinalIndividualDetailed": 25,
+  "selectedIDs": [
+    "2039077163373363",
+    "1324210506487290",
+    "1675337763681311",
+    "1091060064099783",
+    "1034318252869644",
+    "1020278293882244",
+    "1583843456474419",
+    "945720844969060",
+    "1773536347144999",
+    "1287663953093151",
+    "1488108756400645",
+    "1652640479190208",
+    "976990324790699",
+    "1962000421112431",
+    "1291243805810781",
+    "2433074167179515",
+    "1720378562293230",
+    "1451311216745576",
+    "1520619239584350",
+    "1699373844579757",
+    "4473402459607616",
+    "766932203132788",
+    "1392191819335242",
+    "1576116003259416",
+    "1606693150590415"
+  ],
+  "priorCrossCheck": {
+    "docs/v5-evidence/v512-progress-summary.json": [],
+    "docs/v512-independent-source-review.json": [],
+    "docs/v512-next-geo-evidence.json": [],
+    "docs/v511-progress-draft.md": [],
+    "docs/v511-independent-source-review.json": [],
+    "docs/v511-corner-evidence.json": []
+  },
+  "contextOnlyExtraGISExcluded": 2,
+  "visualScreenedAnyLevel": 1747
+}

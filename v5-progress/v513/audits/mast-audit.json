@@ -1,0 +1,387 @@
+{
+  "schema": "v513-mast-geometry-audit/1",
+  "pass": true,
+  "sourceSHA256": "ead383065b2aa4dbb29e0dce9a0111cc7ca272ea991b09595e5aa32ccde93174",
+  "sourceEvidenceSHA256": "7d3856c764bf79dd89140033f1cf084b9be6b45fa3203be12b644b726878d75b",
+  "manifestSHA256": "4b5cd1338ea8847d17baeb17dd6331cb665d4b6633664c1dc585191ae7052c0d",
+  "tile": "r01c07",
+  "road": "643299334",
+  "sourcePhotoIDs": [
+    "1059565250062575",
+    "1948961739121927",
+    "27422485277413916",
+    "1690507938923485"
+  ],
+  "individualNewPhotoCount": 0,
+  "nearSourceSHA256": "ab81ddd3e7fbba9d6c69a11d7bddc0943ea56ec4fea5a3160e534d406f22d1aa",
+  "farSourceSHA256": "489cac6ddee710d1655d879421e9f748dcc518adb0bccd19b66aafc52da73ff0",
+  "representativeMasts": [
+    {
+      "id": "northspan1-east",
+      "x": 47.25641,
+      "z": -834,
+      "span": 1,
+      "east": true,
+      "lamp": true,
+      "height": 8.2
+    },
+    {
+      "id": "northspan1-west",
+      "x": 25.28112,
+      "z": -834,
+      "span": 1,
+      "east": false,
+      "lamp": false,
+      "height": 7.7
+    },
+    {
+      "id": "northspan2-east",
+      "x": 47.83086,
+      "z": -863,
+      "span": 2,
+      "east": true,
+      "lamp": true,
+      "height": 8.2
+    },
+    {
+      "id": "northspan2-west",
+      "x": 25.80765,
+      "z": -863,
+      "span": 2,
+      "east": false,
+      "lamp": false,
+      "height": 7.7
+    },
+    {
+      "id": "northspan3-east",
+      "x": 48.48454,
+      "z": -896,
+      "span": 3,
+      "east": true,
+      "lamp": false,
+      "height": 7.7
+    },
+    {
+      "id": "northspan3-west",
+      "x": 26.40681,
+      "z": -896,
+      "span": 3,
+      "east": false,
+      "lamp": false,
+      "height": 7.7
+    },
+    {
+      "id": "northspan4-east",
+      "x": 49.01938,
+      "z": -923,
+      "span": 4,
+      "east": true,
+      "lamp": true,
+      "height": 8.2
+    },
+    {
+      "id": "northspan4-west",
+      "x": 26.89703,
+      "z": -923,
+      "span": 4,
+      "east": false,
+      "lamp": false,
+      "height": 7.7
+    }
+  ],
+  "dimensionsNotSurveyed": true,
+  "detail": {
+    "near": {
+      "drawCallsAdded": 5,
+      "trianglesAdded": 15984,
+      "tileOwnedBufferBytes": 609280,
+      "footingMaxRelativeToGroundM": -0.053622853342243815,
+      "maxPositionErrorM": 0.0000018759989627420978,
+      "parts": [
+        {
+          "name": "V513 plain tapered utility masts",
+          "instances": 5,
+          "vertices": 252,
+          "triangles": 400,
+          "invalid": 0,
+          "degenerate": 0,
+          "badNorm": 0,
+          "bufferBytes": 10464,
+          "bounds": [
+            -0.2150000035762787,
+            -0.06499999761581421,
+            -0.2150000035762787,
+            0.2150000035762787,
+            7.699999809265137,
+            0.2150000035762787
+          ]
+        },
+        {
+          "name": "V513 paired light/support masts",
+          "instances": 3,
+          "vertices": 252,
+          "triangles": 400,
+          "invalid": 0,
+          "degenerate": 0,
+          "badNorm": 0,
+          "bufferBytes": 10464,
+          "bounds": [
+            -0.2150000035762787,
+            -0.06499999761581421,
+            -0.2150000035762787,
+            0.2150000035762787,
+            8.199999809265137,
+            0.2150000035762787
+          ]
+        },
+        {
+          "name": "V513 curved roadlamp arms and housings",
+          "instances": 3,
+          "vertices": 1238,
+          "triangles": 760,
+          "invalid": 0,
+          "degenerate": 0,
+          "badNorm": 0,
+          "bufferBytes": 44176,
+          "bounds": [
+            -2.046999931335449,
+            7.171000003814697,
+            -0.12399999797344208,
+            0.12399999797344208,
+            8.138999938964844,
+            0.12399999797344208
+          ]
+        },
+        {
+          "name": "V513 frosted roadlamp lenses",
+          "instances": 3,
+          "vertices": 48,
+          "triangles": 24,
+          "invalid": 0,
+          "degenerate": 0,
+          "badNorm": 0,
+          "bufferBytes": 1680,
+          "bounds": [
+            -1.972499966621399,
+            7.533999919891357,
+            -0.0560000017285347,
+            -1.247499942779541,
+            8.045999526977539,
+            0.0560000017285347
+          ]
+        },
+        {
+          "name": "V513 bounded connected suspended wire system",
+          "instances": 1,
+          "vertices": 17056,
+          "triangles": 10432,
+          "invalid": 0,
+          "degenerate": 0,
+          "badNorm": 0,
+          "bufferBytes": 608384,
+          "bounds": [
+            -54.72344970703125,
+            16.97295379638672,
+            -44.68974304199219,
+            -30.695192337036133,
+            20.0865535736084,
+            44.60029602050781
+          ]
+        }
+      ]
+    },
+    "far": {
+      "drawCallsAdded": 3,
+      "trianglesAdded": 2952,
+      "tileOwnedBufferBytes": 704,
+      "footingMaxRelativeToGroundM": -0.053622853342243815,
+      "maxPositionErrorM": 0.0000018759989627420978,
+      "parts": [
+        {
+          "name": "V513 plain tapered utility masts",
+          "instances": 5,
+          "vertices": 156,
+          "triangles": 240,
+          "invalid": 0,
+          "degenerate": 0,
+          "badNorm": 0,
+          "bufferBytes": 6432,
+          "bounds": [
+            -0.2150000035762787,
+            -0.06499999761581421,
+            -0.2150000035762787,
+            0.2150000035762787,
+            7.699999809265137,
+            0.2150000035762787
+          ]
+        },
+        {
+          "name": "V513 paired light/support masts",
+          "instances": 3,
+          "vertices": 156,
+          "triangles": 240,
+          "invalid": 0,
+          "degenerate": 0,
+          "badNorm": 0,
+          "bufferBytes": 6432,
+          "bounds": [
+            -0.2150000035762787,
+            -0.06499999761581421,
+            -0.2150000035762787,
+            0.2150000035762787,
+            8.199999809265137,
+            0.2150000035762787
+          ]
+        },
+        {
+          "name": "V513 curved roadlamp arms and housings",
+          "instances": 3,
+          "vertices": 680,
+          "triangles": 344,
+          "invalid": 0,
+          "degenerate": 0,
+          "badNorm": 0,
+          "bufferBytes": 23824,
+          "bounds": [
+            -2.046999931335449,
+            7.171000003814697,
+            -0.12399999797344208,
+            0.11793100833892822,
+            8.138999938964844,
+            0.12399999797344208
+          ]
+        }
+      ]
+    }
+  },
+  "minimumMappedDiskClearancesM": {
+    "road": 1.139995383588801,
+    "footpath": 3.651041652888097,
+    "building": 9.931385844117964,
+    "water": 19.874249054869495,
+    "mappedPoint": 31.501481950404315
+  },
+  "parkedCarCandidates": 0,
+  "network": {
+    "valid": true,
+    "cablesByType": {
+      "cross": 4,
+      "upper-cross": 4,
+      "hanger": 8,
+      "contact": 6
+    },
+    "spanCount": 4,
+    "sampledPolylinePoints": 3528,
+    "minCrossClearanceAboveGeneratedAsphaltM": 6.651162809619612,
+    "minContactClearanceAboveGeneratedAsphaltM": 5.542107363437819,
+    "minMastTopConnectionMarginM": 0.3496117381421513,
+    "minRepresentativeTreeConservativeCrownMarginM": 4.944552792687567,
+    "minBuildingPlanMarginM": 10.231385844117964,
+    "nodeLevels": [
+      {
+        "span": 1,
+        "westXZ": [
+          25.28112,
+          -834
+        ],
+        "eastXZ": [
+          47.25641,
+          -834
+        ],
+        "crossY": 18.332819687382923,
+        "upperY": 18.752819687382924,
+        "contact": [
+          [
+            40.32512116917845,
+            17.02249420669069,
+            -834
+          ],
+          [
+            41.08512116917846,
+            16.9849505721697,
+            -834
+          ]
+        ]
+      },
+      {
+        "span": 2,
+        "westXZ": [
+          25.80765,
+          -863
+        ],
+        "eastXZ": [
+          47.83086,
+          -863
+        ],
+        "crossY": 18.584262674902355,
+        "upperY": 19.004262674902357,
+        "contact": [
+          [
+            40.89957200285357,
+            17.45669676304674,
+            -863
+          ],
+          [
+            41.65957200285357,
+            17.44679638005678,
+            -863
+          ]
+        ]
+      },
+      {
+        "span": 3,
+        "westXZ": [
+          26.40681,
+          -896
+        ],
+        "eastXZ": [
+          48.48454,
+          -896
+        ],
+        "crossY": 19.437419401702673,
+        "upperY": 19.857419401702675,
+        "contact": [
+          [
+            41.553257434276965,
+            18.217923652469295,
+            -896
+          ],
+          [
+            42.31325743427697,
+            18.240457661382187,
+            -896
+          ]
+        ]
+      },
+      {
+        "span": 4,
+        "westXZ": [
+          26.89703,
+          -923
+        ],
+        "eastXZ": [
+          49.01938,
+          -923
+        ],
+        "crossY": 19.64155360801164,
+        "upperY": 20.061553608011643,
+        "contact": [
+          [
+            42.088090969077925,
+            18.488173614496553,
+            -923
+          ],
+          [
+            42.84809096907793,
+            18.486449420409876,
+            -923
+          ]
+        ]
+      }
+    ],
+    "sourceType": "June 2026 visual topology approximation, not real network survey"
+  },
+  "unrelatedTilesLODDelegatedUnchanged": 382,
+  "totalBaseDetailDelegations": 386,
+  "invalidClearanceTest": "entire wire network omitted, no orphan hangs"
+}

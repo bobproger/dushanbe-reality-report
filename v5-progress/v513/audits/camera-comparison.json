@@ -1,0 +1,172 @@
+{
+  "test": "Actual WebGL screenshots, same game camera pose & FOV, source photos not republished, no calibrated source pose guarantee",
+  "count": 4,
+  "expected": 4,
+  "rows": [
+    {
+      "id": "v513-1059565250062575",
+      "description": "North Rudaki verified June 2026 source 1059565250062575",
+      "sourcePhotoID": "1059565250062575",
+      "alignmentLimit": "Raw source GPS+heading; assumed eye height 1.68m, pitch 0, vertical game FOV 53; source camera not calibrated.",
+      "camera": [
+        40.1711,
+        13.997392487181791,
+        -891.2151
+      ],
+      "orientation": {
+        "yaw": 0.1016386242826437,
+        "pitch": 0,
+        "fov": 53
+      },
+      "actualImageSHA256": [
+        "dd604c02d58d3596df1658ea340ada941fba70038edae56b07c0082cf3b62a86",
+        "08d76b724d634bc26e780375c4f1d15fff8dc0a276722c5b14bb3cab0c981459"
+      ],
+      "matchingPose": true,
+      "changedPixels": 163301,
+      "changeBoundsXYXY": [
+        0,
+        0,
+        1919,
+        789
+      ],
+      "meanAbsoluteRGBDifference": 8.727978706359863,
+      "calls": [
+        162,
+        176
+      ],
+      "triangles": [
+        375780,
+        407890
+      ],
+      "activeTiles": [
+        11,
+        11
+      ]
+    },
+    {
+      "id": "v513-1948961739121927",
+      "description": "North Rudaki verified June 2026 source 1948961739121927",
+      "sourcePhotoID": "1948961739121927",
+      "alignmentLimit": "Raw source GPS+heading; assumed eye height 1.68m, pitch 0, vertical game FOV 53; source camera not calibrated.",
+      "camera": [
+        40.1712,
+        13.437308807859775,
+        -864.6814
+      ],
+      "orientation": {
+        "yaw": 0.08453624396045001,
+        "pitch": 0,
+        "fov": 53
+      },
+      "actualImageSHA256": [
+        "e921538dbcf8355f5b778b99eb8928de5bb4de6a4ad76e1ff06747278cd5a7db",
+        "a4e59c9e5c6f8bd4b9a2765d87b254bdd2d141942815a085e0990d3f8afd2c1d"
+      ],
+      "matchingPose": true,
+      "changedPixels": 158256,
+      "changeBoundsXYXY": [
+        0,
+        0,
+        1919,
+        703
+      ],
+      "meanAbsoluteRGBDifference": 7.977678298950195,
+      "calls": [
+        149,
+        163
+      ],
+      "triangles": [
+        377658,
+        407664
+      ],
+      "activeTiles": [
+        12,
+        12
+      ]
+    },
+    {
+      "id": "v513-verge-close",
+      "description": "Close technical east verge and mast bases",
+      "sourcePhotoID": null,
+      "alignmentLimit": "Technical pose, not photo position.",
+      "camera": [
+        45,
+        14.038631671924172,
+        -888
+      ],
+      "orientation": {
+        "yaw": -1.5707963267948966,
+        "pitch": -0.27,
+        "fov": 53
+      },
+      "actualImageSHA256": [
+        "3153536f415dc22c7654d23fd97ca6a407ef9e72a44050f925b9474ec95b9299",
+        "34fe5e9b201fb37b919d5d860c6d1c2b76a200f80b08bfe13f335849dbcf85fb"
+      ],
+      "matchingPose": true,
+      "changedPixels": 1036185,
+      "changeBoundsXYXY": [
+        0,
+        0,
+        1919,
+        1079
+      ],
+      "meanAbsoluteRGBDifference": 12.23148250579834,
+      "calls": [
+        144,
+        157
+      ],
+      "triangles": [
+        374051,
+        404051
+      ],
+      "activeTiles": [
+        18,
+        18
+      ]
+    },
+    {
+      "id": "v513-corridor-upper",
+      "description": "Overview entire bounded north Rudaki verge/road segment",
+      "sourcePhotoID": null,
+      "alignmentLimit": "Technical pose, not photo position.",
+      "camera": [
+        37,
+        33.50608055175206,
+        -851
+      ],
+      "orientation": {
+        "yaw": -0.18,
+        "pitch": -0.48,
+        "fov": 53
+      },
+      "actualImageSHA256": [
+        "54642cd2c933c654e7de3d8344abd4c226475cf9a1fb7b4607d8eb4fb78d45c6",
+        "4e23ee2fc955259919d34b262dcd82a27cb12a2a68537c6d5aee8a5fe072e473"
+      ],
+      "matchingPose": true,
+      "changedPixels": 242380,
+      "changeBoundsXYXY": [
+        101,
+        194,
+        1509,
+        1079
+      ],
+      "meanAbsoluteRGBDifference": 7.2289228439331055,
+      "calls": [
+        152,
+        166
+      ],
+      "triangles": [
+        388299,
+        411993
+      ],
+      "activeTiles": [
+        14,
+        14
+      ]
+    }
+  ],
+  "allPairsPresent": true
+}

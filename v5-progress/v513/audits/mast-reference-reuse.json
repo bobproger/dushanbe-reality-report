@@ -1,0 +1,83 @@
+{
+  "schema": "v513-mast-reference-reuse/1",
+  "sourceStudy": "docs/v512-next-geo-evidence.json",
+  "sourceStudySHA256": "7d3856c764bf79dd89140033f1cf084b9be6b45fa3203be12b644b726878d75b",
+  "newProviderRequests": 0,
+  "newDecodedFrames": 0,
+  "newDetailedFrameCount": 0,
+  "photoPixelsBundled": false,
+  "reusedVerifiedThumbnails": [
+    {
+      "sourceId": "1059565250062575",
+      "canonicalURL": "https://www.mapillary.com/app/?pKey=1059565250062575",
+      "date": "2026-06-19T12:48:46.096000Z",
+      "cameraGPS": [
+        38.5822284257,
+        68.7866610289
+      ],
+      "cameraLocalXZ": [
+        40.1711,
+        -891.2151
+      ],
+      "headingDeg": 354.17653579308865,
+      "license": "CC BY-SA 4.0",
+      "thumbnailSHA256": "a024a309c3923efdbd9f058ed5a2bb5e3034422f6b576a813f8828d268a15fda",
+      "originalSourceSHA256": "c3963cf5cf7a6fc0985acf88cf0dbf532f5f4f8c1b8ccec9b308ec5d2028bfa4",
+      "observation": "Primary; close plain pale cylindrical mast on right within green strip, farther curved lamp/support, parallel conductors plus cross span, distinct rectangular grate near right road edge, small broadleaf trees and pale path, mature left leafy canopy. Already independently compared in V512."
+    },
+    {
+      "sourceId": "1948961739121927",
+      "canonicalURL": "https://www.mapillary.com/app/?pKey=1948961739121927",
+      "date": "2026-06-19T12:48:42.099000Z",
+      "cameraGPS": [
+        38.5819893992,
+        68.7866610289
+      ],
+      "cameraLocalXZ": [
+        40.1712,
+        -864.6814
+      ],
+      "headingDeg": 355.1564300051779,
+      "license": "CC BY-SA 4.0",
+      "thumbnailSHA256": "fb81abd32cd740e5ee6356e199e90ce9e2fe76d49b857082dd77433e6d28a6df",
+      "originalSourceSHA256": "fe1c438cc329b08913407b7e45413236f8f378c0581bc58c2f72eac36b254156",
+      "observation": "Northbound 5.586 m later; same near right arm/pole/strip arrangement, rectangular dark road grating in right lane near curb, pale path; overhead pair and cross support. V57 independent review already counted."
+    },
+    {
+      "sourceId": "27422485277413916",
+      "canonicalURL": "https://www.mapillary.com/app/?pKey=27422485277413916",
+      "date": "2026-06-19T12:48:45.095000Z",
+      "cameraGPS": [
+        38.5821655241,
+        68.7866610289
+      ],
+      "cameraLocalXZ": [
+        40.1711,
+        -884.2326
+      ],
+      "headingDeg": 353.82960466767196,
+      "license": "CC BY-SA 4.0",
+      "thumbnailSHA256": "869ffa74bc599bf722d73a591ca3ba4ce9ca32493be2425b29e835c4d518ecd4",
+      "originalSourceSHA256": "22f7d120570f66cc7ded8933e9cc3d0bc1085e373f8f74419c0c094bee4bb948",
+      "observation": "Northbound 19.56m farther; plain tapered round pale gray utility pole close on right, support wire clamp, young trees/one sparsely leafed tree, grass and pale path. Source shows other lamps ahead."
+    },
+    {
+      "sourceId": "1690507938923485",
+      "canonicalURL": "https://www.mapillary.com/app/?pKey=1690507938923485",
+      "date": "2026-06-19T12:48:41.093000Z",
+      "cameraGPS": [
+        38.5819390777,
+        68.7866610289
+      ],
+      "cameraLocalXZ": [
+        40.1712,
+        -859.0953
+      ],
+      "headingDeg": 355.62314823168066,
+      "license": "CC BY-SA 4.0",
+      "thumbnailSHA256": "2d2195a7e3fa0d86a31ac60ccaa963101fb03b77a3cc79ddc53aac23cda53525",
+      "originalSourceSHA256": "8db14a086c98177b4d381bc3c7a242b63652414d06c6cf62ab163a25d85457d2",
+      "observation": "Northbound continuation; right continuous close-cut grass, small/medium broadleaf trees along path edge, simple narrow lamp arm projecting over road on support mast, parallel lines overhead."
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "scope": "Actual V5.13 same pose native FHD capture, FAST without MSAA vs normal requested antialiasing (FAST=0). Not two versions and not a source camera calibration.",
+  "appVersion": "5.13",
+  "bundleSHA256": "eb6218646e8b1e414f5dc5a4670701c4ac7239efa46a7ae519d11b59e8ac27bc",
+  "imageSHA256": [
+    "08d76b724d634bc26e780375c4f1d15fff8dc0a276722c5b14bb3cab0c981459",
+    "fc1a13bb639eba7e7b491bb476cd30dd0ae5b53c859a6a766f0d441f92994bdf"
+  ],
+  "camera": {
+    "position": [
+      40.1711,
+      13.997392487181791,
+      -891.2151
+    ],
+    "fov": 53,
+    "yaw": 0.1016386242826437,
+    "pitch": 0
+  },
+  "position": [
+    40.1711,
+    13.997392487181791,
+    -891.2151
+  ],
+  "calls": [
+    176,
+    176
+  ],
+  "triangles": [
+    407890,
+    407890
+  ],
+  "activeTiles": [
+    11,
+    11
+  ],
+  "normalAARequested": true,
+  "actualVisualObservation": "FAST cross wires show discontinuous dotted subpixel line; normal requested antialiasing renders visibly continuous thin wires at this pose. No geometry/source change. Not a FPS comparison.",
+  "newErrors": 0,
+  "nativePhoneTested": false
+}

@@ -1,0 +1,89 @@
+{
+  "expectedCount": 4,
+  "categories": {
+    "actual-reference": 2,
+    "technical": 2
+  },
+  "poses": [
+    {
+      "id": "v513-1059565250062575",
+      "number": 1,
+      "category": "actual-reference",
+      "description": "North Rudaki verified June 2026 source 1059565250062575",
+      "x": 40.1711,
+      "z": -891.2151,
+      "heightAboveGroundM": 1.68,
+      "yawRad": 0.1016386242826437,
+      "pitchRad": 0,
+      "vFovDeg": 53,
+      "sourceFeatures": [
+        643299334,
+        1597373424
+      ],
+      "sourcePhotoID": "1059565250062575",
+      "originalGPS": {
+        "lat": 38.5822284257,
+        "lon": 68.7866610289
+      },
+      "referenceURL": "https://www.mapillary.com/app/?pKey=1059565250062575",
+      "referencePhotoDate": "2026-06-19T12:48:46.096000Z",
+      "alignmentLimit": "Raw source GPS+heading; assumed eye height 1.68m, pitch 0, vertical game FOV 53; source camera not calibrated."
+    },
+    {
+      "id": "v513-1948961739121927",
+      "number": 2,
+      "category": "actual-reference",
+      "description": "North Rudaki verified June 2026 source 1948961739121927",
+      "x": 40.1712,
+      "z": -864.6814,
+      "heightAboveGroundM": 1.68,
+      "yawRad": 0.08453624396045001,
+      "pitchRad": 0,
+      "vFovDeg": 53,
+      "sourceFeatures": [
+        643299334,
+        1597373424
+      ],
+      "sourcePhotoID": "1948961739121927",
+      "originalGPS": {
+        "lat": 38.5819893992,
+        "lon": 68.7866610289
+      },
+      "referenceURL": "https://www.mapillary.com/app/?pKey=1948961739121927",
+      "referencePhotoDate": "2026-06-19T12:48:42.099000Z",
+      "alignmentLimit": "Raw source GPS+heading; assumed eye height 1.68m, pitch 0, vertical game FOV 53; source camera not calibrated."
+    },
+    {
+      "id": "v513-verge-close",
+      "number": 3,
+      "category": "technical",
+      "description": "Close technical east verge and mast bases",
+      "x": 45,
+      "z": -888,
+      "heightAboveGroundM": 1.68,
+      "yawRad": -1.5707963267948966,
+      "pitchRad": -0.27,
+      "vFovDeg": 53,
+      "sourceFeatures": [
+        643299334,
+        1597373424
+      ]
+    },
+    {
+      "id": "v513-corridor-upper",
+      "number": 4,
+      "category": "technical",
+      "description": "Overview entire bounded north Rudaki verge/road segment",
+      "x": 37,
+      "z": -851,
+      "heightAboveGroundM": 22,
+      "yawRad": -0.18,
+      "pitchRad": -0.48,
+      "vFovDeg": 53,
+      "sourceFeatures": [
+        643299334,
+        1597373424
+      ]
+    }
+  ]
+}

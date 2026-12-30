@@ -1,0 +1,19 @@
+{
+  "status": "PASS",
+  "method": "Unpacked exact 414265984-byte standalone ZIP, started its own scripts/run_web.py local Python HTTP server, opened explicit 5.13 WebGL2 Chromium, one selected native FHD pose. Runtime uses only local assets. No hardware GPU.",
+  "archiveSHA256": "2cbefdfb6aacf2102e7360f125b95fc758a88776761e2232d9d6db56a63ceafc",
+  "bundleSHA256": "eb6218646e8b1e414f5dc5a4670701c4ac7239efa46a7ae519d11b59e8ac27bc",
+  "actualImageSHA256": "08d76b724d634bc26e780375c4f1d15fff8dc0a276722c5b14bb3cab0c981459",
+  "sameAsLockedBuildPNG": true,
+  "pose": [
+    40.1711,
+    13.997392487181791,
+    -891.2151
+  ],
+  "calls": 176,
+  "triangles": 407890,
+  "activeTiles": 11,
+  "noErrors": true,
+  "nativePhoneTested": false,
+  "requestedSelectedFrames": 1
+}

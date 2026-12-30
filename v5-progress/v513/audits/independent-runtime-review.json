@@ -1,0 +1,151 @@
+{
+  "scope": "Two native actual prior V5.12 WebGL captures paired with individually viewed cached reference thumbnails. Photos remain private; no provider network requests, no app changes. Raw GPS/heading, 1.68m camera height, pitch0, FOV53 assumed, no calibrated camera/lens or pixel registration. Source observations counted separately; these two are already within the 25 and not additive.",
+  "summary": {
+    "newSourceObservationsInSourceReport": 25,
+    "nativeAppPairsWithinThose25": 2,
+    "sourceOnlyRemaining": 23,
+    "newUniqueDecodedOrBroadScreenedIDs": 0,
+    "currentAppVersion": "5.12",
+    "entryBundleSHA256": "a55f0e4eaa72b5815ea91897fc04e93830c147b7bf5ff7ef3772984d6d89530a",
+    "manifestSHA256": "4b5cd1338ea8847d17baeb17dd6331cb665d4b6633664c1dc585191ae7052c0d",
+    "buildFingerprint": "66f1c20d2ad810edd02173fb3b00a4352ffe0415f832f1173187e4681913ab54",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "quality": "low",
+    "fastSoftwareCapture": false,
+    "sourcePoseCount": 2,
+    "uniquePNGCount": 2,
+    "allActualNative1920x1080": true,
+    "sessionStatus": "PASS",
+    "bootMS": 54571,
+    "errors": [],
+    "warnings": [],
+    "failedRequests": [],
+    "externalRequests": [],
+    "nativePhoneTested": false,
+    "note": "Software Chromium/SwiftShader, wall capture time is not FPS. Reference pixels not included in report; contact sheet contains app-only images."
+  },
+  "nativePNGVerified": 2,
+  "contactSheetAppPanelMaxMAE": 1.3656853709419297,
+  "records": [
+    {
+      "sourceId": "1699373844579757",
+      "sourceDate": "2026-04-23T10:46:31.090000Z",
+      "sourceGPS": {
+        "lat": 38.565549177,
+        "lon": 68.7981623411
+      },
+      "sourceHeadingDeg": 90.66584500781886,
+      "verifiedHistoricalOriginalSHA256": "d2d1db69d9eebd8b9c4b76b284e8ccb444a3bd3797c71c38713c6477c68803bc",
+      "geographicContext": {
+        "mode": "raw public coverage GPS, no snap",
+        "tileCoordinateQuantizationBoundM": 0.3302,
+        "nearestRoadId": "26323286",
+        "nearestRoadDistanceM": 0.3,
+        "nearestRoadHeadingDeviationDeg": 0.5,
+        "roadWidthEstimateM": 6,
+        "roadWidthSource": "estimated by highway class",
+        "geometryRegistration": "near-road-aligned",
+        "possibleFacades": [
+          "664358988",
+          "898365938",
+          "664358987"
+        ]
+      },
+      "comparison": {
+        "positive": "App has the aligned roadway, curb edges and a long rectangular near-right three-level block as a coarse mass, matching broad side placement.",
+        "differences": "Photograph shows double center-line, wide usable paved drive with curb parking, right red/pink longitudinal house with cream cornice, vertical trim bays and a four-square endwall pattern; visible left low long shop/awning frontage and heavy mature vegetation. Runtime has a narrow-looking fully unmarked plain gray road (apparent width not calibrated), large bare beige strips, no visible parked cars or mature vegetation, generic dark right block with uniform rectangular blue windows and no distinctive red color/white relief/square motifs. Left generic tan buildings replace lower frontage/canopy. Native capture looks east toward AOI boundary (~75m from camera), so almost empty horizon and missing distant real buildings can be outside map extent, not proof of within-boundary omitted building. Construction crane is temporary, not required as permanent reconstruction.",
+        "priority": "P1 confirm exact candidate 664358988/898365938/664358987 against other source headings and geometry, dedicated red block facade relief, verify centerline/curb and in-bounds greenery; provide visually appropriate boundary transition without enlarging study-area extent.",
+        "confidence": "High for observed absence of these visual features in raw pose (dist0.30m, heading delta0.5°); exact sizes and which nearby footprint is right-hand block still need identification."
+      },
+      "sourceURL": "https://www.mapillary.com/app/?pKey=1699373844579757",
+      "appCapture": {
+        "sha256": "1827574f440899467a705022a02dc9e10c4caef68e4a08fef7f42a56d597ac8b",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "actualCanvasCapture": true,
+        "actualCameraTelemetry": {
+          "position": [
+            1042.5617,
+            -4.016462979325607,
+            960.2365
+          ],
+          "fov": 53,
+          "yaw": -1.5824175144893031,
+          "pitch": 0
+        },
+        "rawCamera": true,
+        "quality": "low",
+        "triangles": 244520,
+        "drawCalls": 35,
+        "streamActive": 6,
+        "streamPending": 0,
+        "errorCount": 0,
+        "failedRequestCount": 0
+      },
+      "publicAppPNG": "../screenshots/independent-v512/v513-independent-1699373844579757.png"
+    },
+    {
+      "sourceId": "976990324790699",
+      "sourceDate": "2026-04-23T10:07:22.087000Z",
+      "sourceGPS": {
+        "lat": 38.5758373382,
+        "lon": 68.7912207842
+      },
+      "sourceHeadingDeg": 267.44349882489416,
+      "verifiedHistoricalOriginalSHA256": "1f4a3568dcfa571dd491009dfb3a7abbd32ae880fb56cb856cb23b23ca79fb9b",
+      "geographicContext": {
+        "mode": "raw public coverage GPS, no snap",
+        "tileCoordinateQuantizationBoundM": 0.3301,
+        "nearestRoadId": "26325376",
+        "nearestRoadDistanceM": 1.46,
+        "nearestRoadHeadingDeviationDeg": 2.9,
+        "roadWidthEstimateM": 6,
+        "roadWidthSource": "estimated by highway class",
+        "geometryRegistration": "near-road-aligned",
+        "possibleFacades": [
+          "1597621353",
+          "674263728",
+          "620287310",
+          "620287311",
+          "674263727"
+        ]
+      },
+      "comparison": {
+        "positive": "Basic road direction, local sidewalk strips/curbs, a tall urban volume on left and distant pale prominent building mass are present. Exact alignment still approximate.",
+        "differences": "Source shows rich mature trees on left, two sides densely lined with parked vehicles, right-side cream modern arched retail facade with distinct glass windows and exterior steps, shrubs, and rectangular drain in curb edge. Runtime has a narrow plain dark unmarked road, empty wide beige pavement/grass strips, sparse distant low vegetation, generic masonry-window repetitive blocks instead of clear arches, ground-floor glass bays and parking frontage; no visible curbside grate. Large domed pale building in app dominates distant center unlike source view, but tree canopy/car/lighting conceal source skyline and camera/lens differ, so do not infer that landmark wrongly located without GIS identity/visibility analysis.",
+        "priority": "P1 validate OSM26325376 roadway dimensions/curbside parking and green-space geometry, photo-supported street tree corridor, narrow local drain, assign arched street-level frontage only after matching 1597621353/674263728/620287310/620287311/674263727 or adjacent footprint.",
+        "confidence": "High for corridor feature discrepancy in raw pose (dist1.46m, heading delta2.9°), medium/low for exact facade/landmark identification, unknown source camera calibration."
+      },
+      "sourceURL": "https://www.mapillary.com/app/?pKey=976990324790699",
+      "appCapture": {
+        "sha256": "c0b3fbaa2c97537e7e72bf154bcb6f808b1ee642542d93257187b6381e744817",
+        "dimensions": [
+          1920,
+          1080
+        ],
+        "actualCanvasCapture": true,
+        "actualCameraTelemetry": {
+          "position": [
+            437.5173,
+            10.07412935405494,
+            -181.7686
+          ],
+          "fov": 53,
+          "yaw": 1.6154156896315977,
+          "pitch": 0
+        },
+        "rawCamera": true,
+        "quality": "low",
+        "triangles": 931343,
+        "drawCalls": 799,
+        "streamActive": 18,
+        "streamPending": 0,
+        "errorCount": 0,
+        "failedRequestCount": 0
+      },
+      "publicAppPNG": "../screenshots/independent-v512/v513-independent-976990324790699.png"
+    }
+  ]
+}

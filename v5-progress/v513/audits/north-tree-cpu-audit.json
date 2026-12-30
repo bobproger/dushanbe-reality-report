@@ -1,0 +1,424 @@
+{
+  "pass": true,
+  "geometryFitAdjustments": [
+    {
+      "id": 51310,
+      "evidenceId": 51310,
+      "canopyYawRadians": 1.046,
+      "sourceX": 50.27589,
+      "actualX": 49.77589,
+      "fitShiftXM": -0.5,
+      "z": -842,
+      "height": 6.2,
+      "selectedSpecies": 3,
+      "reason": "Original anchor low branch mesh intruded into mapped footway at pedestrian height; move <=0.55m inward into same audited grass ring. V56 raised-canopy proxy selected."
+    },
+    {
+      "id": 52311,
+      "evidenceId": 51311,
+      "canopyYawRadians": 2.047,
+      "sourceX": 50.83772,
+      "actualX": 50.33772,
+      "fitShiftXM": -0.5,
+      "z": -875,
+      "height": 7.2,
+      "selectedSpecies": 3,
+      "reason": "Original anchor low branch mesh intruded into mapped footway at pedestrian height; move <=0.55m inward into same audited grass ring. V56 raised-canopy proxy selected."
+    },
+    {
+      "id": 53312,
+      "evidenceId": 51312,
+      "canopyYawRadians": 3.048,
+      "sourceX": 50.99094,
+      "actualX": 50.64094,
+      "fitShiftXM": -0.35,
+      "z": -884,
+      "height": 5.7,
+      "selectedSpecies": 3,
+      "reason": "Original anchor low branch mesh intruded into mapped footway at pedestrian height; move <=0.55m inward into same audited grass ring. V56 raised-canopy proxy selected."
+    },
+    {
+      "id": 54313,
+      "evidenceId": 51313,
+      "canopyYawRadians": 4.049,
+      "sourceX": 51.39954,
+      "actualX": 50.84954,
+      "fitShiftXM": -0.55,
+      "z": -908,
+      "height": 6.6,
+      "selectedSpecies": 3,
+      "reason": "Original anchor low branch mesh intruded into mapped footway at pedestrian height; move <=0.55m inward into same audited grass ring. V56 raised-canopy proxy selected."
+    },
+    {
+      "id": 55314,
+      "evidenceId": 51314,
+      "canopyYawRadians": 5.05,
+      "sourceX": 51.53574,
+      "actualX": 51.28574,
+      "fitShiftXM": -0.25,
+      "z": -916,
+      "height": 5.4,
+      "selectedSpecies": 3,
+      "reason": "Original anchor low branch mesh intruded into mapped footway at pedestrian height; move <=0.55m inward into same audited grass ring. V56 raised-canopy proxy selected."
+    },
+    {
+      "id": 56320,
+      "evidenceId": 51320,
+      "canopyYawRadians": 6.056,
+      "sourceX": 24.0306,
+      "actualX": 24.0306,
+      "fitShiftXM": 0,
+      "z": -845,
+      "height": 11.5,
+      "selectedSpecies": 3,
+      "reason": "Original mature west anchor passed."
+    },
+    {
+      "id": 57321,
+      "evidenceId": 51321,
+      "canopyYawRadians": 0.774,
+      "sourceX": 24.62976,
+      "actualX": 24.62976,
+      "fitShiftXM": 0,
+      "z": -878,
+      "height": 12.1,
+      "selectedSpecies": 3,
+      "reason": "Original mature west anchor passed."
+    },
+    {
+      "id": 58322,
+      "evidenceId": 51322,
+      "canopyYawRadians": 1.7750000000000001,
+      "sourceX": 25.21076,
+      "actualX": 25.21076,
+      "fitShiftXM": 0,
+      "z": -910,
+      "height": 10.9,
+      "selectedSpecies": 3,
+      "reason": "Original mature west anchor passed."
+    }
+  ],
+  "scope": "Existing source assets and true V4 projected tile data; actual createV3Geometry vegetation candidate path, prior V5/V5.8/V5.9 SW/V5.12 bollard wrappers, exact native mask selection. GLB Meshopt positions plus actual near instancing rotation/height formula; no GPU/phone test and vertex-only canopy collision diagnostic, not surveyed arboriculture/utility clearance.",
+  "acceptedIds": [
+    51310,
+    52311,
+    53312,
+    54313,
+    55314,
+    56320,
+    57321,
+    58322
+  ],
+  "newTreeCount": 8,
+  "eastYoung": 5,
+  "westMature": 3,
+  "sourceMutationCount": 0,
+  "adjacentTilesUnchanged": [
+    "r00c07",
+    "r02c07"
+  ],
+  "sameStreamingReload": true,
+  "mappedPointRowAndPriorGuardSyntheticChecks": true,
+  "patchedOnlyIncompatibleMask": true,
+  "placement": {
+    "near": {
+      "previousCount": 19,
+      "currentCount": 27,
+      "added": [
+        {
+          "x": 49.77589,
+          "z": -842,
+          "y": 10.87266291335614,
+          "height": 6.2,
+          "id": 51310,
+          "species": 3,
+          "tile": "Dushanbe / r01c07 / near"
+        },
+        {
+          "x": 50.33772,
+          "z": -875,
+          "y": 12.03057889118008,
+          "height": 7.2,
+          "id": 52311,
+          "species": 3,
+          "tile": "Dushanbe / r01c07 / near"
+        },
+        {
+          "x": 50.64094,
+          "z": -884,
+          "y": 12.3469213499899,
+          "height": 5.7,
+          "id": 53312,
+          "species": 3,
+          "tile": "Dushanbe / r01c07 / near"
+        },
+        {
+          "x": 50.84954,
+          "z": -908,
+          "y": 12.815791251406408,
+          "height": 6.6,
+          "id": 54313,
+          "species": 3,
+          "tile": "Dushanbe / r01c07 / near"
+        },
+        {
+          "x": 51.28574,
+          "z": -916,
+          "y": 12.806766290376125,
+          "height": 5.4,
+          "id": 55314,
+          "species": 3,
+          "tile": "Dushanbe / r01c07 / near"
+        },
+        {
+          "x": 24.0306,
+          "z": -845,
+          "y": 11.531744188047005,
+          "height": 11.5,
+          "id": 56320,
+          "species": 3,
+          "tile": "Dushanbe / r01c07 / near"
+        },
+        {
+          "x": 24.62976,
+          "z": -878,
+          "y": 12.121227352614602,
+          "height": 12.1,
+          "id": 57321,
+          "species": 3,
+          "tile": "Dushanbe / r01c07 / near"
+        },
+        {
+          "x": 25.21076,
+          "z": -910,
+          "y": 12.828145670379795,
+          "height": 10.9,
+          "id": 58322,
+          "species": 3,
+          "tile": "Dushanbe / r01c07 / near"
+        }
+      ],
+      "removedApproximateMasks": [],
+      "minimumRenderedStemSeparationM": 8.011883077030019,
+      "cardTriangleDelta": 48
+    },
+    "far": {
+      "previousCount": 20,
+      "currentCount": 28,
+      "added": [
+        {
+          "x": 49.77589,
+          "z": -842,
+          "y": 10.87266291335614,
+          "height": 6.2,
+          "id": 51310,
+          "species": 3,
+          "tile": "Dushanbe / r01c07 / far"
+        },
+        {
+          "x": 50.33772,
+          "z": -875,
+          "y": 12.03057889118008,
+          "height": 7.2,
+          "id": 52311,
+          "species": 3,
+          "tile": "Dushanbe / r01c07 / far"
+        },
+        {
+          "x": 50.64094,
+          "z": -884,
+          "y": 12.3469213499899,
+          "height": 5.7,
+          "id": 53312,
+          "species": 3,
+          "tile": "Dushanbe / r01c07 / far"
+        },
+        {
+          "x": 50.84954,
+          "z": -908,
+          "y": 12.815791251406408,
+          "height": 6.6,
+          "id": 54313,
+          "species": 3,
+          "tile": "Dushanbe / r01c07 / far"
+        },
+        {
+          "x": 51.28574,
+          "z": -916,
+          "y": 12.806766290376125,
+          "height": 5.4,
+          "id": 55314,
+          "species": 3,
+          "tile": "Dushanbe / r01c07 / far"
+        },
+        {
+          "x": 24.0306,
+          "z": -845,
+          "y": 11.531744188047005,
+          "height": 11.5,
+          "id": 56320,
+          "species": 3,
+          "tile": "Dushanbe / r01c07 / far"
+        },
+        {
+          "x": 24.62976,
+          "z": -878,
+          "y": 12.121227352614602,
+          "height": 12.1,
+          "id": 57321,
+          "species": 3,
+          "tile": "Dushanbe / r01c07 / far"
+        },
+        {
+          "x": 25.21076,
+          "z": -910,
+          "y": 12.828145670379795,
+          "height": 10.9,
+          "id": 58322,
+          "species": 3,
+          "tile": "Dushanbe / r01c07 / far"
+        }
+      ],
+      "removedApproximateMasks": [],
+      "minimumRenderedStemSeparationM": 8.011883077030019,
+      "cardTriangleDelta": 48
+    }
+  },
+  "sourceAssets": [
+    {
+      "source": "https://polyhaven.com/a/jacaranda_tree",
+      "license": "CC0-1.0",
+      "hash": "0ce819f73dbfe07ad615c498cdbe40d3cae6f158303abcf553a322d4681bd902",
+      "glb": "public/assets/props/tree4_lod2_optimized.glb",
+      "triangles": 11399,
+      "rawHeight": 19.76898403056576
+    },
+    {
+      "source": "https://sketchfab.com/3d-models/maple-trees-pack-lowpoly-game-ready-lods-b5d2833c258f4054a01ee2b4ef85adf0",
+      "license": "CC-BY-4.0",
+      "hash": "1c2f216b27bc4fe860b793b600b00f196ed8beb34fd24c71ce8f68cd7a0ff035",
+      "glb": "public/assets/props/tree3_lod2_optimized.glb",
+      "triangles": 1052,
+      "rawHeight": 10.289794384036213,
+      "derivedSpecies3Height": 13.954797658621994
+    }
+  ],
+  "actualModelVertexAudit": [
+    {
+      "id": 51310,
+      "species": 3,
+      "actualModel": "public/assets/props/tree3_lod2_optimized.glb",
+      "scale": 0.44429164447033886,
+      "modelTriangles": 1052,
+      "verticesBelow2_2M": 24,
+      "minLowVertexRoadClearanceM": 3.680953976542435,
+      "minLowVertexFootpathClearanceM": 0.2603827341784748,
+      "minVertexWithinRoadHeightM": null,
+      "minVertexWithinFootpathHeightM": 2.700296462797713,
+      "minPoleFootprintClearanceM": 6.241311684556198,
+      "minRelativeFloorVertexM": -0.0004245503873736567
+    },
+    {
+      "id": 52311,
+      "species": 3,
+      "actualModel": "public/assets/props/tree3_lod2_optimized.glb",
+      "scale": 0.5159515871268452,
+      "modelTriangles": 1052,
+      "verticesBelow2_2M": 15,
+      "minLowVertexRoadClearanceM": 3.108768693421702,
+      "minLowVertexFootpathClearanceM": 1.2819126868466242,
+      "minVertexWithinRoadHeightM": null,
+      "minVertexWithinFootpathHeightM": null,
+      "minPoleFootprintClearanceM": 9.284359361221462,
+      "minRelativeFloorVertexM": 0.004157016912012423
+    },
+    {
+      "id": 53312,
+      "species": 3,
+      "actualModel": "public/assets/props/tree3_lod2_optimized.glb",
+      "scale": 0.40846167314208576,
+      "modelTriangles": 1052,
+      "verticesBelow2_2M": 38,
+      "minLowVertexRoadClearanceM": 2.506017805613765,
+      "minLowVertexFootpathClearanceM": 1.5113387848640425,
+      "minVertexWithinRoadHeightM": null,
+      "minVertexWithinFootpathHeightM": 3.4558772740041395,
+      "minPoleFootprintClearanceM": 10.165531129766602,
+      "minRelativeFloorVertexM": -0.0031023236540210775
+    },
+    {
+      "id": 54313,
+      "species": 3,
+      "actualModel": "public/assets/props/tree3_lod2_optimized.glb",
+      "scale": 0.47295562153294135,
+      "modelTriangles": 1052,
+      "verticesBelow2_2M": 20,
+      "minLowVertexRoadClearanceM": 1.8459274483234642,
+      "minLowVertexFootpathClearanceM": 1.7454736322066822,
+      "minVertexWithinRoadHeightM": null,
+      "minVertexWithinFootpathHeightM": 3.7585541423006816,
+      "minPoleFootprintClearanceM": 9.078222416616843,
+      "minRelativeFloorVertexM": -0.0018703123654049136
+    },
+    {
+      "id": 55314,
+      "species": 3,
+      "actualModel": "public/assets/props/tree3_lod2_optimized.glb",
+      "scale": 0.3869636903451339,
+      "modelTriangles": 1052,
+      "verticesBelow2_2M": 46,
+      "minLowVertexRoadClearanceM": 3.0178922879578334,
+      "minLowVertexFootpathClearanceM": 1.3011332418923716,
+      "minVertexWithinRoadHeightM": null,
+      "minVertexWithinFootpathHeightM": 3.9466591176630175,
+      "minPoleFootprintClearanceM": 5.226597416578002,
+      "minRelativeFloorVertexM": 0.002368454666273223
+    },
+    {
+      "id": 56320,
+      "species": 3,
+      "actualModel": "public/assets/props/tree3_lod2_optimized.glb",
+      "scale": 0.8240893405498221,
+      "modelTriangles": 1052,
+      "verticesBelow2_2M": 9,
+      "minLowVertexRoadClearanceM": 2.9337250810131614,
+      "minLowVertexFootpathClearanceM": 2.3797303604414886,
+      "minVertexWithinRoadHeightM": 6.62459100788174,
+      "minVertexWithinFootpathHeightM": 5.981460887852755,
+      "minPoleFootprintClearanceM": 7.25692850540997,
+      "minRelativeFloorVertexM": 0.005463159314293975
+    },
+    {
+      "id": 57321,
+      "species": 3,
+      "actualModel": "public/assets/props/tree3_lod2_optimized.glb",
+      "scale": 0.8670853061437258,
+      "modelTriangles": 1052,
+      "verticesBelow2_2M": 9,
+      "minLowVertexRoadClearanceM": 2.8573410022617898,
+      "minLowVertexFootpathClearanceM": 3.1741171836523563,
+      "minVertexWithinRoadHeightM": 3.3163516434931317,
+      "minVertexWithinFootpathHeightM": 6.981257384177706,
+      "minPoleFootprintClearanceM": 12.062964040289026,
+      "minRelativeFloorVertexM": 0.009254552164122742
+    },
+    {
+      "id": 58322,
+      "species": 3,
+      "actualModel": "public/assets/props/tree3_lod2_optimized.glb",
+      "scale": 0.7810933749559184,
+      "modelTriangles": 1052,
+      "verticesBelow2_2M": 9,
+      "minLowVertexRoadClearanceM": 2.6921582318378645,
+      "minLowVertexFootpathClearanceM": 4.07978166618676,
+      "minVertexWithinRoadHeightM": null,
+      "minVertexWithinFootpathHeightM": null,
+      "minPoleFootprintClearanceM": 8.70234754706938,
+      "minRelativeFloorVertexM": 0.007265741562818562
+    }
+  ],
+  "preFitAlternatives": "docs/v513-north-tree-prefit-species-audit.json",
+  "existingLowNearPoolCap": 7,
+  "farCardTrianglesForEightTrees": 48,
+  "knownLimit": "Tree species, heights, exact individual coordinates and canopy extent representative; root below raised lawn edge is intentionally buried ~0.2m. Existing vegetation atlas/LOD and material reused; no new source pixel downloads."
+}
