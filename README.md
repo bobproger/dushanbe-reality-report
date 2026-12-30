@@ -25,3 +25,12 @@
 Это визуальные прототипы по фотографиям и опубликованным размерам. Точное совпадение поверхностей с оригиналами, комплектация Aion, некоторые детали салонов и днища, ход петель и параметры физики требуют проверки. Физика и логика приборов не реализованы. Иллюстрации получены из 3D-моделей в Blender. Обозначения марок принадлежат их владельцам.
 
 [Контрольные суммы SHA-256](SHA256SUMS.txt)
+
+## Файлы для интеграции
+
+| Машина | Максимальное качество GLB | Исходник для Blender | FBX | Все игровые версии |
+| --- | --- | --- | --- | --- |
+| W211 | [ULTRA](https://raw.githubusercontent.com/bobproger/dushanbe-reality-report/automotive-reality/vehicles/mercedes-w211/models/mercedes-w211_ULTRA.glb) | [MASTER](https://raw.githubusercontent.com/bobproger/dushanbe-reality-report/automotive-reality/vehicles/mercedes-w211/source/mercedes-w211_MASTER.blend) | [FBX](https://raw.githubusercontent.com/bobproger/dushanbe-reality-report/automotive-reality/vehicles/mercedes-w211/models/mercedes-w211_ULTRA.fbx) | [GLB](vehicles/mercedes-w211/models) |
+| Aion JURA | [ULTRA](https://raw.githubusercontent.com/bobproger/dushanbe-reality-report/automotive-reality/vehicles/gac-aion-s-plus/models/gac-aion-s-plus_ULTRA.glb) | [MASTER](https://raw.githubusercontent.com/bobproger/dushanbe-reality-report/automotive-reality/vehicles/gac-aion-s-plus/source/gac-aion-s-plus_MASTER.blend) | [FBX](https://raw.githubusercontent.com/bobproger/dushanbe-reality-report/automotive-reality/vehicles/gac-aion-s-plus/models/gac-aion-s-plus_ULTRA.fbx) | [GLB](vehicles/gac-aion-s-plus/models) |
+
+[Технические источники и референсы](sources.json). Студийное освещение для Blender использует [Studio Small 09](https://polyhaven.com/a/studio_small_09) из Poly Haven, CC0. Исходные фотографии третьих лиц в публикацию не входят.
