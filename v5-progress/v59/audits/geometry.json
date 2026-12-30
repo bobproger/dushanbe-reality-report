@@ -1,0 +1,1250 @@
+{
+  "arc": {
+    "schema": "v59-photo-led-arc-envelope-audit/1",
+    "sourceOSMID": "674270452",
+    "scope": "Actual callbacks at both LODs; no raster/phone performance claim",
+    "manifestHash": "4b5cd1338ea8847d17baeb17dd6331cb665d4b6633664c1dc585191ae7052c0d",
+    "previousCodeHash": "7f158b1486a2cb4a824a4e39c8fda4e9ae328ff33e9e43929333da94992cee21",
+    "newSourceHash": "fd835a4cebb1415828d44584b9fb1329670b66ab832e42cefe6b0f677780db7c",
+    "details": {
+      "near": {
+        "allUniqueMappedIDs": 1839,
+        "targetFragments": 1,
+        "sourcePlanAreaSqM": 1514.5893634619424,
+        "oldTriangles": 4264,
+        "newTriangles": 18346,
+        "delta": 14082,
+        "invalid": 0,
+        "unchangedActualSampleIDs": 60,
+        "otherIDsByConstruction": "Direct return addV58Building",
+        "tiles": [
+          {
+            "tile": "r02c11",
+            "inputFootprint": [
+              [
+                [
+                  689.3143,
+                  -776.6155
+                ],
+                [
+                  677.97804,
+                  -776.86984
+                ],
+                [
+                  677.44852,
+                  -753.29181
+                ],
+                [
+                  676.51964,
+                  -712.27446
+                ],
+                [
+                  674.95702,
+                  -643.26097
+                ],
+                [
+                  686.28475,
+                  -643.00662
+                ]
+              ]
+            ],
+            "retainedHeight": 11.3,
+            "before": {
+              "tri": 4264,
+              "invalid": 0,
+              "degenerate": 0,
+              "faces": 2134,
+              "minY": -0.13,
+              "maxY": 12.780000000000001,
+              "minRelativeY": -0.13,
+              "maxRelativeY": 12.780000000000001,
+              "extentXZ": [
+                674.7870635602892,
+                -777.039797229459,
+                689.4842563145213,
+                -642.2347169959507
+              ],
+              "kinds": {
+                "facadeFlatRoof": 74,
+                "facadeStone": 242,
+                "metal": 562,
+                "glass": 548,
+                "wall": 2838
+              },
+              "ranges": {
+                "facadeFlatRoof": [
+                  674.7870635602892,
+                  11.190000000000001,
+                  -777.039797229459,
+                  689.4842563145213,
+                  12.780000000000001,
+                  -642.836662838322
+                ],
+                "facadeStone": [
+                  674.8270533108094,
+                  -0.13,
+                  -776.9998072931157,
+                  689.4442665934574,
+                  12.65,
+                  -642.6279859333503
+                ],
+                "metal": [
+                  675.1341255742994,
+                  0.095,
+                  -776.6711049620836,
+                  689.1729850980329,
+                  10.906933333333335,
+                  -642.2347169959507
+                ],
+                "glass": [
+                  675.1209092478233,
+                  0.505,
+                  -776.684082550568,
+                  689.2754820483757,
+                  10.906933333333335,
+                  -643.0490441662331
+                ],
+                "wall": [
+                  674.95702,
+                  0.58,
+                  -776.86984,
+                  689.3143,
+                  11.3,
+                  -643.00662
+                ]
+              }
+            },
+            "after": {
+              "tri": 18346,
+              "invalid": 0,
+              "degenerate": 0,
+              "faces": 9076,
+              "minY": -0.35,
+              "maxY": 11.3,
+              "minRelativeY": -0.35,
+              "maxRelativeY": 11.3,
+              "extentXZ": [
+                674.486122867034,
+                -777.0098047772016,
+                689.4542640237233,
+                -642.866655278618
+              ],
+              "kinds": {
+                "v59ArcStone": 5096,
+                "v59ArcTrim": 4964,
+                "v59ArcFrame": 1474,
+                "v59ArcGlass": 1880,
+                "v59ArcMedal": 4928,
+                "facadeFlatRoof": 4
+              },
+              "ranges": {
+                "v59ArcStone": [
+                  674.6375538721933,
+                  -0.35,
+                  -776.86984,
+                  689.3143,
+                  10.76,
+                  -643.00662
+                ],
+                "v59ArcTrim": [
+                  674.486122867034,
+                  0.76,
+                  -777.0098047772016,
+                  689.4542640237233,
+                  11.3,
+                  -642.866655278618
+                ],
+                "v59ArcFrame": [
+                  675.1900868793222,
+                  0.28,
+                  -776.0215777145003,
+                  678.333955853818,
+                  9.870000000000001,
+                  -644.0922784258388
+                ],
+                "v59ArcGlass": [
+                  675.2724086810283,
+                  0.28,
+                  -776.6512387182834,
+                  689.0935232384309,
+                  10.11,
+                  -643.2252219353074
+                ],
+                "v59ArcMedal": [
+                  675.1235467186578,
+                  8.219999999999999,
+                  -771.4607086767626,
+                  678.145701329418,
+                  9.48,
+                  -648.661737419138
+                ],
+                "facadeFlatRoof": [
+                  674.95702,
+                  10.76,
+                  -776.86984,
+                  689.3143,
+                  10.76,
+                  -643.00662
+                ]
+              }
+            },
+            "slopingGradeTest": {
+              "tri": 18346,
+              "invalid": 0,
+              "degenerate": 0,
+              "faces": 9076,
+              "minY": 13.134103400000003,
+              "maxY": 28.789202759712825,
+              "minRelativeY": -0.3500000000000014,
+              "maxRelativeY": 11.300000000000004,
+              "extentXZ": [
+                674.486122867034,
+                -777.0098047772016,
+                689.4542640237233,
+                -642.866655278618
+              ],
+              "kinds": {
+                "v59ArcStone": 5096,
+                "v59ArcTrim": 4964,
+                "v59ArcFrame": 1474,
+                "v59ArcGlass": 1880,
+                "v59ArcMedal": 4928,
+                "facadeFlatRoof": 4
+              },
+              "ranges": {
+                "v59ArcStone": [
+                  674.6375538721933,
+                  13.134103400000003,
+                  -776.86984,
+                  689.3143,
+                  28.259999999999998,
+                  -643.00662
+                ],
+                "v59ArcTrim": [
+                  674.486122867034,
+                  14.244662970000002,
+                  -777.0098047772016,
+                  689.4542640237233,
+                  28.789202759712825,
+                  -642.866655278618
+                ],
+                "v59ArcFrame": [
+                  675.1900868793222,
+                  13.885104923015346,
+                  -776.0215777145003,
+                  678.333955853818,
+                  27.344806439329922,
+                  -644.0922784258388
+                ],
+                "v59ArcGlass": [
+                  675.2724086810283,
+                  13.885104923015346,
+                  -776.6512387182834,
+                  689.0935232384309,
+                  27.609440452,
+                  -643.2252219353074
+                ],
+                "v59ArcMedal": [
+                  675.1235467186578,
+                  21.892848757848768,
+                  -771.4607086767626,
+                  678.145701329418,
+                  26.79888514215124,
+                  -648.661737419138
+                ],
+                "facadeFlatRoof": [
+                  674.95702,
+                  24.2441034,
+                  -776.86984,
+                  689.3143,
+                  28.259999999999998,
+                  -643.00662
+                ]
+              }
+            }
+          }
+        ]
+      },
+      "far": {
+        "allUniqueMappedIDs": 1836,
+        "targetFragments": 1,
+        "sourcePlanAreaSqM": 1514.8245695689402,
+        "oldTriangles": 38,
+        "newTriangles": 10368,
+        "delta": 10330,
+        "invalid": 0,
+        "unchangedActualSampleIDs": 60,
+        "otherIDsByConstruction": "Direct return addV58Building",
+        "tiles": [
+          {
+            "tile": "r02c11",
+            "inputFootprint": [
+              [
+                [
+                  689.3143,
+                  -776.6155
+                ],
+                [
+                  677.97804,
+                  -776.86984
+                ],
+                [
+                  674.95702,
+                  -643.26097
+                ],
+                [
+                  686.28475,
+                  -643.00662
+                ]
+              ]
+            ],
+            "retainedHeight": 11.3,
+            "before": {
+              "tri": 38,
+              "invalid": 0,
+              "degenerate": 0,
+              "faces": 20,
+              "minY": -0.13,
+              "maxY": 12.780000000000001,
+              "minRelativeY": -0.13,
+              "maxRelativeY": 12.780000000000001,
+              "extentXZ": [
+                674.95702,
+                -776.86984,
+                689.3143,
+                -643.00662
+              ],
+              "kinds": {
+                "facadeFlatRoof": 12,
+                "facadeStone": 18,
+                "facadeLod": 8
+              },
+              "ranges": {
+                "facadeFlatRoof": [
+                  674.95702,
+                  11.3,
+                  -776.86984,
+                  689.3143,
+                  12.780000000000001,
+                  -643.00662
+                ],
+                "facadeStone": [
+                  674.95702,
+                  -0.13,
+                  -776.86984,
+                  689.3143,
+                  12.65,
+                  -643.00662
+                ],
+                "facadeLod": [
+                  674.95702,
+                  0.58,
+                  -776.86984,
+                  689.3143,
+                  11.3,
+                  -643.00662
+                ]
+              }
+            },
+            "after": {
+              "tri": 10368,
+              "invalid": 0,
+              "degenerate": 0,
+              "faces": 5130,
+              "minY": -0.35,
+              "maxY": 11.3,
+              "minRelativeY": -0.35,
+              "maxRelativeY": 11.3,
+              "extentXZ": [
+                674.486122867034,
+                -777.0098047772016,
+                689.4542640237233,
+                -642.866655278618
+              ],
+              "kinds": {
+                "v59ArcStone": 4040,
+                "v59ArcTrim": 3380,
+                "v59ArcFrame": 756,
+                "v59ArcGlass": 870,
+                "v59ArcMedal": 1320,
+                "facadeFlatRoof": 2
+              },
+              "ranges": {
+                "v59ArcStone": [
+                  674.6375538721933,
+                  -0.35,
+                  -776.86984,
+                  689.3143,
+                  10.76,
+                  -643.00662
+                ],
+                "v59ArcTrim": [
+                  674.486122867034,
+                  0.76,
+                  -777.0098047772016,
+                  689.4542640237233,
+                  11.3,
+                  -642.866655278618
+                ],
+                "v59ArcFrame": [
+                  675.2033307739046,
+                  0.28,
+                  -776.0215777145003,
+                  678.333955853818,
+                  9.870000000000001,
+                  -644.0922784258388
+                ],
+                "v59ArcGlass": [
+                  675.2724086810283,
+                  0.28,
+                  -776.6512387182834,
+                  689.0935232384309,
+                  10.11,
+                  -643.2252219353074
+                ],
+                "v59ArcMedal": [
+                  675.1262668422747,
+                  8.219999999999999,
+                  -771.4607086767626,
+                  678.145701329418,
+                  9.48,
+                  -648.661737419138
+                ],
+                "facadeFlatRoof": [
+                  674.95702,
+                  10.76,
+                  -776.86984,
+                  689.3143,
+                  10.76,
+                  -643.00662
+                ]
+              }
+            },
+            "slopingGradeTest": {
+              "tri": 10368,
+              "invalid": 0,
+              "degenerate": 0,
+              "faces": 5130,
+              "minY": 13.134103400000003,
+              "maxY": 28.789202759712825,
+              "minRelativeY": -0.3500000000000014,
+              "maxRelativeY": 11.300000000000004,
+              "extentXZ": [
+                674.486122867034,
+                -777.0098047772016,
+                689.4542640237233,
+                -642.866655278618
+              ],
+              "kinds": {
+                "v59ArcStone": 4040,
+                "v59ArcTrim": 3380,
+                "v59ArcFrame": 756,
+                "v59ArcGlass": 870,
+                "v59ArcMedal": 1320,
+                "facadeFlatRoof": 2
+              },
+              "ranges": {
+                "v59ArcStone": [
+                  674.6375538721933,
+                  13.134103400000003,
+                  -776.86984,
+                  689.3143,
+                  28.259999999999998,
+                  -643.00662
+                ],
+                "v59ArcTrim": [
+                  674.486122867034,
+                  14.244662970000002,
+                  -777.0098047772016,
+                  689.4542640237233,
+                  28.789202759712825,
+                  -642.866655278618
+                ],
+                "v59ArcFrame": [
+                  675.2033307739046,
+                  13.885104923015346,
+                  -776.0215777145003,
+                  678.333955853818,
+                  27.344806439329922,
+                  -644.0922784258388
+                ],
+                "v59ArcGlass": [
+                  675.2724086810283,
+                  13.885104923015346,
+                  -776.6512387182834,
+                  689.0935232384309,
+                  27.609440452,
+                  -643.2252219353074
+                ],
+                "v59ArcMedal": [
+                  675.1262668422747,
+                  21.892848757848768,
+                  -771.4607086767626,
+                  678.145701329418,
+                  26.79888514215124,
+                  -648.661737419138
+                ],
+                "facadeFlatRoof": [
+                  674.95702,
+                  24.2441034,
+                  -776.86984,
+                  689.3143,
+                  28.259999999999998,
+                  -643.00662
+                ]
+              }
+            }
+          }
+        ]
+      }
+    }
+  },
+  "ramp": {
+    "pass": true,
+    "sourceEvidence": "docs/v58-ramp-evidence.json",
+    "scope": "Photo-grounded visual approximation. Numeric geometry parameters NOT measured. Actual V4 compositeFloor and cached OSM tiles. No survey/physics/GPU/Android performance claim.",
+    "sourceTileUnchanged": true,
+    "sourceRoadFragments": 3,
+    "checkedTiles": [
+      "r11c05",
+      "r11c06",
+      "r12c05",
+      "r12c06"
+    ],
+    "checks": {
+      "verticesFinite": 6368,
+      "trianglesFiniteNondegenerate": 3171,
+      "verticesWithinAuditedEnvelope": true,
+      "verticesInsideBuilding": 0,
+      "minOtherRoadEstimatedBufferClearanceM": 5.237676998182306,
+      "actualRaycastSampleCount": 968,
+      "raycastMisses": 0,
+      "metalInteriorRaySamples": 1836,
+      "metalCoverageMisses": 0,
+      "minMetalTopAboveConcreteM": 0.023214621589479734,
+      "baseColorShaderInsertionCPU": true,
+      "minRaisedMeshAboveExistingRoadSurfaceM": 0.02269792723747463,
+      "maxLocalAxisOffsetFromMappedCenterlineM": 0.0000062340849529547745,
+      "maxCameraSurfaceDifferenceM": 0.024060965506341958,
+      "maximumRoadHeightDifferenceSampleM": 0.034767576993676386,
+      "maximumStairHeightDifferenceSampleM": 0.18405246734619318,
+      "cameraFloorOutsideUnchanged": [
+        {
+          "s": 11.9,
+          "n": 0,
+          "unchanged": true
+        },
+        {
+          "s": 36.1,
+          "n": 0,
+          "unchanged": true
+        },
+        {
+          "s": 20,
+          "n": -2.61,
+          "unchanged": true
+        },
+        {
+          "s": 20,
+          "n": 3.3,
+          "unchanged": true
+        },
+        {
+          "s": 0,
+          "n": 0,
+          "unchanged": true
+        }
+      ],
+      "wallPointObstructionValid": true,
+      "singleGlobalGroupCullsAtDistance": true,
+      "wrapperDelegatesAndDisposes": true,
+      "macroSurfaceUnchanged": true
+    },
+    "boundsStudy": {
+      "minS": 11.999999552866413,
+      "maxS": 36.000001491675256,
+      "minN": -2.550000251257505,
+      "maxN": 3.2000006428733796
+    },
+    "runtimeBaseSurface": {
+      "source": "AWS Open Data Terrain Tiles, Mapzen/Tilezen Skadi, SRTM-derived 1 arc-second mosaic; bilinear, possible rooftop/canopy effects; local road corridor smoothing, 39.5 m Gaussian sigma, 18m taper, ±2.6m maximum correction; estimates",
+      "sampleGridM": 12.491999874300502,
+      "unmodifiedMacroGradeToeToCrestM": -0.03216389383411844,
+      "warning": "Resampled/smoothed V4 surface is not new higher-resolution survey evidence. Original SRTM resolution remains ~27.27m."
+    },
+    "visualApproximation": {
+      "source": "Photo-informed local rendering trial, no survey",
+      "referenceIds": [
+        "8860725677305545",
+        "2443469342672157"
+      ],
+      "sourceDate": "2024-09-22",
+      "road": "way/108068918",
+      "adjacentFootprints": [
+        "way/1069599832",
+        "way/1069599831"
+      ],
+      "originXZ": [
+        -186.86255,
+        806.19944
+      ],
+      "stationRangeM": [
+        12,
+        36
+      ],
+      "approximateLaneWidthM": 4.5,
+      "approximateLeftStripWidthM": 0.9500000000000002,
+      "approximateWallWidthM": 0.2999999999999998,
+      "visualRelativeRiseParameterM": 1.55,
+      "crestStudyStationsM": [
+        24,
+        25.25
+      ],
+      "wallStudyStationsM": [
+        15.25,
+        26.2
+      ],
+      "stairCountRepresentative": 8,
+      "stairStartStudyStationM": 20.16,
+      "revision": "Native first-pass visual QA: neutral scan albedo, light yellow paint, flatter middle slope, tapered stair lip, tessellated solid metal insert with neutral metallic material.",
+      "extentEvidence": "Within audited 2D non-overlap envelopes only. Taper back to existing road is an inferred continuity provision; actual crest unknown.",
+      "verticalEvidence": "Source photos show positive local grade, but 27.27m DEM cannot measure it. Numeric rise, stair count, wall length/thickness and metal dimensions are provisional visual parameters, not measured.",
+      "materials": "Existing licensed CC0 concrete_floor_03 / concrete_floor_worn_02 / white_plaster_02 scans; metal uses existing material if loaded. No provider image pixels in assets.",
+      "netVisualRiseFromToeToCrestM": 1.5178361061658814,
+      "unobservedReturnTaperM": -1.6224695386925359
+    },
+    "stats": {
+      "triangles": 3171,
+      "batches": 5,
+      "geometryBytes": 299218,
+      "approximateRiseM": 1.55,
+      "relativeToMacroDEM": true,
+      "referenceIds": [
+        "8860725677305545",
+        "2443469342672157"
+      ],
+      "stairTreads": 8,
+      "materialBatches": [
+        "V59 solid rising paved carriageway",
+        "V59 left concrete stair strip",
+        "V59 yellow side retaining wall",
+        "V59 transverse metal panels and utility cover",
+        "V59 pavement joints"
+      ]
+    },
+    "meshRows": [
+      {
+        "name": "V59 solid rising paved carriageway",
+        "triangles": 1493,
+        "vertices": 2988,
+        "minRelGround": -0.03500042224008304,
+        "maxRelGround": 1.6590002246857516
+      },
+      {
+        "name": "V59 left concrete stair strip",
+        "triangles": 654,
+        "vertices": 1308,
+        "minRelGround": -0.03500047065212364,
+        "maxRelGround": 1.659162854787997
+      },
+      {
+        "name": "V59 yellow side retaining wall",
+        "triangles": 316,
+        "vertices": 632,
+        "minRelGround": -0.03500045058578216,
+        "maxRelGround": 1.9690001163060984
+      },
+      {
+        "name": "V59 transverse metal panels and utility cover",
+        "triangles": 600,
+        "vertices": 1224,
+        "minRelGround": 0.12474096648226762,
+        "maxRelGround": 0.6569501409818788
+      },
+      {
+        "name": "V59 pavement joints",
+        "triangles": 108,
+        "vertices": 216,
+        "minRelGround": 0.16606870897291515,
+        "maxRelGround": 1.654220575749326
+      }
+    ],
+    "limitations": [
+      "2D geometry and vertical camera tests only; no real vehicle/walking safety validation.",
+      "Original road remains below the closed visual wedge; no changed road/terrain data.",
+      "Camera point obstruction does not implement swept collision at arbitrary speed.",
+      "Height and steps are not calibrated; current 2026 condition unconfirmed."
+    ]
+  },
+  "southwestSupport": {
+    "schema": "v59-sw-local-surface/1",
+    "bounds": [
+      -425,
+      287,
+      -218,
+      613
+    ],
+    "dimensions": [
+      104,
+      163
+    ],
+    "positiveTexels": 750,
+    "positiveNative10mPixels": 66,
+    "supportGeneratedFrom": "S2C 2026-10-22 native NDVI + WorldCover 2021 + actual V4 tiles, locally constrained inferred support weights (not surveyed turf boundaries)",
+    "candidateCount": 17,
+    "candidates": [
+      {
+        "key": "Shiraz-photo-focus-NE-1",
+        "x": -358.243,
+        "z": 324.666,
+        "height": 10.8,
+        "species": 4,
+        "id": 59001,
+        "ndvi": 0.5137,
+        "worldCover": 50,
+        "nearestRoadEdgeM": 9,
+        "nearestBuildingM": 22.038,
+        "nearestMappedAreaM": 63.392,
+        "nearestMappedPropM": 167.152,
+        "sourcePixel": [
+          144,
+          76
+        ],
+        "uncertaintyRadiusM": 7
+      },
+      {
+        "key": "Shiraz-photo-focus-NE-2",
+        "x": -376.499,
+        "z": 315.965,
+        "height": 8.5,
+        "species": 4,
+        "id": 59002,
+        "ndvi": 0.4745,
+        "worldCover": 50,
+        "nearestRoadEdgeM": 6,
+        "nearestBuildingM": 14.463,
+        "nearestMappedAreaM": 44.006,
+        "nearestMappedPropM": 186.604,
+        "sourcePixel": [
+          143,
+          74
+        ],
+        "uncertaintyRadiusM": 7
+      },
+      {
+        "key": "Shiraz-photo-focus-NE-3",
+        "x": -285.288,
+        "z": 377.434,
+        "height": 9.7,
+        "species": 0,
+        "id": 59003,
+        "ndvi": 0.3882,
+        "worldCover": 50,
+        "nearestRoadEdgeM": 6,
+        "nearestBuildingM": 12.456,
+        "nearestMappedAreaM": 150.127,
+        "nearestMappedPropM": 78.321,
+        "sourcePixel": [
+          149,
+          83
+        ],
+        "uncertaintyRadiusM": 7
+      },
+      {
+        "key": "Shiraz-junction-extension-NE-1",
+        "x": -228.984,
+        "z": 414.929,
+        "height": 11.3,
+        "species": 0,
+        "id": 59004,
+        "ndvi": 0.5686,
+        "worldCover": 10,
+        "nearestRoadEdgeM": 4.055,
+        "nearestBuildingM": 26.448,
+        "nearestMappedAreaM": 216.974,
+        "nearestMappedPropM": 22.886,
+        "sourcePixel": [
+          153,
+          89
+        ],
+        "uncertaintyRadiusM": 7
+      },
+      {
+        "key": "Abdulloev-photo-focus-E-1",
+        "x": -237.039,
+        "z": 590.233,
+        "height": 11.6,
+        "species": 0,
+        "id": 59005,
+        "ndvi": 0.5137,
+        "worldCover": 10,
+        "nearestRoadEdgeM": 1.886,
+        "nearestBuildingM": 12.831,
+        "nearestMappedAreaM": 326.688,
+        "nearestMappedPropM": 115.956,
+        "sourcePixel": [
+          171,
+          88
+        ],
+        "uncertaintyRadiusM": 5
+      },
+      {
+        "key": "Abdulloev-photo-focus-E-2",
+        "x": -250.436,
+        "z": 542.412,
+        "height": 12.8,
+        "species": 0,
+        "id": 59006,
+        "ndvi": 0.4902,
+        "worldCover": 10,
+        "nearestRoadEdgeM": 3.658,
+        "nearestBuildingM": 17.623,
+        "nearestMappedAreaM": 280.414,
+        "nearestMappedPropM": 106.479,
+        "sourcePixel": [
+          166,
+          86
+        ],
+        "uncertaintyRadiusM": 5
+      },
+      {
+        "key": "Abdulloev-photo-focus-E-3",
+        "x": -254.077,
+        "z": 524.306,
+        "height": 14.9,
+        "species": 3,
+        "id": 59007,
+        "ndvi": 0.4667,
+        "worldCover": 10,
+        "nearestRoadEdgeM": 5.266,
+        "nearestBuildingM": 31.858,
+        "nearestMappedAreaM": 264.145,
+        "nearestMappedPropM": 89.339,
+        "sourcePixel": [
+          164,
+          86
+        ],
+        "uncertaintyRadiusM": 5
+      },
+      {
+        "key": "Abdulloev-photo-focus-E-4",
+        "x": -245.318,
+        "z": 561.399,
+        "height": 10.2,
+        "species": 0,
+        "id": 59008,
+        "ndvi": 0.4588,
+        "worldCover": 10,
+        "nearestRoadEdgeM": 2.344,
+        "nearestBuildingM": 14.21,
+        "nearestMappedAreaM": 298.535,
+        "nearestMappedPropM": 124.741,
+        "sourcePixel": [
+          168,
+          87
+        ],
+        "uncertaintyRadiusM": 5
+      },
+      {
+        "key": "Abdulloev-photo-focus-E-5",
+        "x": -248.005,
+        "z": 490.899,
+        "height": 15.4,
+        "species": 3,
+        "id": 59009,
+        "ndvi": 0.4275,
+        "worldCover": 10,
+        "nearestRoadEdgeM": 3.057,
+        "nearestBuildingM": 11.24,
+        "nearestMappedAreaM": 244.132,
+        "nearestMappedPropM": 55.429,
+        "sourcePixel": [
+          161,
+          87
+        ],
+        "uncertaintyRadiusM": 5
+      },
+      {
+        "key": "Abdulloev-photo-focus-E-6",
+        "x": -254.376,
+        "z": 506.82,
+        "height": 12.2,
+        "species": 0,
+        "id": 59010,
+        "ndvi": 0.5137,
+        "worldCover": 50,
+        "nearestRoadEdgeM": 5.3,
+        "nearestBuildingM": 25.146,
+        "nearestMappedAreaM": 250.911,
+        "nearestMappedPropM": 72.457,
+        "sourcePixel": [
+          162,
+          86
+        ],
+        "uncertaintyRadiusM": 7
+      },
+      {
+        "key": "Abdulloev-photo-focus-E-7",
+        "x": -243.576,
+        "z": 473.808,
+        "height": 11.1,
+        "species": 0,
+        "id": 59011,
+        "ndvi": 0.3569,
+        "worldCover": 10,
+        "nearestRoadEdgeM": 4.534,
+        "nearestBuildingM": 13.641,
+        "nearestMappedAreaM": 236.153,
+        "nearestMappedPropM": 37.775,
+        "sourcePixel": [
+          159,
+          87
+        ],
+        "uncertaintyRadiusM": 5
+      },
+      {
+        "key": "Abdulloev-photo-focus-W-1",
+        "x": -264.678,
+        "z": 462.376,
+        "height": 13.1,
+        "species": 0,
+        "id": 59012,
+        "ndvi": 0.5686,
+        "worldCover": 10,
+        "nearestRoadEdgeM": 4.35,
+        "nearestBuildingM": 37.557,
+        "nearestMappedAreaM": 212.649,
+        "nearestMappedPropM": 39.293,
+        "sourcePixel": [
+          158,
+          85
+        ],
+        "uncertaintyRadiusM": 5
+      },
+      {
+        "key": "Abdulloev-photo-focus-W-2",
+        "x": -262.866,
+        "z": 587.246,
+        "height": 10.8,
+        "species": 0,
+        "id": 59013,
+        "ndvi": 0.5608,
+        "worldCover": 50,
+        "nearestRoadEdgeM": 5.3,
+        "nearestBuildingM": 19.959,
+        "nearestMappedAreaM": 309.932,
+        "nearestMappedPropM": 125.949,
+        "sourcePixel": [
+          170,
+          85
+        ],
+        "uncertaintyRadiusM": 7
+      },
+      {
+        "key": "Abdulloev-photo-focus-W-3",
+        "x": -280.866,
+        "z": 527.677,
+        "height": 15.8,
+        "species": 3,
+        "id": 59014,
+        "ndvi": 0.5529,
+        "worldCover": 50,
+        "nearestRoadEdgeM": 8.3,
+        "nearestBuildingM": 21.132,
+        "nearestMappedAreaM": 250.308,
+        "nearestMappedPropM": 101.701,
+        "sourcePixel": [
+          164,
+          83
+        ],
+        "uncertaintyRadiusM": 7
+      },
+      {
+        "key": "Abdulloev-photo-focus-W-4",
+        "x": -268.386,
+        "z": 568.021,
+        "height": 11.2,
+        "species": 0,
+        "id": 59015,
+        "ndvi": 0.4745,
+        "worldCover": 50,
+        "nearestRoadEdgeM": 5.3,
+        "nearestBuildingM": 20.613,
+        "nearestMappedAreaM": 290.726,
+        "nearestMappedPropM": 135.196,
+        "sourcePixel": [
+          168,
+          85
+        ],
+        "uncertaintyRadiusM": 7
+      },
+      {
+        "key": "Abdulloev-photo-focus-W-5",
+        "x": -273.68,
+        "z": 548.389,
+        "height": 13.6,
+        "species": 3,
+        "id": 59016,
+        "ndvi": 0.4745,
+        "worldCover": 50,
+        "nearestRoadEdgeM": 5.3,
+        "nearestBuildingM": 21.607,
+        "nearestMappedAreaM": 271.425,
+        "nearestMappedPropM": 117.939,
+        "sourcePixel": [
+          166,
+          84
+        ],
+        "uncertaintyRadiusM": 7
+      },
+      {
+        "key": "Abdulloev-photo-focus-W-6",
+        "x": -281.29,
+        "z": 504.661,
+        "height": 12.3,
+        "species": 0,
+        "id": 59017,
+        "ndvi": 0.4039,
+        "worldCover": 50,
+        "nearestRoadEdgeM": 8.3,
+        "nearestBuildingM": 28.49,
+        "nearestMappedAreaM": 231.661,
+        "nearestMappedPropM": 82.121,
+        "sourcePixel": [
+          162,
+          83
+        ],
+        "uncertaintyRadiusM": 7
+      }
+    ],
+    "rejected": [
+      {
+        "id": "Shiraz-junction-extension-NE-2",
+        "reason": "Shiraz SW or weaker candidate not selected for sparse green pockets"
+      },
+      {
+        "id": "Shiraz-junction-extension-SW-1",
+        "reason": "Shiraz SW or weaker candidate not selected for sparse green pockets"
+      },
+      {
+        "id": "Shiraz-junction-extension-SW-2",
+        "reason": "Shiraz SW or weaker candidate not selected for sparse green pockets"
+      }
+    ],
+    "sourceTileIDs": [
+      "r08c04",
+      "r08c05",
+      "r09c04",
+      "r09c05",
+      "r10c04",
+      "r10c05",
+      "r11c04",
+      "r11c05"
+    ],
+    "rasterSHA256": "042e3b5f1bdb4db66c2947f0c3ec451b21860ccc5c76bd953e47fb8d71006c8b",
+    "provenance": "docs/v58-sw-street-evidence.json",
+    "supportedNDVIRange": [
+      0.3569,
+      0.5686
+    ],
+    "outsideGeometryOrNDVIViolations": 0,
+    "runtimeNote": "Candidates are approximate vegetation-supported sites; no individual current trees mapped. Actual existing tree/prop/road/building exclusion & duplicate check required in renderer."
+  },
+  "southwestPlacement": {
+    "pass": true,
+    "sourceTileIDs": [
+      "r08c04",
+      "r08c05",
+      "r09c04",
+      "r09c05",
+      "r10c04",
+      "r10c05",
+      "r11c04",
+      "r11c05"
+    ],
+    "sourceMutations": 0,
+    "priorVegetationCount": 70,
+    "newVegetationCount": 85,
+    "selectedNearCount": 17,
+    "selectedFarCount": 17,
+    "addedCount": 17,
+    "replacedApproximateMaskCandidateCount": 2,
+    "minimumSeparationToAnyOtherRenderedTrunkM": 6.22058113750394,
+    "removedApproximateCandidates": [
+      {
+        "x": -231.0181188230887,
+        "z": 415.8504050058395,
+        "y": -1.445022551434332,
+        "height": 16.49221913107409,
+        "id": 1696823188,
+        "species": 0,
+        "tile": "Dushanbe / r09c05 / near"
+      },
+      {
+        "x": -246.35805527270375,
+        "z": 562.7193317438253,
+        "y": -6.055290076323306,
+        "height": 10.4693412853755,
+        "id": 1591611000,
+        "species": 0,
+        "tile": "Dushanbe / r10c05 / near"
+      }
+    ],
+    "added": [
+      {
+        "x": -376.499,
+        "z": 315.965,
+        "y": -4.785940377019689,
+        "height": 8.5,
+        "id": 59002,
+        "species": 4,
+        "tile": "Dushanbe / r08c04 / near"
+      },
+      {
+        "x": -358.243,
+        "z": 324.666,
+        "y": -4.632779240010678,
+        "height": 10.8,
+        "id": 59001,
+        "species": 4,
+        "tile": "Dushanbe / r09c04 / near"
+      },
+      {
+        "x": -285.288,
+        "z": 377.434,
+        "y": 0.3178388392451457,
+        "height": 9.7,
+        "id": 59003,
+        "species": 0,
+        "tile": "Dushanbe / r09c05 / near"
+      },
+      {
+        "x": -228.984,
+        "z": 414.929,
+        "y": -1.404302487035525,
+        "height": 11.3,
+        "id": 59004,
+        "species": 0,
+        "tile": "Dushanbe / r09c05 / near"
+      },
+      {
+        "x": -243.576,
+        "z": 473.808,
+        "y": -5.270970766278635,
+        "height": 11.1,
+        "id": 59011,
+        "species": 0,
+        "tile": "Dushanbe / r09c05 / near"
+      },
+      {
+        "x": -264.678,
+        "z": 462.376,
+        "y": -5.148877856011804,
+        "height": 13.1,
+        "id": 59012,
+        "species": 0,
+        "tile": "Dushanbe / r09c05 / near"
+      },
+      {
+        "x": -237.039,
+        "z": 590.233,
+        "y": -6.343829288063533,
+        "height": 11.6,
+        "id": 59005,
+        "species": 0,
+        "tile": "Dushanbe / r10c05 / near"
+      },
+      {
+        "x": -250.436,
+        "z": 542.412,
+        "y": -5.727502315083429,
+        "height": 12.8,
+        "id": 59006,
+        "species": 0,
+        "tile": "Dushanbe / r10c05 / near"
+      },
+      {
+        "x": -254.077,
+        "z": 524.306,
+        "y": -5.421171284805615,
+        "height": 14.9,
+        "id": 59007,
+        "species": 3,
+        "tile": "Dushanbe / r10c05 / near"
+      },
+      {
+        "x": -245.318,
+        "z": 561.399,
+        "y": -6.04556802696568,
+        "height": 10.2,
+        "id": 59008,
+        "species": 0,
+        "tile": "Dushanbe / r10c05 / near"
+      },
+      {
+        "x": -248.005,
+        "z": 490.899,
+        "y": -5.363775062181217,
+        "height": 15.4,
+        "id": 59009,
+        "species": 3,
+        "tile": "Dushanbe / r10c05 / near"
+      },
+      {
+        "x": -254.376,
+        "z": 506.82,
+        "y": -5.337340192602344,
+        "height": 12.2,
+        "id": 59010,
+        "species": 0,
+        "tile": "Dushanbe / r10c05 / near"
+      },
+      {
+        "x": -262.866,
+        "z": 587.246,
+        "y": -6.118654376705602,
+        "height": 10.8,
+        "id": 59013,
+        "species": 0,
+        "tile": "Dushanbe / r10c05 / near"
+      },
+      {
+        "x": -280.866,
+        "z": 527.677,
+        "y": -4.948006116971345,
+        "height": 15.8,
+        "id": 59014,
+        "species": 3,
+        "tile": "Dushanbe / r10c05 / near"
+      },
+      {
+        "x": -268.386,
+        "z": 568.021,
+        "y": -5.893198079251985,
+        "height": 11.2,
+        "id": 59015,
+        "species": 0,
+        "tile": "Dushanbe / r10c05 / near"
+      },
+      {
+        "x": -273.68,
+        "z": 548.389,
+        "y": -5.503445457498542,
+        "height": 13.6,
+        "id": 59016,
+        "species": 3,
+        "tile": "Dushanbe / r10c05 / near"
+      },
+      {
+        "x": -281.29,
+        "z": 504.661,
+        "y": -4.640069850827148,
+        "height": 12.3,
+        "id": 59017,
+        "species": 0,
+        "tile": "Dushanbe / r10c05 / near"
+      }
+    ],
+    "nearCardTrianglesDelta": 90
+  }
+}

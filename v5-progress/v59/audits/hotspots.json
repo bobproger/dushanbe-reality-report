@@ -1,0 +1,2878 @@
+{
+  "schema": "v59-low-hotspot-readonly-audit/1",
+  "scope": "Actual locked V5.8 Chromium/ANGLE SwiftShader at the original two LOW eye-level poses; transient renderer counter observer only, no scene/material visibility changes, no provider requests. Shadow passes measured separately from a cached-shadow color-only frame. No Android FPS or driver VRAM claims.",
+  "dateUTC": "2026-12-30T04:28:24.222Z",
+  "bundle": "assets/index-DsHsNlwA.js",
+  "expectedSha256": "af6f38e86713aad2feb7ed710e40c1ea1bf5f5d2d8251bdab0abdfef10597f65",
+  "actualSha256": "af6f38e86713aad2feb7ed710e40c1ea1bf5f5d2d8251bdab0abdfef10597f65",
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "checks": {
+    "immutableBundle": true,
+    "twoCorrectPoses": true,
+    "instrumentationUnchanged": true,
+    "cleanRuntime": true
+  },
+  "pass": true,
+  "diagnosis": {
+    "conclusions": [
+      "Tile streamer is bounded; lowering total active tile cap alone will not solve core costs. The 333074... frame is dominated by V2 core architecture and vegetation; east frame is mixed outer + far core.",
+      "Large single-building LOD0 is correctly requested near Poytakht 80 OSM 592240463, but its full-window geometry is submitted twice on refreshed shadow frames. Separate facade-section LOD is a future geometry task, not combined with current smallest fix.",
+      "The main-pass core tree billboard submissions are small geometry but many draws; consolidating billboard-only batches preserves individual transforms and close-detail LOD.",
+      "The isolated cached-shadow test preserves existing shadow map and measures how much ordinary color-only frames already save; do not read forced capture counters as every interactive frame."
+    ],
+    "views": [
+      {
+        "id": "3330743437131623",
+        "normalFrame": {
+          "drawCalls": 1243,
+          "triangles": 1924338
+        },
+        "cachedShadowFrame": {
+          "drawCalls": 1046,
+          "triangles": 1190390
+        },
+        "shadowRefreshIncrement": {
+          "drawCalls": 197,
+          "triangles": 733948,
+          "fractionOfTriangles": 0.3814028512662536
+        },
+        "coreBillboardGroupingEstimate": {
+          "observedMainDrawCalls": 316,
+          "observedTriangles": 9472,
+          "observedUniqueGeometryAndMaterialNames": 9,
+          "estimated100mBucketsForOnlyAlreadyDrawnMeshes": 126,
+          "optimisticVisibleSubsetDrawCallReduction": 190,
+          "notMeasuredFix": true,
+          "caveat": "Geometry UUID + source material name + enclosing 100m grid computed only from meshes actually drawn in original frame; implementation must use real material UUID and may render more off-frustum instances due larger bounding boxes. This is a planning estimate, not demonstrated saving."
+        },
+        "largestCoreBuildings": [
+          {
+            "osmId": "592240463",
+            "mainCalls": 18,
+            "mainTriangles": 319423,
+            "shadowCalls": 18,
+            "shadowTriangles": 319423,
+            "lods": [
+              "LOD0"
+            ]
+          },
+          {
+            "osmId": "1076018828",
+            "mainCalls": 0,
+            "mainTriangles": 0,
+            "shadowCalls": 13,
+            "shadowTriangles": 37320,
+            "lods": [
+              "LOD2"
+            ]
+          },
+          {
+            "osmId": "528417507",
+            "mainCalls": 12,
+            "mainTriangles": 14582,
+            "shadowCalls": 11,
+            "shadowTriangles": 14580,
+            "lods": [
+              "LOD2"
+            ]
+          },
+          {
+            "osmId": "592240462",
+            "mainCalls": 13,
+            "mainTriangles": 14372,
+            "shadowCalls": 9,
+            "shadowTriangles": 13844,
+            "lods": [
+              "LOD2"
+            ]
+          },
+          {
+            "osmId": "1076018836",
+            "mainCalls": 0,
+            "mainTriangles": 0,
+            "shadowCalls": 15,
+            "shadowTriangles": 24174,
+            "lods": [
+              "LOD0"
+            ]
+          },
+          {
+            "osmId": "1375030279",
+            "mainCalls": 12,
+            "mainTriangles": 19073,
+            "shadowCalls": 0,
+            "shadowTriangles": 0,
+            "lods": [
+              "LOD2"
+            ]
+          },
+          {
+            "osmId": "592230690",
+            "mainCalls": 10,
+            "mainTriangles": 7122,
+            "shadowCalls": 10,
+            "shadowTriangles": 7122,
+            "lods": [
+              "LOD2"
+            ]
+          },
+          {
+            "osmId": "592230691",
+            "mainCalls": 11,
+            "mainTriangles": 5770,
+            "shadowCalls": 11,
+            "shadowTriangles": 5770,
+            "lods": [
+              "LOD1"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "330067028636375",
+        "normalFrame": {
+          "drawCalls": 1088,
+          "triangles": 1193547
+        },
+        "cachedShadowFrame": {
+          "drawCalls": 1062,
+          "triangles": 976353
+        },
+        "shadowRefreshIncrement": {
+          "drawCalls": 26,
+          "triangles": 217194,
+          "fractionOfTriangles": 0.1819735628341406
+        },
+        "coreBillboardGroupingEstimate": {
+          "observedMainDrawCalls": 257,
+          "observedTriangles": 7446,
+          "observedUniqueGeometryAndMaterialNames": 9,
+          "estimated100mBucketsForOnlyAlreadyDrawnMeshes": 113,
+          "optimisticVisibleSubsetDrawCallReduction": 144,
+          "notMeasuredFix": true,
+          "caveat": "Geometry UUID + source material name + enclosing 100m grid computed only from meshes actually drawn in original frame; implementation must use real material UUID and may render more off-frustum instances due larger bounding boxes. This is a planning estimate, not demonstrated saving."
+        },
+        "largestCoreBuildings": [
+          {
+            "osmId": "592240463",
+            "mainCalls": 12,
+            "mainTriangles": 42583,
+            "shadowCalls": 0,
+            "shadowTriangles": 0,
+            "lods": [
+              "LOD2"
+            ]
+          },
+          {
+            "osmId": "1076018828",
+            "mainCalls": 13,
+            "mainTriangles": 37320,
+            "shadowCalls": 0,
+            "shadowTriangles": 0,
+            "lods": [
+              "LOD2"
+            ]
+          },
+          {
+            "osmId": "528417507",
+            "mainCalls": 12,
+            "mainTriangles": 14582,
+            "shadowCalls": 0,
+            "shadowTriangles": 0,
+            "lods": [
+              "LOD2"
+            ]
+          },
+          {
+            "osmId": "592240462",
+            "mainCalls": 13,
+            "mainTriangles": 14372,
+            "shadowCalls": 0,
+            "shadowTriangles": 0,
+            "lods": [
+              "LOD2"
+            ]
+          },
+          {
+            "osmId": "592230690",
+            "mainCalls": 10,
+            "mainTriangles": 7122,
+            "shadowCalls": 0,
+            "shadowTriangles": 0,
+            "lods": [
+              "LOD2"
+            ]
+          },
+          {
+            "osmId": "1069549960",
+            "mainCalls": 8,
+            "mainTriangles": 6392,
+            "shadowCalls": 0,
+            "shadowTriangles": 0,
+            "lods": [
+              "LOD2"
+            ]
+          },
+          {
+            "osmId": "1069827450",
+            "mainCalls": 9,
+            "mainTriangles": 5140,
+            "shadowCalls": 0,
+            "shadowTriangles": 0,
+            "lods": [
+              "LOD2"
+            ]
+          },
+          {
+            "osmId": "592240464",
+            "mainCalls": 10,
+            "mainTriangles": 4694,
+            "shadowCalls": 0,
+            "shadowTriangles": 0,
+            "lods": [
+              "LOD2"
+            ]
+          }
+        ]
+      }
+    ],
+    "recommendedNextBoundedFix": {
+      "name": "LOW core billboard batch consolidation and shadow-refresh dirty gating",
+      "sourceLoci": [
+        "src/props.ts buildProps(): current groups=25m cell, populate(cell,variant), 1 InstancedMesh per model primitive per cell",
+        "src/main.ts updateTiles(): per-cell visible variant choice and async near request; sync new billboard masks after actual selected visible variant",
+        "src/lighting-v2.ts CityLighting.update(): cached shadowMap.autoUpdate=false, target/yaw hysteresis, unconditional refresh after 2500ms even unchanged",
+        "src/main.ts updateTiles()/streamer changed callback: coalesce actual dirty events and invalidate on actual caster geometry/LOD change; keep close shadows enabled"
+      ],
+      "billboards": "For LOW only, aggregate billboard variant by source geometry UUID + material UUID and 100m supercell (4×4 existing 25m groups). Preserve exact original transform/scale/rotation/color/map and alphaTest; keep 25m original LOD decisions and near/far mesh path intact. Compact active billboard matrices per dirty supercell (count, bounding volume) after actually-visible variant decisions to avoid duplicate billboard and full detail or zero-instance origin bounds. Do not merge incompatible material arrays or change nearest textures. Use groups whose bounds remain spatial. Test before/after at source-aligned poses and close tree.",
+      "shadow": "Keep all close shadow casters, same shadow map and frustum; skip only redundant unchanged LOW refreshes while static. Explicitly invalidate on actual movement/rotation threshold, caster LOD swaps, loaded/unloaded nearby geometry and visible animated caster changes; coalesce repeated dirty events until next scheduled frame. Frozen captures continue forced refresh for deterministic evidence. Do not reduce receiver shadows or globally turn off castShadow. Existing cached map already produces color-only counts listed; no new optimization measured.",
+      "acceptance": "New explicit version only; default/legacy exact. Same close geometry, source placements and nearest tree/architecture images; no duplicate LOD. Repeat two matched actual LOW hotspots with exact per-pass counters, shadow refresh vs cache and a walking/teleport route. Measure total main draw calls and post-batching frustum triangle overhead, not estimated bucket count alone; no phone FPS claim."
+    }
+  },
+  "views": [
+    {
+      "id": "3330743437131623",
+      "actualCamera": {
+        "position": [
+          196.7838,
+          5.546113500000003,
+          200.9275
+        ],
+        "fov": 53,
+        "yaw": 0.8263115367213842,
+        "pitch": 0
+      },
+      "countsMatchOriginalCapture": true,
+      "restoredRendererMethod": true,
+      "note": "Cached comparison reuses existing valid shadow map; it is not a no-shadow image and leaves source behavior intact.",
+      "refreshed": {
+        "totals": {
+          "frame": 58,
+          "calls": 1243,
+          "triangles": 1924338,
+          "points": 31350,
+          "lines": 0
+        },
+        "observedSum": {
+          "calls": 1243,
+          "triangles": 1924338,
+          "lines": 0,
+          "points": 31350
+        },
+        "exactSum": true,
+        "byPass": [
+          {
+            "key": "main",
+            "calls": 1046,
+            "triangles": 1190390,
+            "lines": 0,
+            "points": 31350,
+            "uniqueObjects": 1044
+          },
+          {
+            "key": "shadow",
+            "calls": 197,
+            "triangles": 733948,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 197
+          }
+        ],
+        "byComponent": [
+          {
+            "key": "Mapped architecture · OSM footprints",
+            "calls": 253,
+            "triangles": 847153,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 190
+          },
+          {
+            "key": "Street furniture and vegetation (mapped rows, representative specimens)",
+            "calls": 500,
+            "triangles": 635744,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 464
+          },
+          {
+            "key": "V3 streamed real OSM tiles",
+            "calls": 59,
+            "triangles": 122515,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 55
+          },
+          {
+            "key": "Landmark 1375034135",
+            "calls": 24,
+            "triangles": 92613,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 24
+          },
+          {
+            "key": "Dushanbe — geospatial terrain, roads and public spaces",
+            "calls": 339,
+            "triangles": 89695,
+            "lines": 0,
+            "points": 31350,
+            "uniqueObjects": 339
+          },
+          {
+            "key": "Dusti 2025 seasonal ornamental forecourt",
+            "calls": 38,
+            "triangles": 56687,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 38
+          },
+          {
+            "key": "V4 true SRTM / Sentinel nonwalkable context beyond map",
+            "calls": 1,
+            "triangles": 42720,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          },
+          {
+            "key": "Landmark 528417503",
+            "calls": 17,
+            "triangles": 28003,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 17
+          },
+          {
+            "key": "V5.1 core wire corridors (photo + OSM trolley_wire)",
+            "calls": 2,
+            "triangles": 5900,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 2
+          },
+          {
+            "key": "OSM node 2418169686: Dushanbe National Flagpole",
+            "calls": 3,
+            "triangles": 2816,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 3
+          },
+          {
+            "key": "V5 photographed Rudaki Park shelter and urban detail",
+            "calls": 6,
+            "triangles": 480,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 5
+          },
+          {
+            "key": "Mesh",
+            "calls": 1,
+            "triangles": 12,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          }
+        ],
+        "byComponentPass": [
+          {
+            "key": "Mapped architecture · OSM footprints | shadow",
+            "calls": 129,
+            "triangles": 439085,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 129
+          },
+          {
+            "key": "Street furniture and vegetation (mapped rows, representative specimens) | main",
+            "calls": 441,
+            "triangles": 408484,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 440
+          },
+          {
+            "key": "Mapped architecture · OSM footprints | main",
+            "calls": 124,
+            "triangles": 408068,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 124
+          },
+          {
+            "key": "Street furniture and vegetation (mapped rows, representative specimens) | shadow",
+            "calls": 59,
+            "triangles": 227260,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 59
+          },
+          {
+            "key": "Landmark 1375034135 | main",
+            "calls": 24,
+            "triangles": 92613,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 24
+          },
+          {
+            "key": "Dushanbe — geospatial terrain, roads and public spaces | main",
+            "calls": 339,
+            "triangles": 89695,
+            "lines": 0,
+            "points": 31350,
+            "uniqueObjects": 339
+          },
+          {
+            "key": "V3 streamed real OSM tiles | shadow",
+            "calls": 9,
+            "triangles": 67603,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 9
+          },
+          {
+            "key": "Dusti 2025 seasonal ornamental forecourt | main",
+            "calls": 38,
+            "triangles": 56687,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 38
+          },
+          {
+            "key": "V3 streamed real OSM tiles | main",
+            "calls": 50,
+            "triangles": 54912,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 50
+          },
+          {
+            "key": "V4 true SRTM / Sentinel nonwalkable context beyond map | main",
+            "calls": 1,
+            "triangles": 42720,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          },
+          {
+            "key": "Landmark 528417503 | main",
+            "calls": 17,
+            "triangles": 28003,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 17
+          },
+          {
+            "key": "V5.1 core wire corridors (photo + OSM trolley_wire) | main",
+            "calls": 2,
+            "triangles": 5900,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 2
+          },
+          {
+            "key": "OSM node 2418169686: Dushanbe National Flagpole | main",
+            "calls": 3,
+            "triangles": 2816,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 3
+          },
+          {
+            "key": "V5 photographed Rudaki Park shelter and urban detail | main",
+            "calls": 6,
+            "triangles": 480,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 5
+          },
+          {
+            "key": "Mesh | main",
+            "calls": 1,
+            "triangles": 12,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          }
+        ],
+        "byTile": [
+          {
+            "key": "r08c08 near",
+            "calls": 12,
+            "triangles": 87670,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 8
+          },
+          {
+            "key": "r08c09 near",
+            "calls": 4,
+            "triangles": 26699,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 4
+          },
+          {
+            "key": "r05c05 far",
+            "calls": 4,
+            "triangles": 1519,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 4
+          },
+          {
+            "key": "r08c04 far",
+            "calls": 6,
+            "triangles": 1286,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 6
+          },
+          {
+            "key": "r07c04 far",
+            "calls": 7,
+            "triangles": 1080,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 7
+          },
+          {
+            "key": "r08c05 far",
+            "calls": 5,
+            "triangles": 759,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 5
+          },
+          {
+            "key": "r05c06 far",
+            "calls": 4,
+            "triangles": 693,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 4
+          },
+          {
+            "key": "r06c05 far",
+            "calls": 4,
+            "triangles": 685,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 4
+          },
+          {
+            "key": "r05c07 far",
+            "calls": 5,
+            "triangles": 621,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 5
+          },
+          {
+            "key": "r07c05 far",
+            "calls": 4,
+            "triangles": 464,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 4
+          },
+          {
+            "key": "r05c08 far",
+            "calls": 2,
+            "triangles": 452,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 2
+          },
+          {
+            "key": "r09c08 near",
+            "calls": 1,
+            "triangles": 412,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          },
+          {
+            "key": "r08c07 near",
+            "calls": 1,
+            "triangles": 175,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          }
+        ],
+        "byLOD": [
+          {
+            "key": "Mapped architecture · OSM footprints | LOD0",
+            "calls": 51,
+            "triangles": 663020,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 33
+          },
+          {
+            "key": "Street furniture and vegetation (mapped rows, representative specimens) | near",
+            "calls": 14,
+            "triangles": 264240,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 7
+          },
+          {
+            "key": "Street furniture and vegetation (mapped rows, representative specimens) | none",
+            "calls": 72,
+            "triangles": 182412,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 71
+          },
+          {
+            "key": "Street furniture and vegetation (mapped rows, representative specimens) | far",
+            "calls": 98,
+            "triangles": 179620,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 70
+          },
+          {
+            "key": "Mapped architecture · OSM footprints | LOD2",
+            "calls": 177,
+            "triangles": 171273,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 143
+          },
+          {
+            "key": "V3 streamed real OSM tiles | near",
+            "calls": 18,
+            "triangles": 114956,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 14
+          },
+          {
+            "key": "Landmark 1375034135 | none",
+            "calls": 24,
+            "triangles": 92613,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 24
+          },
+          {
+            "key": "Dushanbe — geospatial terrain, roads and public spaces | none",
+            "calls": 339,
+            "triangles": 89695,
+            "lines": 0,
+            "points": 31350,
+            "uniqueObjects": 339
+          },
+          {
+            "key": "Dusti 2025 seasonal ornamental forecourt | none",
+            "calls": 38,
+            "triangles": 56687,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 38
+          },
+          {
+            "key": "V4 true SRTM / Sentinel nonwalkable context beyond map | none",
+            "calls": 1,
+            "triangles": 42720,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          },
+          {
+            "key": "Landmark 528417503 | none",
+            "calls": 17,
+            "triangles": 28003,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 17
+          },
+          {
+            "key": "Mapped architecture · OSM footprints | LOD1",
+            "calls": 22,
+            "triangles": 11540,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 11
+          },
+          {
+            "key": "Street furniture and vegetation (mapped rows, representative specimens) | billboard",
+            "calls": 316,
+            "triangles": 9472,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 316
+          },
+          {
+            "key": "V3 streamed real OSM tiles | far",
+            "calls": 41,
+            "triangles": 7559,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 41
+          },
+          {
+            "key": "V5.1 core wire corridors (photo + OSM trolley_wire) | none",
+            "calls": 2,
+            "triangles": 5900,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 2
+          },
+          {
+            "key": "OSM node 2418169686: Dushanbe National Flagpole | none",
+            "calls": 3,
+            "triangles": 2816,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 3
+          },
+          {
+            "key": "Mapped architecture · OSM footprints | none",
+            "calls": 3,
+            "triangles": 1320,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 3
+          },
+          {
+            "key": "V5 photographed Rudaki Park shelter and urban detail | none",
+            "calls": 6,
+            "triangles": 480,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 5
+          },
+          {
+            "key": "Mesh | none",
+            "calls": 1,
+            "triangles": 12,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          }
+        ],
+        "byDistance": [
+          {
+            "key": "Mapped architecture · OSM footprints | 0–15m",
+            "calls": 48,
+            "triangles": 662912,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 30
+          },
+          {
+            "key": "Street furniture and vegetation (mapped rows, representative specimens) | 0–15m",
+            "calls": 22,
+            "triangles": 288584,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 13
+          },
+          {
+            "key": "Street furniture and vegetation (mapped rows, representative specimens) | 120m+",
+            "calls": 390,
+            "triangles": 226866,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 389
+          },
+          {
+            "key": "Street furniture and vegetation (mapped rows, representative specimens) | 15–55m",
+            "calls": 63,
+            "triangles": 97956,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 42
+          },
+          {
+            "key": "Landmark 1375034135 | 120m+",
+            "calls": 24,
+            "triangles": 92613,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 24
+          },
+          {
+            "key": "V3 streamed real OSM tiles | 0–15m",
+            "calls": 12,
+            "triangles": 87670,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 8
+          },
+          {
+            "key": "Mapped architecture · OSM footprints | 55–120m",
+            "calls": 75,
+            "triangles": 81196,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 51
+          },
+          {
+            "key": "Dushanbe — geospatial terrain, roads and public spaces | 120m+",
+            "calls": 294,
+            "triangles": 78061,
+            "lines": 0,
+            "points": 31350,
+            "uniqueObjects": 294
+          },
+          {
+            "key": "Mapped architecture · OSM footprints | 15–55m",
+            "calls": 75,
+            "triangles": 61392,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 54
+          },
+          {
+            "key": "Dusti 2025 seasonal ornamental forecourt | 120m+",
+            "calls": 36,
+            "triangles": 52982,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 36
+          },
+          {
+            "key": "V4 true SRTM / Sentinel nonwalkable context beyond map | 0–15m",
+            "calls": 1,
+            "triangles": 42720,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          },
+          {
+            "key": "Mapped architecture · OSM footprints | 120m+",
+            "calls": 55,
+            "triangles": 41653,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 55
+          },
+          {
+            "key": "V3 streamed real OSM tiles | 120m+",
+            "calls": 45,
+            "triangles": 34258,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 45
+          },
+          {
+            "key": "Landmark 528417503 | 120m+",
+            "calls": 17,
+            "triangles": 28003,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 17
+          },
+          {
+            "key": "Street furniture and vegetation (mapped rows, representative specimens) | 55–120m",
+            "calls": 25,
+            "triangles": 22338,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 20
+          },
+          {
+            "key": "V5.1 core wire corridors (photo + OSM trolley_wire) | 120m+",
+            "calls": 2,
+            "triangles": 5900,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 2
+          },
+          {
+            "key": "Dushanbe — geospatial terrain, roads and public spaces | 0–15m",
+            "calls": 13,
+            "triangles": 4895,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 13
+          },
+          {
+            "key": "Dushanbe — geospatial terrain, roads and public spaces | 15–55m",
+            "calls": 17,
+            "triangles": 3414,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 17
+          },
+          {
+            "key": "Dushanbe — geospatial terrain, roads and public spaces | 55–120m",
+            "calls": 15,
+            "triangles": 3325,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 15
+          },
+          {
+            "key": "OSM node 2418169686: Dushanbe National Flagpole | 120m+",
+            "calls": 3,
+            "triangles": 2816,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 3
+          },
+          {
+            "key": "Dusti 2025 seasonal ornamental forecourt | 15–55m",
+            "calls": 1,
+            "triangles": 2207,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          },
+          {
+            "key": "Dusti 2025 seasonal ornamental forecourt | 0–15m",
+            "calls": 1,
+            "triangles": 1498,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          },
+          {
+            "key": "V3 streamed real OSM tiles | 55–120m",
+            "calls": 2,
+            "triangles": 587,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 2
+          },
+          {
+            "key": "V5 photographed Rudaki Park shelter and urban detail | 120m+",
+            "calls": 6,
+            "triangles": 480,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 5
+          },
+          {
+            "key": "Mesh | unknown",
+            "calls": 1,
+            "triangles": 12,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          }
+        ]
+      },
+      "cached": {
+        "totals": {
+          "frame": 59,
+          "calls": 1046,
+          "triangles": 1190390,
+          "points": 31350,
+          "lines": 0
+        },
+        "observedSum": {
+          "calls": 1046,
+          "triangles": 1190390,
+          "lines": 0,
+          "points": 31350
+        },
+        "exactSum": true,
+        "byPass": [
+          {
+            "key": "main",
+            "calls": 1046,
+            "triangles": 1190390,
+            "lines": 0,
+            "points": 31350,
+            "uniqueObjects": 1044
+          }
+        ],
+        "byComponent": [
+          {
+            "key": "Street furniture and vegetation (mapped rows, representative specimens)",
+            "calls": 441,
+            "triangles": 408484,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 440
+          },
+          {
+            "key": "Mapped architecture · OSM footprints",
+            "calls": 124,
+            "triangles": 408068,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 124
+          },
+          {
+            "key": "Landmark 1375034135",
+            "calls": 24,
+            "triangles": 92613,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 24
+          },
+          {
+            "key": "Dushanbe — geospatial terrain, roads and public spaces",
+            "calls": 339,
+            "triangles": 89695,
+            "lines": 0,
+            "points": 31350,
+            "uniqueObjects": 339
+          },
+          {
+            "key": "Dusti 2025 seasonal ornamental forecourt",
+            "calls": 38,
+            "triangles": 56687,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 38
+          },
+          {
+            "key": "V3 streamed real OSM tiles",
+            "calls": 50,
+            "triangles": 54912,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 50
+          },
+          {
+            "key": "V4 true SRTM / Sentinel nonwalkable context beyond map",
+            "calls": 1,
+            "triangles": 42720,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          },
+          {
+            "key": "Landmark 528417503",
+            "calls": 17,
+            "triangles": 28003,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 17
+          },
+          {
+            "key": "V5.1 core wire corridors (photo + OSM trolley_wire)",
+            "calls": 2,
+            "triangles": 5900,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 2
+          },
+          {
+            "key": "OSM node 2418169686: Dushanbe National Flagpole",
+            "calls": 3,
+            "triangles": 2816,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 3
+          },
+          {
+            "key": "V5 photographed Rudaki Park shelter and urban detail",
+            "calls": 6,
+            "triangles": 480,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 5
+          },
+          {
+            "key": "Mesh",
+            "calls": 1,
+            "triangles": 12,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          }
+        ],
+        "byComponentPass": [
+          {
+            "key": "Street furniture and vegetation (mapped rows, representative specimens) | main",
+            "calls": 441,
+            "triangles": 408484,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 440
+          },
+          {
+            "key": "Mapped architecture · OSM footprints | main",
+            "calls": 124,
+            "triangles": 408068,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 124
+          },
+          {
+            "key": "Landmark 1375034135 | main",
+            "calls": 24,
+            "triangles": 92613,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 24
+          },
+          {
+            "key": "Dushanbe — geospatial terrain, roads and public spaces | main",
+            "calls": 339,
+            "triangles": 89695,
+            "lines": 0,
+            "points": 31350,
+            "uniqueObjects": 339
+          },
+          {
+            "key": "Dusti 2025 seasonal ornamental forecourt | main",
+            "calls": 38,
+            "triangles": 56687,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 38
+          },
+          {
+            "key": "V3 streamed real OSM tiles | main",
+            "calls": 50,
+            "triangles": 54912,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 50
+          },
+          {
+            "key": "V4 true SRTM / Sentinel nonwalkable context beyond map | main",
+            "calls": 1,
+            "triangles": 42720,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          },
+          {
+            "key": "Landmark 528417503 | main",
+            "calls": 17,
+            "triangles": 28003,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 17
+          },
+          {
+            "key": "V5.1 core wire corridors (photo + OSM trolley_wire) | main",
+            "calls": 2,
+            "triangles": 5900,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 2
+          },
+          {
+            "key": "OSM node 2418169686: Dushanbe National Flagpole | main",
+            "calls": 3,
+            "triangles": 2816,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 3
+          },
+          {
+            "key": "V5 photographed Rudaki Park shelter and urban detail | main",
+            "calls": 6,
+            "triangles": 480,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 5
+          },
+          {
+            "key": "Mesh | main",
+            "calls": 1,
+            "triangles": 12,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          }
+        ],
+        "byTile": [
+          {
+            "key": "r08c08 near",
+            "calls": 8,
+            "triangles": 47178,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 8
+          },
+          {
+            "key": "r05c05 far",
+            "calls": 4,
+            "triangles": 1519,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 4
+          },
+          {
+            "key": "r08c04 far",
+            "calls": 6,
+            "triangles": 1286,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 6
+          },
+          {
+            "key": "r07c04 far",
+            "calls": 7,
+            "triangles": 1080,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 7
+          },
+          {
+            "key": "r08c05 far",
+            "calls": 5,
+            "triangles": 759,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 5
+          },
+          {
+            "key": "r05c06 far",
+            "calls": 4,
+            "triangles": 693,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 4
+          },
+          {
+            "key": "r06c05 far",
+            "calls": 4,
+            "triangles": 685,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 4
+          },
+          {
+            "key": "r05c07 far",
+            "calls": 5,
+            "triangles": 621,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 5
+          },
+          {
+            "key": "r07c05 far",
+            "calls": 4,
+            "triangles": 464,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 4
+          },
+          {
+            "key": "r05c08 far",
+            "calls": 2,
+            "triangles": 452,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 2
+          },
+          {
+            "key": "r08c07 near",
+            "calls": 1,
+            "triangles": 175,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          }
+        ],
+        "byLOD": [
+          {
+            "key": "Mapped architecture · OSM footprints | LOD0",
+            "calls": 18,
+            "triangles": 319423,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 18
+          },
+          {
+            "key": "Street furniture and vegetation (mapped rows, representative specimens) | none",
+            "calls": 72,
+            "triangles": 182412,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 71
+          },
+          {
+            "key": "Street furniture and vegetation (mapped rows, representative specimens) | near",
+            "calls": 7,
+            "triangles": 132120,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 7
+          },
+          {
+            "key": "Landmark 1375034135 | none",
+            "calls": 24,
+            "triangles": 92613,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 24
+          },
+          {
+            "key": "Dushanbe — geospatial terrain, roads and public spaces | none",
+            "calls": 339,
+            "triangles": 89695,
+            "lines": 0,
+            "points": 31350,
+            "uniqueObjects": 339
+          },
+          {
+            "key": "Street furniture and vegetation (mapped rows, representative specimens) | far",
+            "calls": 46,
+            "triangles": 84480,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 46
+          },
+          {
+            "key": "Mapped architecture · OSM footprints | LOD2",
+            "calls": 92,
+            "triangles": 81555,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 92
+          },
+          {
+            "key": "Dusti 2025 seasonal ornamental forecourt | none",
+            "calls": 38,
+            "triangles": 56687,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 38
+          },
+          {
+            "key": "V3 streamed real OSM tiles | near",
+            "calls": 9,
+            "triangles": 47353,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 9
+          },
+          {
+            "key": "V4 true SRTM / Sentinel nonwalkable context beyond map | none",
+            "calls": 1,
+            "triangles": 42720,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          },
+          {
+            "key": "Landmark 528417503 | none",
+            "calls": 17,
+            "triangles": 28003,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 17
+          },
+          {
+            "key": "Street furniture and vegetation (mapped rows, representative specimens) | billboard",
+            "calls": 316,
+            "triangles": 9472,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 316
+          },
+          {
+            "key": "V3 streamed real OSM tiles | far",
+            "calls": 41,
+            "triangles": 7559,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 41
+          },
+          {
+            "key": "V5.1 core wire corridors (photo + OSM trolley_wire) | none",
+            "calls": 2,
+            "triangles": 5900,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 2
+          },
+          {
+            "key": "Mapped architecture · OSM footprints | LOD1",
+            "calls": 11,
+            "triangles": 5770,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 11
+          },
+          {
+            "key": "OSM node 2418169686: Dushanbe National Flagpole | none",
+            "calls": 3,
+            "triangles": 2816,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 3
+          },
+          {
+            "key": "Mapped architecture · OSM footprints | none",
+            "calls": 3,
+            "triangles": 1320,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 3
+          },
+          {
+            "key": "V5 photographed Rudaki Park shelter and urban detail | none",
+            "calls": 6,
+            "triangles": 480,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 5
+          },
+          {
+            "key": "Mesh | none",
+            "calls": 1,
+            "triangles": 12,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          }
+        ],
+        "byDistance": [
+          {
+            "key": "Mapped architecture · OSM footprints | 0–15m",
+            "calls": 18,
+            "triangles": 319423,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 18
+          },
+          {
+            "key": "Street furniture and vegetation (mapped rows, representative specimens) | 120m+",
+            "calls": 390,
+            "triangles": 226866,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 389
+          },
+          {
+            "key": "Street furniture and vegetation (mapped rows, representative specimens) | 0–15m",
+            "calls": 9,
+            "triangles": 135654,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 9
+          },
+          {
+            "key": "Landmark 1375034135 | 120m+",
+            "calls": 24,
+            "triangles": 92613,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 24
+          },
+          {
+            "key": "Dushanbe — geospatial terrain, roads and public spaces | 120m+",
+            "calls": 294,
+            "triangles": 78061,
+            "lines": 0,
+            "points": 31350,
+            "uniqueObjects": 294
+          },
+          {
+            "key": "Dusti 2025 seasonal ornamental forecourt | 120m+",
+            "calls": 36,
+            "triangles": 52982,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 36
+          },
+          {
+            "key": "V3 streamed real OSM tiles | 0–15m",
+            "calls": 8,
+            "triangles": 47178,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 8
+          },
+          {
+            "key": "V4 true SRTM / Sentinel nonwalkable context beyond map | 0–15m",
+            "calls": 1,
+            "triangles": 42720,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          },
+          {
+            "key": "Mapped architecture · OSM footprints | 120m+",
+            "calls": 55,
+            "triangles": 41653,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 55
+          },
+          {
+            "key": "Mapped architecture · OSM footprints | 55–120m",
+            "calls": 30,
+            "triangles": 34100,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 30
+          },
+          {
+            "key": "Street furniture and vegetation (mapped rows, representative specimens) | 15–55m",
+            "calls": 22,
+            "triangles": 31118,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 22
+          },
+          {
+            "key": "Landmark 528417503 | 120m+",
+            "calls": 17,
+            "triangles": 28003,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 17
+          },
+          {
+            "key": "Street furniture and vegetation (mapped rows, representative specimens) | 55–120m",
+            "calls": 20,
+            "triangles": 14846,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 20
+          },
+          {
+            "key": "Mapped architecture · OSM footprints | 15–55m",
+            "calls": 21,
+            "triangles": 12892,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 21
+          },
+          {
+            "key": "V3 streamed real OSM tiles | 120m+",
+            "calls": 41,
+            "triangles": 7559,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 41
+          },
+          {
+            "key": "V5.1 core wire corridors (photo + OSM trolley_wire) | 120m+",
+            "calls": 2,
+            "triangles": 5900,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 2
+          },
+          {
+            "key": "Dushanbe — geospatial terrain, roads and public spaces | 0–15m",
+            "calls": 13,
+            "triangles": 4895,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 13
+          },
+          {
+            "key": "Dushanbe — geospatial terrain, roads and public spaces | 15–55m",
+            "calls": 17,
+            "triangles": 3414,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 17
+          },
+          {
+            "key": "Dushanbe — geospatial terrain, roads and public spaces | 55–120m",
+            "calls": 15,
+            "triangles": 3325,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 15
+          },
+          {
+            "key": "OSM node 2418169686: Dushanbe National Flagpole | 120m+",
+            "calls": 3,
+            "triangles": 2816,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 3
+          },
+          {
+            "key": "Dusti 2025 seasonal ornamental forecourt | 15–55m",
+            "calls": 1,
+            "triangles": 2207,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          },
+          {
+            "key": "Dusti 2025 seasonal ornamental forecourt | 0–15m",
+            "calls": 1,
+            "triangles": 1498,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          },
+          {
+            "key": "V5 photographed Rudaki Park shelter and urban detail | 120m+",
+            "calls": 6,
+            "triangles": 480,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 5
+          },
+          {
+            "key": "V3 streamed real OSM tiles | 55–120m",
+            "calls": 1,
+            "triangles": 175,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          },
+          {
+            "key": "Mesh | unknown",
+            "calls": 1,
+            "triangles": 12,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "330067028636375",
+      "actualCamera": {
+        "position": [
+          671.7498,
+          8.140449284174235,
+          224.1801
+        ],
+        "fov": 53,
+        "yaw": 1.8312299977240603,
+        "pitch": 0
+      },
+      "countsMatchOriginalCapture": true,
+      "restoredRendererMethod": true,
+      "note": "Cached comparison reuses existing valid shadow map; it is not a no-shadow image and leaves source behavior intact.",
+      "refreshed": {
+        "totals": {
+          "frame": 61,
+          "calls": 1088,
+          "triangles": 1193547,
+          "points": 31350,
+          "lines": 0
+        },
+        "observedSum": {
+          "calls": 1088,
+          "triangles": 1193547,
+          "lines": 0,
+          "points": 31350
+        },
+        "exactSum": true,
+        "byPass": [
+          {
+            "key": "main",
+            "calls": 1062,
+            "triangles": 976353,
+            "lines": 0,
+            "points": 31350,
+            "uniqueObjects": 1060
+          },
+          {
+            "key": "shadow",
+            "calls": 26,
+            "triangles": 217194,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 26
+          }
+        ],
+        "byComponent": [
+          {
+            "key": "V3 streamed real OSM tiles",
+            "calls": 142,
+            "triangles": 469982,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 127
+          },
+          {
+            "key": "Street furniture and vegetation (mapped rows, representative specimens)",
+            "calls": 355,
+            "triangles": 246402,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 354
+          },
+          {
+            "key": "Mapped architecture · OSM footprints",
+            "calls": 211,
+            "triangles": 174678,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 211
+          },
+          {
+            "key": "Landmark 1375034135",
+            "calls": 24,
+            "triangles": 92613,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 24
+          },
+          {
+            "key": "Dushanbe — geospatial terrain, roads and public spaces",
+            "calls": 292,
+            "triangles": 77855,
+            "lines": 0,
+            "points": 31350,
+            "uniqueObjects": 292
+          },
+          {
+            "key": "Dusti 2025 seasonal ornamental forecourt",
+            "calls": 36,
+            "triangles": 52982,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 36
+          },
+          {
+            "key": "V4 true SRTM / Sentinel nonwalkable context beyond map",
+            "calls": 1,
+            "triangles": 42720,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          },
+          {
+            "key": "Landmark 528417503",
+            "calls": 17,
+            "triangles": 28003,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 17
+          },
+          {
+            "key": "V5.1 core wire corridors (photo + OSM trolley_wire)",
+            "calls": 2,
+            "triangles": 5900,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 2
+          },
+          {
+            "key": "OSM node 2418169686: Dushanbe National Flagpole",
+            "calls": 1,
+            "triangles": 1920,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          },
+          {
+            "key": "V5 photographed Rudaki Park shelter and urban detail",
+            "calls": 6,
+            "triangles": 480,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 5
+          },
+          {
+            "key": "Mesh",
+            "calls": 1,
+            "triangles": 12,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          }
+        ],
+        "byComponentPass": [
+          {
+            "key": "V3 streamed real OSM tiles | main",
+            "calls": 116,
+            "triangles": 252788,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 116
+          },
+          {
+            "key": "Street furniture and vegetation (mapped rows, representative specimens) | main",
+            "calls": 355,
+            "triangles": 246402,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 354
+          },
+          {
+            "key": "V3 streamed real OSM tiles | shadow",
+            "calls": 26,
+            "triangles": 217194,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 26
+          },
+          {
+            "key": "Mapped architecture · OSM footprints | main",
+            "calls": 211,
+            "triangles": 174678,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 211
+          },
+          {
+            "key": "Landmark 1375034135 | main",
+            "calls": 24,
+            "triangles": 92613,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 24
+          },
+          {
+            "key": "Dushanbe — geospatial terrain, roads and public spaces | main",
+            "calls": 292,
+            "triangles": 77855,
+            "lines": 0,
+            "points": 31350,
+            "uniqueObjects": 292
+          },
+          {
+            "key": "Dusti 2025 seasonal ornamental forecourt | main",
+            "calls": 36,
+            "triangles": 52982,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 36
+          },
+          {
+            "key": "V4 true SRTM / Sentinel nonwalkable context beyond map | main",
+            "calls": 1,
+            "triangles": 42720,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          },
+          {
+            "key": "Landmark 528417503 | main",
+            "calls": 17,
+            "triangles": 28003,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 17
+          },
+          {
+            "key": "V5.1 core wire corridors (photo + OSM trolley_wire) | main",
+            "calls": 2,
+            "triangles": 5900,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 2
+          },
+          {
+            "key": "OSM node 2418169686: Dushanbe National Flagpole | main",
+            "calls": 1,
+            "triangles": 1920,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          },
+          {
+            "key": "V5 photographed Rudaki Park shelter and urban detail | main",
+            "calls": 6,
+            "triangles": 480,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 5
+          },
+          {
+            "key": "Mesh | main",
+            "calls": 1,
+            "triangles": 12,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          }
+        ],
+        "byTile": [
+          {
+            "key": "r08c11 near",
+            "calls": 20,
+            "triangles": 112161,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 15
+          },
+          {
+            "key": "r08c10 near",
+            "calls": 14,
+            "triangles": 88816,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 10
+          },
+          {
+            "key": "r08c12 near",
+            "calls": 4,
+            "triangles": 69869,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 4
+          },
+          {
+            "key": "r09c10 near",
+            "calls": 12,
+            "triangles": 58437,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 12
+          },
+          {
+            "key": "r07c10 near",
+            "calls": 18,
+            "triangles": 40907,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 12
+          },
+          {
+            "key": "r09c11 near",
+            "calls": 4,
+            "triangles": 35405,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 4
+          },
+          {
+            "key": "r08c09 near",
+            "calls": 15,
+            "triangles": 30795,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 15
+          },
+          {
+            "key": "r07c09 near",
+            "calls": 14,
+            "triangles": 25177,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 14
+          },
+          {
+            "key": "r09c09 far",
+            "calls": 6,
+            "triangles": 1481,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 6
+          },
+          {
+            "key": "r10c08 far",
+            "calls": 5,
+            "triangles": 1468,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 5
+          },
+          {
+            "key": "r10c09 far",
+            "calls": 6,
+            "triangles": 1455,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 6
+          },
+          {
+            "key": "r08c08 far",
+            "calls": 6,
+            "triangles": 1123,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 6
+          },
+          {
+            "key": "r10c10 far",
+            "calls": 4,
+            "triangles": 1111,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 4
+          },
+          {
+            "key": "r09c08 far",
+            "calls": 6,
+            "triangles": 1073,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 6
+          },
+          {
+            "key": "r08c07 far",
+            "calls": 4,
+            "triangles": 363,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 4
+          },
+          {
+            "key": "r07c08 far",
+            "calls": 4,
+            "triangles": 341,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 4
+          }
+        ],
+        "byLOD": [
+          {
+            "key": "V3 streamed real OSM tiles | near",
+            "calls": 101,
+            "triangles": 461567,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 86
+          },
+          {
+            "key": "Street furniture and vegetation (mapped rows, representative specimens) | none",
+            "calls": 72,
+            "triangles": 182412,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 71
+          },
+          {
+            "key": "Mapped architecture · OSM footprints | LOD2",
+            "calls": 208,
+            "triangles": 173358,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 208
+          },
+          {
+            "key": "Landmark 1375034135 | none",
+            "calls": 24,
+            "triangles": 92613,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 24
+          },
+          {
+            "key": "Dushanbe — geospatial terrain, roads and public spaces | none",
+            "calls": 292,
+            "triangles": 77855,
+            "lines": 0,
+            "points": 31350,
+            "uniqueObjects": 292
+          },
+          {
+            "key": "Street furniture and vegetation (mapped rows, representative specimens) | far",
+            "calls": 26,
+            "triangles": 56544,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 26
+          },
+          {
+            "key": "Dusti 2025 seasonal ornamental forecourt | none",
+            "calls": 36,
+            "triangles": 52982,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 36
+          },
+          {
+            "key": "V4 true SRTM / Sentinel nonwalkable context beyond map | none",
+            "calls": 1,
+            "triangles": 42720,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          },
+          {
+            "key": "Landmark 528417503 | none",
+            "calls": 17,
+            "triangles": 28003,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 17
+          },
+          {
+            "key": "V3 streamed real OSM tiles | far",
+            "calls": 41,
+            "triangles": 8415,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 41
+          },
+          {
+            "key": "Street furniture and vegetation (mapped rows, representative specimens) | billboard",
+            "calls": 257,
+            "triangles": 7446,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 257
+          },
+          {
+            "key": "V5.1 core wire corridors (photo + OSM trolley_wire) | none",
+            "calls": 2,
+            "triangles": 5900,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 2
+          },
+          {
+            "key": "OSM node 2418169686: Dushanbe National Flagpole | none",
+            "calls": 1,
+            "triangles": 1920,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          },
+          {
+            "key": "Mapped architecture · OSM footprints | none",
+            "calls": 3,
+            "triangles": 1320,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 3
+          },
+          {
+            "key": "V5 photographed Rudaki Park shelter and urban detail | none",
+            "calls": 6,
+            "triangles": 480,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 5
+          },
+          {
+            "key": "Mesh | none",
+            "calls": 1,
+            "triangles": 12,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          }
+        ],
+        "byDistance": [
+          {
+            "key": "Street furniture and vegetation (mapped rows, representative specimens) | 120m+",
+            "calls": 355,
+            "triangles": 246402,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 354
+          },
+          {
+            "key": "Mapped architecture · OSM footprints | 120m+",
+            "calls": 211,
+            "triangles": 174678,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 211
+          },
+          {
+            "key": "V3 streamed real OSM tiles | 120m+",
+            "calls": 78,
+            "triangles": 135646,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 78
+          },
+          {
+            "key": "V3 streamed real OSM tiles | 55–120m",
+            "calls": 31,
+            "triangles": 133380,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 25
+          },
+          {
+            "key": "V3 streamed real OSM tiles | 0–15m",
+            "calls": 20,
+            "triangles": 112161,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 15
+          },
+          {
+            "key": "Landmark 1375034135 | 120m+",
+            "calls": 24,
+            "triangles": 92613,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 24
+          },
+          {
+            "key": "V3 streamed real OSM tiles | 15–55m",
+            "calls": 13,
+            "triangles": 88795,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 9
+          },
+          {
+            "key": "Dushanbe — geospatial terrain, roads and public spaces | 120m+",
+            "calls": 292,
+            "triangles": 77855,
+            "lines": 0,
+            "points": 31350,
+            "uniqueObjects": 292
+          },
+          {
+            "key": "Dusti 2025 seasonal ornamental forecourt | 120m+",
+            "calls": 36,
+            "triangles": 52982,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 36
+          },
+          {
+            "key": "V4 true SRTM / Sentinel nonwalkable context beyond map | 0–15m",
+            "calls": 1,
+            "triangles": 42720,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          },
+          {
+            "key": "Landmark 528417503 | 120m+",
+            "calls": 17,
+            "triangles": 28003,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 17
+          },
+          {
+            "key": "V5.1 core wire corridors (photo + OSM trolley_wire) | 120m+",
+            "calls": 2,
+            "triangles": 5900,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 2
+          },
+          {
+            "key": "OSM node 2418169686: Dushanbe National Flagpole | 120m+",
+            "calls": 1,
+            "triangles": 1920,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          },
+          {
+            "key": "V5 photographed Rudaki Park shelter and urban detail | 120m+",
+            "calls": 6,
+            "triangles": 480,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 5
+          },
+          {
+            "key": "Mesh | unknown",
+            "calls": 1,
+            "triangles": 12,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          }
+        ]
+      },
+      "cached": {
+        "totals": {
+          "frame": 62,
+          "calls": 1062,
+          "triangles": 976353,
+          "points": 31350,
+          "lines": 0
+        },
+        "observedSum": {
+          "calls": 1062,
+          "triangles": 976353,
+          "lines": 0,
+          "points": 31350
+        },
+        "exactSum": true,
+        "byPass": [
+          {
+            "key": "main",
+            "calls": 1062,
+            "triangles": 976353,
+            "lines": 0,
+            "points": 31350,
+            "uniqueObjects": 1060
+          }
+        ],
+        "byComponent": [
+          {
+            "key": "V3 streamed real OSM tiles",
+            "calls": 116,
+            "triangles": 252788,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 116
+          },
+          {
+            "key": "Street furniture and vegetation (mapped rows, representative specimens)",
+            "calls": 355,
+            "triangles": 246402,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 354
+          },
+          {
+            "key": "Mapped architecture · OSM footprints",
+            "calls": 211,
+            "triangles": 174678,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 211
+          },
+          {
+            "key": "Landmark 1375034135",
+            "calls": 24,
+            "triangles": 92613,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 24
+          },
+          {
+            "key": "Dushanbe — geospatial terrain, roads and public spaces",
+            "calls": 292,
+            "triangles": 77855,
+            "lines": 0,
+            "points": 31350,
+            "uniqueObjects": 292
+          },
+          {
+            "key": "Dusti 2025 seasonal ornamental forecourt",
+            "calls": 36,
+            "triangles": 52982,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 36
+          },
+          {
+            "key": "V4 true SRTM / Sentinel nonwalkable context beyond map",
+            "calls": 1,
+            "triangles": 42720,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          },
+          {
+            "key": "Landmark 528417503",
+            "calls": 17,
+            "triangles": 28003,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 17
+          },
+          {
+            "key": "V5.1 core wire corridors (photo + OSM trolley_wire)",
+            "calls": 2,
+            "triangles": 5900,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 2
+          },
+          {
+            "key": "OSM node 2418169686: Dushanbe National Flagpole",
+            "calls": 1,
+            "triangles": 1920,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          },
+          {
+            "key": "V5 photographed Rudaki Park shelter and urban detail",
+            "calls": 6,
+            "triangles": 480,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 5
+          },
+          {
+            "key": "Mesh",
+            "calls": 1,
+            "triangles": 12,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          }
+        ],
+        "byComponentPass": [
+          {
+            "key": "V3 streamed real OSM tiles | main",
+            "calls": 116,
+            "triangles": 252788,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 116
+          },
+          {
+            "key": "Street furniture and vegetation (mapped rows, representative specimens) | main",
+            "calls": 355,
+            "triangles": 246402,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 354
+          },
+          {
+            "key": "Mapped architecture · OSM footprints | main",
+            "calls": 211,
+            "triangles": 174678,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 211
+          },
+          {
+            "key": "Landmark 1375034135 | main",
+            "calls": 24,
+            "triangles": 92613,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 24
+          },
+          {
+            "key": "Dushanbe — geospatial terrain, roads and public spaces | main",
+            "calls": 292,
+            "triangles": 77855,
+            "lines": 0,
+            "points": 31350,
+            "uniqueObjects": 292
+          },
+          {
+            "key": "Dusti 2025 seasonal ornamental forecourt | main",
+            "calls": 36,
+            "triangles": 52982,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 36
+          },
+          {
+            "key": "V4 true SRTM / Sentinel nonwalkable context beyond map | main",
+            "calls": 1,
+            "triangles": 42720,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          },
+          {
+            "key": "Landmark 528417503 | main",
+            "calls": 17,
+            "triangles": 28003,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 17
+          },
+          {
+            "key": "V5.1 core wire corridors (photo + OSM trolley_wire) | main",
+            "calls": 2,
+            "triangles": 5900,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 2
+          },
+          {
+            "key": "OSM node 2418169686: Dushanbe National Flagpole | main",
+            "calls": 1,
+            "triangles": 1920,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          },
+          {
+            "key": "V5 photographed Rudaki Park shelter and urban detail | main",
+            "calls": 6,
+            "triangles": 480,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 5
+          },
+          {
+            "key": "Mesh | main",
+            "calls": 1,
+            "triangles": 12,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          }
+        ],
+        "byTile": [
+          {
+            "key": "r08c11 near",
+            "calls": 12,
+            "triangles": 60131,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 12
+          },
+          {
+            "key": "r09c10 near",
+            "calls": 12,
+            "triangles": 58437,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 12
+          },
+          {
+            "key": "r08c10 near",
+            "calls": 10,
+            "triangles": 47087,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 10
+          },
+          {
+            "key": "r08c09 near",
+            "calls": 15,
+            "triangles": 30795,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 15
+          },
+          {
+            "key": "r07c09 near",
+            "calls": 14,
+            "triangles": 25177,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 14
+          },
+          {
+            "key": "r07c10 near",
+            "calls": 12,
+            "triangles": 22746,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 12
+          },
+          {
+            "key": "r09c09 far",
+            "calls": 6,
+            "triangles": 1481,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 6
+          },
+          {
+            "key": "r10c08 far",
+            "calls": 5,
+            "triangles": 1468,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 5
+          },
+          {
+            "key": "r10c09 far",
+            "calls": 6,
+            "triangles": 1455,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 6
+          },
+          {
+            "key": "r08c08 far",
+            "calls": 6,
+            "triangles": 1123,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 6
+          },
+          {
+            "key": "r10c10 far",
+            "calls": 4,
+            "triangles": 1111,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 4
+          },
+          {
+            "key": "r09c08 far",
+            "calls": 6,
+            "triangles": 1073,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 6
+          },
+          {
+            "key": "r08c07 far",
+            "calls": 4,
+            "triangles": 363,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 4
+          },
+          {
+            "key": "r07c08 far",
+            "calls": 4,
+            "triangles": 341,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 4
+          }
+        ],
+        "byLOD": [
+          {
+            "key": "V3 streamed real OSM tiles | near",
+            "calls": 75,
+            "triangles": 244373,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 75
+          },
+          {
+            "key": "Street furniture and vegetation (mapped rows, representative specimens) | none",
+            "calls": 72,
+            "triangles": 182412,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 71
+          },
+          {
+            "key": "Mapped architecture · OSM footprints | LOD2",
+            "calls": 208,
+            "triangles": 173358,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 208
+          },
+          {
+            "key": "Landmark 1375034135 | none",
+            "calls": 24,
+            "triangles": 92613,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 24
+          },
+          {
+            "key": "Dushanbe — geospatial terrain, roads and public spaces | none",
+            "calls": 292,
+            "triangles": 77855,
+            "lines": 0,
+            "points": 31350,
+            "uniqueObjects": 292
+          },
+          {
+            "key": "Street furniture and vegetation (mapped rows, representative specimens) | far",
+            "calls": 26,
+            "triangles": 56544,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 26
+          },
+          {
+            "key": "Dusti 2025 seasonal ornamental forecourt | none",
+            "calls": 36,
+            "triangles": 52982,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 36
+          },
+          {
+            "key": "V4 true SRTM / Sentinel nonwalkable context beyond map | none",
+            "calls": 1,
+            "triangles": 42720,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          },
+          {
+            "key": "Landmark 528417503 | none",
+            "calls": 17,
+            "triangles": 28003,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 17
+          },
+          {
+            "key": "V3 streamed real OSM tiles | far",
+            "calls": 41,
+            "triangles": 8415,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 41
+          },
+          {
+            "key": "Street furniture and vegetation (mapped rows, representative specimens) | billboard",
+            "calls": 257,
+            "triangles": 7446,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 257
+          },
+          {
+            "key": "V5.1 core wire corridors (photo + OSM trolley_wire) | none",
+            "calls": 2,
+            "triangles": 5900,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 2
+          },
+          {
+            "key": "OSM node 2418169686: Dushanbe National Flagpole | none",
+            "calls": 1,
+            "triangles": 1920,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          },
+          {
+            "key": "Mapped architecture · OSM footprints | none",
+            "calls": 3,
+            "triangles": 1320,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 3
+          },
+          {
+            "key": "V5 photographed Rudaki Park shelter and urban detail | none",
+            "calls": 6,
+            "triangles": 480,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 5
+          },
+          {
+            "key": "Mesh | none",
+            "calls": 1,
+            "triangles": 12,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          }
+        ],
+        "byDistance": [
+          {
+            "key": "Street furniture and vegetation (mapped rows, representative specimens) | 120m+",
+            "calls": 355,
+            "triangles": 246402,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 354
+          },
+          {
+            "key": "Mapped architecture · OSM footprints | 120m+",
+            "calls": 211,
+            "triangles": 174678,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 211
+          },
+          {
+            "key": "Landmark 1375034135 | 120m+",
+            "calls": 24,
+            "triangles": 92613,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 24
+          },
+          {
+            "key": "V3 streamed real OSM tiles | 55–120m",
+            "calls": 21,
+            "triangles": 79814,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 21
+          },
+          {
+            "key": "Dushanbe — geospatial terrain, roads and public spaces | 120m+",
+            "calls": 292,
+            "triangles": 77855,
+            "lines": 0,
+            "points": 31350,
+            "uniqueObjects": 292
+          },
+          {
+            "key": "V3 streamed real OSM tiles | 120m+",
+            "calls": 74,
+            "triangles": 65777,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 74
+          },
+          {
+            "key": "V3 streamed real OSM tiles | 0–15m",
+            "calls": 12,
+            "triangles": 60131,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 12
+          },
+          {
+            "key": "Dusti 2025 seasonal ornamental forecourt | 120m+",
+            "calls": 36,
+            "triangles": 52982,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 36
+          },
+          {
+            "key": "V3 streamed real OSM tiles | 15–55m",
+            "calls": 9,
+            "triangles": 47066,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 9
+          },
+          {
+            "key": "V4 true SRTM / Sentinel nonwalkable context beyond map | 0–15m",
+            "calls": 1,
+            "triangles": 42720,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          },
+          {
+            "key": "Landmark 528417503 | 120m+",
+            "calls": 17,
+            "triangles": 28003,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 17
+          },
+          {
+            "key": "V5.1 core wire corridors (photo + OSM trolley_wire) | 120m+",
+            "calls": 2,
+            "triangles": 5900,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 2
+          },
+          {
+            "key": "OSM node 2418169686: Dushanbe National Flagpole | 120m+",
+            "calls": 1,
+            "triangles": 1920,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          },
+          {
+            "key": "V5 photographed Rudaki Park shelter and urban detail | 120m+",
+            "calls": 6,
+            "triangles": 480,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 5
+          },
+          {
+            "key": "Mesh | unknown",
+            "calls": 1,
+            "triangles": 12,
+            "lines": 0,
+            "points": 0,
+            "uniqueObjects": 1
+          }
+        ]
+      }
+    }
+  ]
+}

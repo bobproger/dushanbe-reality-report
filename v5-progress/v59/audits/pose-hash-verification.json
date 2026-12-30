@@ -1,0 +1,347 @@
+{
+  "pass": true,
+  "scope": "Final combined V59 source after architecture/SW/ramp second passes; seven exact V58→V59 in-app camera pairs native FHD. 5 approximate source geo poses and 2 technical detail poses. No provider pixels in comparisons.",
+  "finalEntrypointSHA256": "faaa7556cc78701df9337426b2be221acece2164a6bd5ff6389d04c388e96225",
+  "staticAssetsPreserved": 1220,
+  "pairs": [
+    {
+      "category": "arc",
+      "id": "v59-arc-1612982863501395",
+      "sourcePhotoID": "1612982863501395",
+      "technical": false,
+      "profile": "low",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "sameExactAppCamera": true,
+      "camera": {
+        "position": [
+          642.2186,
+          20.351359523659834,
+          -767.8814
+        ],
+        "fov": 53,
+        "yaw": -1.5522322245540903,
+        "pitch": 0
+      },
+      "sourcePoseLimit": "Provider GPS/heading only (if source photo); actual in-app camera identical. Not instrumentally calibrated.",
+      "before": {
+        "version": 5.8,
+        "filename": "v59-arc-1612982863501395.png",
+        "sha256": "e72b0550b305364d7fd366c169036e473bdbbc35fe88918e435747768b66034f",
+        "buildFingerprint": "bdc3657641908ad92fca40817e510ce57cab01f27809df4dd13b19bf33c3b0cf",
+        "drawCalls": 116,
+        "triangles": 387766,
+        "activeTiles": 20,
+        "errors": [],
+        "failedRequests": [],
+        "sourceDirectory": "screenshots-v59-arc-before"
+      },
+      "after": {
+        "version": 5.9,
+        "filename": "v59-arc-1612982863501395.png",
+        "sha256": "17cfc1b883b4a20826ffdd70c4e5e60ccac090355b0e9eb09a094abd00624a59",
+        "buildFingerprint": "16f1c257fa3ddf0e35e6943e7d8f620c4728a950740039832e952670e68d3b7d",
+        "drawCalls": 124,
+        "triangles": 413124,
+        "activeTiles": 20,
+        "errors": [],
+        "failedRequests": [],
+        "sourceDirectory": "screenshots-v59-arc-final-combined"
+      }
+    },
+    {
+      "category": "arc",
+      "id": "v59-arc-1435118905295457",
+      "sourcePhotoID": "1435118905295457",
+      "technical": false,
+      "profile": "low",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "sameExactAppCamera": true,
+      "camera": {
+        "position": [
+          654.3722,
+          19.68288635246636,
+          -761.8308
+        ],
+        "fov": 53,
+        "yaw": -2.4806841274395928,
+        "pitch": 0
+      },
+      "sourcePoseLimit": "Provider GPS/heading only (if source photo); actual in-app camera identical. Not instrumentally calibrated.",
+      "before": {
+        "version": 5.8,
+        "filename": "v59-arc-1435118905295457.png",
+        "sha256": "556e8c368869bdbe200f954a9008711ee0b8a6168623cfa5a20e333df500ee7f",
+        "buildFingerprint": "bdc3657641908ad92fca40817e510ce57cab01f27809df4dd13b19bf33c3b0cf",
+        "drawCalls": 215,
+        "triangles": 532235,
+        "activeTiles": 20,
+        "errors": [],
+        "failedRequests": [],
+        "sourceDirectory": "screenshots-v59-arc-before"
+      },
+      "after": {
+        "version": 5.9,
+        "filename": "v59-arc-1435118905295457.png",
+        "sha256": "22d2991ee52ddc383452ea9bdbffb6e90151ea44c62dd464907bdd538e0f33fc",
+        "buildFingerprint": "16f1c257fa3ddf0e35e6943e7d8f620c4728a950740039832e952670e68d3b7d",
+        "drawCalls": 223,
+        "triangles": 557593,
+        "activeTiles": 20,
+        "errors": [],
+        "failedRequests": [],
+        "sourceDirectory": "screenshots-v59-arc-final-combined"
+      }
+    },
+    {
+      "category": "sw",
+      "id": "v59-sw-773637373298416",
+      "sourcePhotoID": "773637373298416",
+      "technical": false,
+      "profile": "medium",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "sameExactAppCamera": true,
+      "camera": {
+        "position": [
+          -350.6467,
+          -3.318364338862607,
+          346.6458
+        ],
+        "fov": 53,
+        "yaw": -5.370337054091104,
+        "pitch": 0
+      },
+      "sourcePoseLimit": "Provider GPS/heading only (if source photo); actual in-app camera identical. Not instrumentally calibrated.",
+      "before": {
+        "version": 5.8,
+        "filename": "v59-sw-773637373298416.png",
+        "sha256": "822d93c9730010005176ddbf3628b7c2747ef247d3ddc299e8f1fdcc9a310e74",
+        "buildFingerprint": "bdc3657641908ad92fca40817e510ce57cab01f27809df4dd13b19bf33c3b0cf",
+        "drawCalls": 310,
+        "triangles": 584151,
+        "activeTiles": 27,
+        "errors": [],
+        "failedRequests": [],
+        "sourceDirectory": "screenshots-v59-sw-ramp-before"
+      },
+      "after": {
+        "version": 5.9,
+        "filename": "v59-sw-773637373298416.png",
+        "sha256": "f5b6cf30905b99d9a37d728986b83cbaffe1185042e62f09eb4d8fef1fb30889",
+        "buildFingerprint": "16f1c257fa3ddf0e35e6943e7d8f620c4728a950740039832e952670e68d3b7d",
+        "drawCalls": 317,
+        "triangles": 605373,
+        "activeTiles": 27,
+        "errors": [],
+        "failedRequests": [],
+        "sourceDirectory": "screenshots-v59-sw-ramp-final-combined"
+      }
+    },
+    {
+      "category": "sw",
+      "id": "v59-sw-2838441853089906",
+      "sourcePhotoID": "2838441853089906",
+      "technical": false,
+      "profile": "medium",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "sameExactAppCamera": true,
+      "camera": {
+        "position": [
+          -269.7766,
+          -3.610086751499928,
+          527.7596
+        ],
+        "fov": 53,
+        "yaw": -3.139736010688448,
+        "pitch": 0
+      },
+      "sourcePoseLimit": "Provider GPS/heading only (if source photo); actual in-app camera identical. Not instrumentally calibrated.",
+      "before": {
+        "version": 5.8,
+        "filename": "v59-sw-2838441853089906.png",
+        "sha256": "142f323f7e5684065e244b0722e1d6938b149e8d67f77452b468585d4ca6104d",
+        "buildFingerprint": "bdc3657641908ad92fca40817e510ce57cab01f27809df4dd13b19bf33c3b0cf",
+        "drawCalls": 201,
+        "triangles": 833250,
+        "activeTiles": 27,
+        "errors": [],
+        "failedRequests": [],
+        "sourceDirectory": "screenshots-v59-sw-ramp-before"
+      },
+      "after": {
+        "version": 5.9,
+        "filename": "v59-sw-2838441853089906.png",
+        "sha256": "9459f07adc5c41da184dbdebbe7619ff0e8a663ad3441ee7382f2a7d732ca135",
+        "buildFingerprint": "16f1c257fa3ddf0e35e6943e7d8f620c4728a950740039832e952670e68d3b7d",
+        "drawCalls": 207,
+        "triangles": 982722,
+        "activeTiles": 27,
+        "errors": [],
+        "failedRequests": [],
+        "sourceDirectory": "screenshots-v59-sw-ramp-final-combined"
+      }
+    },
+    {
+      "category": "sw",
+      "id": "v59-sw-technical-verge",
+      "sourcePhotoID": null,
+      "technical": true,
+      "profile": "medium",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "sameExactAppCamera": true,
+      "camera": {
+        "position": [
+          -251.8,
+          -4.667804067380241,
+          526.2
+        ],
+        "fov": 53,
+        "yaw": 0.8769658836533065,
+        "pitch": -0.22
+      },
+      "sourcePoseLimit": "Provider GPS/heading only (if source photo); actual in-app camera identical. Not instrumentally calibrated.",
+      "before": {
+        "version": 5.8,
+        "filename": "v59-sw-technical-verge.png",
+        "sha256": "a716293c67a73517eb4ec82f9f2ddd59e92623f3a48d8e00634816484376d9cc",
+        "buildFingerprint": "bdc3657641908ad92fca40817e510ce57cab01f27809df4dd13b19bf33c3b0cf",
+        "drawCalls": 341,
+        "triangles": 896949,
+        "activeTiles": 26,
+        "errors": [],
+        "failedRequests": [],
+        "sourceDirectory": "screenshots-v59-sw-ramp-before"
+      },
+      "after": {
+        "version": 5.9,
+        "filename": "v59-sw-technical-verge.png",
+        "sha256": "e136e7fe2f5bc45545574619bcec4378e189a756b43bfd520dee1e62b24ef55b",
+        "buildFingerprint": "16f1c257fa3ddf0e35e6943e7d8f620c4728a950740039832e952670e68d3b7d",
+        "drawCalls": 347,
+        "triangles": 1046451,
+        "activeTiles": 26,
+        "errors": [],
+        "failedRequests": [],
+        "sourceDirectory": "screenshots-v59-sw-ramp-final-combined"
+      }
+    },
+    {
+      "category": "ramp",
+      "id": "v59-ramp-8860725677305545",
+      "sourcePhotoID": "8860725677305545",
+      "technical": false,
+      "profile": "medium",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "sameExactAppCamera": true,
+      "camera": {
+        "position": [
+          -179.0871,
+          -7.105074602877163,
+          803.8589
+        ],
+        "fov": 53,
+        "yaw": -1.2520944936628164,
+        "pitch": 0
+      },
+      "sourcePoseLimit": "Provider GPS/heading only (if source photo); actual in-app camera identical. Not instrumentally calibrated.",
+      "before": {
+        "version": 5.8,
+        "filename": "v59-ramp-8860725677305545.png",
+        "sha256": "ece74d6a302040e326d3de70f79752038defc4b10e8161fa01ac45ef33a93234",
+        "buildFingerprint": "bdc3657641908ad92fca40817e510ce57cab01f27809df4dd13b19bf33c3b0cf",
+        "drawCalls": 346,
+        "triangles": 1198465,
+        "activeTiles": 26,
+        "errors": [],
+        "failedRequests": [],
+        "sourceDirectory": "screenshots-v59-sw-ramp-before"
+      },
+      "after": {
+        "version": 5.9,
+        "filename": "v59-ramp-8860725677305545.png",
+        "sha256": "aed919e86df1105af5004352205e1725ff9204753ab747b9a59ecb63f61aed3a",
+        "buildFingerprint": "16f1c257fa3ddf0e35e6943e7d8f620c4728a950740039832e952670e68d3b7d",
+        "drawCalls": 361,
+        "triangles": 1207978,
+        "activeTiles": 26,
+        "errors": [],
+        "failedRequests": [],
+        "sourceDirectory": "screenshots-v59-sw-ramp-final-combined"
+      }
+    },
+    {
+      "category": "ramp",
+      "id": "v59-ramp-oblique-study",
+      "sourcePhotoID": null,
+      "technical": true,
+      "profile": "medium",
+      "resolution": [
+        1920,
+        1080
+      ],
+      "sameExactAppCamera": true,
+      "camera": {
+        "position": [
+          -181,
+          -4.337570394347832,
+          807.7
+        ],
+        "fov": 53,
+        "yaw": -1.21,
+        "pitch": -0.15
+      },
+      "sourcePoseLimit": "Provider GPS/heading only (if source photo); actual in-app camera identical. Not instrumentally calibrated.",
+      "before": {
+        "version": 5.8,
+        "filename": "v59-ramp-oblique-study.png",
+        "sha256": "a7ad0a9d1edf1564c449cf83f6461ff53d4190b5a290c7898a4671364af6cca0",
+        "buildFingerprint": "bdc3657641908ad92fca40817e510ce57cab01f27809df4dd13b19bf33c3b0cf",
+        "drawCalls": 396,
+        "triangles": 1286525,
+        "activeTiles": 28,
+        "errors": [],
+        "failedRequests": [],
+        "sourceDirectory": "screenshots-v59-sw-ramp-before"
+      },
+      "after": {
+        "version": 5.9,
+        "filename": "v59-ramp-oblique-study.png",
+        "sha256": "cc7abe081cafc02f42eba2e819edc495b83d03c6192cbb4f340e2b1343e861ce",
+        "buildFingerprint": "16f1c257fa3ddf0e35e6943e7d8f620c4728a950740039832e952670e68d3b7d",
+        "drawCalls": 407,
+        "triangles": 1257318,
+        "activeTiles": 27,
+        "errors": [],
+        "failedRequests": [],
+        "sourceDirectory": "screenshots-v59-sw-ramp-final-combined"
+      }
+    }
+  ],
+  "renderer": "ANGLE SwiftShader software; not mobile GPU FPS",
+  "verifiedNativeImages": 14,
+  "verifiedUniqueHashes": 14,
+  "verifiedMontageMaxMAE": 2.926397890946502,
+  "actualComparisonPairs": {
+    "arc": 2,
+    "sw": 3,
+    "ramp": 2
+  },
+  "finalBuildFingerprint": "16f1c257fa3ddf0e35e6943e7d8f620c4728a950740039832e952670e68d3b7d"
+}

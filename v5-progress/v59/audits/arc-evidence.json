@@ -1,0 +1,184 @@
+{
+  "schema": "v59-photo-led-arched-frontage/1",
+  "osmWay": 674270452,
+  "osmTags": {
+    "building": "office",
+    "building:levels": "3"
+  },
+  "heightEstimateM": 11.3,
+  "sourceStreetWay": 681618698,
+  "sourceStreet": "кӯчаи Турсунзода / улица Мирзо Турсунзаде",
+  "sourceBoundsXZ": [
+    674.95702,
+    -776.86984,
+    689.3143,
+    -643.00662
+  ],
+  "frontageEndpointsXZ": [
+    [
+      677.97804,
+      -776.86984
+    ],
+    [
+      674.95702,
+      -643.26097
+    ]
+  ],
+  "frontageLengthM": 133.64301966252214,
+  "rejectedCandidate": {
+    "id": 671984942,
+    "bbox": [
+      621.34627,
+      -701.93644,
+      637.25777,
+      -695.08603
+    ],
+    "reason": "16m by 7m separate mapped object on west of street, not the east-side long frontage"
+  },
+  "confidence": "High location/mapped long exterior envelope and characteristic west frontage across the same sequence; approximate bay count, widths, heights within retained estimate, stone moulding and rear geometry. Not calibrated/surveyed. No occupancy/signage claim.",
+  "newlyIndividuallyReviewed": [
+    "806690378868449",
+    "2151958552249876",
+    "1612982863501395",
+    "970389112633648",
+    "966776999225979",
+    "1303028385130589",
+    "955696010715533"
+  ],
+  "previousDetailedReviewReuse": [
+    "1435118905295457"
+  ],
+  "sourceImageDownloadsThisWork": 0,
+  "sourcePixelsUsedAsAssets": false,
+  "estimatedGrade": "Plane along source frontage endpoints to preserve 11.3m relative height; SRTM-based approximate grade, no survey. Actual source DEM samples around 17.5m north and 13.5m south above local datum.",
+  "sourceRecords": [
+    {
+      "sourceId": "1435118905295457",
+      "cameraGPS": [
+        38.5810626398,
+        68.7937098742
+      ],
+      "localXZ": [
+        654.3722,
+        -761.8308
+      ],
+      "cameraHeadingDeg": 142.1327308073819,
+      "captured": "2026-04-23T09:52:30.218000Z",
+      "license": "CC BY-SA 4.0",
+      "visualFinding": "Turn toward southeast; the characteristic tall arched turquoise building fills the left of the road with vertical stone pilasters, raised medallions, horizontal bands and a storefront row.",
+      "primarySource": "https://www.mapillary.com/app/?pKey=1435118905295457"
+    },
+    {
+      "sourceId": "806690378868449",
+      "cameraGPS": [
+        38.5810500593,
+        68.7937152386
+      ],
+      "localXZ": [
+        654.8398,
+        -760.4343
+      ],
+      "cameraHeadingDeg": 149.18746882202248,
+      "captured": "2026-04-23T09:52:30.555000Z",
+      "license": "CC BY-SA 4.0",
+      "visualFinding": "Continuation 1.47m later on the turning arc; same arches, framed central break and visible southern continuation.",
+      "primarySource": "https://www.mapillary.com/app/?pKey=806690378868449"
+    },
+    {
+      "sourceId": "2151958552249876",
+      "cameraGPS": [
+        38.5810794138,
+        68.7936937809
+      ],
+      "localXZ": [
+        652.9698,
+        -763.6927
+      ],
+      "cameraHeadingDeg": 126.93467330872994,
+      "captured": "2026-04-23T09:52:29.533000Z",
+      "license": "CC BY-SA 4.0",
+      "visualFinding": "Earlier turn at 127 degrees; long continuous north frontage, attached curved arches and wider central break.",
+      "primarySource": "https://www.mapillary.com/app/?pKey=2151958552249876"
+    },
+    {
+      "sourceId": "1612982863501395",
+      "cameraGPS": [
+        38.5811171554,
+        68.7935703993
+      ],
+      "localXZ": [
+        642.2186,
+        -767.8814
+      ],
+      "cameraHeadingDeg": 88.93635529115244,
+      "captured": "2026-04-23T09:52:26.090000Z",
+      "license": "CC BY-SA 4.0",
+      "visualFinding": "Approach facing east; directly visible north end of the long façade and north end pavilion, confirms north terminus and orientation.",
+      "primarySource": "https://www.mapillary.com/app/?pKey=1612982863501395"
+    },
+    {
+      "sourceId": "970389112633648",
+      "cameraGPS": [
+        38.5809326409,
+        68.7937313318
+      ],
+      "localXZ": [
+        656.2431,
+        -747.4001
+      ],
+      "cameraHeadingDeg": 176.56186756715397,
+      "captured": "2026-04-23T09:52:33.094000Z",
+      "license": "CC BY-SA 4.0",
+      "visualFinding": "Now heading almost south, same full-height arched frontage on east/left, central projection and southern wing.",
+      "primarySource": "https://www.mapillary.com/app/?pKey=970389112633648"
+    },
+    {
+      "sourceId": "966776999225979",
+      "cameraGPS": [
+        38.5806558683,
+        68.7937313318
+      ],
+      "localXZ": [
+        656.2456,
+        -716.6763
+      ],
+      "cameraHeadingDeg": 177.5869393888787,
+      "captured": "2026-04-23T09:52:37.099000Z",
+      "license": "CC BY-SA 4.0",
+      "visualFinding": "Further south on mapped road; southern wing still clearly visible with repeated arches and roof cornices.",
+      "primarySource": "https://www.mapillary.com/app/?pKey=966776999225979"
+    },
+    {
+      "sourceId": "1303028385130589",
+      "cameraGPS": [
+        38.5805761912,
+        68.7937313318
+      ],
+      "localXZ": [
+        656.2464,
+        -707.8315
+      ],
+      "cameraHeadingDeg": 178.1399147965094,
+      "captured": "2026-04-23T09:52:38.092000Z",
+      "license": "CC BY-SA 4.0",
+      "visualFinding": "Further 8.8m south, southern repeated bays and terminal pavilion corroborated.",
+      "primarySource": "https://www.mapillary.com/app/?pKey=1303028385130589"
+    },
+    {
+      "sourceId": "955696010715533",
+      "cameraGPS": [
+        38.5804168366,
+        68.7937259674
+      ],
+      "localXZ": [
+        655.7804,
+        -690.1419
+      ],
+      "cameraHeadingDeg": 178.90632470768082,
+      "captured": "2026-04-23T09:52:40.089000Z",
+      "license": "CC BY-SA 4.0",
+      "visualFinding": "Near southern end; same wide arches stop ahead on left at plausible mapped end, separate tall building beyond.",
+      "primarySource": "https://www.mapillary.com/app/?pKey=955696010715533"
+    }
+  ]
+}
