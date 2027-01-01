@@ -3,6 +3,7 @@
  * materials or geometry may be modified. The retained bundle is intentionally
  * never disposed after upload (context-loss safety; bounded three maps). */
 import * as T from 'three';
+import {ktx2Twin} from './ktx2Textures';
 type Pair={mesh:T.Mesh,original:T.MeshStandardMaterial,meshName:string,materialName:string};
 const specs={mapped_base_granite:{material:'granite',count:2004,indexCount:3120,position:'1d6952c3898b63150aab253b1ec4ba7ed40ed8ecdb032aa24ca7a117904299c6',normal:'17671510d1760b09d6f2f416903576f2c1d05b92867eada3865e3183f7f291b8',uv:'2b5cb33f5d782e9277bd2d0e0e4682313c185d7c324b722c86fccebcfb4d9dc8',index:'ebd5797d7b9c7e2ffe8ac9d4acb672de477d8bc5a9fa08e8b83c1e03439f9041'},mapped_base_graniteLight:{material:'graniteLight',count:1812,indexCount:2808,position:'171459dccd3fe0b2615d9abbcaaba946ee9ef32a0879fab4de9edf9b6db0a970',normal:'2e24af8e91a41e14854b387fc21e4463e6ce1dd8f25edf6c7fdc0c78981c79f5',uv:'7459a19c2fb2b7b40a01b39c4111dac88bebf739001d61fe0561cfa201f001ad',index:'0f0f9122e0ff230b490a2d1bf6e15292bc0356e645d9d09cd5688d860634e984'}} as const;
 const mapSpecs={color:{path:'textures/somoni_base_scan/rose_color.jpg',size:2048,bytes:2642369,sha:'9dbcd904d002c8709ca60b3e881810ac7c5911d3796b7b98d7b9bcb56c415b9d'},normal:{path:'textures/library_stair_granite03/high/normal.jpg',size:2048,bytes:1442670,sha:'53b2aa41b8aa171c9110d834b509ba4d9b34b2bfa182598fe2a4b11ff9b99120'},rough:{path:'textures/library_stair_granite03/high/rough.jpg',size:1024,bytes:102512,sha:'2da2669221055fbeba454588e7b7dea0747a9a4b2485c429d96c183da2cd1aaa'}} as const;
@@ -16,11 +17,11 @@ async function matches(p:Pair){
  return !!g.index&&g.index.count===s.indexCount&&await sha(Uint32Array.from(g.index.array))===s.index;
 }
 async function loadMap(base:string,role:Role,anisotropy:number){
- const s=mapSpecs[role],ac=new AbortController(),timer=setTimeout(()=>ac.abort(),12000);let bytes:ArrayBuffer;
- try{const r=await fetch(base+s.path,{signal:ac.signal});if(!r.ok)throw Error('map status '+r.status);bytes=await r.arrayBuffer();}finally{clearTimeout(timer);}
- if(bytes.byteLength!==s.bytes||await sha(bytes)!==s.sha)throw Error('map SHA/size mismatch '+role);
+ const s=mapSpecs[role],ac=new AbortController(),timer=setTimeout(()=>ac.abort(),12000),twin=await ktx2Twin(s.path,s.sha);let bytes=new ArrayBuffer(0);
+ try{if(!twin){const r=await fetch(base+s.path,{signal:ac.signal});if(!r.ok)throw Error('map status '+r.status);bytes=await r.arrayBuffer();}}finally{clearTimeout(timer);}
+ if(!twin&&(bytes.byteLength!==s.bytes||await sha(bytes)!==s.sha))throw Error('map SHA/size mismatch '+role);
  const url=URL.createObjectURL(new Blob([bytes],{type:'image/jpeg'}));let tex:T.Texture|null=null;
- try{tex=await new T.TextureLoader().loadAsync(url);const im=tex.image as {width:number,height:number};if(!im||im.width!==s.size||im.height!==s.size)throw Error('map dimensions '+role);tex.name='somoniBaseScan-'+role;tex.flipY=false;tex.wrapS=tex.wrapT=T.RepeatWrapping;tex.repeat.set(repeat,repeat);tex.colorSpace=role==='color'?T.SRGBColorSpace:T.NoColorSpace;tex.generateMipmaps=true;tex.minFilter=T.LinearMipmapLinearFilter;tex.magFilter=T.LinearFilter;tex.anisotropy=anisotropy;tex.needsUpdate=true;return tex;}catch(e){tex?.dispose();throw e;}finally{URL.revokeObjectURL(url);}
+ try{tex=twin??await new T.TextureLoader().loadAsync(url);const im=tex.image as {width:number,height:number};if(!im||im.width!==s.size||im.height!==s.size)throw Error('map dimensions '+role);tex.name='somoniBaseScan-'+role;tex.flipY=false;tex.wrapS=tex.wrapT=T.RepeatWrapping;tex.repeat.set(repeat,repeat);tex.colorSpace=role==='color'?T.SRGBColorSpace:T.NoColorSpace;tex.generateMipmaps=!twin;tex.minFilter=T.LinearMipmapLinearFilter;tex.magFilter=T.LinearFilter;tex.anisotropy=anisotropy;tex.needsUpdate=true;return tex;}catch(e){tex?.dispose();throw e;}finally{URL.revokeObjectURL(url);}
 }
 export class MonumentBaseScan{
  private targets:Pair[];private materials=new Map<T.Mesh,T.MeshStandardMaterial>();private textures:T.Texture[]=[];private requested=false;private enabled=false;private ready=false;private pending:Promise<boolean>|null=null;private reason:string;

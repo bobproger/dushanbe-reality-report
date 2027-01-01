@@ -1,6 +1,9 @@
 # DUSHANBE REALITY — Dusti DRIVE (Stage33 CONTROL / HYBRID v1)
 Playable Three.js / TypeScript reconstruction study of a 500 × 500 m section of central Dushanbe. This repository snapshot is the complete current verified web application's source and runtime assets, not an Android APK or Unity project. Geographic origin latitude 38.57393, longitude 68.78536; 1 unit = 1 m, X east, Y up, Z south. Core map unchanged from Stage31. App uses independently licensed GIS data and authored building geometry, **not** original 2GIS mesh/vector exports or a survey-grade copy.
 
+## Stage 34
+Realistic trees, hedges and lawn, ready-made traffic lights, weathered PBR ground, GPU-compressed textures and far LODs: see [STAGE34_REALISM.md](STAGE34_REALISM.md) for flags, measurements and limits.
+
 ## Run
 Node.js 20.19+ or 22.12+ recommended (Vite 7).
 ```sh

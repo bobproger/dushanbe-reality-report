@@ -1,6 +1,7 @@
 // One photo-informed material-only sidewalk patch, OSM 592240471.
 // No reference-photo pixels, road or terrain edits; fail closed with original mesh.
 import * as T from 'three';
+import {ktx2Twin} from './ktx2Textures';
 type P=[number,number]; type Tri=P[];
 type Replacement={sourceTriangleIndex:number,originalXZ:Tri,paversTriangles:Tri[],unchangedTriangles:Tri[],areaM2:number};
 type TexKind='color'|'normal'|'rough'|'ao';
@@ -92,11 +93,11 @@ async function maps(base:string,c:Candidate,dim:1024|2048,aniso:number){
  const result={} as Record<TexKind,T.Texture>,dir=dim===1024?'rudaki_east_ashlar_1k':'rudaki_east_ashlar_2k';let bytes=0;
  try{for(const key of ['color','normal','rough','ao'] as TexKind[]){
   const file=row.files[key];if(file?.file!==key+'.jpg')throw Error('unexpected map name');
-  const b=await checkedBytes(base+'textures/'+dir+'/'+file.file,file.size,file.sha256);bytes+=b.byteLength;
+  const twin=await ktx2Twin('textures/'+dir+'/'+file.file,file.sha256),b=twin?new ArrayBuffer(0):await checkedBytes(base+'textures/'+dir+'/'+file.file,file.size,file.sha256);bytes+=b.byteLength;
   const url=URL.createObjectURL(new Blob([b],{type:'image/jpeg'}));
-  try{const tex=await new T.TextureLoader().loadAsync(url);result[key]=tex;
-   if(tex.image.width!==dim||tex.image.height!==dim)throw Error('decoded image size mismatch');
-   tex.colorSpace=key==='color'?T.SRGBColorSpace:T.NoColorSpace;tex.wrapS=tex.wrapT=T.RepeatWrapping;tex.generateMipmaps=true;
+  try{const tex:T.Texture=twin??await new T.TextureLoader().loadAsync(url);result[key]=tex;
+   if((tex.image as any).width!==dim||(tex.image as any).height!==dim)throw Error('decoded image size mismatch');
+   tex.colorSpace=key==='color'?T.SRGBColorSpace:T.NoColorSpace;tex.wrapS=tex.wrapT=T.RepeatWrapping;tex.generateMipmaps=!twin;
    tex.minFilter=T.LinearMipmapLinearFilter;tex.magFilter=T.LinearFilter;tex.anisotropy=aniso;
   }finally{URL.revokeObjectURL(url);}
  }

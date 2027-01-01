@@ -1,0 +1,4 @@
+import {NodeIO} from '@gltf-transform/core';import {ALL_EXTENSIONS} from '@gltf-transform/extensions';import {metalRough,dedup,prune,textureCompress} from '@gltf-transform/functions';import sharp from 'sharp';import fs from 'node:fs';
+const io=new NodeIO().registerExtensions(ALL_EXTENSIONS);fs.mkdirSync('mr',{recursive:true});
+await Promise.all(process.argv.slice(2).map(async id=>{try{const d=await io.read('glb/'+id+'.glb');const sg=d.getRoot().listExtensionsUsed().some(e=>/pbrSpecular/.test(e.extensionName));
+if(sg)await d.transform(metalRough());await d.transform(textureCompress({encoder:sharp,resize:[1024,1024]}),dedup(),prune());await io.write('mr/'+id+'.glb',d);console.log(id,sg,(fs.statSync('mr/'+id+'.glb').size/1e6).toFixed(1));}catch(e){console.log(id,'ERR',String(e).slice(0,150));}}));

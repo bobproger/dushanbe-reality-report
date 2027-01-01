@@ -1,5 +1,6 @@
 import {MonumentBaseScan} from './monumentBaseScan';
 import * as T from 'three';
+import {ktx2Twin} from './ktx2Textures';
 // Strict GLTF parser mesh/material associations and exact source JSON names.
 // No spatial guesses or material-name regex across the scene.
 type Pair={mesh:T.Mesh,original:T.MeshStandardMaterial,detail:T.MeshStandardMaterial,meshName:string,materialName:string};
@@ -36,7 +37,7 @@ export class MonumentStone {
   if(candidates.length!==8){console.warn('Somoni exterior detail not installed: wrong original stone subset',candidates.map(c=>[c.meshName,c.materialName]));return;}
   const loader=new T.TextureLoader();
   try{
-   const [granite,marble]=await Promise.all(['granite','marble'].map(n=>loader.loadAsync(base+'textures/somoni_exterior_stone/'+n+'.png')));
+   const [granite,marble]=await Promise.all(['granite','marble'].map(async n=>(await ktx2Twin('textures/somoni_exterior_stone/'+n+'.png'))??await loader.loadAsync(base+'textures/somoni_exterior_stone/'+n+'.png') as T.Texture));
    for(const tex of [granite,marble]){tex.wrapS=tex.wrapT=T.RepeatWrapping;tex.colorSpace=T.NoColorSpace;tex.anisotropy=aniso;}
    this.detailTextures=[granite,marble];
    for(const c of candidates){

@@ -2,6 +2,7 @@
  * Actual Poly Haven CC0 Asphalt07, not site survey. Nonintrusive, fail closed.
  */
 import * as T from 'three';
+import {ktx2Twin} from './ktx2Textures';
 const PREPARED_HASHES={
   "low": {
     "color": "0808eec6a24e2111cc63a096637e194bcad0bd36a4127e7acd4276a6365215ec",
@@ -42,16 +43,19 @@ export async function prepareRoadScanStage20(base:string,renderer:T.WebGLRendere
   for(const kind of kinds){
    const spec:Spec=variant.maps?.[kind],size=mode==='high'&&kind!=='rough'?2048:1024;
    if(!spec||spec.sha256!==expected[kind]||spec.width!==size||spec.height!==size||!/^[-_.a-zA-Z0-9]+$/.test(spec.file)||spec.bytes<1||spec.bytes>10000000||spec.colorSpace!==(kind==='color'?'SRGB':'NoColorSpace'))throw Error('invalid variant metadata '+kind);
+   const twin=await ktx2Twin('textures/stage20_asphalt07/'+spec.file,spec.sha256);let t:T.Texture,hash=spec.sha256,blob={size:0};
+   if(twin)t=twin;else{
    const response=await fetch(folder+spec.file,{signal:controller.signal});if(!response.ok)throw Error('local scan texture unavailable '+kind);
-   const blob=await response.blob();if(blob.size!==spec.bytes)throw Error('byte size changed '+kind);
-   const hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',await blob.arrayBuffer()))).map(v=>v.toString(16).padStart(2,'0')).join('');
+   const source=await response.blob();blob=source;if(source.size!==spec.bytes)throw Error('byte size changed '+kind);
+   hash=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',await source.arrayBuffer()))).map(v=>v.toString(16).padStart(2,'0')).join('');
    if(hash!==expected[kind])throw Error('texture digest changed '+kind);
-   const url=URL.createObjectURL(blob);let t:T.Texture;
+   const url=URL.createObjectURL(source);
    const decode=loader.loadAsync(url);let onAbort:()=>void=()=>{};
    const canceled=new Promise<never>((_,reject)=>{onAbort=()=>reject(Error('local scan timeout'));if(controller.signal.aborted)onAbort();else controller.signal.addEventListener('abort',onAbort,{once:true});});
    try{t=await Promise.race([decode,canceled]);}catch(e){decode.then(late=>late.dispose(),()=>{});throw e;}finally{controller.signal.removeEventListener('abort',onAbort);URL.revokeObjectURL(url);}
+   }
    const img=t.image as {width:number,height:number}|undefined;if(img?.width!==size||img?.height!==size){t.dispose();throw Error('decoded dimensions changed '+kind);}
-   t.name='stage20-asphalt07-'+mode+'-'+kind;t.colorSpace=kind==='color'?T.SRGBColorSpace:T.NoColorSpace;t.wrapS=t.wrapT=T.RepeatWrapping;t.repeat.set(SCAN_REPEAT,SCAN_REPEAT);t.magFilter=T.LinearFilter;t.minFilter=T.LinearMipmapLinearFilter;t.generateMipmaps=true;t.anisotropy=Math.min(ultra?16:high?8:2,renderer.capabilities.getMaxAnisotropy());maps.set(kind,t);
+   t.name='stage20-asphalt07-'+mode+'-'+kind;t.colorSpace=kind==='color'?T.SRGBColorSpace:T.NoColorSpace;t.wrapS=t.wrapT=T.RepeatWrapping;t.repeat.set(SCAN_REPEAT,SCAN_REPEAT);t.magFilter=T.LinearFilter;t.minFilter=T.LinearMipmapLinearFilter;t.generateMipmaps=!twin;t.anisotropy=Math.min(ultra?16:high?8:2,renderer.capabilities.getMaxAnisotropy());maps.set(kind,t);
    audit.bytes+=blob.size;report[kind]={width:size,height:size,hash,colorSpace:t.colorSpace,anisotropy:t.anisotropy,repeat:t.repeat.toArray()};
   }
   let estimated=0;for(const t of maps.values()){let n=(t.image as {width:number}).width;while(true){estimated+=n*n*4;if(n===1)break;n=Math.max(1,n/2);}}

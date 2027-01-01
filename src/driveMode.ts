@@ -1,3 +1,5 @@
+import {withTwins} from './ktx2Textures';
+import {CarLod} from './carLod';
 import * as T from 'three';
 import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 import {MeshoptDecoder} from 'three/addons/libs/meshopt_decoder.module.js';
@@ -28,13 +30,15 @@ export class DriveMode{
   this.car.name='drive-user-minibus';this.actor.name='drive-user-animated-character';this.actor.visible=false;o.scene.add(this.car,this.actor);o.controls.enabled=false;
   o.camera.near=.12;o.camera.updateProjectionMatrix();this.buildUI();this.bind();
  }
+ private carLod:CarLod|null=null;
  async load(){
-  const loader=new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
-  const [car,a]=await Promise.all([loader.loadAsync(this.o.base+'gameplay/minibus.glb'),loader.loadAsync(this.o.base+'gameplay/Tripo_UnityReady_animated.glb')]);
+  const loader=(url:string)=>withTwins(new GLTFLoader().setMeshoptDecoder(MeshoptDecoder),url).loadAsync(url);
+  const [car,a]=await Promise.all([loader(this.o.base+'gameplay/minibus.glb'),loader(this.o.base+'gameplay/Tripo_UnityReady_animated.glb')]);
+  const carQuery=new URLSearchParams(location.search);
   const bb=new T.Box3().setFromObject(car.scene),sz=bb.getSize(new T.Vector3()),scale=6.5/sz.x;
   this.halfLength=sz.x*scale*.5+.04;this.halfWidth=sz.z*scale*.5+.04;this.wheelbase=.6528*scale;this.wheelsRadius=.0505*scale;
   const center=bb.getCenter(new T.Vector3());car.scene.scale.setScalar(scale);car.scene.position.set(-center.x*scale,-bb.min.y*scale,-center.z*scale);
-  this.cabEye.set((.22-center.x)*scale,(.055-bb.min.y)*scale,(-.055-center.z)*scale);this.car.add(car.scene);
+  this.cabEye.set((.22-center.x)*scale,(.055-bb.min.y)*scale,(-.055-center.z)*scale);this.car.add(car.scene);if(!/^(high|ultra)$/.test(carQuery.get('quality')||'')&&carQuery.get('carLod')!=='0')this.carLod=await CarLod.load(this.o.base,car,this.car);
   for(const n of ['Wheel_FL_SteerPivot','Wheel_FR_SteerPivot']){const p=car.scene.getObjectByName(n);if(!p)throw Error('Missing front steering pivot '+n);this.steering.push(p);}
   for(const n of ['Wheel_FL_Roll','Wheel_FR_Roll','Wheel_RL_Roll','Wheel_RR_Roll']){const p=car.scene.getObjectByName(n);if(!p)throw Error('Missing wheel '+n);this.rolling.push(p);}
   car.scene.traverse(x=>{if(x instanceof T.Mesh){x.castShadow=true;x.receiveShadow=true;}});
@@ -172,7 +176,7 @@ export class DriveMode{
   }else this.movement(dt);
   if(this.audioEnabled&&this.engine){this.engine.volume=this.mode==='drive'?.25+.25*Math.min(1,Math.abs(this.state.speed)/13.3):.12;this.engine.playbackRate=.85+.5*Math.min(1,Math.abs(this.state.speed)/13.3);if(this.roadAudio)this.roadAudio.volume=this.mode==='drive'?Math.min(.44,Math.abs(this.state.speed)/13.3*.44):0;if(this.ambience)this.ambience.volume=this.mode==='drive'?.22:.4;const gas=this.mode==='drive'&&(this.pressed('gas')||this.pressed('forward')||this.joy.y>.3);if(gas&&!this.prevGas&&performance.now()-this.lastRev>4200&&this.rev){this.lastRev=performance.now();this.rev.currentTime=0;this.rev.play().catch(()=>{});}this.prevGas=gas;}
   this.follow(dt);this.updateHUD();this.idleRenderElapsed+=dt;const changed=Math.abs(this.state.x-oldX)+Math.abs(this.state.z-oldZ)+Math.abs(this.state.heading-oldH)+Math.abs(this.state.steer-oldSteer)>1e-7;
-  const active=this.mode==='walk'&&this.speed>.025||changed||this.o.camera.position.distanceToSquared(this.posCache)>1e-7||1-Math.abs(this.o.camera.quaternion.dot(this.rotCache))>1e-8;const idlePose=this.mode==='walk'&&this.idleRenderElapsed>=.05;if(active||idlePose)this.idleRenderElapsed=0;return active||idlePose;
+  this.carLod?.update(this.o.camera);const active=this.mode==='walk'&&this.speed>.025||changed||this.o.camera.position.distanceToSquared(this.posCache)>1e-7||1-Math.abs(this.o.camera.quaternion.dot(this.rotCache))>1e-8;const idlePose=this.mode==='walk'&&this.idleRenderElapsed>=.05;if(active||idlePose)this.idleRenderElapsed=0;return active||idlePose;
  }
  private updateHUD(){
   if(this.msg&&performance.now()>this.msgUntil)this.msg='';const drive=this.mode==='drive',door=this.doorPoint(),near=Math.hypot(this.foot.x-door.x,this.foot.z-door.z)<=2.15;
@@ -182,5 +186,5 @@ export class DriveMode{
   const disabled=!this.ready||(!drive&&!near);if(this.enterButton.disabled!==disabled)this.enterButton.disabled=disabled;for(const b of this.hud.querySelectorAll<HTMLButtonElement>('[data-mode]')){const h=b.dataset.mode!==this.mode;if(b.hidden!==h)b.hidden=h;}
   const label=this.hud.querySelector('#driveJoyLabel'),labelText=drive?'Руль / газ':'Движение';if(label&&label.textContent!==labelText)label.textContent=labelText;
  }
- get info(){const c=this.doorPoint();return{ready:this.ready,characterReady:this.actorReady,mode:this.mode,camera:this.inside?'driver-study':'orbit',cameraYaw:this.cameraYaw,cameraPitch:this.cameraPitch,actualOrbitYaw:this.renderYaw,actualOrbitPitch:this.renderPitch,orbitDistance:this.camDistance,cabYaw:this.cabYaw,cabPitch:this.cabPitch,cameraClearance:this.lastCameraClearance,position:[this.state.x,this.car.position.y,this.state.z],speed:this.state.speed,heading:this.state.heading,steer:this.state.steer,roll:this.yaw,roadFit:this.mask.fits(this.state.x,this.state.z,this.state.heading,this.halfLength,this.halfWidth),actor:this.actor.position.toArray(),actorHeading:this.actorHeading,actorSpeed:this.speed,doorDistance:Math.hypot(this.foot.x-c.x,this.foot.z-c.z),animation:this.action,animationTimeScale:this.actions.get(this.action)?.timeScale,clips:[...this.actions.keys()],audioEnabled:this.audioEnabled,recordings:this.audioManifest.map(a=>a.kind),wheels:this.rolling.length,steering:this.steering.length,vehicleLengthM:6.5,joystick:{...this.joy},pointerRoles:[...this.pointers.values()].map(p=>p.role),inputStats:{...this.inputStats},collision:'mapped footprints/water/tree-root approximate radii + car rectangle; no rigid-body physics; camera horizontal ray guard',limitation:'kinematic road footprint, no traffic/collision physics, fused exterior doors, modeled cabin not interactive'};}
+ get info(){const c=this.doorPoint();return{carLod:this.carLod?.info??null,ready:this.ready,characterReady:this.actorReady,mode:this.mode,camera:this.inside?'driver-study':'orbit',cameraYaw:this.cameraYaw,cameraPitch:this.cameraPitch,actualOrbitYaw:this.renderYaw,actualOrbitPitch:this.renderPitch,orbitDistance:this.camDistance,cabYaw:this.cabYaw,cabPitch:this.cabPitch,cameraClearance:this.lastCameraClearance,position:[this.state.x,this.car.position.y,this.state.z],speed:this.state.speed,heading:this.state.heading,steer:this.state.steer,roll:this.yaw,roadFit:this.mask.fits(this.state.x,this.state.z,this.state.heading,this.halfLength,this.halfWidth),actor:this.actor.position.toArray(),actorHeading:this.actorHeading,actorSpeed:this.speed,doorDistance:Math.hypot(this.foot.x-c.x,this.foot.z-c.z),animation:this.action,animationTimeScale:this.actions.get(this.action)?.timeScale,clips:[...this.actions.keys()],audioEnabled:this.audioEnabled,recordings:this.audioManifest.map(a=>a.kind),wheels:this.rolling.length,steering:this.steering.length,vehicleLengthM:6.5,joystick:{...this.joy},pointerRoles:[...this.pointers.values()].map(p=>p.role),inputStats:{...this.inputStats},collision:'mapped footprints/water/tree-root approximate radii + car rectangle; no rigid-body physics; camera horizontal ray guard',limitation:'kinematic road footprint, no traffic/collision physics, fused exterior doors, modeled cabin not interactive'};}
 }

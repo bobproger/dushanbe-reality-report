@@ -1,0 +1,29 @@
+{
+ "schema": "dusti-car-lod-v1",
+ "method": "meshoptimizer simplifyWithAttributes, absolute error, index-only over the untouched user model",
+ "sourceBytes": 16222980,
+ "sourceSha256": "dd34d996bbddcac7e85a07705d7f651c093cc812e59f15d16b0032f4a206d841",
+ "sha256": "017b144f799e660c15170cd4a666b8ded0dacaa2e8af6c1fe3a425c72ea1b1d7",
+ "bytes": 2156316,
+ "errorsM": [
+  0.002,
+  0.004
+ ],
+ "primitives": [
+  {
+   "mesh": 0,
+   "primitive": 0,
+   "original": 459024,
+   "tiers": [
+    {
+     "offset": 0,
+     "count": 301932
+    },
+    {
+     "offset": 1207728,
+     "count": 237147
+    }
+   ]
+  }
+ ]
+}

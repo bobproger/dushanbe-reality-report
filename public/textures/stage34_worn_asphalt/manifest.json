@@ -1,0 +1,14 @@
+{
+ "id": "stage34_worn_asphalt",
+ "source": "Poly Haven, Asphalt 02 (asphalt_02), 1K diffuse",
+ "url": "https://polyhaven.com/a/asphalt_02",
+ "license": "CC0 1.0",
+ "obtained_from": "https://huggingface.co/datasets/hanshuo123i/polyhaven-textures-1k (CC0 mirror)",
+ "files": {
+  "color.jpg": {
+   "sha256": "1aa5ce99f58a625c71d48cfc3e68b65ca85ccb00f39e045c0a928608a0ea25ed",
+   "bytes": 731707
+  }
+ },
+ "use": "worn / cracked layer blended over the stage20 asphalt scan; placement is procedural, not a road-condition survey"
+}

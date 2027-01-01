@@ -4,6 +4,7 @@
  * Full and authored-distance objects share one original material; restoration
  * returns exact original texture references and scalar values. */
 import * as T from 'three';
+import {ktx2Twin} from './ktx2Textures';
 const expected={position:'dbbbed318198eeb17a292bd1ad63f250537aa3862ad25235179e1e664e5342f2',normal:'a60612397e0c45897b62cb788b34e1091a8a9275c4967a08b9d052ca774fca59',uv:'9b8fc94b682d73580de0b65b1218ae7bd61c5eb4a217a6f1dede5de0ef2f9ef5',index:'e373b5ebcb41aa2a60be50031d70322dad841d8d808dbd7f378d75169f59fc24'};
 const maps={
  low:{color:[1024,440325,'98ba92057017750daa4038db0311dd842cdd9e91353612d0af1a989fa62c0361'],normal:[1024,317729,'7ac0fcab631dd46b38f2fb44adc7aae122538432690d576ea1d6053fd7b76077'],rough:[512,17374,'45416f7cb2652017b9844f4de2772461fb7df92740e2231d169f084e4942ee8b']},
@@ -53,13 +54,16 @@ export class LibraryStairPBR{
   try{
    for(const role of roles){
     const [size,byteCount,sha]=maps[this.profile][role],url=this.base+'textures/library_stair_granite03/'+this.profile+'/'+role+'.jpg';
+    const twin=await ktx2Twin('textures/library_stair_granite03/'+this.profile+'/'+role+'.jpg',sha);
+    const setup=(tex:T.Texture)=>{tex.name='libraryGranite03-'+role;tex.wrapS=tex.wrapT=T.RepeatWrapping;tex.repeat.set(ratio,ratio);tex.flipY=false;tex.colorSpace=role==='color'?T.SRGBColorSpace:T.NoColorSpace;tex.generateMipmaps=!twin;tex.minFilter=T.LinearMipmapLinearFilter;tex.magFilter=T.LinearFilter;tex.anisotropy=this.aniso;tex.needsUpdate=true;out[role]=tex;};
+    if(twin){setup(twin);continue;}
     const abort=new AbortController(),timer=setTimeout(()=>abort.abort(),12000);
     let bytes:ArrayBuffer;
     try{const response=await fetch(url,{signal:abort.signal});if(!response.ok)throw Error('map status '+response.status);bytes=await response.arrayBuffer();}finally{clearTimeout(timer);}
     if(bytes.byteLength!==byteCount||await digest(bytes)!==sha)throw Error('map checksum mismatch '+role);
     const image=await decode(bytes);
     if(image.width!==size||image.height!==size){if('close' in image)image.close();throw Error('map dimensions mismatch '+role);}
-    const tex=new T.Texture(image);tex.name='libraryGranite03-'+role;tex.wrapS=tex.wrapT=T.RepeatWrapping;tex.repeat.set(ratio,ratio);tex.flipY=false;tex.colorSpace=role==='color'?T.SRGBColorSpace:T.NoColorSpace;tex.generateMipmaps=true;tex.minFilter=T.LinearMipmapLinearFilter;tex.magFilter=T.LinearFilter;tex.anisotropy=this.aniso;tex.needsUpdate=true;out[role]=tex;
+    setup(new T.Texture(image));
    }
    return out as Bundle;
   }catch(e){for(const t of Object.values(out))if(t)disposeTexture(t);this.reason='map load failed: '+String(e);return null;}

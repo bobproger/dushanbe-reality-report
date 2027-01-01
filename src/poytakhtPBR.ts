@@ -3,6 +3,7 @@
  * Granite Tile 03 CC0 adapted for the dark polished finish, not a scan of this building.
  * Exact existing GLB geometry, placement, UVs, indices and material object unchanged. */
 import * as T from 'three';
+import {ktx2Twin} from './ktx2Textures';
 const ROOT='textures/poytakht_polished/',NODE='rudaki_55_1_poytakht_blackstone',MAT='blackstone';
 const EXPECTED_ATTRS={position:{count:40998,sha:'15e05febc9a02c21783beced3acdf3d3162d16961714d9dd534d883e0d0b3f43'},normal:{count:40998,sha:'2e4d65d0df0b1f143697f8c4fad60bd5d213c69023530d65b4170ae4c9ae890c'},uv:{count:40998,sha:'431c084a8c1b353f4efaa02ed5327e1c6af68e083c942cb1c8ac9239a4346277'}};
 const INDEX='fd16a01e78883da4912b95dbf56548ae97686217f9cffeeeb96c49e936d3fbd1';
@@ -17,13 +18,14 @@ async function sha(data:ArrayBuffer|ArrayBufferView){const a=data instanceof Arr
 async function loadMap(meta:MapMeta,kind:Kind,variant:Variant,base:string,aniso:number){
  const res=variant==='low'?1024:2048;
  if(meta.file!==kind+'_'+variant+'.jpg'||meta.sha256!==MAPS[variant][kind]||meta.width!==res||meta.height!==res||meta.colorSpace!==(kind==='base'?'sRGB':'linear data')||!Number.isInteger(meta.bytes)||meta.bytes<1024)throw Error('map metadata mismatch '+kind);
- const bytes=await fetch(base+ROOT+meta.file).then(r=>{if(!r.ok)throw Error('map unavailable '+kind);return r.arrayBuffer();});
- if(bytes.byteLength!==meta.bytes||await sha(bytes)!==meta.sha256)throw Error('map SHA mismatch '+kind);
+ const twin=await ktx2Twin(ROOT+meta.file,meta.sha256);
+ const bytes=twin?new ArrayBuffer(0):await fetch(base+ROOT+meta.file).then(r=>{if(!r.ok)throw Error('map unavailable '+kind);return r.arrayBuffer();});
+ if(!twin&&(bytes.byteLength!==meta.bytes||await sha(bytes)!==meta.sha256))throw Error('map SHA mismatch '+kind);
  const url=URL.createObjectURL(new Blob([bytes],{type:'image/jpeg'}));let t:T.Texture|undefined;
  try{
-  t=await new T.TextureLoader().loadAsync(url);
+  t=twin??await new T.TextureLoader().loadAsync(url);
   if((t.image as HTMLImageElement).width!==res||(t.image as HTMLImageElement).height!==res)throw Error('map decoded dimensions mismatch '+kind);
-  t.name='Poytakht-Granite03-'+kind+'-'+variant;t.colorSpace=kind==='base'?T.SRGBColorSpace:T.NoColorSpace;t.flipY=false;t.wrapS=T.RepeatWrapping;t.wrapT=T.RepeatWrapping;t.repeat.setScalar(REPEAT);t.center.set(.5,.5);t.rotation=ROTATION;t.magFilter=T.LinearFilter;t.minFilter=T.LinearMipmapLinearFilter;t.generateMipmaps=true;t.anisotropy=aniso;t.needsUpdate=true;
+  t.name='Poytakht-Granite03-'+kind+'-'+variant;t.colorSpace=kind==='base'?T.SRGBColorSpace:T.NoColorSpace;t.flipY=false;t.wrapS=T.RepeatWrapping;t.wrapT=T.RepeatWrapping;t.repeat.setScalar(REPEAT);t.center.set(.5,.5);t.rotation=ROTATION;t.magFilter=T.LinearFilter;t.minFilter=T.LinearMipmapLinearFilter;t.generateMipmaps=!twin;t.anisotropy=aniso;t.needsUpdate=true;
   return t;
  }catch(e){t?.dispose();throw e;}finally{URL.revokeObjectURL(url);}
 }

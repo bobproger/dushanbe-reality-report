@@ -1,0 +1,2 @@
+import {NodeIO} from '@gltf-transform/core';import {ALL_EXTENSIONS} from '@gltf-transform/extensions';import fs from 'node:fs';
+const io=new NodeIO().registerExtensions(ALL_EXTENSIONS);for(const id of process.argv.slice(2)){const d=await io.read('mr/'+id+'.glb');d.getRoot().listTextures().forEach((t,i)=>{const n='tex/'+id.slice(0,4)+'_'+i+'.'+t.getMimeType().split('/')[1];fs.writeFileSync(n,t.getImage());console.log(n,t.getName(),t.getSize());});}
