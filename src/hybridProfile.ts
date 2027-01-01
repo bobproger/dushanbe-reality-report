@@ -2,7 +2,8 @@
  * to root coordinates, mesh data, user vehicle, or near landmark geometry.
  * Protected near geometry + bounded error gate for authored index tiers. */
 export const HYBRID_POLICY=Object.freeze({
- maxPixelRatio:1.25, minRasterFactor:.55,targetFps:30,maxAnisotropy:8,
+ /** Stage35: canvas size per CSS pixel; the scene itself starts at maxPixelRatio and moves between minRasterFactor and this */
+ outputPixelRatio:2,maxPixelRatio:1.25, minRasterFactor:.55,targetFps:30,maxAnisotropy:8,
  normalShadow:'verified frozenSun ground atlas; no dynamic shadow pass',
  nearVegetationM:42,cellMeters:32,modelChunkM:9,staticChunkM:18,
  maxProjectedErrorPX:2.0, hysteresisM:9,

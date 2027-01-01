@@ -30,15 +30,15 @@ export class DriveMode{
   this.car.name='drive-user-minibus';this.actor.name='drive-user-animated-character';this.actor.visible=false;o.scene.add(this.car,this.actor);o.controls.enabled=false;
   o.camera.near=.12;o.camera.updateProjectionMatrix();this.buildUI();this.bind();
  }
- private carLod:CarLod|null=null;
+ carLod:CarLod|null=null;
  async load(){
   const loader=(url:string)=>withTwins(new GLTFLoader().setMeshoptDecoder(MeshoptDecoder),url).loadAsync(url);
   const [car,a]=await Promise.all([loader(this.o.base+'gameplay/minibus.glb'),loader(this.o.base+'gameplay/Tripo_UnityReady_animated.glb')]);
-  const carQuery=new URLSearchParams(location.search);
+  const carQuery=new URLSearchParams((globalThis as any).DUSTI_QUERY??location.search);
   const bb=new T.Box3().setFromObject(car.scene),sz=bb.getSize(new T.Vector3()),scale=6.5/sz.x;
   this.halfLength=sz.x*scale*.5+.04;this.halfWidth=sz.z*scale*.5+.04;this.wheelbase=.6528*scale;this.wheelsRadius=.0505*scale;
   const center=bb.getCenter(new T.Vector3());car.scene.scale.setScalar(scale);car.scene.position.set(-center.x*scale,-bb.min.y*scale,-center.z*scale);
-  this.cabEye.set((.22-center.x)*scale,(.055-bb.min.y)*scale,(-.055-center.z)*scale);this.car.add(car.scene);if(!/^(high|ultra)$/.test(carQuery.get('quality')||'')&&carQuery.get('carLod')!=='0')this.carLod=await CarLod.load(this.o.base,car,this.car);
+  this.cabEye.set((.22-center.x)*scale,(.055-bb.min.y)*scale,(-.055-center.z)*scale);this.car.add(car.scene);if(!/^(high|ultra)$/.test(carQuery.get('quality')||'')&&carQuery.get('carLod')!=='0')this.carLod=await CarLod.load(this.o.base,car,this.car,carQuery.get('clusters')!=='0'&&carQuery.get('carClusters')!=='0');
   for(const n of ['Wheel_FL_SteerPivot','Wheel_FR_SteerPivot']){const p=car.scene.getObjectByName(n);if(!p)throw Error('Missing front steering pivot '+n);this.steering.push(p);}
   for(const n of ['Wheel_FL_Roll','Wheel_FR_Roll','Wheel_RL_Roll','Wheel_RR_Roll']){const p=car.scene.getObjectByName(n);if(!p)throw Error('Missing wheel '+n);this.rolling.push(p);}
   car.scene.traverse(x=>{if(x instanceof T.Mesh){x.castShadow=true;x.receiveShadow=true;}});
@@ -82,7 +82,7 @@ export class DriveMode{
   this.hud.append(actions);
   const tools=document.createElement('div');tools.className='driveTools';this.enterButton.textContent='Сесть';this.enterButton.dataset.action='enter';this.enterButton.onclick=()=>this.toggleActor();tools.append(this.enterButton);
   for(const [text,fn] of [['Звук',()=>this.toggleAudio()],['Камера',()=>this.toggleCamera()],['Сброс',()=>this.reset('walk')],['FPS',()=>window.dispatchEvent(new Event('dusti-perf-toggle'))]] as [string,()=>void][]) {const b=document.createElement('button');b.textContent=text;b.onclick=fn;tools.append(b);}
-  const profile=document.createElement('select');profile.setAttribute('aria-label','Графика');const q=new URLSearchParams(location.search),mobile=matchMedia('(pointer: coarse)').matches&&navigator.maxTouchPoints>0;
+  const profile=document.createElement('select');profile.setAttribute('aria-label','Графика');const q=new URLSearchParams((globalThis as any).DUSTI_QUERY??location.search),mobile=matchMedia('(pointer: coarse)').matches&&navigator.maxTouchPoints>0;
   const current=q.get('quality')==='hybrid2k'?'hybrid2k':q.get('quality')==='hybrid'?'hybrid':q.get('quality')==='ultra'?'ultra':q.get('quality')==='high'?'high':q.get('perfCull')==='1'?'fast':q.get('quality')==='low'||mobile?'low':'high';
   for(const [v,l] of [['low','LOW'],['fast','FAST'],['hybrid','HYBRID'],['hybrid2k','HYBRID+'],['high','HIGH'],['ultra','ULTRA']]){const op=document.createElement('option');op.value=v;op.textContent=l;profile.append(op);}profile.value=current;
   profile.onchange=()=>{const u=new URL(location.href);u.searchParams.set('quality',profile.value==='fast'?'low':profile.value);u.searchParams.set('perfCull',profile.value==='fast'||profile.value==='hybrid'||profile.value==='hybrid2k'?'1':'0');location.assign(u.href);};tools.append(profile);this.hud.append(tools);document.body.append(this.hud);this.updateHUD();

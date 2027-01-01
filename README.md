@@ -4,6 +4,9 @@ Playable Three.js / TypeScript reconstruction study of a 500 × 500 m section of
 ## Stage 34
 Realistic trees, hedges and lawn, ready-made traffic lights, weathered PBR ground, GPU-compressed textures and far LODs: see [STAGE34_REALISM.md](STAGE34_REALISM.md) for flags, measurements and limits.
 
+## Stage 35
+Cluster LOD, software occlusion culling, dynamic resolution with an upscaler, 4x MSAA and an on-device benchmark (`?bench=1`): 45 % fewer triangles in the heaviest view. Flags, numbers and limits: [STAGE35_OPTIMIZATION.md](STAGE35_OPTIMIZATION.md).
+
 ## Run
 Node.js 20.19+ or 22.12+ recommended (Vite 7).
 ```sh

@@ -6,7 +6,7 @@
  *  - per-tree frustum + conservative occlusion test, nothing outside the view is submitted;
  *  - full mesh near the camera, reduced mesh at middle range, one lit impostor quad further away;
  *  - every tree of one species/LOD is a single instanced draw, all impostors together are ONE draw;
- *  - dithered cross-fade hides the LOD switch;
+ *  - a dithered cross-fade of .35 s hides the LOD switch (Stage 35: by time, so a standing camera never shows a half-dissolved tree);
  *  - instance buffers are re-uploaded only when the visible selection changes.
  */
 import * as T from 'three';
@@ -24,7 +24,7 @@ const SPECIES=['plane','urban','ash','poplar','cypress','spruce'] as const;type 
 const RANGE:Record<TreeTier,[number,number]>={low:[7,22],hybrid:[11,32],hybrid2k:[16,45],high:[28,75],ultra:[40,110]};
 /** Generated ash leaves are far brighter than the scanned species; brought to the same summer green. */
 const TONE:Partial<Record<Species,number>>={ash:.66};
-const FADE_STEPS=24;
+const FADE_STEPS=24,FADE_S=.35;
 
 /** Outer leaf cards first: inner ones then fail the early depth test instead of being shaded. */
 function outerFirst(g:T.BufferGeometry){const p=g.attributes.position as T.BufferAttribute,ix=g.index!.array,n=ix.length/3,key=new Float32Array(n);for(let i=0;i<n;i++){let m=0;for(let k=0;k<3;k++){const v=ix[3*i+k];m+=Math.hypot(p.getX(v),p.getZ(v));}key[i]=m;}
@@ -61,20 +61,20 @@ type Batch={leaf:T.InstancedMesh,bark:T.InstancedMesh,core:T.InstancedMesh|null,
 export class RealTrees{
  readonly group=new T.Group();readonly casterGroup=new T.Group();
  private trees:Tree[]=[];private batches:Batch[][]=[];private impostor!:T.InstancedMesh;private impA!:T.InstancedBufferAttribute;private impB!:T.InstancedBufferAttribute;
- private state:Int16Array;private next:Int16Array;private dist:Float32Array;private uTime={value:0};private shadowCasters:{leaf:T.InstancedMesh,bark:T.InstancedMesh,ids:number[],count:number}[]=[];
+ private state:Int16Array;private next:Int16Array;private dist:Float32Array;/** place on the axis full 0 .. reduced S .. impostor 2S; -1 = was not in view */private pos:Float32Array;private clock=0;/** a switch is running: keep rendering */fading=false;private uTime={value:0};private shadowCasters:{leaf:T.InstancedMesh,bark:T.InstancedMesh,ids:number[],count:number}[]=[];
  /** HIGH/ULTRA: alpha-to-coverage leaves, PBR trunks at every LOD and real cast shadows. All tiers share one foliage shader, so near trees match their impostors. */private readonly rich:boolean;
  private range:[number,number];private visibleCount=0;
  readonly metrics={trees:0,inView:0,full:0,reduced:0,impostors:0,culled:0,uploads:0,tier:'' as string,range:[0,0]};
- constructor(private assets:TreeAssets,spots:TreeSpot[],contextSpots:TreeSpot[],level:(x:number,z:number)=>number,readonly tier:TreeTier,private wind:boolean,private light:FoliageLight){this.rich=tier==='high'||tier==='ultra';
+ constructor(private assets:TreeAssets,spots:TreeSpot[],contextSpots:TreeSpot[],level:(x:number,z:number)=>number,readonly tier:TreeTier,private wind:boolean,private light:FoliageLight,private smooth=false){this.rich=tier==='high'||tier==='ultra';
   this.group.name='realistic-trees-stage34';this.casterGroup.name='realistic-tree-casters';this.range=RANGE[tier];this.metrics.tier=tier;this.metrics.range=this.range;
   const all=[...spots.map(s=>({s,context:false})),...contextSpots.map(s=>({s,context:true}))];
   for(const {s,context} of all){const species=speciesOf(s),m=assets.meta.species[species],yaw=Math.floor(hash(s.x,s.z,2)*64)/64*Math.PI*2,h=q12(s.h*(species==='poplar'?1.12:1)),sx=q12(T.MathUtils.clamp(s.r/(m.radius*h),.84,1.22)*(.96+.08*hash(s.x,s.z,3))),y=q12(level(s.x,s.z)+.05),c=Math.cos(yaw),n=Math.sin(yaw),k=h*sx;
    const matrix=new T.Matrix4().set(q12(c*k),0,q12(n*k),q12(s.x),0,h,0,y,q12(-n*k),0,q12(c*k),q12(s.z),0,0,0,1);const half=Math.max(.53,m.impostor.R*sx)*h*1.06;
    this.trees.push({species,si:SPECIES.indexOf(species),matrix,sphere:new T.Sphere(new T.Vector3(s.x,y+h*.5,s.z),half),x:s.x,y,z:s.z,h,sx,yaw,tint:(.9+.2*hash(s.x,s.z,4))*(TONE[species]??1),context});}
-  this.state=new Int16Array(this.trees.length).fill(-1);this.next=new Int16Array(this.trees.length);this.dist=new Float32Array(this.trees.length);this.metrics.trees=spots.length;
+  this.state=new Int16Array(this.trees.length).fill(-1);this.next=new Int16Array(this.trees.length);this.dist=new Float32Array(this.trees.length);this.pos=new Float32Array(this.trees.length).fill(-1);this.metrics.trees=spots.length;
   this.buildMeshes();this.buildImpostors();
  }
- private leafMaterial(s:Species,lod:number){const m=this.assets.meta.species[s],conifer=s==='spruce'||s==='cypress',map=this.assets.textures.get(s+'_leaf')!;return foliageMaterial({name:`tree-${s}-leaf-${lod}`,map,alphaTest:m.alphaTest,light:this.light,translucency:conifer?.34:.62,wind:this.wind?this.uTime:null,fade:true,coverage:this.rich});}
+ private leafMaterial(s:Species,lod:number){const m=this.assets.meta.species[s],conifer=s==='spruce'||s==='cypress',map=this.assets.textures.get(s+'_leaf')!;return foliageMaterial({name:`tree-${s}-leaf-${lod}`,map,alphaTest:m.alphaTest,light:this.light,translucency:conifer?.34:.62,wind:this.wind?this.uTime:null,fade:true,coverage:this.rich||this.smooth});}
  private barkMaterial(s:Species,lod:number){const t=this.assets.textures;if(!this.rich&&lod===1)return foliageMaterial({name:`tree-${s}-bark-1`,map:t.get(s+'_bark')!,alphaTest:0,light:this.light,translucency:0,fade:true,bark:true});const mat=new T.MeshStandardMaterial({map:t.get(s+'_bark')!,normalMap:lod===0?t.get(s+'_bark_n')??null:null,roughness:.94,metalness:0,envMapIntensity:.5});mat.name=`tree-${s}-bark-${lod}`;
   mat.onBeforeCompile=sh=>{sh.vertexShader='attribute float aFade;varying float vFade;\n'+sh.vertexShader.replace('#include <begin_vertex>','#include <begin_vertex>\n vFade=aFade;');
    // crown shade: the trunk darkens towards the canopy, grounded at the root
@@ -98,16 +98,19 @@ export class RealTrees{
   });}
  private buildImpostors(){const n=Math.max(1,this.trees.length),{columns,order,alphaTest}=this.assets.meta.impostor,g=new T.BufferGeometry();g.setAttribute('position',new T.BufferAttribute(new Float32Array([-1,0,0,1,0,0,-1,1,0,1,1,0]),3));g.setAttribute('normal',new T.BufferAttribute(new Float32Array([0,0,1,0,0,1,0,0,1,0,0,1]),3));g.setAttribute('uv',new T.BufferAttribute(new Float32Array([0,0,1,0,0,1,1,1]),2));g.setIndex([0,1,2,2,1,3]);
   this.impA=new T.InstancedBufferAttribute(new Float32Array(n*4),4).setUsage(T.DynamicDrawUsage);this.impB=new T.InstancedBufferAttribute(new Float32Array(n*4),4).setUsage(T.DynamicDrawUsage);g.setAttribute('aImpA',this.impA);g.setAttribute('aImpB',this.impB);
-  const mat=impostorMaterial({color:this.assets.textures.get('impostor_color')!,normal:this.assets.textures.get('impostor_normal')!,columns,rows:order.length*2,alphaTest,light:this.light,translucency:.5,shade:1,coverage:this.rich});
+  const mat=impostorMaterial({color:this.assets.textures.get('impostor_color')!,normal:this.assets.textures.get('impostor_normal')!,columns,rows:order.length*2,alphaTest,light:this.light,translucency:.5,shade:1,coverage:this.rich||this.smooth});
   this.impostor=new T.InstancedMesh(g,mat,n);this.impostor.instanceMatrix.setUsage(T.DynamicDrawUsage);this.impostor.name='real-tree-impostors';this.impostor.count=0;this.impostor.visible=false;this.impostor.frustumCulled=false;this.impostor.castShadow=this.impostor.receiveShadow=false;this.impostor.raycast=()=>{};this.group.add(this.impostor);}
  /** Packs only the trees that are really in view. frustum=null keeps everything (secondary cameras). */
  update(camera:T.Camera,frustum:T.Frustum|null,hidden:(s:T.Sphere)=>boolean,showContext:boolean,time:number){
-  this.uTime.value=time;const [l0,l1]=this.range,b0=l0*.16,b1=l1*.12,p=camera.position,S=FADE_STEPS;let changed=false,inView=0;
-  for(let i=0;i<this.trees.length;i++){const t=this.trees[i];let code=0;
+  this.uTime.value=time;const [l0,l1]=this.range,b0=l0*.16,b1=l1*.12,p=camera.position,S=FADE_STEPS,step=S*Math.min(.12,Math.max(0,time-this.clock))/FADE_S;let changed=false,inView=0;if(frustum){this.clock=time;this.fading=false;}
+  for(let i=0;i<this.trees.length;i++){const t=this.trees[i];let code=0,seen=false;
    if((!t.context||showContext)&&(!frustum||frustum.intersectsSphere(t.sphere)&&!hidden(t.sphere))){inView++;
     const dy=Math.max(0,Math.abs(p.y-(t.y+t.h*.5))-t.h*.5),d=Math.hypot(p.x-t.x,p.z-t.z,dy)*(12/Math.max(6,t.h));this.dist[i]=d;
     // code 1: full, 2..S: full->reduced, 101: reduced, 102..100+S: reduced->impostor, 201: impostor
-    if(!frustum)code=201;else if(d<l0-b0)code=1;else if(d<l0){code=1+Math.floor((d-(l0-b0))/b0*S);}else if(d<l1-b1)code=101;else if(d<l1)code=101+Math.floor((d-(l1-b1))/b1*S);else code=201;}
+    if(!frustum)code=201;else{seen=true;const was=this.pos[i],lod=was<0?-1:was<S*.5?0:was<S*1.5?1:2,a=l0-b0*(lod===0?.3:.7),b=l1-b1*(lod===2?.7:.3),goal=d<a?0:d<b?S:2*S;
+     // off-screen trees and still captures switch at once, visible ones dissolve
+     let v=goal;if(was>=0&&time>0&&was!==goal){v=was<goal?Math.min(goal,was+step):Math.max(goal,was-step);if(v!==goal)this.fading=true;}this.pos[i]=v;code=v<S?1+Math.floor(v):v<2*S?101+Math.floor(v-S):201;}}
+   if(frustum&&!seen)this.pos[i]=-1;
    this.next[i]=code;if(code!==this.state[i])changed=true;}
   this.metrics.inView=inView;this.metrics.culled=this.trees.length-inView;if(!changed)return;
   [this.state,this.next]=[this.next,this.state];this.metrics.uploads++;

@@ -6,6 +6,7 @@
  * Use LOW main camera only. Keep disabled unless an actual before/after pixel audit passes.
  */
 import * as T from 'three';
+import type {RasterOcclusion} from './rasterOcclusion';
 type P=[number,number];
 type SolidSpec={id:number;poly:P[];holes?:P[][];group:T.Group;wall:T.Mesh;roof:T.Mesh;yMin:number;yMax:number};
 type Plane={n:T.Vector3};
@@ -78,6 +79,8 @@ function visibleParents(o:T.Object3D){for(let a:T.Object3D|null=o;a;a=a.parent)i
 function boxCorners(b:T.Box3){const a=b.min,c=b.max,out:T.Vector3[]=[];for(let i=0;i<8;i++)out.push(new T.Vector3(i&1?c.x:a.x,i&2?c.y:a.y,i&4?c.z:a.z));return out;}
 function convexHull(points:P[]){const p=points.slice().sort((a,b)=>a[0]-b[0]||a[1]-b[1]);if(p.length<3)return[];const a:P[]=[],b:P[]=[];for(const v of p){while(a.length>=2&&cross(a.at(-2)!,a.at(-1)!,v)<=1e-12)a.pop();a.push(v);}for(const v of p.slice().reverse()){while(b.length>=2&&cross(b.at(-2)!,b.at(-1)!,v)<=1e-12)b.pop();b.push(v);}return [...a.slice(0,-1),...b.slice(0,-1)];}
 export class ConservativeOcclusion {
+ /** Stage35: software depth buffer with occluder fusion; when ready it replaces the single-solid analytic proof. */
+ raster:RasterOcclusion|null=null;
  enabled=false;chunks=false;private certs:Certificate[]=[];private active:Active[]=[];private targets:Target[]=[];private hidden:T.Group[]=[];
  private position=new T.Vector3();private right=new T.Vector3();private up=new T.Vector3();private forward=new T.Vector3();private start=0;
  metrics:Metrics={enabled:false,chunks:false,reason:'disabled (safe default)',certificates:0,active:0,tests:0,group:0,modelChunk:0,treeCell:0,ms:0,hiddenIds:[]};
@@ -98,7 +101,9 @@ export class ConservativeOcclusion {
  certificates(){return this.certs.map(c=>({id:c.id,area:c.area,outer:[c.outer.min.toArray(),c.outer.max.toArray()],inner:c.corners.map(p=>p.toArray())}));}
  begin(camera:T.Camera,allowed:boolean,reason='allowed'){
   this.restore();this.start=performance.now();this.active=[];this.smartExcludedTargets.clear();this.metrics={enabled:this.enabled&&allowed,chunks:this.chunks,reason:this.enabled?reason:'disabled (safe default)',certificates:this.certs.length,active:0,tests:0,group:0,modelChunk:0,treeCell:0,ms:0,hiddenIds:[],smart:this.smart,filteredOutside:0,filteredSmall:0,prepassMs:0};
+  if(this.raster)this.raster.ready=false;
   if(!this.enabled||!allowed||!(camera instanceof T.PerspectiveCamera))return;
+  if(this.raster?.enabled){camera.updateMatrixWorld(true);this.raster.begin(camera);if(this.raster.ready)return;}
   camera.updateMatrixWorld(true);this.position.setFromMatrixPosition(camera.matrixWorld);this.right.setFromMatrixColumn(camera.matrixWorld,0).normalize();this.up.setFromMatrixColumn(camera.matrixWorld,1).normalize();this.forward.setFromMatrixColumn(camera.matrixWorld,2).normalize().negate();
   // Optional smart mode only removes candidates from the existing proof.
   // It cannot create a new occluder or new hidden target. Ignore off-frustum
@@ -135,6 +140,7 @@ export class ConservativeOcclusion {
   }return false;
  }
  testSphere(s:T.Sphere,kind:'modelChunk'|'treeCell',skipId?:number){
+  if(this.raster?.ready){if(!this.chunks||!(s.radius>=0))return false;this.metrics.tests++;const c=s.center,hit=this.raster.sphere(c.x,c.y,c.z,s.radius);if(hit)this.metrics[kind]++;return hit;}
   if(!this.chunks||!this.metrics.enabled||!this.active.length||!Number.isFinite(s.radius)||s.radius<0)return false;
   this.metrics.tests++;const x=s.center.x-this.position.x,y=s.center.y-this.position.y,z=s.center.z-this.position.z,r=s.radius;
   const f=this.forward,near=f.x*x+f.y*y+f.z*z-r,margin=PLANE_MARGIN+.0015*near;
@@ -146,6 +152,6 @@ export class ConservativeOcclusion {
  testBox(b:T.Box3,skipId?:number){
   if(!this.metrics.enabled||!this.active.length||b.isEmpty())return false;const c=b.getCenter(new T.Vector3()),h=b.getSize(new T.Vector3()).multiplyScalar(.5);return this.test(c,n=>Math.abs(n.x)*h.x+Math.abs(n.y)*h.y+Math.abs(n.z)*h.z,'group',skipId);
  }
- hideGroups(){if(!this.metrics.enabled||!this.active.length)return;for(const e of this.targets){if(!visibleParents(e.group)||!e.group.matrixWorld.equals(e.matrix)||this.active.some(a=>a.certificate.group===e.group)||(this.smart&&this.smartExcludedTargets.has(e.group)))continue;if(this.testBox(e.bounds,e.id)){e.group.visible=false;this.hidden.push(e.group);this.metrics.hiddenIds.push(e.id);}}}
+ hideGroups(){if(this.raster?.ready){for(const e of this.targets){if(!visibleParents(e.group)||!e.group.matrixWorld.equals(e.matrix))continue;const{min:a,max:b}=e.bounds;if(this.raster.box(a.x,a.y,a.z,b.x,b.y,b.z)){e.group.visible=false;this.hidden.push(e.group);this.metrics.group++;this.metrics.hiddenIds.push(e.id);}}return;}if(!this.metrics.enabled||!this.active.length)return;for(const e of this.targets){if(!visibleParents(e.group)||!e.group.matrixWorld.equals(e.matrix)||this.active.some(a=>a.certificate.group===e.group)||(this.smart&&this.smartExcludedTargets.has(e.group)))continue;if(this.testBox(e.bounds,e.id)){e.group.visible=false;this.hidden.push(e.group);this.metrics.hiddenIds.push(e.id);}}}
  restore(){for(const g of this.hidden)g.visible=true;this.hidden=[];if(this.start){this.metrics.ms=Math.max(0,performance.now()-this.start);this.start=0;}}
 }

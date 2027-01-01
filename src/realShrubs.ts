@@ -23,9 +23,9 @@ const q12=(v:number)=>Math.round(v*4096)/4096;
 export class RealShrubs{
  readonly group=new T.Group();readonly casterGroup=new T.Group();readonly metrics={total:0,inView:0,near:0,far:0};
  private sets:{items:Item[],near:T.InstancedMesh,far:T.InstancedMesh,sig:string}[]=[];
- constructor(map:T.Texture,spots:ShrubSpot[],level:(x:number,z:number)=>number,private shadows:boolean,private range:number,light:FoliageLight){
+ constructor(map:T.Texture,spots:ShrubSpot[],level:(x:number,z:number)=>number,private shadows:boolean,private range:number,light:FoliageLight,smooth=false){
   this.group.name='realistic-hedges-stage34';this.metrics.total=spots.length;
-  const mat=foliageMaterial({name:'hedge-foliage',map,alphaTest:.42,light,translucency:.45,coverage:shadows});
+  const mat=foliageMaterial({name:'hedge-foliage',map,alphaTest:.42,light,translucency:.45,coverage:shadows||smooth});
   for(const hedge of [true,false]){const own=spots.filter(s=>s.hedge===hedge);if(!own.length)continue;const near=cluster(hedge?11:23,hedge?52:44,hedge?.34:.36,hedge?.62:.12),far=cluster(hedge?12:24,15,.58,hedge?.62:.12);
    const items=own.map((s,i)=>{const r=rngOf(Math.round(s.x*97+s.z*57)+i*7919+5);r();const h=hedge?1.18+r()*.16:s.r*(1.15+r()*.35),w=hedge?.98+r()*.16:s.r*(.95+r()*.2),d=hedge?.62+r()*.1:w,yaw=hedge?Math.floor(r()*2)*Math.PI:Math.floor(r()*32)/32*Math.PI*2,c=Math.cos(yaw),n=Math.sin(yaw),y=level(s.x,s.z)+.06;
     return{matrix:new T.Matrix4().set(q12(c*w),0,q12(n*d),q12(s.x),0,q12(h),0,q12(y),q12(-n*w),0,q12(c*d),q12(s.z),0,0,0,1),sphere:new T.Sphere(new T.Vector3(s.x,y+h*.5,s.z),Math.max(w,h)*1.5),x:s.x,y,z:s.z,tint:.86+.26*r()};});

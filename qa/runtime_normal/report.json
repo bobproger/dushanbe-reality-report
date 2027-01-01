@@ -1,0 +1,1478 @@
+{
+  "provenance": "Actual normal RAF browser, touch emulation, software WebGL2; not physical phone FPS",
+  "checks": [
+    {
+      "name": "normal entry walking hero",
+      "pass": true,
+      "details": {
+        "carLod": {
+          "tier": 0,
+          "bodyTriangles": 94630,
+          "wheelTriangles": 26394,
+          "clusters": true,
+          "cells": 277,
+          "visible": 203
+        },
+        "ready": true,
+        "characterReady": true,
+        "mode": "walk",
+        "camera": "orbit",
+        "cameraYaw": 0,
+        "cameraPitch": 0.28,
+        "actualOrbitYaw": 0,
+        "actualOrbitPitch": 0.28,
+        "orbitDistance": 4.4,
+        "cabYaw": 0,
+        "cabPitch": 0,
+        "cameraClearance": 1,
+        "position": [
+          -180,
+          -4.808999999999965,
+          -58.5
+        ],
+        "speed": 0,
+        "heading": 0,
+        "steer": 0,
+        "roll": 0,
+        "roadFit": true,
+        "actor": [
+          -178.65,
+          -4.781150004369755,
+          -60.11562472688682
+        ],
+        "actorHeading": 0,
+        "actorSpeed": 0,
+        "doorDistance": 0,
+        "animation": "Idle",
+        "animationTimeScale": 1,
+        "clips": [
+          "Idle",
+          "Walk",
+          "Run",
+          "SitDown",
+          "IdleSitting",
+          "StandUp"
+        ],
+        "audioEnabled": false,
+        "recordings": [
+          "engine",
+          "rev",
+          "road",
+          "ambient",
+          "footstep",
+          "footstep",
+          "footstep"
+        ],
+        "wheels": 4,
+        "steering": 2,
+        "vehicleLengthM": 6.5,
+        "joystick": {
+          "x": 0,
+          "y": 0,
+          "mag": 0
+        },
+        "pointerRoles": [],
+        "inputStats": {
+          "pointerStarts": 0,
+          "pointerMoves": 0,
+          "pointerEnds": 0,
+          "cancellations": 0,
+          "simSeconds": 1,
+          "lastDt": 0.5,
+          "maxDt": 0.5,
+          "movementMeters": 0,
+          "cameraDrags": 0,
+          "maxConcurrent": 0,
+          "collisionStops": 0
+        },
+        "collision": "mapped footprints/water/tree-root approximate radii + car rectangle; no rigid-body physics; camera horizontal ray guard",
+        "limitation": "kinematic road footprint, no traffic/collision physics, fused exterior doors, modeled cabin not interactive"
+      }
+    },
+    {
+      "name": "actual concurrent touch movement and camera swipe",
+      "pass": true,
+      "details": {
+        "carLod": {
+          "tier": 1,
+          "bodyTriangles": 65039,
+          "wheelTriangles": 16690,
+          "clusters": true,
+          "cells": 277,
+          "visible": 153
+        },
+        "ready": true,
+        "characterReady": true,
+        "mode": "walk",
+        "camera": "orbit",
+        "cameraYaw": 0.49968750000000006,
+        "cameraPitch": 0.41875000000000007,
+        "actualOrbitYaw": 0.4996867210915933,
+        "actualOrbitPitch": 0.4187497837177408,
+        "orbitDistance": 4.4,
+        "cabYaw": 0,
+        "cabPitch": 0,
+        "cameraClearance": 1,
+        "position": [
+          -180,
+          -4.808999999999965,
+          -58.5
+        ],
+        "speed": 0,
+        "heading": 0,
+        "steer": 0,
+        "roll": 0,
+        "roadFit": true,
+        "actor": [
+          -177.35394218793996,
+          -4.784275989092697,
+          -59.92025068170797
+        ],
+        "actorHeading": 0,
+        "actorSpeed": 1.0625040318984702,
+        "doorDistance": 1.3107009078090281,
+        "animation": "Walk",
+        "animationTimeScale": 1.0841877876515003,
+        "clips": [
+          "Idle",
+          "Walk",
+          "Run",
+          "SitDown",
+          "IdleSitting",
+          "StandUp"
+        ],
+        "audioEnabled": false,
+        "recordings": [
+          "engine",
+          "rev",
+          "road",
+          "ambient",
+          "footstep",
+          "footstep",
+          "footstep"
+        ],
+        "wheels": 4,
+        "steering": 2,
+        "vehicleLengthM": 6.5,
+        "joystick": {
+          "x": 0,
+          "y": 0.8737376454394582,
+          "mag": 0.8737376454394582
+        },
+        "pointerRoles": [
+          "joy",
+          "look"
+        ],
+        "inputStats": {
+          "pointerStarts": 2,
+          "pointerMoves": 1,
+          "pointerEnds": 0,
+          "cancellations": 0,
+          "simSeconds": 3.4155000000000006,
+          "lastDt": 0.5,
+          "maxDt": 0.5,
+          "movementMeters": 1.3331249329168027,
+          "cameraDrags": 1,
+          "maxConcurrent": 2,
+          "collisionStops": 0
+        },
+        "collision": "mapped footprints/water/tree-root approximate radii + car rectangle; no rigid-body physics; camera horizontal ray guard",
+        "limitation": "kinematic road footprint, no traffic/collision physics, fused exterior doors, modeled cabin not interactive"
+      }
+    },
+    {
+      "name": "actual releases settle controls",
+      "pass": true,
+      "details": {
+        "carLod": {
+          "tier": 1,
+          "bodyTriangles": 50708,
+          "wheelTriangles": 16690,
+          "clusters": true,
+          "cells": 277,
+          "visible": 123
+        },
+        "ready": true,
+        "characterReady": true,
+        "mode": "walk",
+        "camera": "orbit",
+        "cameraYaw": 0.49968750000000006,
+        "cameraPitch": 0.41875000000000007,
+        "actualOrbitYaw": 0.4996874999998888,
+        "actualOrbitPitch": 0.41874999999996915,
+        "orbitDistance": 4.4,
+        "cabYaw": 0,
+        "cabPitch": 0,
+        "cameraClearance": 1,
+        "position": [
+          -180,
+          -4.808999999999965,
+          -58.5
+        ],
+        "speed": 0,
+        "heading": 0,
+        "steer": 0,
+        "roll": 0,
+        "roadFit": true,
+        "actor": [
+          -176.68880756451236,
+          -4.784348286656558,
+          -59.91573208396419
+        ],
+        "actorHeading": 0,
+        "actorSpeed": 0,
+        "doorDistance": 1.971353047454606,
+        "animation": "Idle",
+        "animationTimeScale": 1,
+        "clips": [
+          "Idle",
+          "Walk",
+          "Run",
+          "SitDown",
+          "IdleSitting",
+          "StandUp"
+        ],
+        "audioEnabled": false,
+        "recordings": [
+          "engine",
+          "rev",
+          "road",
+          "ambient",
+          "footstep",
+          "footstep",
+          "footstep"
+        ],
+        "wheels": 4,
+        "steering": 2,
+        "vehicleLengthM": 6.5,
+        "joystick": {
+          "x": 0,
+          "y": 0,
+          "mag": 0
+        },
+        "pointerRoles": [],
+        "inputStats": {
+          "pointerStarts": 2,
+          "pointerMoves": 1,
+          "pointerEnds": 2,
+          "cancellations": 0,
+          "simSeconds": 4.848399999999441,
+          "lastDt": 0.024899999999441206,
+          "maxDt": 0.5,
+          "movementMeters": 1.999412589199434,
+          "cameraDrags": 1,
+          "maxConcurrent": 2,
+          "collisionStops": 0
+        },
+        "collision": "mapped footprints/water/tree-root approximate radii + car rectangle; no rigid-body physics; camera horizontal ray guard",
+        "limitation": "kinematic road footprint, no traffic/collision physics, fused exterior doors, modeled cabin not interactive"
+      }
+    },
+    {
+      "name": "live actual profiler/verified cull and cache",
+      "pass": true,
+      "details": {
+        "profiler": {
+          "fps": 3.6,
+          "p95ms": 539.5,
+          "calls": 229,
+          "triangles": 393092,
+          "width": 960,
+          "height": 540,
+          "dpr": 1,
+          "profile": "HYBRID",
+          "cull": true,
+          "cache": "verified hit",
+          "idle": false,
+          "samples": 6,
+          "visible": true
+        },
+        "policy": {
+          "requested": true,
+          "enabled": true,
+          "occlusion": true,
+          "occlusionChunks": true,
+          "exactFrustum": true,
+          "smartOcclusion": true,
+          "reason": "HYBRID conservative main-view visibility",
+          "exactAllowed": true,
+          "occlusionActive": 0,
+          "smartFilteredOutside": 0,
+          "smartFilteredSmall": 0,
+          "prepassMs": 0
+        },
+        "sun": {
+          "requested": true,
+          "ready": true,
+          "enabled": true,
+          "allowed": true,
+          "reason": "verified content-matched static atlas cache",
+          "bakes": 0,
+          "passCount": 0,
+          "casterMeshes": 268,
+          "casterTriangles": 2719268,
+          "instanceCasters": 7970,
+          "alphaTestMeshes": 6,
+          "receiverMeshes": 25,
+          "receiverTriangles": 108193,
+          "depthSize": 4096,
+          "atlasSize": 2048,
+          "atlasBytes": 4194304,
+          "approxGpuBytesWithMipmaps": 5592406,
+          "shadowedTexels": 1304075,
+          "partialTexels": 251281,
+          "lightTexels": 2638948,
+          "min": 0,
+          "max": 255,
+          "bakeMs": 267.80000000074506,
+          "cached": true,
+          "cacheOnly": true,
+          "cacheStatus": "verified hit",
+          "sourceFingerprint": "f50dd29b2201f2d6e8974097b071c21604fcc22fed9e90e7c05e70d7135bb966",
+          "sunDirection": [
+            0.36591785478819444,
+            0.60565713895977,
+            0.7065999954530651
+          ],
+          "bounds": [
+            -250,
+            -250,
+            250,
+            250
+          ],
+          "strength": 0.86,
+          "depthBiasM": 0.16
+        }
+      }
+    },
+    {
+      "name": "actual normal entry at nearby door",
+      "pass": true,
+      "details": {
+        "carLod": {
+          "tier": 1,
+          "bodyTriangles": 50708,
+          "wheelTriangles": 16690,
+          "clusters": true,
+          "cells": 277,
+          "visible": 123
+        },
+        "ready": true,
+        "characterReady": true,
+        "mode": "drive",
+        "camera": "orbit",
+        "cameraYaw": 0,
+        "cameraPitch": 0.31,
+        "actualOrbitYaw": 0,
+        "actualOrbitPitch": 0.31,
+        "orbitDistance": 8,
+        "cabYaw": 0,
+        "cabPitch": 0,
+        "cameraClearance": 1,
+        "position": [
+          -180,
+          -4.808999999999965,
+          -58.5
+        ],
+        "speed": 0,
+        "heading": 0,
+        "steer": 0,
+        "roll": 0,
+        "roadFit": true,
+        "actor": [
+          -178.65,
+          -4.781150004369755,
+          -60.11562472688682
+        ],
+        "actorHeading": 0,
+        "actorSpeed": 0,
+        "doorDistance": 0,
+        "animation": "Idle",
+        "animationTimeScale": 1,
+        "clips": [
+          "Idle",
+          "Walk",
+          "Run",
+          "SitDown",
+          "IdleSitting",
+          "StandUp"
+        ],
+        "audioEnabled": false,
+        "recordings": [
+          "engine",
+          "rev",
+          "road",
+          "ambient",
+          "footstep",
+          "footstep",
+          "footstep"
+        ],
+        "wheels": 4,
+        "steering": 2,
+        "vehicleLengthM": 6.5,
+        "joystick": {
+          "x": 0,
+          "y": 0,
+          "mag": 0
+        },
+        "pointerRoles": [],
+        "inputStats": {
+          "pointerStarts": 2,
+          "pointerMoves": 1,
+          "pointerEnds": 2,
+          "cancellations": 0,
+          "simSeconds": 4.848399999999441,
+          "lastDt": 0.024899999999441206,
+          "maxDt": 0.5,
+          "movementMeters": 1.999412589199434,
+          "cameraDrags": 1,
+          "maxConcurrent": 2,
+          "collisionStops": 0
+        },
+        "collision": "mapped footprints/water/tree-root approximate radii + car rectangle; no rigid-body physics; camera horizontal ray guard",
+        "limitation": "kinematic road footprint, no traffic/collision physics, fused exterior doors, modeled cabin not interactive"
+      }
+    },
+    {
+      "name": "actual normal gas touch",
+      "pass": true,
+      "details": {
+        "carLod": {
+          "tier": 2,
+          "bodyTriangles": 102057,
+          "wheelTriangles": 11092,
+          "clusters": true,
+          "cells": 277,
+          "visible": 277
+        },
+        "ready": true,
+        "characterReady": true,
+        "mode": "drive",
+        "camera": "orbit",
+        "cameraYaw": 0,
+        "cameraPitch": 0.31,
+        "actualOrbitYaw": 0,
+        "actualOrbitPitch": 0.31,
+        "orbitDistance": 8,
+        "cabYaw": 0,
+        "cabPitch": 0,
+        "cameraClearance": 1,
+        "position": [
+          -174.93338096100288,
+          -4.808999999999965,
+          -58.5
+        ],
+        "speed": 5.197229999998484,
+        "heading": 0,
+        "steer": 0,
+        "roll": -15.091380810601692,
+        "roadFit": true,
+        "actor": [
+          -178.65,
+          -4.781150004369755,
+          -60.11562472688682
+        ],
+        "actorHeading": 0,
+        "actorSpeed": 0,
+        "doorDistance": 5.066619038997118,
+        "animation": "Idle",
+        "animationTimeScale": 1,
+        "clips": [
+          "Idle",
+          "Walk",
+          "Run",
+          "SitDown",
+          "IdleSitting",
+          "StandUp"
+        ],
+        "audioEnabled": false,
+        "recordings": [
+          "engine",
+          "rev",
+          "road",
+          "ambient",
+          "footstep",
+          "footstep",
+          "footstep"
+        ],
+        "wheels": 4,
+        "steering": 2,
+        "vehicleLengthM": 6.5,
+        "joystick": {
+          "x": 0,
+          "y": 0,
+          "mag": 0
+        },
+        "pointerRoles": [],
+        "inputStats": {
+          "pointerStarts": 3,
+          "pointerMoves": 1,
+          "pointerEnds": 3,
+          "cancellations": 0,
+          "simSeconds": 7.346899999999441,
+          "lastDt": 0.5,
+          "maxDt": 0.5,
+          "movementMeters": 1.999412589199434,
+          "cameraDrags": 1,
+          "maxConcurrent": 2,
+          "collisionStops": 0
+        },
+        "collision": "mapped footprints/water/tree-root approximate radii + car rectangle; no rigid-body physics; camera horizontal ray guard",
+        "limitation": "kinematic road footprint, no traffic/collision physics, fused exterior doors, modeled cabin not interactive"
+      }
+    },
+    {
+      "name": "zero runtime errors",
+      "pass": true,
+      "details": []
+    }
+  ],
+  "rows": [
+    {
+      "name": "spawn_walk",
+      "drive": {
+        "carLod": {
+          "tier": 0,
+          "bodyTriangles": 94630,
+          "wheelTriangles": 26394,
+          "clusters": true,
+          "cells": 277,
+          "visible": 203
+        },
+        "ready": true,
+        "characterReady": true,
+        "mode": "walk",
+        "camera": "orbit",
+        "cameraYaw": 0,
+        "cameraPitch": 0.28,
+        "actualOrbitYaw": 0,
+        "actualOrbitPitch": 0.28,
+        "orbitDistance": 4.4,
+        "cabYaw": 0,
+        "cabPitch": 0,
+        "cameraClearance": 1,
+        "position": [
+          -180,
+          -4.808999999999965,
+          -58.5
+        ],
+        "speed": 0,
+        "heading": 0,
+        "steer": 0,
+        "roll": 0,
+        "roadFit": true,
+        "actor": [
+          -178.65,
+          -4.781150004369755,
+          -60.11562472688682
+        ],
+        "actorHeading": 0,
+        "actorSpeed": 0,
+        "doorDistance": 0,
+        "animation": "Idle",
+        "animationTimeScale": 1,
+        "clips": [
+          "Idle",
+          "Walk",
+          "Run",
+          "SitDown",
+          "IdleSitting",
+          "StandUp"
+        ],
+        "audioEnabled": false,
+        "recordings": [
+          "engine",
+          "rev",
+          "road",
+          "ambient",
+          "footstep",
+          "footstep",
+          "footstep"
+        ],
+        "wheels": 4,
+        "steering": 2,
+        "vehicleLengthM": 6.5,
+        "joystick": {
+          "x": 0,
+          "y": 0,
+          "mag": 0
+        },
+        "pointerRoles": [],
+        "inputStats": {
+          "pointerStarts": 0,
+          "pointerMoves": 0,
+          "pointerEnds": 0,
+          "cancellations": 0,
+          "simSeconds": 1,
+          "lastDt": 0.5,
+          "maxDt": 0.5,
+          "movementMeters": 0,
+          "cameraDrags": 0,
+          "maxConcurrent": 0,
+          "collisionStops": 0
+        },
+        "collision": "mapped footprints/water/tree-root approximate radii + car rectangle; no rigid-body physics; camera horizontal ray guard",
+        "limitation": "kinematic road footprint, no traffic/collision physics, fused exterior doors, modeled cabin not interactive"
+      },
+      "profiler": {
+        "fps": 0,
+        "p95ms": 0,
+        "calls": 0,
+        "triangles": 0,
+        "width": 0,
+        "height": 0,
+        "dpr": 1,
+        "profile": "",
+        "cull": false,
+        "cache": "",
+        "idle": false,
+        "samples": 0,
+        "visible": false
+      },
+      "actualPolicy": {
+        "requested": true,
+        "enabled": true,
+        "occlusion": true,
+        "occlusionChunks": true,
+        "exactFrustum": true,
+        "smartOcclusion": true,
+        "reason": "HYBRID conservative main-view visibility",
+        "exactAllowed": true,
+        "occlusionActive": 0,
+        "smartFilteredOutside": 0,
+        "smartFilteredSmall": 0,
+        "prepassMs": 0
+      },
+      "actualSun": {
+        "requested": true,
+        "ready": true,
+        "enabled": true,
+        "allowed": true,
+        "reason": "verified content-matched static atlas cache",
+        "bakes": 0,
+        "passCount": 0,
+        "casterMeshes": 268,
+        "casterTriangles": 2719268,
+        "instanceCasters": 7970,
+        "alphaTestMeshes": 6,
+        "receiverMeshes": 25,
+        "receiverTriangles": 108193,
+        "depthSize": 4096,
+        "atlasSize": 2048,
+        "atlasBytes": 4194304,
+        "approxGpuBytesWithMipmaps": 5592406,
+        "shadowedTexels": 1304075,
+        "partialTexels": 251281,
+        "lightTexels": 2638948,
+        "min": 0,
+        "max": 255,
+        "bakeMs": 267.80000000074506,
+        "cached": true,
+        "cacheOnly": true,
+        "cacheStatus": "verified hit",
+        "sourceFingerprint": "f50dd29b2201f2d6e8974097b071c21604fcc22fed9e90e7c05e70d7135bb966",
+        "sunDirection": [
+          0.36591785478819444,
+          0.60565713895977,
+          0.7065999954530651
+        ],
+        "bounds": [
+          -250,
+          -250,
+          250,
+          250
+        ],
+        "strength": 0.86,
+        "depthBiasM": 0.16
+      },
+      "adaptive": {
+        "ratio": 1,
+        "emaMs": null,
+        "activeSamples": 0,
+        "changes": 0,
+        "targetFps": 30,
+        "minRatio": 0.55,
+        "maxRatio": 1,
+        "activeFrames": 1,
+        "ignoredFrames": 1,
+        "invalidGaps": 0,
+        "idleRestores": 0
+      },
+      "render": {
+        "frame": 51,
+        "calls": 215,
+        "triangles": 354251,
+        "points": 4590,
+        "lines": 574
+      },
+      "canvas": [
+        960,
+        540
+      ],
+      "webgl": true,
+      "camera": [
+        -182.87864392856739,
+        -2.415185150687654,
+        -60.11562472688682
+      ]
+    },
+    {
+      "name": "normal_two_finger_move",
+      "drive": {
+        "carLod": {
+          "tier": 1,
+          "bodyTriangles": 65039,
+          "wheelTriangles": 16690,
+          "clusters": true,
+          "cells": 277,
+          "visible": 153
+        },
+        "ready": true,
+        "characterReady": true,
+        "mode": "walk",
+        "camera": "orbit",
+        "cameraYaw": 0.49968750000000006,
+        "cameraPitch": 0.41875000000000007,
+        "actualOrbitYaw": 0.4996867210915933,
+        "actualOrbitPitch": 0.4187497837177408,
+        "orbitDistance": 4.4,
+        "cabYaw": 0,
+        "cabPitch": 0,
+        "cameraClearance": 1,
+        "position": [
+          -180,
+          -4.808999999999965,
+          -58.5
+        ],
+        "speed": 0,
+        "heading": 0,
+        "steer": 0,
+        "roll": 0,
+        "roadFit": true,
+        "actor": [
+          -177.35394218793996,
+          -4.784275989092697,
+          -59.92025068170797
+        ],
+        "actorHeading": 0,
+        "actorSpeed": 1.0625040318984702,
+        "doorDistance": 1.3107009078090281,
+        "animation": "Walk",
+        "animationTimeScale": 1.0841877876515003,
+        "clips": [
+          "Idle",
+          "Walk",
+          "Run",
+          "SitDown",
+          "IdleSitting",
+          "StandUp"
+        ],
+        "audioEnabled": false,
+        "recordings": [
+          "engine",
+          "rev",
+          "road",
+          "ambient",
+          "footstep",
+          "footstep",
+          "footstep"
+        ],
+        "wheels": 4,
+        "steering": 2,
+        "vehicleLengthM": 6.5,
+        "joystick": {
+          "x": 0,
+          "y": 0.8737376454394582,
+          "mag": 0.8737376454394582
+        },
+        "pointerRoles": [
+          "joy",
+          "look"
+        ],
+        "inputStats": {
+          "pointerStarts": 2,
+          "pointerMoves": 1,
+          "pointerEnds": 0,
+          "cancellations": 0,
+          "simSeconds": 3.4155000000000006,
+          "lastDt": 0.5,
+          "maxDt": 0.5,
+          "movementMeters": 1.3331249329168027,
+          "cameraDrags": 1,
+          "maxConcurrent": 2,
+          "collisionStops": 0
+        },
+        "collision": "mapped footprints/water/tree-root approximate radii + car rectangle; no rigid-body physics; camera horizontal ray guard",
+        "limitation": "kinematic road footprint, no traffic/collision physics, fused exterior doors, modeled cabin not interactive"
+      },
+      "profiler": {
+        "fps": 3.6,
+        "p95ms": 539.5,
+        "calls": 229,
+        "triangles": 393092,
+        "width": 960,
+        "height": 540,
+        "dpr": 1,
+        "profile": "HYBRID",
+        "cull": true,
+        "cache": "verified hit",
+        "idle": false,
+        "samples": 6,
+        "visible": true
+      },
+      "actualPolicy": {
+        "requested": true,
+        "enabled": true,
+        "occlusion": true,
+        "occlusionChunks": true,
+        "exactFrustum": true,
+        "smartOcclusion": true,
+        "reason": "HYBRID conservative main-view visibility",
+        "exactAllowed": true,
+        "occlusionActive": 0,
+        "smartFilteredOutside": 0,
+        "smartFilteredSmall": 0,
+        "prepassMs": 0
+      },
+      "actualSun": {
+        "requested": true,
+        "ready": true,
+        "enabled": true,
+        "allowed": true,
+        "reason": "verified content-matched static atlas cache",
+        "bakes": 0,
+        "passCount": 0,
+        "casterMeshes": 268,
+        "casterTriangles": 2719268,
+        "instanceCasters": 7970,
+        "alphaTestMeshes": 6,
+        "receiverMeshes": 25,
+        "receiverTriangles": 108193,
+        "depthSize": 4096,
+        "atlasSize": 2048,
+        "atlasBytes": 4194304,
+        "approxGpuBytesWithMipmaps": 5592406,
+        "shadowedTexels": 1304075,
+        "partialTexels": 251281,
+        "lightTexels": 2638948,
+        "min": 0,
+        "max": 255,
+        "bakeMs": 267.80000000074506,
+        "cached": true,
+        "cacheOnly": true,
+        "cacheStatus": "verified hit",
+        "sourceFingerprint": "f50dd29b2201f2d6e8974097b071c21604fcc22fed9e90e7c05e70d7135bb966",
+        "sunDirection": [
+          0.36591785478819444,
+          0.60565713895977,
+          0.7065999954530651
+        ],
+        "bounds": [
+          -250,
+          -250,
+          250,
+          250
+        ],
+        "strength": 0.86,
+        "depthBiasM": 0.16
+      },
+      "adaptive": {
+        "ratio": 1,
+        "emaMs": 120.04449891173077,
+        "activeSamples": 5,
+        "changes": 0,
+        "targetFps": 30,
+        "minRatio": 0.55,
+        "maxRatio": 1,
+        "activeFrames": 7,
+        "ignoredFrames": 8,
+        "invalidGaps": 0,
+        "idleRestores": 0
+      },
+      "render": {
+        "frame": 62,
+        "calls": 232,
+        "triangles": 384556,
+        "points": 4590,
+        "lines": 574
+      },
+      "canvas": [
+        960,
+        540
+      ],
+      "webgl": true,
+      "camera": [
+        -180.88446029433808,
+        -1.8451542077643852,
+        -61.846358119609434
+      ]
+    },
+    {
+      "name": "normal_release",
+      "drive": {
+        "carLod": {
+          "tier": 1,
+          "bodyTriangles": 50708,
+          "wheelTriangles": 16690,
+          "clusters": true,
+          "cells": 277,
+          "visible": 123
+        },
+        "ready": true,
+        "characterReady": true,
+        "mode": "walk",
+        "camera": "orbit",
+        "cameraYaw": 0.49968750000000006,
+        "cameraPitch": 0.41875000000000007,
+        "actualOrbitYaw": 0.4996874999998888,
+        "actualOrbitPitch": 0.41874999999996915,
+        "orbitDistance": 4.4,
+        "cabYaw": 0,
+        "cabPitch": 0,
+        "cameraClearance": 1,
+        "position": [
+          -180,
+          -4.808999999999965,
+          -58.5
+        ],
+        "speed": 0,
+        "heading": 0,
+        "steer": 0,
+        "roll": 0,
+        "roadFit": true,
+        "actor": [
+          -176.68880756451236,
+          -4.784348286656558,
+          -59.91573208396419
+        ],
+        "actorHeading": 0,
+        "actorSpeed": 0,
+        "doorDistance": 1.971353047454606,
+        "animation": "Idle",
+        "animationTimeScale": 1,
+        "clips": [
+          "Idle",
+          "Walk",
+          "Run",
+          "SitDown",
+          "IdleSitting",
+          "StandUp"
+        ],
+        "audioEnabled": false,
+        "recordings": [
+          "engine",
+          "rev",
+          "road",
+          "ambient",
+          "footstep",
+          "footstep",
+          "footstep"
+        ],
+        "wheels": 4,
+        "steering": 2,
+        "vehicleLengthM": 6.5,
+        "joystick": {
+          "x": 0,
+          "y": 0,
+          "mag": 0
+        },
+        "pointerRoles": [],
+        "inputStats": {
+          "pointerStarts": 2,
+          "pointerMoves": 1,
+          "pointerEnds": 2,
+          "cancellations": 0,
+          "simSeconds": 4.848399999999441,
+          "lastDt": 0.024899999999441206,
+          "maxDt": 0.5,
+          "movementMeters": 1.999412589199434,
+          "cameraDrags": 1,
+          "maxConcurrent": 2,
+          "collisionStops": 0
+        },
+        "collision": "mapped footprints/water/tree-root approximate radii + car rectangle; no rigid-body physics; camera horizontal ray guard",
+        "limitation": "kinematic road footprint, no traffic/collision physics, fused exterior doors, modeled cabin not interactive"
+      },
+      "profiler": {
+        "fps": 7.2,
+        "p95ms": 551.1,
+        "calls": 233,
+        "triangles": 367666,
+        "width": 864,
+        "height": 486,
+        "dpr": 0.9,
+        "profile": "HYBRID",
+        "cull": true,
+        "cache": "verified hit",
+        "idle": true,
+        "samples": 7,
+        "visible": true
+      },
+      "actualPolicy": {
+        "requested": true,
+        "enabled": true,
+        "occlusion": true,
+        "occlusionChunks": true,
+        "exactFrustum": true,
+        "smartOcclusion": true,
+        "reason": "HYBRID conservative main-view visibility",
+        "exactAllowed": true,
+        "occlusionActive": 0,
+        "smartFilteredOutside": 0,
+        "smartFilteredSmall": 0,
+        "prepassMs": 0
+      },
+      "actualSun": {
+        "requested": true,
+        "ready": true,
+        "enabled": true,
+        "allowed": true,
+        "reason": "verified content-matched static atlas cache",
+        "bakes": 0,
+        "passCount": 0,
+        "casterMeshes": 268,
+        "casterTriangles": 2719268,
+        "instanceCasters": 7970,
+        "alphaTestMeshes": 6,
+        "receiverMeshes": 25,
+        "receiverTriangles": 108193,
+        "depthSize": 4096,
+        "atlasSize": 2048,
+        "atlasBytes": 4194304,
+        "approxGpuBytesWithMipmaps": 5592406,
+        "shadowedTexels": 1304075,
+        "partialTexels": 251281,
+        "lightTexels": 2638948,
+        "min": 0,
+        "max": 255,
+        "bakeMs": 267.80000000074506,
+        "cached": true,
+        "cacheOnly": true,
+        "cacheStatus": "verified hit",
+        "sourceFingerprint": "f50dd29b2201f2d6e8974097b071c21604fcc22fed9e90e7c05e70d7135bb966",
+        "sunDirection": [
+          0.36591785478819444,
+          0.60565713895977,
+          0.7065999954530651
+        ],
+        "bounds": [
+          -250,
+          -250,
+          250,
+          250
+        ],
+        "strength": 0.86,
+        "depthBiasM": 0.16
+      },
+      "adaptive": {
+        "ratio": 0.9,
+        "emaMs": null,
+        "activeSamples": 12,
+        "changes": 1,
+        "targetFps": 30,
+        "minRatio": 0.55,
+        "maxRatio": 1,
+        "activeFrames": 15,
+        "ignoredFrames": 9,
+        "invalidGaps": 0,
+        "idleRestores": 0
+      },
+      "render": {
+        "frame": 72,
+        "calls": 233,
+        "triangles": 367666,
+        "points": 4590,
+        "lines": 574
+      },
+      "canvas": [
+        960,
+        540
+      ],
+      "webgl": true,
+      "camera": [
+        -180.2171532069187,
+        -1.8452256721681364,
+        -61.84183981858669
+      ]
+    },
+    {
+      "name": "normal_enter",
+      "drive": {
+        "carLod": {
+          "tier": 1,
+          "bodyTriangles": 50708,
+          "wheelTriangles": 16690,
+          "clusters": true,
+          "cells": 277,
+          "visible": 123
+        },
+        "ready": true,
+        "characterReady": true,
+        "mode": "drive",
+        "camera": "orbit",
+        "cameraYaw": 0,
+        "cameraPitch": 0.31,
+        "actualOrbitYaw": 0,
+        "actualOrbitPitch": 0.31,
+        "orbitDistance": 8,
+        "cabYaw": 0,
+        "cabPitch": 0,
+        "cameraClearance": 1,
+        "position": [
+          -180,
+          -4.808999999999965,
+          -58.5
+        ],
+        "speed": 0,
+        "heading": 0,
+        "steer": 0,
+        "roll": 0,
+        "roadFit": true,
+        "actor": [
+          -178.65,
+          -4.781150004369755,
+          -60.11562472688682
+        ],
+        "actorHeading": 0,
+        "actorSpeed": 0,
+        "doorDistance": 0,
+        "animation": "Idle",
+        "animationTimeScale": 1,
+        "clips": [
+          "Idle",
+          "Walk",
+          "Run",
+          "SitDown",
+          "IdleSitting",
+          "StandUp"
+        ],
+        "audioEnabled": false,
+        "recordings": [
+          "engine",
+          "rev",
+          "road",
+          "ambient",
+          "footstep",
+          "footstep",
+          "footstep"
+        ],
+        "wheels": 4,
+        "steering": 2,
+        "vehicleLengthM": 6.5,
+        "joystick": {
+          "x": 0,
+          "y": 0,
+          "mag": 0
+        },
+        "pointerRoles": [],
+        "inputStats": {
+          "pointerStarts": 2,
+          "pointerMoves": 1,
+          "pointerEnds": 2,
+          "cancellations": 0,
+          "simSeconds": 4.848399999999441,
+          "lastDt": 0.024899999999441206,
+          "maxDt": 0.5,
+          "movementMeters": 1.999412589199434,
+          "cameraDrags": 1,
+          "maxConcurrent": 2,
+          "collisionStops": 0
+        },
+        "collision": "mapped footprints/water/tree-root approximate radii + car rectangle; no rigid-body physics; camera horizontal ray guard",
+        "limitation": "kinematic road footprint, no traffic/collision physics, fused exterior doors, modeled cabin not interactive"
+      },
+      "profiler": {
+        "fps": 7.2,
+        "p95ms": 551.1,
+        "calls": 233,
+        "triangles": 367666,
+        "width": 864,
+        "height": 486,
+        "dpr": 0.9,
+        "profile": "HYBRID",
+        "cull": true,
+        "cache": "verified hit",
+        "idle": true,
+        "samples": 7,
+        "visible": true
+      },
+      "actualPolicy": {
+        "requested": true,
+        "enabled": true,
+        "occlusion": true,
+        "occlusionChunks": true,
+        "exactFrustum": true,
+        "smartOcclusion": true,
+        "reason": "HYBRID conservative main-view visibility",
+        "exactAllowed": true,
+        "occlusionActive": 0,
+        "smartFilteredOutside": 0,
+        "smartFilteredSmall": 0,
+        "prepassMs": 0
+      },
+      "actualSun": {
+        "requested": true,
+        "ready": true,
+        "enabled": true,
+        "allowed": true,
+        "reason": "verified content-matched static atlas cache",
+        "bakes": 0,
+        "passCount": 0,
+        "casterMeshes": 268,
+        "casterTriangles": 2719268,
+        "instanceCasters": 7970,
+        "alphaTestMeshes": 6,
+        "receiverMeshes": 25,
+        "receiverTriangles": 108193,
+        "depthSize": 4096,
+        "atlasSize": 2048,
+        "atlasBytes": 4194304,
+        "approxGpuBytesWithMipmaps": 5592406,
+        "shadowedTexels": 1304075,
+        "partialTexels": 251281,
+        "lightTexels": 2638948,
+        "min": 0,
+        "max": 255,
+        "bakeMs": 267.80000000074506,
+        "cached": true,
+        "cacheOnly": true,
+        "cacheStatus": "verified hit",
+        "sourceFingerprint": "f50dd29b2201f2d6e8974097b071c21604fcc22fed9e90e7c05e70d7135bb966",
+        "sunDirection": [
+          0.36591785478819444,
+          0.60565713895977,
+          0.7065999954530651
+        ],
+        "bounds": [
+          -250,
+          -250,
+          250,
+          250
+        ],
+        "strength": 0.86,
+        "depthBiasM": 0.16
+      },
+      "adaptive": {
+        "ratio": 0.9,
+        "emaMs": null,
+        "activeSamples": 12,
+        "changes": 1,
+        "targetFps": 30,
+        "minRatio": 0.55,
+        "maxRatio": 1,
+        "activeFrames": 15,
+        "ignoredFrames": 9,
+        "invalidGaps": 0,
+        "idleRestores": 0
+      },
+      "render": {
+        "frame": 72,
+        "calls": 233,
+        "triangles": 367666,
+        "points": 4590,
+        "lines": 574
+      },
+      "canvas": [
+        960,
+        540
+      ],
+      "webgl": true,
+      "camera": [
+        -187.6186685590857,
+        -1.0685309084524168,
+        -58.5
+      ]
+    },
+    {
+      "name": "normal_drive_touch",
+      "drive": {
+        "carLod": {
+          "tier": 2,
+          "bodyTriangles": 102057,
+          "wheelTriangles": 11092,
+          "clusters": true,
+          "cells": 277,
+          "visible": 277
+        },
+        "ready": true,
+        "characterReady": true,
+        "mode": "drive",
+        "camera": "orbit",
+        "cameraYaw": 0,
+        "cameraPitch": 0.31,
+        "actualOrbitYaw": 0,
+        "actualOrbitPitch": 0.31,
+        "orbitDistance": 8,
+        "cabYaw": 0,
+        "cabPitch": 0,
+        "cameraClearance": 1,
+        "position": [
+          -174.93338096100288,
+          -4.808999999999965,
+          -58.5
+        ],
+        "speed": 5.197229999998484,
+        "heading": 0,
+        "steer": 0,
+        "roll": -15.091380810601692,
+        "roadFit": true,
+        "actor": [
+          -178.65,
+          -4.781150004369755,
+          -60.11562472688682
+        ],
+        "actorHeading": 0,
+        "actorSpeed": 0,
+        "doorDistance": 5.066619038997118,
+        "animation": "Idle",
+        "animationTimeScale": 1,
+        "clips": [
+          "Idle",
+          "Walk",
+          "Run",
+          "SitDown",
+          "IdleSitting",
+          "StandUp"
+        ],
+        "audioEnabled": false,
+        "recordings": [
+          "engine",
+          "rev",
+          "road",
+          "ambient",
+          "footstep",
+          "footstep",
+          "footstep"
+        ],
+        "wheels": 4,
+        "steering": 2,
+        "vehicleLengthM": 6.5,
+        "joystick": {
+          "x": 0,
+          "y": 0,
+          "mag": 0
+        },
+        "pointerRoles": [],
+        "inputStats": {
+          "pointerStarts": 3,
+          "pointerMoves": 1,
+          "pointerEnds": 3,
+          "cancellations": 0,
+          "simSeconds": 7.346899999999441,
+          "lastDt": 0.5,
+          "maxDt": 0.5,
+          "movementMeters": 1.999412589199434,
+          "cameraDrags": 1,
+          "maxConcurrent": 2,
+          "collisionStops": 0
+        },
+        "collision": "mapped footprints/water/tree-root approximate radii + car rectangle; no rigid-body physics; camera horizontal ray guard",
+        "limitation": "kinematic road footprint, no traffic/collision physics, fused exterior doors, modeled cabin not interactive"
+      },
+      "profiler": {
+        "fps": 0,
+        "p95ms": 0,
+        "calls": 215,
+        "triangles": 366436,
+        "width": 864,
+        "height": 486,
+        "dpr": 0.9,
+        "profile": "HYBRID",
+        "cull": true,
+        "cache": "verified hit",
+        "idle": false,
+        "samples": 0,
+        "visible": true
+      },
+      "actualPolicy": {
+        "requested": true,
+        "enabled": true,
+        "occlusion": true,
+        "occlusionChunks": true,
+        "exactFrustum": true,
+        "smartOcclusion": true,
+        "reason": "HYBRID conservative main-view visibility",
+        "exactAllowed": true,
+        "occlusionActive": 0,
+        "smartFilteredOutside": 0,
+        "smartFilteredSmall": 0,
+        "prepassMs": 0
+      },
+      "actualSun": {
+        "requested": true,
+        "ready": true,
+        "enabled": true,
+        "allowed": true,
+        "reason": "verified content-matched static atlas cache",
+        "bakes": 0,
+        "passCount": 0,
+        "casterMeshes": 268,
+        "casterTriangles": 2719268,
+        "instanceCasters": 7970,
+        "alphaTestMeshes": 6,
+        "receiverMeshes": 25,
+        "receiverTriangles": 108193,
+        "depthSize": 4096,
+        "atlasSize": 2048,
+        "atlasBytes": 4194304,
+        "approxGpuBytesWithMipmaps": 5592406,
+        "shadowedTexels": 1304075,
+        "partialTexels": 251281,
+        "lightTexels": 2638948,
+        "min": 0,
+        "max": 255,
+        "bakeMs": 267.80000000074506,
+        "cached": true,
+        "cacheOnly": true,
+        "cacheStatus": "verified hit",
+        "sourceFingerprint": "f50dd29b2201f2d6e8974097b071c21604fcc22fed9e90e7c05e70d7135bb966",
+        "sunDirection": [
+          0.36591785478819444,
+          0.60565713895977,
+          0.7065999954530651
+        ],
+        "bounds": [
+          -250,
+          -250,
+          250,
+          250
+        ],
+        "strength": 0.86,
+        "depthBiasM": 0.16
+      },
+      "adaptive": {
+        "ratio": 0.9,
+        "emaMs": 250,
+        "activeSamples": 14,
+        "changes": 1,
+        "targetFps": 30,
+        "minRatio": 0.55,
+        "maxRatio": 1,
+        "activeFrames": 21,
+        "ignoredFrames": 10,
+        "invalidGaps": 2,
+        "idleRestores": 0
+      },
+      "render": {
+        "frame": 84,
+        "calls": 213,
+        "triangles": 354334,
+        "points": 4590,
+        "lines": 574
+      },
+      "canvas": [
+        960,
+        540
+      ],
+      "webgl": true,
+      "camera": [
+        -182.56138598151912,
+        -1.0685309084524168,
+        -58.5
+      ]
+    }
+  ],
+  "errors": [],
+  "status": "PASS",
+  "url": "http://127.0.0.1:8941/?drive=1&quality=hybrid&perfCull=1"
+}
