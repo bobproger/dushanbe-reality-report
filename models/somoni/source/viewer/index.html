@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<title>Исмоил Сомони · Душанбе</title>
+<link rel="icon" href="data:,">
+<style>
+:root{color:#28271f;background:#f7f6f3;font:14px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;--muted:#6e6c60;--accent:#78531d;--edge:#ddd9d0;--pill:#272923}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;overscroll-behavior:none}
+body{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;height:100dvh}
+button,select{font:inherit;color:inherit;cursor:pointer;background:none;border:0}
+button,select,.selector{min-height:39px;display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:0 14px;white-space:nowrap;border-radius:9px;font-weight:500}
+button:hover,.selector:hover{background-color:#eceae3}
+button[aria-pressed=true]{color:#fff;background:var(--pill)}
+button:focus-visible,select:focus-visible,canvas:focus-visible{outline:2px solid #ae8041;outline-offset:2px}
+svg{width:19px;height:19px;display:block;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+header,footer,.id,.actions,nav{display:flex;align-items:center}
+header,footer{min-width:0;justify-content:space-between;background:#fffefa;gap:14px;padding:14px clamp(16px,3.35vw,58px)}
+header{border-bottom:1px solid var(--edge);padding-top:max(14px,env(safe-area-inset-top))}
+.id{gap:16px}.id svg{width:43px;height:49px;color:#987433}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:clamp(22px,2vw,32px);font-weight:500;line-height:1.15;margin:0 0 4px}
+.place{font-size:11px;text-transform:uppercase;letter-spacing:1.65px;color:#80745e;font-weight:500}
+.actions{gap:10px}
+.selector{position:relative;border:1px solid var(--edge);padding:0}
+.selector select{appearance:none;padding-right:36px}
+.selector svg{position:absolute;right:10px;pointer-events:none;width:16px}
+#download{background:#25352d;color:#fffefa;font-size:13px;padding:0 18px;letter-spacing:.02em}
+#download:hover{background:#3e5347}
+button.icon{width:40px;padding:0}
+main{min-width:0;position:relative;min-height:0;width:100%;background:#fdfdfd;overflow:hidden}
+canvas{width:100%;height:100%;display:block;cursor:grab;touch-action:none}
+canvas:active{cursor:grabbing}
+.tools{position:absolute;right:clamp(14px,3.35vw,58px);top:24px;display:grid;gap:3px;padding:4px;border:1px solid var(--edge);border-radius:14px;background:#fffefaed;box-shadow:0 3px 15px #302b1a06}
+.meta{position:absolute;background:#fdfdfdfa;border-radius:8px;margin:-6px -8px;padding:6px 8px;left:clamp(16px,3.35vw,58px);top:30px;color:#766d5b;font-variant-numeric:tabular-nums;pointer-events:none;font-size:12px}
+.meta b{font-weight:500;color:#4d473c;display:block;font-size:13px;letter-spacing:.02em;margin-bottom:4px}
+footer{border-top:1px solid var(--edge);padding-bottom:max(14px,env(safe-area-inset-bottom))}
+nav{gap:2px;min-width:0;overflow-x:auto;scrollbar-width:none}
+nav::-webkit-scrollbar{display:none}
+nav button{font-size:13px}
+.rule{width:1px;height:22px;background:var(--edge)}
+#spin{color:var(--accent);gap:9px;font-size:13px}
+#spin[aria-pressed=true]{color:white}
+#loading{position:absolute;inset:0;display:grid;place-items:center;background:#fdfdfde8;color:#574720;z-index:4}
+#loading[hidden]{display:none}
+#loading span{max-width:26em;text-align:center;padding:16px}
+#loading span:before{display:block;content:"";margin:10px auto 16px;border-radius:50%;width:23px;height:23px;border:2px solid #ece6d8;border-top-color:#957229;animation:load .8s linear infinite}
+#loading.invalid span:before{display:none}
+@keyframes load{to{transform:rotate(360deg)}}
+dialog{width:min(445px,94vw);background:#fffefa;border:1px solid var(--edge);border-radius:20px;padding:28px;color:inherit;box-shadow:0 6px 36px #25241522}
+dialog::backdrop{background:#28271f44}
+dialog h2{margin:0;font:normal 25px Georgia,serif}
+dialog button{float:right;margin:-8px -8px 0 0}
+dialog p{color:#686658;line-height:1.56}
+dl{display:grid;grid-template-columns:auto 1fr;gap:12px 20px;margin:24px 0;line-height:1.45}
+dd{margin:0;color:var(--muted)}
+dt{font-weight:600}
+#status{position:absolute;bottom:16px;left:50%;transform:translateX(-50%);white-space:nowrap;max-width:90%;background:#252920ed;color:white;border-radius:8px;font-size:13px;padding:9px 13px;pointer-events:none}
+#status:empty{display:none}
+@media (max-width:975px){nav button{padding:0 10px}.actions{gap:6px}.label-spin{display:none}#spin{width:40px;padding:0}}
+@media(max-width:720px){
+ header,footer{padding-left:12px;padding-right:12px;gap:6px}header{padding-bottom:9px;padding-top:max(10px,env(safe-area-inset-top))}
+ footer{flex-direction:column;align-items:stretch;padding-top:6px;padding-bottom:max(7px,env(safe-area-inset-bottom))}
+ nav{max-width:100%;overflow:auto;padding-bottom:3px;gap:3px;border-bottom:1px solid #e9e6de}
+ footer .actions{justify-content:space-around;gap:0}
+ .id{gap:8px}.id svg{width:28px;height:37px}h1{font-size:20px;white-space:nowrap}.place{font-size:9px;letter-spacing:1px}
+ .tools{display:flex;right:10px;top:12px;gap:0;box-shadow:none}
+ .meta{left:15px;top:17px;font-size:11px}.meta b{font-size:12px}
+ #help{display:none}.mobile-only{display:inline-flex!important}
+ header .label{display:none}#download{width:38px;padding:0}select{font-size:12px}.selector select{padding-left:9px;padding-right:25px;max-width:100px}.selector svg{right:5px}
+ button{min-height:37px}nav button{font-size:13px}
+}
+.mobile-only{display:none}
+@media(max-width:580px) and (min-height:561px){
+ nav{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;row-gap:2px;overflow:visible}
+ nav button{font-size:12px;min-height:34px;padding:0 2px}
+ nav button[data-shot="detail"]{grid-column:1/span 2;grid-row:2}
+ nav button[data-shot="arch"]{grid-column:5;grid-row:1}
+}
+@media (max-width:405px){.id svg{display:none}h1{font-size:18px}.place{letter-spacing:.55px}.meta{font-size:10px}.meta b{font-size:11px}}
+@media(max-width:355px){
+ .place{letter-spacing:.12px;font-size:8px}.selector select{max-width:88px}.tools{top:8px}header{gap:3px;padding-inline:7px}
+ nav button{font-size:11px}
+}
+@media (max-height:560px){.tools{right:10px;top:10px}.meta{font-size:10px;top:16px;left:12px}header,footer{padding:5px 10px}.id svg{height:36px;width:30px}.place{display:none}.meta b{font-size:11px}footer{flex-direction:row}.mobile-only{display:none!important}}
+</style>
+</head>
+<body>
+<header>
+ <div class="id">
+  <svg viewBox="0 0 44 51" style="stroke-width:1.55" aria-hidden="true"><path d="M6 42V24a16 16 0 0 1 32 0v18M10 42V24a12 12 0 0 1 24 0v18M14 42V24a8 8 0 0 1 16 0v18M3 45h38M1 49h42M16 2l3 2 3-3 3 3 3-2-1 4H17z"/><circle cx="22" cy="28" r="2.4"/><path d="M22 32v8m-3 0h6"/></svg>
+  <div><h1>Исмоил Сомони</h1><div class="place">Душанбе · Площадь Дусти</div></div>
+ </div>
+ <div class="actions">
+  <button id="help" class="icon" title="Об управлении" aria-label="Об управлении"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 4 2L12 12.5v.9M12 17h.01"/></svg></button>
+  <span class="selector"><select id="quality" aria-label="Версия модели"><option value="game">Игровая</option><option value="HD">Детальная</option><option value="far">Дальняя</option></select><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></span>
+  <button id="download" title="Сохранить выбранный GLB" aria-label="Сохранить GLB"><svg viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span class="label">Скачать GLB</span></button>
+ </div>
+</header>
+<main>
+ <canvas aria-label="Трёхмерная модель памятника Исмоилу Сомони" tabindex="0"></canvas>
+ <div class="meta"><b id="view-name">Фасад</b><span id="triangles"></span></div>
+ <div class="tools">
+  <button class="icon" id="closer" aria-label="Приблизить" title="Приблизить"><svg viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></svg></button>
+  <button class="icon" id="further" aria-label="Отдалить" title="Отдалить"><svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg></button>
+  <button class="icon" id="reset" aria-label="Вернуться к фасаду" title="Вернуться к фасаду"><svg viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4M4 16v4h4m12-4v4h-4"/><circle cx="12" cy="12" r="4"/></svg></button>
+ </div>
+ <div id="status" role="status"></div>
+ <div id="loading"><span>Загрузка модели…</span></div>
+</main>
+<footer>
+ <nav aria-label="Ракурсы">
+  <button data-shot="front" aria-pressed="true">Фасад</button>
+  <button data-shot="high">Сверху</button>
+  <button data-shot="side">Сбоку</button>
+  <button data-shot="back">Сзади</button>
+  <button data-shot="detail">Статуя</button>
+  <button data-shot="face">Портрет</button>
+  <button data-shot="lion">Лев</button>
+  <button data-shot="arch">Свод</button>
+  <button data-shot="crown">Корона</button>
+ </nav>
+ <div class="actions">
+  <button id="help2" class="mobile-only icon" title="Об управлении" aria-label="Об управлении"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9a2.5 2.5 0 1 1 4 2L12 12.5v.9M12 17h.01"/></svg></button>
+  <button id="spin" title="Обзор по кругу" aria-label="Обзор по кругу" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M6 7.3C3.6 8.3 2 10 2 12c0 3.1 4.48 5.5 10 5.5s10-2.4 10-5.5c0-2.65-3.32-4.88-8-5.4L10 6.5m3-3-3 3 3 3"/></svg><span class="label-spin">Вращать</span></button>
+  <span class="rule"></span>
+  <button class="icon" id="light" title="Изменить освещение" aria-label="Изменить освещение"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1 1m12 12 1 1M5 19l1-1M18 6l1-1"/></svg></button>
+  <button class="icon" id="wire" title="Показать сетку" aria-label="Показать сетку" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7zm0 20V12l9-5M3 7l9 5m0-10v10l9 5M3 17l9-5"/></svg></button>
+  <button class="icon" id="photo" title="Сохранить снимок PNG" aria-label="Сохранить снимок PNG"><svg viewBox="0 0 24 24"><path d="M4 7h3l2-3h6l2 3h3a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2Z"/><circle cx="12" cy="13" r="4"/></svg></button>
+ </div>
+</footer>
+<dialog id="info">
+ <button class="icon" id="close" aria-label="Закрыть"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></svg></button>
+ <h2>Управление</h2>
+ <dl><dt>Поворот</dt><dd>Перетащи модель мышью или одним пальцем.</dd><dt>Масштаб</dt><dd>Колесо мыши или два пальца.</dd><dt>Сдвиг</dt><dd>Правая кнопка мыши или движение двумя пальцами.</dd><dt>Ракурсы</dt><dd>Нижняя панель или клавиши от 1 до 9. Клавиша 0 вернёт вид спереди.</dd></dl>
+ <p>Высота модели около 43 м. Контуры восстановлены по фотографиям. Глубина площадок, рисунок мелких деталей и пропорции отдельных частей приблизительны.</p>
+ <p>В меню сверху можно выбрать детализацию и скачать GLB со встроенными материалами. Кнопка с камерой сохраняет снимок без интерфейса.</p>
+</dialog>
+<script id="manifest" type="application/json">%%MANIFEST%%</script>
+%%MODELS%%
+<script>%%BUNDLE%%</script>
+</body></html>

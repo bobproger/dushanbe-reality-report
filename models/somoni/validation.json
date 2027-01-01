@@ -1,0 +1,76 @@
+{
+  "Somoni-game.glb": {
+    "bytes": 8742032,
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 0,
+    "numHints": 0,
+    "drawCallCount": 14,
+    "materialCount": 14,
+    "totalTriangleCount": 220936,
+    "totalVertexCount": 226040,
+    "hasTextures": true,
+    "extensions": [
+      "KHR_mesh_quantization"
+    ],
+    "images": 12
+  },
+  "Somoni-HD.glb": {
+    "bytes": 36600640,
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 0,
+    "numHints": 0,
+    "drawCallCount": 56,
+    "materialCount": 14,
+    "totalTriangleCount": 743524,
+    "totalVertexCount": 548105,
+    "hasTextures": true,
+    "extensions": [],
+    "images": 12
+  },
+  "Somoni-far.glb": {
+    "bytes": 2719092,
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 0,
+    "numHints": 0,
+    "drawCallCount": 14,
+    "materialCount": 14,
+    "totalTriangleCount": 65787,
+    "totalVertexCount": 77054,
+    "hasTextures": true,
+    "extensions": [
+      "KHR_mesh_quantization"
+    ],
+    "images": 12
+  },
+  "Somoni-statue.glb": {
+    "bytes": 14102952,
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 0,
+    "numHints": 0,
+    "drawCallCount": 16,
+    "materialCount": 7,
+    "totalTriangleCount": 340874,
+    "totalVertexCount": 202691,
+    "hasTextures": true,
+    "extensions": [],
+    "images": 6
+  },
+  "Somoni-collider.glb": {
+    "bytes": 20104,
+    "numErrors": 0,
+    "numWarnings": 0,
+    "numInfos": 0,
+    "numHints": 0,
+    "drawCallCount": 1,
+    "materialCount": 0,
+    "totalTriangleCount": 1488,
+    "totalVertexCount": 870,
+    "hasTextures": false,
+    "extensions": [],
+    "images": 0
+  }
+}

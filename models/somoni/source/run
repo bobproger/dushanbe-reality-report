@@ -1,0 +1,5 @@
+#!/bin/sh
+cd "$(dirname "$0")"
+export PYTHONPATH="work/lib:src:${PYTHONPATH}"
+export OPENBLAS_NUM_THREADS=1
+exec python "$@"

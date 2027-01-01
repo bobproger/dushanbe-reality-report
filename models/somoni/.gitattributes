@@ -1,0 +1,5 @@
+*.glb binary
+*.blend binary
+*.png binary
+*.zip binary
+Somoni-viewer.html -text -diff linguist-generated=true

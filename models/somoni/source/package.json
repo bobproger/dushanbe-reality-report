@@ -1,0 +1,24 @@
+{
+  "name": "somoni-dushanbe",
+  "version": "1.0.0",
+  "private": true,
+  "description": "3D reconstruction of the Ismoil Somoni monument in Dushanbe for Three.js",
+  "type": "module",
+  "scripts": {
+    "build": "./run src/build.py --cache --ao 48 -o work/raw.glb && ./run src/package_models.py && ./run src/collider.py && node viewer/validate.mjs && node viewer/offline.mjs",
+    "viewer": "node viewer/offline.mjs",
+    "test": "node viewer/validate.mjs && python integration/check.py",
+    "test:viewer": "python viewer/test_viewer.py",
+    "blender": "blender -b -t 2 --factory-startup --python-exit-code 1 -P src/blender_scene.py",
+    "renders": "sh viewer/plates.sh"
+  },
+  "dependencies": {
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.12",
+    "fflate": "0.8.2",
+    "gltf-validator": "2.0.0-dev.3.10",
+    "gltfpack": "1.3.0"
+  }
+}

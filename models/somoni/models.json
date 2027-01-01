@@ -1,0 +1,26 @@
+{
+  "Somoni-HD": {
+    "drawCount": 56,
+    "instanceCount": 56,
+    "triangleCount": 743524,
+    "bytes": 36600640
+  },
+  "Somoni-game": {
+    "drawCount": 14,
+    "instanceCount": 14,
+    "triangleCount": 220936,
+    "bytes": 8742032
+  },
+  "Somoni-far": {
+    "drawCount": 14,
+    "instanceCount": 14,
+    "triangleCount": 65787,
+    "bytes": 2719092
+  },
+  "Somoni-statue": {
+    "drawCount": 16,
+    "instanceCount": 16,
+    "triangleCount": 340874,
+    "bytes": 14102952
+  }
+}
