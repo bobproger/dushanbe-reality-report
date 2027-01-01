@@ -9,3 +9,8 @@ dist/
 *.pem
 *.p12
 *.key
+android/assets/
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties

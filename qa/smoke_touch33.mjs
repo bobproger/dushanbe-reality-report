@@ -6,7 +6,7 @@ const save=()=>fs.writeFileSync(out+'/report.json',JSON.stringify(report,null,2)
 const dist=(a,b)=>Math.hypot(a[0]-b[0],a[2]-b[2]);
 try{
  const c=await b.newContext({viewport:{width:1280,height:720},deviceScaleFactor:1,hasTouch:true,isMobile:true});const p=await c.newPage();p.on('pageerror',e=>report.errors.push(String(e)));p.on('console',e=>{if(e.type()==='error')report.errors.push(e.text());});
- const url='http://127.0.0.1:'+port+'/?drive=1&quality=hybrid&perfCull=1&capture=1&ui=0';report.url=url;await p.goto(url,{waitUntil:'networkidle',timeout:150000});
+ const url='http://127.0.0.1:'+port+'/?drive=1&car=1&quality=hybrid&perfCull=1&capture=1&ui=0';report.url=url;await p.goto(url,{waitUntil:'networkidle',timeout:150000});
  await p.waitForFunction(()=>document.documentElement.dataset.ready==='yes'&&window.Dusti?.drive?.info?.ready&&window.Dusti.drive.info.characterReady,null,{timeout:150000});
  const cdp=await c.newCDPSession(p);const point=(id,x,y)=>({id,x,y,radiusX:4,radiusY:4,force:1});
  const touch=async(type,pts)=>{await cdp.send('Input.dispatchTouchEvent',{type,touchPoints:pts});await p.waitForTimeout(80);};

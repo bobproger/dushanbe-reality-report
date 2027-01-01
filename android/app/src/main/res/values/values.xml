@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Дусти</string>
+    <string name="back">Нажмите ещё раз, чтобы выйти</string>
+    <string name="restart">Игра перезапускается</string>
+    <string name="no_memory">Не хватает памяти. Закройте другие приложения и откройте игру снова</string>
+    <color name="back">#101A21</color>
+    <style name="Game" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/back</item>
+        <item name="android:statusBarColor">@color/back</item>
+        <item name="android:navigationBarColor">@color/back</item>
+    </style>
+</resources>

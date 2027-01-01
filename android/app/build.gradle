@@ -1,0 +1,28 @@
+plugins { id 'com.android.application' version '8.7.3' }
+
+// The web game is built into ../www by scripts/android/build.mjs; run that script instead of Gradle directly.
+android {
+    namespace 'com.dusti.walk'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'com.dusti.walk'
+        minSdk 26
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+    sourceSets.main.assets.srcDirs = ['../assets']
+    // pictures and packed textures are compressed already; stored files are read straight from the APK
+    androidResources { noCompress 'ktx2', 'wasm', 'ogg', 'jpg', 'png' }
+    buildTypes {
+        // test builds for the owner's phone: signed with the local debug key, never with a store key
+        release { minifyEnabled true; proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'); signingConfig signingConfigs.debug }
+    }
+    lint { checkReleaseBuilds false }
+}
+
+dependencies { testImplementation 'junit:junit:4.13.2' }

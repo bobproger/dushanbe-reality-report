@@ -7,13 +7,20 @@ Realistic trees, hedges and lawn, ready-made traffic lights, weathered PBR groun
 ## Stage 35
 Cluster LOD, software occlusion culling, dynamic resolution with an upscaler, 4x MSAA and an on-device benchmark (`?bench=1`): 45 % fewer triangles in the heaviest view. Flags, numbers and limits: [STAGE35_OPTIMIZATION.md](STAGE35_OPTIMIZATION.md).
 
+## Android app
+Walk around the square with the character; works offline. The car is off by default everywhere (`?car=1` brings it back in the browser).
+```sh
+ANDROID_HOME=<Android SDK> node scripts/android/build.mjs
+```
+Result: `android/app/build/outputs/apk/release/app-release.apk` (about 115 MB). See [android/README.md](android/README.md).
+
 ## Run
 Node.js 20.19+ or 22.12+ recommended (Vite 7).
 ```sh
 npm ci
 npm run dev
 ```
-Open `http://localhost:5173/?drive=1&quality=hybrid&perfCull=1`; fallback `?drive=1&quality=low&perfCull=1`; remove drive=1 for scene-only survey camera. `npm run build` makes static dist with root-relative asset URLs; run `npm run preview` or serve dist via HTTP (not file://). All runtime maps/models/audio are bundled locally; initial npm dependency installation needs a package registry.
+Open `http://localhost:5173/?drive=1&quality=hybrid&perfCull=1` (add `&car=1` for the minibus); fallback `?drive=1&quality=low&perfCull=1`; remove drive=1 for scene-only survey camera. `npm run build` makes static dist with root-relative asset URLs; run `npm run preview` or serve dist via HTTP (not file://). All runtime maps/models/audio are bundled locally; initial npm dependency installation needs a package registry.
 
 ## Controls and behavior
 See [STAGE33_CONTROLS.md](STAGE33_CONTROLS.md) for mobile and keyboard operation. Starts walking near driver door; analog touch joystick, independent right-side camera look, sprint, enter/exit while stopped, vehicle steering/throttle, brake/handbrake, approximate cabin camera, real recorded sound (button user gesture required). Graphics LOW/FAST/HYBRID/HYBRID+/HIGH/ULTRA, diagnostics and adaptive resolution. No physical phone FPS result: HYBRID targets 30 FPS, does not guarantee it.
