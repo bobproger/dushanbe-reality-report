@@ -1,0 +1,265 @@
+{
+  "profiles": [
+    {
+      "id": 33180824,
+      "centroid": [
+        -103.597,
+        0.255
+      ],
+      "bbox": [
+        -142.14,
+        -8.403,
+        -65.053,
+        8.914
+      ],
+      "widthLengthM": [
+        77.087,
+        17.317
+      ],
+      "coreStatus": "inside",
+      "minTerrainY": -6.33,
+      "maxTerrainY": -4.91,
+      "medianTerrainY": -5.67,
+      "deckYEstimate": -5.67,
+      "waterYEstimate": -5.53,
+      "rimTopYEstimate": -5.25,
+      "copingWidthEstimateM": 0.6,
+      "source": "OSM polygon footprint exact from public data; relative Y estimate based on coarse SRTM, granite coping dimensions and step heights from visual refs 022/025/027; not surveyed",
+      "flatteningNote": "Use independent horizontal surface, with underlying terrain masked/cut or locally blended toward deckY; do not lay a sloped water surface directly over DSM. Profiles do not modify terrain.json.",
+      "approxJetClustersXZ": [
+        [
+          -132,
+          0.255
+        ],
+        [
+          -104,
+          0.255
+        ],
+        [
+          -75,
+          0.255
+        ]
+      ],
+      "clusterSource": "3/1/3 clusters apparent in Capella SAR 2024 and repetitive raised jet groups in photos 022/027; positions approximate within verified OSM basin",
+      "copingColor": "warm red/brown granite; dark pool interior"
+    },
+    {
+      "id": 33180840,
+      "centroid": [
+        -176.453,
+        0.477
+      ],
+      "bbox": [
+        -195.184,
+        -8.159,
+        -157.721,
+        9.114
+      ],
+      "widthLengthM": [
+        37.463,
+        17.273
+      ],
+      "coreStatus": "inside",
+      "minTerrainY": -5.91,
+      "maxTerrainY": -5.02,
+      "medianTerrainY": -5.29,
+      "deckYEstimate": -5.29,
+      "waterYEstimate": -5.15,
+      "rimTopYEstimate": -4.87,
+      "copingWidthEstimateM": 0.6,
+      "source": "OSM polygon footprint exact from public data; relative Y estimate based on coarse SRTM, granite coping dimensions and step heights from visual refs 022/025/027; not surveyed",
+      "flatteningNote": "Use independent horizontal surface, with underlying terrain masked/cut or locally blended toward deckY; do not lay a sloped water surface directly over DSM. Profiles do not modify terrain.json.",
+      "approxJetClustersXZ": [
+        [
+          -176.5,
+          0.477
+        ]
+      ],
+      "clusterSource": "3/1/3 clusters apparent in Capella SAR 2024 and repetitive raised jet groups in photos 022/027; positions approximate within verified OSM basin",
+      "copingColor": "warm red/brown granite; dark pool interior"
+    },
+    {
+      "id": 33180846,
+      "centroid": [
+        -249.659,
+        0.705
+      ],
+      "bbox": [
+        -287.086,
+        -7.993,
+        -212.229,
+        9.402
+      ],
+      "widthLengthM": [
+        74.857,
+        17.395
+      ],
+      "coreStatus": "partial",
+      "minTerrainY": -7.0,
+      "maxTerrainY": -5.65,
+      "medianTerrainY": -6.59,
+      "deckYEstimate": -6.59,
+      "waterYEstimate": -6.45,
+      "rimTopYEstimate": -6.17,
+      "copingWidthEstimateM": 0.6,
+      "source": "OSM polygon footprint exact from public data; relative Y estimate based on coarse SRTM, granite coping dimensions and step heights from visual refs 022/025/027; not surveyed",
+      "flatteningNote": "Use independent horizontal surface, with underlying terrain masked/cut or locally blended toward deckY; do not lay a sloped water surface directly over DSM. Profiles do not modify terrain.json.",
+      "approxJetClustersXZ": [
+        [
+          -277,
+          0.705
+        ],
+        [
+          -249.6,
+          0.705
+        ],
+        [
+          -222,
+          0.705
+        ]
+      ],
+      "clusterSource": "3/1/3 clusters apparent in Capella SAR 2024 and repetitive raised jet groups in photos 022/027; positions approximate within verified OSM basin",
+      "copingColor": "warm red/brown granite; dark pool interior"
+    },
+    {
+      "id": 414135822,
+      "centroid": [
+        -159.213,
+        -184.867
+      ],
+      "bbox": [
+        -162.296,
+        -224.746,
+        -156.135,
+        -145.009
+      ],
+      "widthLengthM": [
+        6.161,
+        79.737
+      ],
+      "coreStatus": "inside",
+      "minTerrainY": -3.6,
+      "maxTerrainY": -1.41,
+      "medianTerrainY": -3.13,
+      "deckYEstimate": -3.13,
+      "waterYEstimate": -2.99,
+      "rimTopYEstimate": -2.71,
+      "copingWidthEstimateM": 0.6,
+      "source": "OSM polygon footprint exact from public data; relative Y estimate based on coarse SRTM, granite coping dimensions and step heights from visual refs 022/025/027; not surveyed",
+      "flatteningNote": "Use independent horizontal surface, with underlying terrain masked/cut or locally blended toward deckY; do not lay a sloped water surface directly over DSM. Profiles do not modify terrain.json."
+    },
+    {
+      "id": 414135824,
+      "centroid": [
+        -144.524,
+        -185.587
+      ],
+      "bbox": [
+        -147.604,
+        -225.456,
+        -141.443,
+        -145.719
+      ],
+      "widthLengthM": [
+        6.161,
+        79.737
+      ],
+      "coreStatus": "inside",
+      "minTerrainY": -3.36,
+      "maxTerrainY": -1.66,
+      "medianTerrainY": -2.65,
+      "deckYEstimate": -2.65,
+      "waterYEstimate": -2.51,
+      "rimTopYEstimate": -2.23,
+      "copingWidthEstimateM": 0.6,
+      "source": "OSM polygon footprint exact from public data; relative Y estimate based on coarse SRTM, granite coping dimensions and step heights from visual refs 022/025/027; not surveyed",
+      "flatteningNote": "Use independent horizontal surface, with underlying terrain masked/cut or locally blended toward deckY; do not lay a sloped water surface directly over DSM. Profiles do not modify terrain.json."
+    },
+    {
+      "id": 414127001,
+      "centroid": [
+        -130.827,
+        -306.662
+      ],
+      "bbox": [
+        -150.418,
+        -324.064,
+        -112.668,
+        -287.809
+      ],
+      "widthLengthM": [
+        37.75,
+        36.255
+      ],
+      "coreStatus": "outside",
+      "minTerrainY": -0.92,
+      "maxTerrainY": 1.38,
+      "medianTerrainY": -0.0,
+      "deckYEstimate": -0.0,
+      "waterYEstimate": 0.14,
+      "rimTopYEstimate": 0.42,
+      "copingWidthEstimateM": 0.6,
+      "source": "OSM polygon footprint exact from public data; relative Y estimate based on coarse SRTM, granite coping dimensions and step heights from visual refs 022/025/027; not surveyed",
+      "flatteningNote": "Use independent horizontal surface, with underlying terrain masked/cut or locally blended toward deckY; do not lay a sloped water surface directly over DSM. Profiles do not modify terrain.json.",
+      "copingColor": "warm stone/gray granite; verify ground-level material before final exact claim"
+    },
+    {
+      "id": 414127002,
+      "centroid": [
+        -172.429,
+        -306.199
+      ],
+      "bbox": [
+        -190.339,
+        -323.942,
+        -153.155,
+        -287.331
+      ],
+      "widthLengthM": [
+        37.184,
+        36.611
+      ],
+      "coreStatus": "outside",
+      "minTerrainY": 0.55,
+      "maxTerrainY": 1.54,
+      "medianTerrainY": 1.08,
+      "deckYEstimate": 1.08,
+      "waterYEstimate": 1.22,
+      "rimTopYEstimate": 1.5,
+      "copingWidthEstimateM": 0.6,
+      "source": "OSM polygon footprint exact from public data; relative Y estimate based on coarse SRTM, granite coping dimensions and step heights from visual refs 022/025/027; not surveyed",
+      "flatteningNote": "Use independent horizontal surface, with underlying terrain masked/cut or locally blended toward deckY; do not lay a sloped water surface directly over DSM. Profiles do not modify terrain.json.",
+      "copingColor": "warm stone/gray granite; verify ground-level material before final exact claim"
+    },
+    {
+      "id": 486286571,
+      "centroid": [
+        -151.32,
+        -286.223
+      ],
+      "bbox": [
+        -158.383,
+        -293.126,
+        -144.423,
+        -279.206
+      ],
+      "widthLengthM": [
+        13.96,
+        13.92
+      ],
+      "coreStatus": "outside",
+      "minTerrainY": -0.8,
+      "maxTerrainY": -0.1,
+      "medianTerrainY": -0.46,
+      "deckYEstimate": -0.46,
+      "waterYEstimate": -0.32,
+      "rimTopYEstimate": -0.04,
+      "copingWidthEstimateM": 0.6,
+      "source": "OSM polygon footprint exact from public data; relative Y estimate based on coarse SRTM, granite coping dimensions and step heights from visual refs 022/025/027; not surveyed",
+      "flatteningNote": "Use independent horizontal surface, with underlying terrain masked/cut or locally blended toward deckY; do not lay a sloped water surface directly over DSM. Profiles do not modify terrain.json.",
+      "copingColor": "light stone or granite; exact current color needs ground-level reference"
+    }
+  ],
+  "units": "m relative SRTM origin 835m, x east,z south",
+  "warning": "All Y and coping profiles are explicitly approximated; west portions use edge-clamped SRTM until more samples. Photos prove the terrace basin water is horizontal with raised granite coping and stepped platforms, not exact heights."
+}

@@ -1,0 +1,4126 @@
+{
+  "schema": "stage9 inferred park planting, not measured trees",
+  "source": "Existing Stage8 realized roots, exact OSM park/path/road/water geometry, advisory dual-date positive Sentinel2 mask, 2025/26 exterior photos supporting row morphology only",
+  "license": "OSM contributors ODbL 1.0; modified Copernicus Sentinel data 2026; Capella Space CC BY 4.0 (derived numerical cadence only); public photo observations, no source image pixels embedded",
+  "sourceRootSHA": "06316cad7b3b381e70e85c9c895482d7c555fde7d915e8c21c15eab6cb81b535",
+  "sourceGeoSHA": "286fc078668be4a1fe12794b1d5a72d1b46f3bc5b834393cb1ffaeb5c516a047",
+  "protectedBoundary": "preserve all outside exact park OR z>=-87.01 and mapped tree rows/points; no new trees on paths",
+  "mapping": [
+    {
+      "oldXZ": [
+        -246.3502197265625,
+        -243.0009307861328
+      ],
+      "new": {
+        "x": -242.3609,
+        "z": -242.9492,
+        "h": 14.061,
+        "r": 3.073,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "interior mature grove"
+      },
+      "displacementM": 3.99
+    },
+    {
+      "oldXZ": [
+        -246.4261932373047,
+        -233.65744018554688
+      ],
+      "new": {
+        "x": -246.1736,
+        "z": -225.4172,
+        "h": 13.568,
+        "r": 1.364,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "north transverse avenue",
+        "pathWay": 253745910
+      },
+      "displacementM": 8.244
+    },
+    {
+      "oldXZ": [
+        -244.3071746826172,
+        -220.82379150390625
+      ],
+      "new": {
+        "x": -237.6736,
+        "z": -225.3878,
+        "h": 15.655,
+        "r": 3.073,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "north transverse avenue",
+        "pathWay": 253745910
+      },
+      "displacementM": 8.052
+    },
+    {
+      "oldXZ": [
+        -243.52699279785156,
+        -206.94265747070312
+      ],
+      "new": {
+        "x": -243.4467,
+        "z": -221.3111,
+        "h": 10.869,
+        "r": 3.534,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 14.369
+    },
+    {
+      "oldXZ": [
+        -245.14639282226562,
+        -168.81561279296875
+      ],
+      "new": {
+        "x": -237.9435,
+        "z": -186.2566,
+        "h": 14.395,
+        "r": 2.629,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "west curved grove",
+        "pathWay": 669652370
+      },
+      "displacementM": 18.87
+    },
+    {
+      "oldXZ": [
+        -243.5432586669922,
+        -142.74966430664062
+      ],
+      "new": {
+        "x": -227.545,
+        "z": -174.07,
+        "h": 12.141,
+        "r": 1.651,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "west curved grove",
+        "pathWay": 669652370
+      },
+      "displacementM": 35.17
+    },
+    {
+      "oldXZ": [
+        -243.81141662597656,
+        -116.19669342041016
+      ],
+      "new": {
+        "x": -242.3072,
+        "z": -114.004,
+        "h": 12.609,
+        "r": 3.31,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 2.659
+    },
+    {
+      "oldXZ": [
+        -244.3809814453125,
+        -88.60771179199219
+      ],
+      "new": {
+        "x": -245.116,
+        "z": -96.7508,
+        "h": 15.396,
+        "r": 1.695,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "west diagonal promenade",
+        "pathWay": 253745900
+      },
+      "displacementM": 8.176
+    },
+    {
+      "oldXZ": [
+        -232.1790313720703,
+        -233.685302734375
+      ],
+      "new": {
+        "x": -229.1736,
+        "z": -225.4031,
+        "h": 13.396,
+        "r": 1.545,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "north transverse avenue",
+        "pathWay": 253745910
+      },
+      "displacementM": 8.811
+    },
+    {
+      "oldXZ": [
+        -230.32525634765625,
+        -220.88392639160156
+      ],
+      "new": {
+        "x": -220.6736,
+        "z": -225.4076,
+        "h": 13.399,
+        "r": 2.817,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "north transverse avenue",
+        "pathWay": 253745910
+      },
+      "displacementM": 10.659
+    },
+    {
+      "oldXZ": [
+        -233.75552368164062,
+        -204.8168487548828
+      ],
+      "new": {
+        "x": -245.4356,
+        "z": -208.7798,
+        "h": 13.985,
+        "r": 3.864,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "west curved grove",
+        "pathWay": 669652370
+      },
+      "displacementM": 12.334
+    },
+    {
+      "oldXZ": [
+        -232.7028350830078,
+        -194.72987365722656
+      ],
+      "new": {
+        "x": -243.7302,
+        "z": -201.0256,
+        "h": 13.267,
+        "r": 2.684,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "west curved grove",
+        "pathWay": 669652370
+      },
+      "displacementM": 12.698
+    },
+    {
+      "oldXZ": [
+        -232.0939178466797,
+        -178.51943969726562
+      ],
+      "new": {
+        "x": -240.9957,
+        "z": -192.9771,
+        "h": 14.572,
+        "r": 3.129,
+        "t": 2,
+        "family": "mature broadleaf",
+        "group": "west curved grove",
+        "pathWay": 669652370
+      },
+      "displacementM": 16.978
+    },
+    {
+      "oldXZ": [
+        -230.61666870117188,
+        -166.38890075683594
+      ],
+      "new": {
+        "x": -232.901,
+        "z": -179.4123,
+        "h": 15.195,
+        "r": 3.374,
+        "t": 1,
+        "family": "mature broadleaf",
+        "group": "west curved grove",
+        "pathWay": 669652370
+      },
+      "displacementM": 13.222
+    },
+    {
+      "oldXZ": [
+        -233.38720703125,
+        -152.32687377929688
+      ],
+      "new": {
+        "x": -221.4247,
+        "z": -168.7773,
+        "h": 11.883,
+        "r": 3.067,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "west curved grove",
+        "pathWay": 669652370
+      },
+      "displacementM": 20.34
+    },
+    {
+      "oldXZ": [
+        -231.95669555664062,
+        -141.78726196289062
+      ],
+      "new": {
+        "x": -221.7781,
+        "z": -157.0632,
+        "h": 10.852,
+        "r": 4.015,
+        "t": 2,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 18.356
+    },
+    {
+      "oldXZ": [
+        -231.94207763671875,
+        -129.00881958007812
+      ],
+      "new": {
+        "x": -219.4194,
+        "z": -137.2934,
+        "h": 13.023,
+        "r": 1.425,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "west diagonal promenade",
+        "pathWay": 253745900
+      },
+      "displacementM": 15.015
+    },
+    {
+      "oldXZ": [
+        -233.0133056640625,
+        -115.25218200683594
+      ],
+      "new": {
+        "x": -228.0181,
+        "z": -123.8001,
+        "h": 13.688,
+        "r": 3.9,
+        "t": 1,
+        "family": "mature broadleaf",
+        "group": "west diagonal promenade",
+        "pathWay": 253745900
+      },
+      "displacementM": 9.9
+    },
+    {
+      "oldXZ": [
+        -231.07565307617188,
+        -103.60321044921875
+      ],
+      "new": {
+        "x": -236.547,
+        "z": -110.2629,
+        "h": 15.235,
+        "r": 2.54,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "west diagonal promenade",
+        "pathWay": 253745900
+      },
+      "displacementM": 8.619
+    },
+    {
+      "oldXZ": [
+        -230.99708557128906,
+        -88.64395904541016
+      ],
+      "new": {
+        "x": -240.932,
+        "z": -103.5703,
+        "h": 10.671,
+        "r": 3.078,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "west diagonal promenade",
+        "pathWay": 253745900
+      },
+      "displacementM": 17.93
+    },
+    {
+      "oldXZ": [
+        -218.1715545654297,
+        -218.32972717285156
+      ],
+      "new": {
+        "x": -212.1736,
+        "z": -225.4746,
+        "h": 12.714,
+        "r": 3.943,
+        "t": 1,
+        "family": "mature broadleaf",
+        "group": "north transverse avenue",
+        "pathWay": 253745910
+      },
+      "displacementM": 9.329
+    },
+    {
+      "oldXZ": [
+        -218.43536376953125,
+        -207.21249389648438
+      ],
+      "new": {
+        "x": -215.7411,
+        "z": -209.2397,
+        "h": 11.517,
+        "r": 3.63,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 3.372
+    },
+    {
+      "oldXZ": [
+        -219.03903198242188,
+        -192.8936767578125
+      ],
+      "new": {
+        "x": -216.4169,
+        "z": -189.6903,
+        "h": 11.848,
+        "r": 3.931,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 4.14
+    },
+    {
+      "oldXZ": [
+        -219.59010314941406,
+        -155.91119384765625
+      ],
+      "new": {
+        "x": -214.5258,
+        "z": -163.8165,
+        "h": 14.773,
+        "r": 2.914,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "west curved grove",
+        "pathWay": 669652370
+      },
+      "displacementM": 9.388
+    },
+    {
+      "oldXZ": [
+        -217.62445068359375,
+        -128.37741088867188
+      ],
+      "new": {
+        "x": -215.2772,
+        "z": -144.1391,
+        "h": 11.041,
+        "r": 3.352,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "west diagonal promenade",
+        "pathWay": 253745900
+      },
+      "displacementM": 15.936
+    },
+    {
+      "oldXZ": [
+        -219.3655242919922,
+        -115.20165252685547
+      ],
+      "new": {
+        "x": -223.7688,
+        "z": -130.5783,
+        "h": 14.528,
+        "r": 3.079,
+        "t": 2,
+        "family": "mature broadleaf",
+        "group": "west diagonal promenade",
+        "pathWay": 253745900
+      },
+      "displacementM": 15.995
+    },
+    {
+      "oldXZ": [
+        -220.5704803466797,
+        -101.28092193603516
+      ],
+      "new": {
+        "x": -232.2274,
+        "z": -116.9967,
+        "h": 14.435,
+        "r": 1.631,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "west diagonal promenade",
+        "pathWay": 253745900
+      },
+      "displacementM": 19.567
+    },
+    {
+      "oldXZ": [
+        -219.156494140625,
+        -88.60914611816406
+      ],
+      "new": {
+        "x": -204.488,
+        "z": -90.3315,
+        "h": 11.935,
+        "r": 1.691,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "south internal curved border",
+        "pathWay": 253745905
+      },
+      "displacementM": 14.769
+    },
+    {
+      "oldXZ": [
+        -206.83349609375,
+        -220.69644165039062
+      ],
+      "new": {
+        "x": -203.6736,
+        "z": -225.4803,
+        "h": 15.086,
+        "r": 1.393,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "north transverse avenue",
+        "pathWay": 253745910
+      },
+      "displacementM": 5.733
+    },
+    {
+      "oldXZ": [
+        -207.20675659179688,
+        -207.9833526611328
+      ],
+      "new": {
+        "x": -206.9174,
+        "z": -210.2651,
+        "h": 13.147,
+        "r": 2.825,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "interior mature grove"
+      },
+      "displacementM": 2.3
+    },
+    {
+      "oldXZ": [
+        -207.31320190429688,
+        -193.63885498046875
+      ],
+      "new": {
+        "x": -194.6351,
+        "z": -189.8322,
+        "h": 11.402,
+        "r": 3.395,
+        "t": 2,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 13.237
+    },
+    {
+      "oldXZ": [
+        -205.92037963867188,
+        -178.71047973632812
+      ],
+      "new": {
+        "x": -189.3399,
+        "z": -184.4766,
+        "h": 12.596,
+        "r": 3.54,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "west diagonal promenade",
+        "pathWay": 253745900
+      },
+      "displacementM": 17.554
+    },
+    {
+      "oldXZ": [
+        -205.6627197265625,
+        -142.23831176757812
+      ],
+      "new": {
+        "x": -202.4016,
+        "z": -164.3423,
+        "h": 11.115,
+        "r": 3.862,
+        "t": 1,
+        "family": "mature broadleaf",
+        "group": "west diagonal promenade",
+        "pathWay": 253745900
+      },
+      "displacementM": 22.343
+    },
+    {
+      "oldXZ": [
+        -206.1787567138672,
+        -127.49354553222656
+      ],
+      "new": {
+        "x": -210.9965,
+        "z": -150.8975,
+        "h": 16.167,
+        "r": 2.956,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "west diagonal promenade",
+        "pathWay": 253745900
+      },
+      "displacementM": 23.895
+    },
+    {
+      "oldXZ": [
+        -206.44615173339844,
+        -116.19819641113281
+      ],
+      "new": {
+        "x": -215.743,
+        "z": -125.381,
+        "h": 13.556,
+        "r": 3.08,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "interior mature grove"
+      },
+      "displacementM": 13.067
+    },
+    {
+      "oldXZ": [
+        -206.76438903808594,
+        -103.45093536376953
+      ],
+      "new": {
+        "x": -206.3785,
+        "z": -105.0135,
+        "h": 10.761,
+        "r": 3.138,
+        "t": 1,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 1.61
+    },
+    {
+      "oldXZ": [
+        -205.5953369140625,
+        -90.94794464111328
+      ],
+      "new": {
+        "x": -196.6762,
+        "z": -95.1116,
+        "h": 15.346,
+        "r": 4.035,
+        "t": 1,
+        "family": "mature broadleaf",
+        "group": "south internal curved border",
+        "pathWay": 253745905
+      },
+      "displacementM": 9.843
+    },
+    {
+      "oldXZ": [
+        -192.48187255859375,
+        -243.40383911132812
+      ],
+      "new": {
+        "x": -195.1736,
+        "z": -225.4757,
+        "h": 12.44,
+        "r": 1.308,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "north transverse avenue",
+        "pathWay": 253745910
+      },
+      "displacementM": 18.129
+    },
+    {
+      "oldXZ": [
+        -191.2578582763672,
+        -233.9951171875
+      ],
+      "new": {
+        "x": -186.6735,
+        "z": -225.3751,
+        "h": 14.577,
+        "r": 3.8,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "north transverse avenue",
+        "pathWay": 253745910
+      },
+      "displacementM": 9.763
+    },
+    {
+      "oldXZ": [
+        -191.80438232421875,
+        -218.64735412597656
+      ],
+      "new": {
+        "x": -190.063,
+        "z": -219.8461,
+        "h": 13.001,
+        "r": 3.588,
+        "t": 1,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 2.114
+    },
+    {
+      "oldXZ": [
+        -194.55491638183594,
+        -204.85968017578125
+      ],
+      "new": {
+        "x": -176.2636,
+        "z": -204.6015,
+        "h": 11.765,
+        "r": 3.945,
+        "t": 1,
+        "family": "mature broadleaf",
+        "group": "west diagonal promenade",
+        "pathWay": 253745900
+      },
+      "displacementM": 18.293
+    },
+    {
+      "oldXZ": [
+        -194.26353454589844,
+        -193.57582092285156
+      ],
+      "new": {
+        "x": -184.9878,
+        "z": -191.1892,
+        "h": 13.667,
+        "r": 3.008,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "west diagonal promenade",
+        "pathWay": 253745900
+      },
+      "displacementM": 9.578
+    },
+    {
+      "oldXZ": [
+        -192.9332275390625,
+        -167.41860961914062
+      ],
+      "new": {
+        "x": -193.6626,
+        "z": -177.745,
+        "h": 15.218,
+        "r": 1.538,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "west diagonal promenade",
+        "pathWay": 253745900
+      },
+      "displacementM": 10.352
+    },
+    {
+      "oldXZ": [
+        -193.00897216796875,
+        -154.4960479736328
+      ],
+      "new": {
+        "x": -197.996,
+        "z": -171.0202,
+        "h": 12.482,
+        "r": 3.615,
+        "t": 2,
+        "family": "mature broadleaf",
+        "group": "west diagonal promenade",
+        "pathWay": 253745900
+      },
+      "displacementM": 17.26
+    },
+    {
+      "oldXZ": [
+        -193.67396545410156,
+        -142.25244140625
+      ],
+      "new": {
+        "x": -199.7732,
+        "z": -156.8997,
+        "h": 13.439,
+        "r": 2.76,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "west curved grove",
+        "pathWay": 669652370
+      },
+      "displacementM": 15.866
+    },
+    {
+      "oldXZ": [
+        -193.94241333007812,
+        -129.44631958007812
+      ],
+      "new": {
+        "x": -192.2978,
+        "z": -153.0902,
+        "h": 13.061,
+        "r": 3.809,
+        "t": 1,
+        "family": "mature broadleaf",
+        "group": "west curved grove",
+        "pathWay": 669652370
+      },
+      "displacementM": 23.701
+    },
+    {
+      "oldXZ": [
+        -191.87017822265625,
+        -114.77637481689453
+      ],
+      "new": {
+        "x": -195.0957,
+        "z": -126.5774,
+        "h": 15.251,
+        "r": 3.621,
+        "t": 2,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 12.234
+    },
+    {
+      "oldXZ": [
+        -193.1372528076172,
+        -101.10633850097656
+      ],
+      "new": {
+        "x": -180.5407,
+        "z": -102.8666,
+        "h": 11.996,
+        "r": 3.923,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "south internal curved border",
+        "pathWay": 253745905
+      },
+      "displacementM": 12.719
+    },
+    {
+      "oldXZ": [
+        -193.09478759765625,
+        -88.75997161865234
+      ],
+      "new": {
+        "x": -188.5348,
+        "z": -99.4335,
+        "h": 16.442,
+        "r": 2.499,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "south internal curved border",
+        "pathWay": 253745905
+      },
+      "displacementM": 11.607
+    },
+    {
+      "oldXZ": [
+        -179.84445190429688,
+        -246.98939514160156
+      ],
+      "new": {
+        "x": -190.7461,
+        "z": -242.4388,
+        "h": 11.855,
+        "r": 3.602,
+        "t": 1,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 11.813
+    },
+    {
+      "oldXZ": [
+        -179.38160705566406,
+        -220.5889129638672
+      ],
+      "new": {
+        "x": -177.7133,
+        "z": -215.0762,
+        "h": 10.907,
+        "r": 3.56,
+        "t": 2,
+        "family": "mature broadleaf",
+        "group": "west diagonal promenade",
+        "pathWay": 253745900
+      },
+      "displacementM": 5.76
+    },
+    {
+      "oldXZ": [
+        -179.63711547851562,
+        -191.60855102539062
+      ],
+      "new": {
+        "x": -180.6379,
+        "z": -197.9033,
+        "h": 12.225,
+        "r": 1.539,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "west diagonal promenade",
+        "pathWay": 253745900
+      },
+      "displacementM": 6.374
+    },
+    {
+      "oldXZ": [
+        -179.85589599609375,
+        -178.62713623046875
+      ],
+      "new": {
+        "x": -169.1577,
+        "z": -179.4947,
+        "h": 11.669,
+        "r": 1.378,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "west twin-basin outer row",
+        "pathWay": 253745921
+      },
+      "displacementM": 10.733
+    },
+    {
+      "oldXZ": [
+        -180.6134490966797,
+        -165.75218200683594
+      ],
+      "new": {
+        "x": -180.4873,
+        "z": -178.0967,
+        "h": 13.749,
+        "r": 2.813,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "interior mature grove"
+      },
+      "displacementM": 12.345
+    },
+    {
+      "oldXZ": [
+        -178.3160858154297,
+        -140.9591064453125
+      ],
+      "new": {
+        "x": -184.8837,
+        "z": -149.9965,
+        "h": 13.748,
+        "r": 1.255,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "west curved grove",
+        "pathWay": 669652370
+      },
+      "displacementM": 11.172
+    },
+    {
+      "oldXZ": [
+        -179.34048461914062,
+        -127.4405517578125
+      ],
+      "new": {
+        "x": -177.2589,
+        "z": -148.3562,
+        "h": 15.18,
+        "r": 3.073,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "west curved grove",
+        "pathWay": 669652370
+      },
+      "displacementM": 21.019
+    },
+    {
+      "oldXZ": [
+        -178.4472198486328,
+        -116.22608947753906
+      ],
+      "new": {
+        "x": -190.2309,
+        "z": -114.3356,
+        "h": 12.128,
+        "r": 3.219,
+        "t": 1,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 11.934
+    },
+    {
+      "oldXZ": [
+        -168.43875122070312,
+        -179.28530883789062
+      ],
+      "new": {
+        "x": -168.959,
+        "z": -186.2928,
+        "h": 13.213,
+        "r": 3.997,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "west twin-basin outer row",
+        "pathWay": 253745921
+      },
+      "displacementM": 7.027
+    },
+    {
+      "oldXZ": [
+        -168.48208618164062,
+        -113.87306213378906
+      ],
+      "new": {
+        "x": -178.4954,
+        "z": -115.0223,
+        "h": 12.66,
+        "r": 3.48,
+        "t": 2,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 10.079
+    },
+    {
+      "oldXZ": [
+        -155.3393096923828,
+        -233.9658966064453
+      ],
+      "new": {
+        "x": -178.1736,
+        "z": -225.4101,
+        "h": 14.399,
+        "r": 1.367,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "north transverse avenue",
+        "pathWay": 253745910
+      },
+      "displacementM": 24.385
+    },
+    {
+      "oldXZ": [
+        -154.8535919189453,
+        -219.57884216308594
+      ],
+      "new": {
+        "x": -168.6972,
+        "z": -206.6911,
+        "h": 15.451,
+        "r": 3.017,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "west twin-basin outer row",
+        "pathWay": 253745921
+      },
+      "displacementM": 18.914
+    },
+    {
+      "oldXZ": [
+        -155.99192810058594,
+        -139.16110229492188
+      ],
+      "new": {
+        "x": -169.3148,
+        "z": -165.8956,
+        "h": 12.41,
+        "r": 1.65,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "west twin-basin outer row",
+        "pathWay": 253745921
+      },
+      "displacementM": 29.87
+    },
+    {
+      "oldXZ": [
+        -153.86036682128906,
+        -126.81149291992188
+      ],
+      "new": {
+        "x": -169.3175,
+        "z": -159.0951,
+        "h": 14.667,
+        "r": 1.657,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "west twin-basin outer row",
+        "pathWay": 253745921
+      },
+      "displacementM": 35.793
+    },
+    {
+      "oldXZ": [
+        -154.371337890625,
+        -116.64492797851562
+      ],
+      "new": {
+        "x": -169.4124,
+        "z": -152.2958,
+        "h": 10.727,
+        "r": 3.914,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "west twin-basin outer row",
+        "pathWay": 253745921
+      },
+      "displacementM": 38.694
+    },
+    {
+      "oldXZ": [
+        -142.6837158203125,
+        -233.56680297851562
+      ],
+      "new": {
+        "x": -173.3501,
+        "z": -221.7816,
+        "h": 13.782,
+        "r": 1.317,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "west diagonal promenade",
+        "pathWay": 253745900
+      },
+      "displacementM": 32.853
+    },
+    {
+      "oldXZ": [
+        -142.72239685058594,
+        -116.11778259277344
+      ],
+      "new": {
+        "x": -169.817,
+        "z": -139.7108,
+        "h": 13.299,
+        "r": 3.067,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "west curved grove",
+        "pathWay": 669652370
+      },
+      "displacementM": 35.927
+    },
+    {
+      "oldXZ": [
+        -142.74517822265625,
+        -87.49604034423828
+      ],
+      "new": {
+        "x": -171.5746,
+        "z": -105.1291,
+        "h": 12.976,
+        "r": 1.47,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "south internal curved border",
+        "pathWay": 253745905
+      },
+      "displacementM": 33.794
+    },
+    {
+      "oldXZ": [
+        -129.56463623046875,
+        -233.92312622070312
+      ],
+      "new": {
+        "x": -168.7849,
+        "z": -213.4927,
+        "h": 13.48,
+        "r": 1.584,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "west twin-basin outer row",
+        "pathWay": 253745921
+      },
+      "displacementM": 44.223
+    },
+    {
+      "oldXZ": [
+        -128.61004638671875,
+        -206.66531372070312
+      ],
+      "new": {
+        "x": -168.8298,
+        "z": -199.8922,
+        "h": 15.249,
+        "r": 1.348,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "west twin-basin outer row",
+        "pathWay": 253745921
+      },
+      "displacementM": 40.786
+    },
+    {
+      "oldXZ": [
+        -129.09408569335938,
+        -192.15354919433594
+      ],
+      "new": {
+        "x": -168.8897,
+        "z": -193.0924,
+        "h": 13.984,
+        "r": 1.427,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "west twin-basin outer row",
+        "pathWay": 253745921
+      },
+      "displacementM": 39.807
+    },
+    {
+      "oldXZ": [
+        -128.61228942871094,
+        -168.29498291015625
+      ],
+      "new": {
+        "x": -169.2486,
+        "z": -172.6953,
+        "h": 13.559,
+        "r": 2.839,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "west twin-basin outer row",
+        "pathWay": 253745921
+      },
+      "displacementM": 40.874
+    },
+    {
+      "oldXZ": [
+        -127.53886413574219,
+        -153.27857971191406
+      ],
+      "new": {
+        "x": -135.013,
+        "z": -158.9388,
+        "h": 13.567,
+        "r": 1.658,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "east twin-basin outer row",
+        "pathWay": 253745922
+      },
+      "displacementM": 9.376
+    },
+    {
+      "oldXZ": [
+        -129.39523315429688,
+        -127.5103988647461
+      ],
+      "new": {
+        "x": -135.1292,
+        "z": -152.1394,
+        "h": 14.55,
+        "r": 3.69,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "east twin-basin outer row",
+        "pathWay": 253745922
+      },
+      "displacementM": 25.288
+    },
+    {
+      "oldXZ": [
+        -127.87373352050781,
+        -113.45079803466797
+      ],
+      "new": {
+        "x": -132.2416,
+        "z": -125.6523,
+        "h": 12.769,
+        "r": 3.721,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 12.96
+    },
+    {
+      "oldXZ": [
+        -127.16865539550781,
+        -87.85480499267578
+      ],
+      "new": {
+        "x": -135.5589,
+        "z": -106.2843,
+        "h": 13.307,
+        "r": 4.049,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "south internal curved border",
+        "pathWay": 253745905
+      },
+      "displacementM": 20.25
+    },
+    {
+      "oldXZ": [
+        -115.37980651855469,
+        -206.3681640625
+      ],
+      "new": {
+        "x": -119.371,
+        "z": -208.9126,
+        "h": 13.564,
+        "r": 1.617,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "east diagonal promenade",
+        "pathWay": 253745904
+      },
+      "displacementM": 4.733
+    },
+    {
+      "oldXZ": [
+        -115.80547332763672,
+        -192.44961547851562
+      ],
+      "new": {
+        "x": -113.1574,
+        "z": -203.8735,
+        "h": 11.61,
+        "r": 3.923,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "east diagonal promenade",
+        "pathWay": 253745904
+      },
+      "displacementM": 11.727
+    },
+    {
+      "oldXZ": [
+        -116.45023345947266,
+        -178.2664031982422
+      ],
+      "new": {
+        "x": -134.9644,
+        "z": -179.3389,
+        "h": 15.383,
+        "r": 1.447,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "east twin-basin outer row",
+        "pathWay": 253745922
+      },
+      "displacementM": 18.545
+    },
+    {
+      "oldXZ": [
+        -115.83177947998047,
+        -165.9520721435547
+      ],
+      "new": {
+        "x": -135.0101,
+        "z": -172.539,
+        "h": 13.687,
+        "r": 2.711,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "east twin-basin outer row",
+        "pathWay": 253745922
+      },
+      "displacementM": 20.278
+    },
+    {
+      "oldXZ": [
+        -115.40895080566406,
+        -154.66798400878906
+      ],
+      "new": {
+        "x": -135.0699,
+        "z": -165.7393,
+        "h": 13.298,
+        "r": 1.458,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "east twin-basin outer row",
+        "pathWay": 253745922
+      },
+      "displacementM": 22.564
+    },
+    {
+      "oldXZ": [
+        -115.0841293334961,
+        -141.38162231445312
+      ],
+      "new": {
+        "x": -116.8048,
+        "z": -156.5007,
+        "h": 15.582,
+        "r": 2.766,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "interior mature grove"
+      },
+      "displacementM": 15.217
+    },
+    {
+      "oldXZ": [
+        -114.35343933105469,
+        -126.34556579589844
+      ],
+      "new": {
+        "x": -124.0241,
+        "z": -147.1749,
+        "h": 12.321,
+        "r": 1.58,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "east curved grove",
+        "pathWay": 669652368
+      },
+      "displacementM": 22.965
+    },
+    {
+      "oldXZ": [
+        -115.48970794677734,
+        -116.03533935546875
+      ],
+      "new": {
+        "x": -127.3923,
+        "z": -114.0374,
+        "h": 13.087,
+        "r": 3.237,
+        "t": 3,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 12.069
+    },
+    {
+      "oldXZ": [
+        -116.2803955078125,
+        -103.0818862915039
+      ],
+      "new": {
+        "x": -126.5419,
+        "z": -104.4171,
+        "h": 14.229,
+        "r": 1.341,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "south internal curved border",
+        "pathWay": 253745905
+      },
+      "displacementM": 10.348
+    },
+    {
+      "oldXZ": [
+        -114.13528442382812,
+        -90.54279327392578
+      ],
+      "new": {
+        "x": -118.3178,
+        "z": -101.5756,
+        "h": 12.688,
+        "r": 1.389,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "south internal curved border",
+        "pathWay": 253745905
+      },
+      "displacementM": 11.799
+    },
+    {
+      "oldXZ": [
+        -100.9920883178711,
+        -245.66415405273438
+      ],
+      "new": {
+        "x": -118.676,
+        "z": -232.7489,
+        "h": 14.975,
+        "r": 2.627,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "north transverse avenue",
+        "pathWay": 253745910
+      },
+      "displacementM": 21.898
+    },
+    {
+      "oldXZ": [
+        -101.7496337890625,
+        -231.56808471679688
+      ],
+      "new": {
+        "x": -117.0785,
+        "z": -223.2481,
+        "h": 12.162,
+        "r": 1.338,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "east companion path",
+        "pathWay": 253745896
+      },
+      "displacementM": 17.441
+    },
+    {
+      "oldXZ": [
+        -100.2773666381836,
+        -217.36563110351562
+      ],
+      "new": {
+        "x": -109.312,
+        "z": -216.9482,
+        "h": 15.433,
+        "r": 2.973,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "east companion path",
+        "pathWay": 253745896
+      },
+      "displacementM": 9.044
+    },
+    {
+      "oldXZ": [
+        -103.9281234741211,
+        -204.21652221679688
+      ],
+      "new": {
+        "x": -101.4574,
+        "z": -210.7588,
+        "h": 14.486,
+        "r": 3.807,
+        "t": 1,
+        "family": "mature broadleaf",
+        "group": "east companion path",
+        "pathWay": 253745896
+      },
+      "displacementM": 6.993
+    },
+    {
+      "oldXZ": [
+        -103.5151596069336,
+        -191.98477172851562
+      ],
+      "new": {
+        "x": -106.9235,
+        "z": -198.8597,
+        "h": 14.116,
+        "r": 3.958,
+        "t": 2,
+        "family": "mature broadleaf",
+        "group": "east diagonal promenade",
+        "pathWay": 253745904
+      },
+      "displacementM": 7.673
+    },
+    {
+      "oldXZ": [
+        -101.74869537353516,
+        -180.50450134277344
+      ],
+      "new": {
+        "x": -100.6782,
+        "z": -193.8599,
+        "h": 15.334,
+        "r": 1.35,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "east diagonal promenade",
+        "pathWay": 253745904
+      },
+      "displacementM": 13.398
+    },
+    {
+      "oldXZ": [
+        -100.35883331298828,
+        -168.2980499267578
+      ],
+      "new": {
+        "x": -115.7888,
+        "z": -178.9482,
+        "h": 11.928,
+        "r": 3.89,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 18.749
+    },
+    {
+      "oldXZ": [
+        -102.13746643066406,
+        -153.52389526367188
+      ],
+      "new": {
+        "x": -99.8246,
+        "z": -167.0586,
+        "h": 12.169,
+        "r": 3.04,
+        "t": 3,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 13.731
+    },
+    {
+      "oldXZ": [
+        -101.23780059814453,
+        -142.3033905029297
+      ],
+      "new": {
+        "x": -115.8517,
+        "z": -149.0742,
+        "h": 13.26,
+        "r": 3.225,
+        "t": 1,
+        "family": "mature broadleaf",
+        "group": "east curved grove",
+        "pathWay": 669652368
+      },
+      "displacementM": 16.106
+    },
+    {
+      "oldXZ": [
+        -103.3911361694336,
+        -116.91150665283203
+      ],
+      "new": {
+        "x": -116.2488,
+        "z": -113.8788,
+        "h": 15.011,
+        "r": 3.039,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "interior mature grove"
+      },
+      "displacementM": 13.21
+    },
+    {
+      "oldXZ": [
+        -103.10070037841797,
+        -103.886962890625
+      ],
+      "new": {
+        "x": -109.9751,
+        "z": -97.8629,
+        "h": 14.579,
+        "r": 3.716,
+        "t": 1,
+        "family": "mature broadleaf",
+        "group": "south internal curved border",
+        "pathWay": 253745905
+      },
+      "displacementM": 9.14
+    },
+    {
+      "oldXZ": [
+        -90.86875915527344,
+        -245.3223419189453
+      ],
+      "new": {
+        "x": -110.174,
+        "z": -225.5033,
+        "h": 14.621,
+        "r": 3.982,
+        "t": 1,
+        "family": "mature broadleaf",
+        "group": "north transverse avenue",
+        "pathWay": 253745910
+      },
+      "displacementM": 27.667
+    },
+    {
+      "oldXZ": [
+        -88.00149536132812,
+        -220.72576904296875
+      ],
+      "new": {
+        "x": -101.674,
+        "z": -225.3903,
+        "h": 12.008,
+        "r": 1.505,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "north transverse avenue",
+        "pathWay": 253745910
+      },
+      "displacementM": 14.446
+    },
+    {
+      "oldXZ": [
+        -87.24417114257812,
+        -180.6595458984375
+      ],
+      "new": {
+        "x": -94.5706,
+        "z": -188.69,
+        "h": 13.991,
+        "r": 3.386,
+        "t": 1,
+        "family": "mature broadleaf",
+        "group": "east diagonal promenade",
+        "pathWay": 253745904
+      },
+      "displacementM": 10.87
+    },
+    {
+      "oldXZ": [
+        -88.2681884765625,
+        -152.4557342529297
+      ],
+      "new": {
+        "x": -86.6013,
+        "z": -162.8128,
+        "h": 14.158,
+        "r": 3.301,
+        "t": 2,
+        "family": "mature broadleaf",
+        "group": "east curved grove",
+        "pathWay": 669652368
+      },
+      "displacementM": 10.49
+    },
+    {
+      "oldXZ": [
+        -88.89170837402344,
+        -142.4594268798828
+      ],
+      "new": {
+        "x": -100.5331,
+        "z": -154.444,
+        "h": 10.578,
+        "r": 3.325,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "east curved grove",
+        "pathWay": 669652368
+      },
+      "displacementM": 16.708
+    },
+    {
+      "oldXZ": [
+        -90.72900390625,
+        -128.06539916992188
+      ],
+      "new": {
+        "x": -108.3788,
+        "z": -151.1684,
+        "h": 15.836,
+        "r": 2.933,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "east curved grove",
+        "pathWay": 669652368
+      },
+      "displacementM": 29.073
+    },
+    {
+      "oldXZ": [
+        -87.19252014160156,
+        -115.72537994384766
+      ],
+      "new": {
+        "x": -105.0981,
+        "z": -115.1859,
+        "h": 11.47,
+        "r": 4.026,
+        "t": 1,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 17.914
+    },
+    {
+      "oldXZ": [
+        -90.65980529785156,
+        -100.72135925292969
+      ],
+      "new": {
+        "x": -99.7307,
+        "z": -103.895,
+        "h": 12.778,
+        "r": 2.489,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "interior mature grove"
+      },
+      "displacementM": 9.61
+    },
+    {
+      "oldXZ": [
+        -89.99944305419922,
+        -87.45140838623047
+      ],
+      "new": {
+        "x": -102.0784,
+        "z": -93.2717,
+        "h": 13.159,
+        "r": 2.844,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "south internal curved border",
+        "pathWay": 253745905
+      },
+      "displacementM": 13.408
+    },
+    {
+      "oldXZ": [
+        -74.49231719970703,
+        -243.7989044189453
+      ],
+      "new": {
+        "x": -93.174,
+        "z": -225.4822,
+        "h": 12.025,
+        "r": 1.437,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "north transverse avenue",
+        "pathWay": 253745910
+      },
+      "displacementM": 26.163
+    },
+    {
+      "oldXZ": [
+        -74.1570816040039,
+        -218.76065063476562
+      ],
+      "new": {
+        "x": -84.673,
+        "z": -225.4435,
+        "h": 12.966,
+        "r": 3.218,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "north transverse avenue",
+        "pathWay": 253745910
+      },
+      "displacementM": 12.46
+    },
+    {
+      "oldXZ": [
+        -76.64928436279297,
+        -204.82579040527344
+      ],
+      "new": {
+        "x": -93.6597,
+        "z": -204.4981,
+        "h": 14.417,
+        "r": 1.641,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "east companion path",
+        "pathWay": 253745896
+      },
+      "displacementM": 17.014
+    },
+    {
+      "oldXZ": [
+        -74.19331359863281,
+        -192.3328399658203
+      ],
+      "new": {
+        "x": -88.3028,
+        "z": -183.718,
+        "h": 16.449,
+        "r": 2.699,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "east diagonal promenade",
+        "pathWay": 253745904
+      },
+      "displacementM": 16.532
+    },
+    {
+      "oldXZ": [
+        -74.66837310791016,
+        -140.08863830566406
+      ],
+      "new": {
+        "x": -80.7372,
+        "z": -167.8972,
+        "h": 15.221,
+        "r": 1.591,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "east curved grove",
+        "pathWay": 669652368
+      },
+      "displacementM": 28.463
+    },
+    {
+      "oldXZ": [
+        -77.6678237915039,
+        -127.92021179199219
+      ],
+      "new": {
+        "x": -93.6177,
+        "z": -158.0148,
+        "h": 13.802,
+        "r": 2.912,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "east curved grove",
+        "pathWay": 669652368
+      },
+      "displacementM": 34.06
+    },
+    {
+      "oldXZ": [
+        -74.70562744140625,
+        -113.72576141357422
+      ],
+      "new": {
+        "x": -77.7723,
+        "z": -125.1174,
+        "h": 14.502,
+        "r": 2.512,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "interior mature grove"
+      },
+      "displacementM": 11.797
+    },
+    {
+      "oldXZ": [
+        -77.58570861816406,
+        -101.20138549804688
+      ],
+      "new": {
+        "x": -84.2531,
+        "z": -114.961,
+        "h": 14.249,
+        "r": 3.013,
+        "t": 3,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 15.29
+    },
+    {
+      "oldXZ": [
+        -74.59323120117188,
+        -88.98332977294922
+      ],
+      "new": {
+        "x": -77.7138,
+        "z": -103.2702,
+        "h": 14.77,
+        "r": 4.02,
+        "t": 1,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 14.624
+    },
+    {
+      "oldXZ": [
+        -61.57249450683594,
+        -244.17564392089844
+      ],
+      "new": {
+        "x": -76.1731,
+        "z": -225.5934,
+        "h": 11.453,
+        "r": 1.41,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "north transverse avenue",
+        "pathWay": 253745910
+      },
+      "displacementM": 23.632
+    },
+    {
+      "oldXZ": [
+        -63.74225997924805,
+        -205.03631591796875
+      ],
+      "new": {
+        "x": -85.7498,
+        "z": -198.3779,
+        "h": 13.15,
+        "r": 3.403,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "east companion path",
+        "pathWay": 253745896
+      },
+      "displacementM": 22.993
+    },
+    {
+      "oldXZ": [
+        -61.871925354003906,
+        -193.98516845703125
+      ],
+      "new": {
+        "x": -77.9337,
+        "z": -192.1403,
+        "h": 14.716,
+        "r": 1.378,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "east companion path",
+        "pathWay": 253745896
+      },
+      "displacementM": 16.167
+    },
+    {
+      "oldXZ": [
+        -61.1832275390625,
+        -155.1297607421875
+      ],
+      "new": {
+        "x": -75.8462,
+        "z": -173.6763,
+        "h": 11.319,
+        "r": 3.961,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "east diagonal promenade",
+        "pathWay": 253745904
+      },
+      "displacementM": 23.643
+    },
+    {
+      "oldXZ": [
+        -62.18858337402344,
+        -139.07098388671875
+      ],
+      "new": {
+        "x": -63.5559,
+        "z": -163.4691,
+        "h": 12.309,
+        "r": 1.352,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "east diagonal promenade",
+        "pathWay": 253745904
+      },
+      "displacementM": 24.436
+    },
+    {
+      "oldXZ": [
+        -61.927852630615234,
+        -129.0349884033203
+      ],
+      "new": {
+        "x": -62.6511,
+        "z": -156.3341,
+        "h": 12.842,
+        "r": 2.913,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "interior mature grove"
+      },
+      "displacementM": 27.309
+    },
+    {
+      "oldXZ": [
+        -64.82881164550781,
+        -116.03958129882812
+      ],
+      "new": {
+        "x": -62.8014,
+        "z": -136.3851,
+        "h": 12.139,
+        "r": 3.806,
+        "t": 1,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 20.446
+    },
+    {
+      "oldXZ": [
+        -64.66987609863281,
+        -103.16729736328125
+      ],
+      "new": {
+        "x": -73.9583,
+        "z": -113.8439,
+        "h": 14.815,
+        "r": 2.481,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "interior mature grove"
+      },
+      "displacementM": 14.151
+    },
+    {
+      "oldXZ": [
+        -63.8817024230957,
+        -87.90399932861328
+      ],
+      "new": {
+        "x": -73.0477,
+        "z": -92.8009,
+        "h": 12.309,
+        "r": 3.442,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 10.392
+    },
+    {
+      "oldXZ": [
+        -49.161468505859375,
+        -205.99391174316406
+      ],
+      "new": {
+        "x": -73.8012,
+        "z": -220.6032,
+        "h": 11.262,
+        "r": 3.498,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 28.645
+    },
+    {
+      "oldXZ": [
+        -48.0749397277832,
+        -191.9047088623047
+      ],
+      "new": {
+        "x": -70.1513,
+        "z": -185.8603,
+        "h": 16.128,
+        "r": 2.705,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "east companion path",
+        "pathWay": 253745896
+      },
+      "displacementM": 22.889
+    },
+    {
+      "oldXZ": [
+        -50.865509033203125,
+        -181.8356475830078
+      ],
+      "new": {
+        "x": -82.1456,
+        "z": -178.6093,
+        "h": 14.292,
+        "r": 1.697,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "east diagonal promenade",
+        "pathWay": 253745904
+      },
+      "displacementM": 31.446
+    },
+    {
+      "oldXZ": [
+        -51.84524154663086,
+        -154.36874389648438
+      ],
+      "new": {
+        "x": -69.6574,
+        "z": -168.6448,
+        "h": 13.403,
+        "r": 4.017,
+        "t": 2,
+        "family": "mature broadleaf",
+        "group": "east diagonal promenade",
+        "pathWay": 253745904
+      },
+      "displacementM": 22.827
+    },
+    {
+      "oldXZ": [
+        -50.425880432128906,
+        -129.08961486816406
+      ],
+      "new": {
+        "x": -51.0795,
+        "z": -153.4506,
+        "h": 15.608,
+        "r": 2.884,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "east diagonal promenade",
+        "pathWay": 253745904
+      },
+      "displacementM": 24.37
+    },
+    {
+      "oldXZ": [
+        -48.78980255126953,
+        -103.04684448242188
+      ],
+      "new": {
+        "x": -63.7981,
+        "z": -114.375,
+        "h": 14.976,
+        "r": 3.935,
+        "t": 1,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 18.804
+    },
+    {
+      "oldXZ": [
+        -50.89662551879883,
+        -88.5826416015625
+      ],
+      "new": {
+        "x": -47.7284,
+        "z": -103.9107,
+        "h": 11.523,
+        "r": 3.384,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 15.652
+    },
+    {
+      "oldXZ": [
+        -36.825008392333984,
+        -243.79986572265625
+      ],
+      "new": {
+        "x": -72.763,
+        "z": -242.8216,
+        "h": 11.542,
+        "r": 3.401,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 35.951
+    },
+    {
+      "oldXZ": [
+        -37.980560302734375,
+        -219.849609375
+      ],
+      "new": {
+        "x": -67.675,
+        "z": -225.4527,
+        "h": 14.74,
+        "r": 3.047,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "north transverse avenue",
+        "pathWay": 253745910
+      },
+      "displacementM": 30.218
+    },
+    {
+      "oldXZ": [
+        -36.714515686035156,
+        -206.47369384765625
+      ],
+      "new": {
+        "x": -58.3949,
+        "z": -201.651,
+        "h": 11.948,
+        "r": 3.117,
+        "t": 2,
+        "family": "mature broadleaf",
+        "group": "east curved grove",
+        "pathWay": 669652368
+      },
+      "displacementM": 22.21
+    },
+    {
+      "oldXZ": [
+        -38.76624298095703,
+        -193.31698608398438
+      ],
+      "new": {
+        "x": -61.6913,
+        "z": -193.8154,
+        "h": 13.118,
+        "r": 3.04,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "east curved grove",
+        "pathWay": 669652368
+      },
+      "displacementM": 22.93
+    },
+    {
+      "oldXZ": [
+        -38.49354553222656,
+        -180.90353393554688
+      ],
+      "new": {
+        "x": -54.6248,
+        "z": -173.1835,
+        "h": 15.001,
+        "r": 1.465,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "east companion path",
+        "pathWay": 253745896
+      },
+      "displacementM": 17.883
+    },
+    {
+      "oldXZ": [
+        -35.71865463256836,
+        -168.84844970703125
+      ],
+      "new": {
+        "x": -57.3402,
+        "z": -158.4324,
+        "h": 10.87,
+        "r": 3.369,
+        "t": 1,
+        "family": "mature broadleaf",
+        "group": "east diagonal promenade",
+        "pathWay": 253745904
+      },
+      "displacementM": 24.0
+    },
+    {
+      "oldXZ": [
+        -38.461246490478516,
+        -128.4261016845703
+      ],
+      "new": {
+        "x": -44.9849,
+        "z": -148.2665,
+        "h": 12.443,
+        "r": 1.297,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "east diagonal promenade",
+        "pathWay": 253745904
+      },
+      "displacementM": 20.885
+    },
+    {
+      "oldXZ": [
+        -38.539127349853516,
+        -116.21880340576172
+      ],
+      "new": {
+        "x": -47.3746,
+        "z": -126.337,
+        "h": 13.8,
+        "r": 3.749,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 13.433
+    },
+    {
+      "oldXZ": [
+        -24.902599334716797,
+        -243.0831298828125
+      ],
+      "new": {
+        "x": -59.175,
+        "z": -225.5603,
+        "h": 11.417,
+        "r": 3.367,
+        "t": 1,
+        "family": "mature broadleaf",
+        "group": "north transverse avenue",
+        "pathWay": 253745910
+      },
+      "displacementM": 38.492
+    },
+    {
+      "oldXZ": [
+        -22.37021827697754,
+        -233.3527374267578
+      ],
+      "new": {
+        "x": -42.1731,
+        "z": -225.5347,
+        "h": 14.62,
+        "r": 1.493,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "north transverse avenue",
+        "pathWay": 253745910
+      },
+      "displacementM": 21.29
+    },
+    {
+      "oldXZ": [
+        -23.16117286682129,
+        -217.54510498046875
+      ],
+      "new": {
+        "x": -54.9801,
+        "z": -217.0079,
+        "h": 15.287,
+        "r": 3.445,
+        "t": 1,
+        "family": "mature broadleaf",
+        "group": "east curved grove",
+        "pathWay": 669652368
+      },
+      "displacementM": 31.823
+    },
+    {
+      "oldXZ": [
+        -23.69968605041504,
+        -205.58958435058594
+      ],
+      "new": {
+        "x": -56.5298,
+        "z": -209.3002,
+        "h": 12.246,
+        "r": 1.289,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "east curved grove",
+        "pathWay": 669652368
+      },
+      "displacementM": 33.039
+    },
+    {
+      "oldXZ": [
+        -23.879241943359375,
+        -192.12582397460938
+      ],
+      "new": {
+        "x": -58.7268,
+        "z": -182.8921,
+        "h": 14.632,
+        "r": 3.009,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "east curved grove",
+        "pathWay": 669652368
+      },
+      "displacementM": 36.05
+    },
+    {
+      "oldXZ": [
+        -23.49262046813965,
+        -181.55902099609375
+      ],
+      "new": {
+        "x": -46.8402,
+        "z": -166.9063,
+        "h": 10.987,
+        "r": 3.883,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "east companion path",
+        "pathWay": 253745896
+      },
+      "displacementM": 27.565
+    },
+    {
+      "oldXZ": [
+        -24.052326202392578,
+        -155.94630432128906
+      ],
+      "new": {
+        "x": -39.1041,
+        "z": -160.5697,
+        "h": 14.594,
+        "r": 1.657,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "east companion path",
+        "pathWay": 253745896
+      },
+      "displacementM": 15.746
+    },
+    {
+      "oldXZ": [
+        -24.666614532470703,
+        -140.53753662109375
+      ],
+      "new": {
+        "x": -38.7722,
+        "z": -143.2263,
+        "h": 10.842,
+        "r": 3.7,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "east diagonal promenade",
+        "pathWay": 253745904
+      },
+      "displacementM": 14.36
+    },
+    {
+      "oldXZ": [
+        -24.846893310546875,
+        -126.74340057373047
+      ],
+      "new": {
+        "x": -32.5504,
+        "z": -138.197,
+        "h": 14.887,
+        "r": 4.044,
+        "t": 2,
+        "family": "mature broadleaf",
+        "group": "east diagonal promenade",
+        "pathWay": 253745904
+      },
+      "displacementM": 13.803
+    },
+    {
+      "oldXZ": [
+        -25.355268478393555,
+        -100.7583236694336
+      ],
+      "new": {
+        "x": -42.2227,
+        "z": -115.3733,
+        "h": 11.928,
+        "r": 3.53,
+        "t": 3,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 22.318
+    },
+    {
+      "oldXZ": [
+        -22.797794342041016,
+        -90.72322082519531
+      ],
+      "new": {
+        "x": -26.3943,
+        "z": -104.3651,
+        "h": 11.757,
+        "r": 3.112,
+        "t": 2,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 14.108
+    },
+    {
+      "oldXZ": [
+        -9.301091194152832,
+        -243.326904296875
+      ],
+      "new": {
+        "x": -25.173,
+        "z": -225.4762,
+        "h": 11.307,
+        "r": 1.526,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "north transverse avenue",
+        "pathWay": 253745910
+      },
+      "displacementM": 23.887
+    },
+    {
+      "oldXZ": [
+        -12.554364204406738,
+        -220.08656311035156
+      ],
+      "new": {
+        "x": -33.6731,
+        "z": -225.572,
+        "h": 11.84,
+        "r": 3.649,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "north transverse avenue",
+        "pathWay": 253745910
+      },
+      "displacementM": 21.82
+    },
+    {
+      "oldXZ": [
+        -12.966425895690918,
+        -206.0391387939453
+      ],
+      "new": {
+        "x": -47.3145,
+        "z": -209.4425,
+        "h": 10.845,
+        "r": 3.044,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 34.516
+    },
+    {
+      "oldXZ": [
+        -11.222524642944336,
+        -193.8467254638672
+      ],
+      "new": {
+        "x": -21.301,
+        "z": -178.1363,
+        "h": 13.517,
+        "r": 3.456,
+        "t": 1,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 18.665
+    },
+    {
+      "oldXZ": [
+        -11.870047569274902,
+        -178.46510314941406
+      ],
+      "new": {
+        "x": -35.4598,
+        "z": -166.674,
+        "h": 14.962,
+        "r": 3.403,
+        "t": 1,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 26.372
+    },
+    {
+      "oldXZ": [
+        -9.141409873962402,
+        -154.5464324951172
+      ],
+      "new": {
+        "x": -23.6278,
+        "z": -147.9013,
+        "h": 14.513,
+        "r": 3.169,
+        "t": 1,
+        "family": "mature broadleaf",
+        "group": "east companion path",
+        "pathWay": 253745896
+      },
+      "displacementM": 15.938
+    },
+    {
+      "oldXZ": [
+        -10.265044212341309,
+        -100.94999694824219
+      ],
+      "new": {
+        "x": -14.0145,
+        "z": -122.9517,
+        "h": 14.282,
+        "r": 2.744,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "east diagonal promenade",
+        "pathWay": 253745904
+      },
+      "displacementM": 22.319
+    },
+    {
+      "oldXZ": [
+        -11.769194602966309,
+        -87.64642333984375
+      ],
+      "new": {
+        "x": -1.6231,
+        "z": -112.8296,
+        "h": 12.825,
+        "r": 4.05,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "east diagonal promenade",
+        "pathWay": 253745904
+      },
+      "displacementM": 27.15
+    },
+    {
+      "oldXZ": [
+        2.4558944702148438,
+        -205.46771240234375
+      ],
+      "new": {
+        "x": -16.6731,
+        "z": -225.5401,
+        "h": 16.681,
+        "r": 3.054,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "north transverse avenue",
+        "pathWay": 253745910
+      },
+      "displacementM": 27.728
+    },
+    {
+      "oldXZ": [
+        0.48945385217666626,
+        -193.87933349609375
+      ],
+      "new": {
+        "x": -9.6094,
+        "z": -177.2744,
+        "h": 14.077,
+        "r": 4.027,
+        "t": 2,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 19.435
+    },
+    {
+      "oldXZ": [
+        1.4953287839889526,
+        -167.91000366210938
+      ],
+      "new": {
+        "x": -31.3094,
+        "z": -154.3048,
+        "h": 12.988,
+        "r": 2.711,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "east companion path",
+        "pathWay": 253745896
+      },
+      "displacementM": 35.514
+    },
+    {
+      "oldXZ": [
+        1.2107611894607544,
+        -152.68917846679688
+      ],
+      "new": {
+        "x": -15.8247,
+        "z": -141.6469,
+        "h": 13.707,
+        "r": 1.437,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "east companion path",
+        "pathWay": 253745896
+      },
+      "displacementM": 20.301
+    },
+    {
+      "oldXZ": [
+        0.3751264810562134,
+        -142.62969970703125
+      ],
+      "new": {
+        "x": -26.3915,
+        "z": -133.0912,
+        "h": 11.362,
+        "r": 1.493,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "east diagonal promenade",
+        "pathWay": 253745904
+      },
+      "displacementM": 28.415
+    },
+    {
+      "oldXZ": [
+        3.2129440307617188,
+        -127.22705078125
+      ],
+      "new": {
+        "x": -20.2372,
+        "z": -127.9798,
+        "h": 12.1,
+        "r": 3.983,
+        "t": 1,
+        "family": "mature broadleaf",
+        "group": "east diagonal promenade",
+        "pathWay": 253745904
+      },
+      "displacementM": 23.462
+    },
+    {
+      "oldXZ": [
+        0.13370995223522186,
+        -103.4881820678711
+      ],
+      "new": {
+        "x": -7.8434,
+        "z": -117.8607,
+        "h": 12.425,
+        "r": 1.61,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "east diagonal promenade",
+        "pathWay": 253745904
+      },
+      "displacementM": 16.438
+    },
+    {
+      "oldXZ": [
+        1.4756921529769897,
+        -87.55619049072266
+      ],
+      "new": {
+        "x": 4.5017,
+        "z": -107.6823,
+        "h": 12.645,
+        "r": 3.644,
+        "t": 2,
+        "family": "mature broadleaf",
+        "group": "east diagonal promenade",
+        "pathWay": 253745904
+      },
+      "displacementM": 20.352
+    },
+    {
+      "oldXZ": [
+        15.58330249786377,
+        -246.80032348632812
+      ],
+      "new": {
+        "x": -8.174,
+        "z": -225.4673,
+        "h": 11.785,
+        "r": 3.549,
+        "t": 1,
+        "family": "mature broadleaf",
+        "group": "north transverse avenue",
+        "pathWay": 253745910
+      },
+      "displacementM": 31.93
+    },
+    {
+      "oldXZ": [
+        15.026191711425781,
+        -207.80584716796875
+      ],
+      "new": {
+        "x": -9.5463,
+        "z": -219.778,
+        "h": 12.12,
+        "r": 3.737,
+        "t": 2,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 27.334
+    },
+    {
+      "oldXZ": [
+        15.199606895446777,
+        -192.75094604492188
+      ],
+      "new": {
+        "x": 9.795,
+        "z": -181.9086,
+        "h": 15.223,
+        "r": 1.494,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "eastern inner walkway",
+        "pathWay": 574421267
+      },
+      "displacementM": 12.115
+    },
+    {
+      "oldXZ": [
+        13.236645698547363,
+        -165.16506958007812
+      ],
+      "new": {
+        "x": -9.3605,
+        "z": -150.0021,
+        "h": 13.418,
+        "r": 1.722,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "eastern inner walkway",
+        "pathWay": 574421267
+      },
+      "displacementM": 27.213
+    },
+    {
+      "oldXZ": [
+        13.285144805908203,
+        -139.7418212890625
+      ],
+      "new": {
+        "x": -8.0427,
+        "z": -135.3659,
+        "h": 13.515,
+        "r": 3.242,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "east companion path",
+        "pathWay": 253745896
+      },
+      "displacementM": 21.772
+    },
+    {
+      "oldXZ": [
+        14.789347648620605,
+        -127.91741180419922
+      ],
+      "new": {
+        "x": -0.3239,
+        "z": -129.008,
+        "h": 11.546,
+        "r": 1.427,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "east companion path",
+        "pathWay": 253745896
+      },
+      "displacementM": 15.153
+    },
+    {
+      "oldXZ": [
+        13.309612274169922,
+        -87.95026397705078
+      ],
+      "new": {
+        "x": 10.7555,
+        "z": -102.6921,
+        "h": 12.449,
+        "r": 1.684,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "east diagonal promenade",
+        "pathWay": 253745904
+      },
+      "displacementM": 14.961
+    },
+    {
+      "oldXZ": [
+        26.986562728881836,
+        -246.50477600097656
+      ],
+      "new": {
+        "x": 0.3259,
+        "z": -225.5872,
+        "h": 14.862,
+        "r": 1.321,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "north transverse avenue",
+        "pathWay": 253745910
+      },
+      "displacementM": 33.887
+    },
+    {
+      "oldXZ": [
+        29.086376190185547,
+        -205.96327209472656
+      ],
+      "new": {
+        "x": 20.0201,
+        "z": -207.8485,
+        "h": 14.774,
+        "r": 2.943,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "eastern inner walkway",
+        "pathWay": 574421267
+      },
+      "displacementM": 9.26
+    },
+    {
+      "oldXZ": [
+        26.59075355529785,
+        -191.3567352294922
+      ],
+      "new": {
+        "x": 13.5929,
+        "z": -190.2939,
+        "h": 14.1,
+        "r": 3.825,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "eastern inner walkway",
+        "pathWay": 574421267
+      },
+      "displacementM": 13.041
+    },
+    {
+      "oldXZ": [
+        29.67776870727539,
+        -180.16635131835938
+      ],
+      "new": {
+        "x": 5.579,
+        "z": -173.7323,
+        "h": 16.109,
+        "r": 2.805,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "eastern inner walkway",
+        "pathWay": 574421267
+      },
+      "displacementM": 24.943
+    },
+    {
+      "oldXZ": [
+        29.630556106567383,
+        -167.6153564453125
+      ],
+      "new": {
+        "x": 0.9554,
+        "z": -165.4322,
+        "h": 15.687,
+        "r": 3.587,
+        "t": 2,
+        "family": "mature broadleaf",
+        "group": "eastern inner walkway",
+        "pathWay": 574421267
+      },
+      "displacementM": 28.758
+    },
+    {
+      "oldXZ": [
+        29.730209350585938,
+        -154.75677490234375
+      ],
+      "new": {
+        "x": -4.055,
+        "z": -157.7116,
+        "h": 12.466,
+        "r": 3.708,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "eastern inner walkway",
+        "pathWay": 574421267
+      },
+      "displacementM": 33.914
+    },
+    {
+      "oldXZ": [
+        26.643892288208008,
+        -140.47091674804688
+      ],
+      "new": {
+        "x": 7.408,
+        "z": -122.6663,
+        "h": 13.394,
+        "r": 2.737,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "east companion path",
+        "pathWay": 253745896
+      },
+      "displacementM": 26.211
+    },
+    {
+      "oldXZ": [
+        27.845401763916016,
+        -114.93888092041016
+      ],
+      "new": {
+        "x": 15.2084,
+        "z": -116.4084,
+        "h": 14.501,
+        "r": 3.216,
+        "t": 1,
+        "family": "mature broadleaf",
+        "group": "east companion path",
+        "pathWay": 253745896
+      },
+      "displacementM": 12.722
+    },
+    {
+      "oldXZ": [
+        42.032249450683594,
+        -244.55694580078125
+      ],
+      "new": {
+        "x": 17.326,
+        "z": -225.4402,
+        "h": 12.249,
+        "r": 3.311,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "north transverse avenue",
+        "pathWay": 253745910
+      },
+      "displacementM": 31.239
+    },
+    {
+      "oldXZ": [
+        40.25861358642578,
+        -233.09463500976562
+      ],
+      "new": {
+        "x": 8.8259,
+        "z": -225.5847,
+        "h": 13.954,
+        "r": 1.642,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "north transverse avenue",
+        "pathWay": 253745910
+      },
+      "displacementM": 32.317
+    },
+    {
+      "oldXZ": [
+        40.84971237182617,
+        -194.69390869140625
+      ],
+      "new": {
+        "x": 17.0991,
+        "z": -199.1232,
+        "h": 11.287,
+        "r": 3.551,
+        "t": 2,
+        "family": "mature broadleaf",
+        "group": "eastern inner walkway",
+        "pathWay": 574421267
+      },
+      "displacementM": 24.16
+    },
+    {
+      "oldXZ": [
+        41.664302825927734,
+        -181.33204650878906
+      ],
+      "new": {
+        "x": 26.9318,
+        "z": -188.4349,
+        "h": 10.943,
+        "r": 3.379,
+        "t": 3,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 16.355
+    },
+    {
+      "oldXZ": [
+        39.86573791503906,
+        -166.8390655517578
+      ],
+      "new": {
+        "x": 32.2705,
+        "z": -178.834,
+        "h": 11.869,
+        "r": 4.019,
+        "t": 2,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 14.197
+    },
+    {
+      "oldXZ": [
+        42.256202697753906,
+        -153.79031372070312
+      ],
+      "new": {
+        "x": 26.7138,
+        "z": -166.7909,
+        "h": 16.51,
+        "r": 2.632,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "interior mature grove"
+      },
+      "displacementM": 20.263
+    },
+    {
+      "oldXZ": [
+        39.39488220214844,
+        -139.0511932373047
+      ],
+      "new": {
+        "x": 16.6781,
+        "z": -125.2318,
+        "h": 15.628,
+        "r": 3.007,
+        "t": 4,
+        "family": "pyramidal conifer",
+        "group": "interior mature grove"
+      },
+      "displacementM": 26.59
+    },
+    {
+      "oldXZ": [
+        40.73196029663086,
+        -127.45364379882812
+      ],
+      "new": {
+        "x": 31.6047,
+        "z": -115.9109,
+        "h": 12.463,
+        "r": 3.353,
+        "t": 2,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 14.715
+    },
+    {
+      "oldXZ": [
+        39.62250518798828,
+        -115.9395523071289
+      ],
+      "new": {
+        "x": 22.9068,
+        "z": -110.0256,
+        "h": 12.516,
+        "r": 1.563,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "east companion path",
+        "pathWay": 253745896
+      },
+      "displacementM": 17.731
+    },
+    {
+      "oldXZ": [
+        42.5362548828125,
+        -100.81414794921875
+      ],
+      "new": {
+        "x": 30.689,
+        "z": -103.7454,
+        "h": 14.766,
+        "r": 3.152,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "east companion path",
+        "pathWay": 253745896
+      },
+      "displacementM": 12.204
+    },
+    {
+      "oldXZ": [
+        52.38821792602539,
+        -205.46812438964844
+      ],
+      "new": {
+        "x": 22.6411,
+        "z": -216.7217,
+        "h": 14.239,
+        "r": 1.578,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "eastern inner walkway",
+        "pathWay": 574421267
+      },
+      "displacementM": 31.805
+    },
+    {
+      "oldXZ": [
+        53.5592155456543,
+        -193.7766876220703
+      ],
+      "new": {
+        "x": 43.102,
+        "z": -178.8592,
+        "h": 14.852,
+        "r": 4.003,
+        "t": 3,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 18.218
+    },
+    {
+      "oldXZ": [
+        53.258331298828125,
+        -165.89608764648438
+      ],
+      "new": {
+        "x": 37.9935,
+        "z": -166.8289,
+        "h": 11.168,
+        "r": 3.081,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 15.293
+    },
+    {
+      "oldXZ": [
+        66.3385009765625,
+        -244.41444396972656
+      ],
+      "new": {
+        "x": 25.824,
+        "z": -232.6954,
+        "h": 13.573,
+        "r": 1.67,
+        "t": 5,
+        "family": "slender evergreen",
+        "group": "north transverse avenue",
+        "pathWay": 253745910
+      },
+      "displacementM": 42.175
+    },
+    {
+      "oldXZ": [
+        66.84791564941406,
+        -230.96949768066406
+      ],
+      "new": {
+        "x": 25.0411,
+        "z": -225.9147,
+        "h": 11.055,
+        "r": 3.917,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "eastern inner walkway",
+        "pathWay": 574421267
+      },
+      "displacementM": 42.111
+    },
+    {
+      "oldXZ": [
+        65.97362518310547,
+        -115.58352661132812
+      ],
+      "new": {
+        "x": 38.8452,
+        "z": -125.1609,
+        "h": 12.568,
+        "r": 3.823,
+        "t": 0,
+        "family": "mature broadleaf",
+        "group": "interior mature grove"
+      },
+      "displacementM": 28.769
+    }
+  ],
+  "removedOldXZ": [],
+  "proof": {
+    "oldTotal": 396,
+    "protectedUnchanged": 200,
+    "relocatableOld": 196,
+    "newPlanned": 196,
+    "removedUnplaced": 0,
+    "newTotal": 396,
+    "minHardClearanceM": 2.114,
+    "minNewCenterSpacingM": 4.9291,
+    "minRetainedSpacingM": 16.4071,
+    "allInsidePositiveMask": true,
+    "families": {
+      "slender evergreen": 56,
+      "pyramidal conifer": 41,
+      "mature broadleaf": 99
+    },
+    "groups": {
+      "west twin-basin outer row": 10,
+      "east twin-basin outer row": 5,
+      "west diagonal promenade": 18,
+      "east diagonal promenade": 22,
+      "east companion path": 19,
+      "north transverse avenue": 26,
+      "west curved grove": 13,
+      "east curved grove": 12,
+      "south internal curved border": 10,
+      "eastern inner walkway": 10,
+      "interior mature grove": 51
+    },
+    "meanDisplacementM": 19.14,
+    "maxDisplacementM": 44.223
+  },
+  "protectedOldXZ": [
+    [
+      165.8520050048828,
+      65.16100311279297
+    ],
+    [
+      170.48410034179688,
+      70.67313385009766
+    ],
+    [
+      175.11619567871094,
+      76.18527221679688
+    ],
+    [
+      179.74830627441406,
+      81.6974105834961
+    ],
+    [
+      184.38040161132812,
+      87.20954895019531
+    ],
+    [
+      189.0124969482422,
+      92.72168731689453
+    ],
+    [
+      193.64459228515625,
+      98.23381805419922
+    ],
+    [
+      198.27670288085938,
+      103.74595642089844
+    ],
+    [
+      202.90879821777344,
+      109.25809478759766
+    ],
+    [
+      207.5408935546875,
+      114.77023315429688
+    ],
+    [
+      212.17298889160156,
+      120.2823715209961
+    ],
+    [
+      216.8050994873047,
+      125.79450225830078
+    ],
+    [
+      221.43719482421875,
+      131.306640625
+    ],
+    [
+      226.0692901611328,
+      136.81878662109375
+    ],
+    [
+      230.70140075683594,
+      142.33091735839844
+    ],
+    [
+      235.33349609375,
+      147.84304809570312
+    ],
+    [
+      239.96559143066406,
+      153.35519409179688
+    ],
+    [
+      244.59768676757812,
+      158.86732482910156
+    ],
+    [
+      157.78199768066406,
+      71.78800201416016
+    ],
+    [
+      162.4141082763672,
+      77.30013275146484
+    ],
+    [
+      167.04620361328125,
+      82.81226348876953
+    ],
+    [
+      171.67831420898438,
+      88.32440185546875
+    ],
+    [
+      176.3104248046875,
+      93.83653259277344
+    ],
+    [
+      180.94252014160156,
+      99.34866333007812
+    ],
+    [
+      185.5746307373047,
+      104.86079406738281
+    ],
+    [
+      190.20672607421875,
+      110.37293243408203
+    ],
+    [
+      194.83883666992188,
+      115.88506317138672
+    ],
+    [
+      199.47093200683594,
+      121.3971939086914
+    ],
+    [
+      204.10304260253906,
+      126.90933227539062
+    ],
+    [
+      208.7351531982422,
+      132.4214630126953
+    ],
+    [
+      213.36724853515625,
+      137.93359375
+    ],
+    [
+      217.99935913085938,
+      143.4457244873047
+    ],
+    [
+      222.63145446777344,
+      148.95785522460938
+    ],
+    [
+      227.26356506347656,
+      154.46998596191406
+    ],
+    [
+      231.8956756591797,
+      159.9821319580078
+    ],
+    [
+      236.52777099609375,
+      165.4942626953125
+    ],
+    [
+      241.15988159179688,
+      171.0063934326172
+    ],
+    [
+      245.79197692871094,
+      176.51852416992188
+    ],
+    [
+      164.10899353027344,
+      -167.95399475097656
+    ],
+    [
+      164.16236877441406,
+      -175.15380859375
+    ],
+    [
+      164.2157440185547,
+      -182.35360717773438
+    ],
+    [
+      164.2691192626953,
+      -189.55340576171875
+    ],
+    [
+      164.32249450683594,
+      -196.75320434570312
+    ],
+    [
+      164.37586975097656,
+      -203.95301818847656
+    ],
+    [
+      164.4292449951172,
+      -211.15281677246094
+    ],
+    [
+      164.4826202392578,
+      -218.3526153564453
+    ],
+    [
+      164.53599548339844,
+      -225.5524139404297
+    ],
+    [
+      154.427001953125,
+      -167.91000366210938
+    ],
+    [
+      154.48037719726562,
+      -175.10980224609375
+    ],
+    [
+      154.53375244140625,
+      -182.30960083007812
+    ],
+    [
+      154.58712768554688,
+      -189.5093994140625
+    ],
+    [
+      154.6405029296875,
+      -196.70921325683594
+    ],
+    [
+      154.69387817382812,
+      -203.9090118408203
+    ],
+    [
+      154.74725341796875,
+      -211.1088104248047
+    ],
+    [
+      154.80062866210938,
+      -218.30860900878906
+    ],
+    [
+      154.85400390625,
+      -225.5084228515625
+    ],
+    [
+      163.55099487304688,
+      -105.76799774169922
+    ],
+    [
+      163.59136962890625,
+      -112.96788787841797
+    ],
+    [
+      163.63172912597656,
+      -120.16777038574219
+    ],
+    [
+      163.67210388183594,
+      -127.36766052246094
+    ],
+    [
+      163.71246337890625,
+      -134.5675506591797
+    ],
+    [
+      163.75282287597656,
+      -141.76744079589844
+    ],
+    [
+      163.79319763183594,
+      -148.96731567382812
+    ],
+    [
+      153.86900329589844,
+      -105.85700225830078
+    ],
+    [
+      153.881591796875,
+      -113.05699157714844
+    ],
+    [
+      153.89419555664062,
+      -120.2569808959961
+    ],
+    [
+      153.9067840576172,
+      -127.45697021484375
+    ],
+    [
+      153.9193878173828,
+      -134.65695190429688
+    ],
+    [
+      153.93197631835938,
+      -141.85694885253906
+    ],
+    [
+      153.944580078125,
+      -149.0569305419922
+    ],
+    [
+      153.25900268554688,
+      -79.33699798583984
+    ],
+    [
+      153.31239318847656,
+      -86.53680419921875
+    ],
+    [
+      153.36578369140625,
+      -93.73660278320312
+    ],
+    [
+      163.61199951171875,
+      -79.00399780273438
+    ],
+    [
+      163.66453552246094,
+      -86.20381164550781
+    ],
+    [
+      163.7170867919922,
+      -93.40361785888672
+    ],
+    [
+      -206.42721557617188,
+      -74.0394058227539
+    ],
+    [
+      -181.2293243408203,
+      -76.66168212890625
+    ],
+    [
+      -166.64462280273438,
+      -75.3681640625
+    ],
+    [
+      -141.81668090820312,
+      -74.64625549316406
+    ],
+    [
+      -127.12811279296875,
+      -75.35301971435547
+    ],
+    [
+      -113.57816314697266,
+      -74.44642639160156
+    ],
+    [
+      0.5766279101371765,
+      -77.50531005859375
+    ],
+    [
+      14.360851287841797,
+      -77.64417266845703
+    ],
+    [
+      42.67152786254883,
+      -75.02715301513672
+    ],
+    [
+      -234.91140747070312,
+      171.2605743408203
+    ],
+    [
+      -215.19839477539062,
+      160.1904754638672
+    ],
+    [
+      -214.1781463623047,
+      169.85626220703125
+    ],
+    [
+      -194.92198181152344,
+      169.33566284179688
+    ],
+    [
+      -174.10617065429688,
+      159.03700256347656
+    ],
+    [
+      -173.7847442626953,
+      170.5766143798828
+    ],
+    [
+      -162.72059631347656,
+      160.01747131347656
+    ],
+    [
+      -154.33889770507812,
+      171.0250701904297
+    ],
+    [
+      -25.304916381835938,
+      219.4739227294922
+    ],
+    [
+      -15.570571899414062,
+      207.73963928222656
+    ],
+    [
+      -15.344507217407227,
+      217.93443298339844
+    ],
+    [
+      -5.066556453704834,
+      186.1798095703125
+    ],
+    [
+      -3.2954344749450684,
+      208.09959411621094
+    ],
+    [
+      -3.966768741607666,
+      217.8698272705078
+    ],
+    [
+      6.8023271560668945,
+      197.24354553222656
+    ],
+    [
+      5.0540008544921875,
+      206.9715576171875
+    ],
+    [
+      5.714452743530273,
+      219.60646057128906
+    ],
+    [
+      16.792652130126953,
+      188.6477813720703
+    ],
+    [
+      16.962915420532227,
+      207.47344970703125
+    ],
+    [
+      212.69766235351562,
+      44.79180145263672
+    ],
+    [
+      225.1990509033203,
+      54.81985855102539
+    ],
+    [
+      233.93626403808594,
+      54.37765884399414
+    ],
+    [
+      233.34808349609375,
+      64.67913055419922
+    ],
+    [
+      243.45188903808594,
+      54.556358337402344
+    ],
+    [
+      243.7145538330078,
+      63.277610778808594
+    ],
+    [
+      -237.32876586914062,
+      38.6453857421875
+    ],
+    [
+      -236.86453247070312,
+      47.35951614379883
+    ],
+    [
+      -225.65951538085938,
+      37.13648223876953
+    ],
+    [
+      -215.896484375,
+      38.16015625
+    ],
+    [
+      -7.488816738128662,
+      125.6868667602539
+    ],
+    [
+      -5.129245281219482,
+      146.0110321044922
+    ],
+    [
+      88.21133422851562,
+      -146.0677490234375
+    ],
+    [
+      87.66537475585938,
+      -135.41334533691406
+    ],
+    [
+      89.03439331054688,
+      -105.86505889892578
+    ],
+    [
+      89.02870178222656,
+      -84.56593322753906
+    ],
+    [
+      87.85794067382812,
+      -74.98805236816406
+    ],
+    [
+      -243.20477294921875,
+      25.029191970825195
+    ],
+    [
+      -221.67037963867188,
+      23.01718521118164
+    ],
+    [
+      -212.3198699951172,
+      23.164398193359375
+    ],
+    [
+      -96.92906188964844,
+      -25.09571075439453
+    ],
+    [
+      -88.30351257324219,
+      -26.587005615234375
+    ],
+    [
+      -76.29019927978516,
+      -25.30917739868164
+    ],
+    [
+      -65.9903564453125,
+      -25.710546493530273
+    ],
+    [
+      -45.6208381652832,
+      108.62519836425781
+    ],
+    [
+      -34.89349365234375,
+      110.65251159667969
+    ],
+    [
+      -32.9437255859375,
+      228.75242614746094
+    ],
+    [
+      -24.85490608215332,
+      239.01556396484375
+    ],
+    [
+      -96.757080078125,
+      24.796838760375977
+    ],
+    [
+      -75.7879638671875,
+      24.05816078186035
+    ],
+    [
+      73.5855712890625,
+      -107.29853820800781
+    ],
+    [
+      75.47802734375,
+      -97.10209655761719
+    ],
+    [
+      73.55477905273438,
+      -85.76602172851562
+    ],
+    [
+      -237.6384735107422,
+      -24.71949005126953
+    ],
+    [
+      -225.6019287109375,
+      -26.845291137695312
+    ],
+    [
+      -125.30770874023438,
+      -27.244678497314453
+    ],
+    [
+      -125.42440032958984,
+      23.742650985717773
+    ],
+    [
+      -116.89582824707031,
+      22.83496856689453
+    ],
+    [
+      73.31060028076172,
+      -176.73924255371094
+    ],
+    [
+      -189.9493865966797,
+      25.259519577026367
+    ],
+    [
+      -180.6117401123047,
+      24.832761764526367
+    ],
+    [
+      225.3016357421875,
+      104.56852722167969
+    ],
+    [
+      234.18695068359375,
+      112.9232177734375
+    ],
+    [
+      -243,
+      -69.4000015258789
+    ],
+    [
+      -243,
+      -50.70000076293945
+    ],
+    [
+      -232.89999389648438,
+      -69.4000015258789
+    ],
+    [
+      -232.89999389648438,
+      -50.70000076293945
+    ],
+    [
+      -222.8000030517578,
+      -69.4000015258789
+    ],
+    [
+      -222.8000030517578,
+      -50.70000076293945
+    ],
+    [
+      -212.6999969482422,
+      -69.4000015258789
+    ],
+    [
+      -212.6999969482422,
+      -50.70000076293945
+    ],
+    [
+      -202.60000610351562,
+      -69.4000015258789
+    ],
+    [
+      -202.60000610351562,
+      -50.70000076293945
+    ],
+    [
+      -192.5,
+      -69.4000015258789
+    ],
+    [
+      -192.5,
+      -50.70000076293945
+    ],
+    [
+      -182.39999389648438,
+      -69.4000015258789
+    ],
+    [
+      -182.39999389648438,
+      -50.70000076293945
+    ],
+    [
+      -172.3000030517578,
+      -69.4000015258789
+    ],
+    [
+      -172.3000030517578,
+      -50.70000076293945
+    ],
+    [
+      -162.1999969482422,
+      -69.4000015258789
+    ],
+    [
+      -162.1999969482422,
+      -50.70000076293945
+    ],
+    [
+      -142,
+      -69.4000015258789
+    ],
+    [
+      -131.89999389648438,
+      -69.4000015258789
+    ],
+    [
+      -121.80000305175781,
+      -69.4000015258789
+    ],
+    [
+      -111.69999694824219,
+      -69.4000015258789
+    ],
+    [
+      -101.5999984741211,
+      -69.4000015258789
+    ],
+    [
+      -91.5,
+      -69.4000015258789
+    ],
+    [
+      -81.4000015258789,
+      -69.4000015258789
+    ],
+    [
+      -71.30000305175781,
+      -69.4000015258789
+    ],
+    [
+      -61.20000076293945,
+      -69.4000015258789
+    ],
+    [
+      -51.099998474121094,
+      -69.4000015258789
+    ],
+    [
+      -41,
+      -69.4000015258789
+    ],
+    [
+      -30.899999618530273,
+      -69.4000015258789
+    ],
+    [
+      -20.799999237060547,
+      -69.4000015258789
+    ],
+    [
+      -10.699999809265137,
+      -69.4000015258789
+    ],
+    [
+      -0.6000000238418579,
+      -69.4000015258789
+    ],
+    [
+      9.5,
+      -69.4000015258789
+    ],
+    [
+      19.600000381469727,
+      -69.4000015258789
+    ],
+    [
+      29.700000762939453,
+      -69.4000015258789
+    ],
+    [
+      39.79999923706055,
+      -69.4000015258789
+    ],
+    [
+      49.900001525878906,
+      -69.4000015258789
+    ],
+    [
+      -214.6999969482422,
+      -47.116004943847656
+    ],
+    [
+      -205.60000610351562,
+      -46.896385192871094
+    ],
+    [
+      -187.39999389648438,
+      -47.72765350341797
+    ],
+    [
+      -178.3000030517578,
+      -46.943016052246094
+    ],
+    [
+      -169.1999969482422,
+      -46.67273712158203
+    ],
+    [
+      -141.89999389648438,
+      -46.93333053588867
+    ],
+    [
+      -132.8000030517578,
+      -47.6314811706543
+    ],
+    [
+      -123.69999694824219,
+      -47.11126708984375
+    ],
+    [
+      -114.5999984741211,
+      -47.58659744262695
+    ],
+    [
+      -96.4000015258789,
+      -47.29696273803711
+    ],
+    [
+      -87.30000305175781,
+      -47.20209503173828
+    ],
+    [
+      -78.19999694824219,
+      -46.97142791748047
+    ],
+    [
+      -69.0999984741211,
+      -46.737789154052734
+    ],
+    [
+      -50.900001525878906,
+      -47.71555709838867
+    ],
+    [
+      -41.79999923706055,
+      -47.15901565551758
+    ]
+  ]
+}

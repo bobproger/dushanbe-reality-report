@@ -1,0 +1,177 @@
+{
+  "source": "https://polyhaven.com/a/granite_tile_03",
+  "sourceAuthor": "Charlotte Baglioni",
+  "license": "CC0",
+  "licenseURL": "https://polyhaven.com/license",
+  "physicalSizeM": [
+    1.8,
+    1.8
+  ],
+  "sourceMaps": {
+    "color": {
+      "file": "granite_tile_03_diff_2k.jpg",
+      "bytes": 4086873,
+      "sha256": "afb8a91d3f8d9a091698285025b50dfa46e4dd27c4f55645ed458dbf68ac302c",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/granite_tile_03/granite_tile_03_diff_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "originalMedian": [
+        104.0,
+        94.0,
+        85.0
+      ],
+      "sourceStd": [
+        22.084430694580078,
+        19.700145721435547,
+        18.308629989624023
+      ]
+    },
+    "normal": {
+      "file": "granite_tile_03_nor_gl_2k.jpg",
+      "bytes": 3183841,
+      "sha256": "dcc19d681cbf97a1cd4c16eeef0e6a82198d89183860abadb94049ade1216c94",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/granite_tile_03/granite_tile_03_nor_gl_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "originalMedian": [
+        127.0,
+        128.0,
+        254.0
+      ],
+      "sourceStd": [
+        9.431571960449219,
+        9.025311470031738,
+        5.323744297027588
+      ]
+    },
+    "rough": {
+      "file": "granite_tile_03_rough_2k.jpg",
+      "bytes": 1572000,
+      "sha256": "a96689e55c4e08b8a610cd8181134e9f357cc1ac5db62c72d501545a25ef7622",
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/granite_tile_03/granite_tile_03_rough_2k.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "originalMedian": [
+        229.0,
+        229.0,
+        229.0
+      ],
+      "sourceStd": [
+        9.6777982711792,
+        9.6777982711792,
+        9.6777982711792
+      ]
+    }
+  },
+  "derivedMaps": {
+    "high": {
+      "color": {
+        "path": "textures/library_stair_granite03/high/color.jpg",
+        "bytes": 1879695,
+        "sha256": "4f455b32f05df5924f6711dff115ab2893129095d66671b633b4da3987467865",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mean": [
+          146.0088803768158,
+          144.00467658042908,
+          138.01260662078857
+        ],
+        "std": [
+          17.90034064049186,
+          16.974660748145656,
+          16.404195699605424
+        ]
+      },
+      "normal": {
+        "path": "textures/library_stair_granite03/high/normal.jpg",
+        "bytes": 1442670,
+        "sha256": "53b2aa41b8aa171c9110d834b509ba4d9b34b2bfa182598fe2a4b11ff9b99120",
+        "dimensions": [
+          2048,
+          2048
+        ],
+        "mean": [
+          127.32374691963196,
+          127.47790169715881,
+          254.7007122039795
+        ],
+        "std": [
+          6.838976049618099,
+          7.152606649522289,
+          0.6092961250784764
+        ]
+      },
+      "rough": {
+        "path": "textures/library_stair_granite03/high/rough.jpg",
+        "bytes": 102512,
+        "sha256": "2da2669221055fbeba454588e7b7dea0747a9a4b2485c429d96c183da2cd1aaa",
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "mean": 229.3139305114746,
+        "std": 1.7405763997312005
+      }
+    },
+    "low": {
+      "color": {
+        "path": "textures/library_stair_granite03/low/color.jpg",
+        "bytes": 440325,
+        "sha256": "98ba92057017750daa4038db0311dd842cdd9e91353612d0af1a989fa62c0361",
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "mean": [
+          146.0084228515625,
+          144.00484943389893,
+          138.01189517974854
+        ],
+        "std": [
+          16.105615589029547,
+          15.078762988509617,
+          14.444384915271964
+        ]
+      },
+      "normal": {
+        "path": "textures/library_stair_granite03/low/normal.jpg",
+        "bytes": 317729,
+        "sha256": "7ac0fcab631dd46b38f2fb44adc7aae122538432690d576ea1d6053fd7b76077",
+        "dimensions": [
+          1024,
+          1024
+        ],
+        "mean": [
+          127.32376670837402,
+          127.47786617279053,
+          254.77729320526123
+        ],
+        "std": [
+          6.17446568026105,
+          6.483232901888487,
+          0.4884134545276028
+        ]
+      },
+      "rough": {
+        "path": "textures/library_stair_granite03/low/rough.jpg",
+        "bytes": 17374,
+        "sha256": "45416f7cb2652017b9844f4de2772461fb7df92740e2231d169f084e4942ee8b",
+        "dimensions": [
+          512,
+          512
+        ],
+        "mean": 229.31513214111328,
+        "std": 1.3246060542551472
+      }
+    }
+  },
+  "adaptation": "Scan grout and its normal/roughness joints replaced in aligned narrow feather bands using nearby source stone interior patches; modular stair geometry defines step boundaries. BaseColor neutralized and lifted to plausible grey stone seen in photos, retaining 0.88 luminance contrast and 0.40 local hue variance; exact stone identification unverified. Normal normalized after resampling. Roughness scan data preserved except same grout replacement and resolution. No generated texture detail, no unauthorized reference photo pixels. High 2K color/normal, 1K roughness; low 1K color/normal, 512 roughness. Actual source dimensions meter scale retained."
+}

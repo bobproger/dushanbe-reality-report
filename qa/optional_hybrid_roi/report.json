@@ -1,0 +1,3464 @@
+{
+  "provenance": "Actual capture-mode WebGL2 software renderer; warmed submission counters and deterministic movement, no actual phone performance or steady timing claim.",
+  "width": 1280,
+  "height": 720,
+  "modes": [
+    "hybrid",
+    "ultra"
+  ],
+  "rows": [
+    {
+      "render": {
+        "frame": 52,
+        "calls": 243,
+        "triangles": 870106,
+        "points": 4590,
+        "lines": 574
+      },
+      "memory": {
+        "geometries": 228,
+        "textures": 132
+      },
+      "warmFinishMs": 22.600000001490116,
+      "groups": {
+        "main:scene:Mesh:ac14dedf-376e-4e04-984c-3ebe7eafad16": {
+          "calls": 1,
+          "triangles": 12,
+          "points": 0,
+          "lines": 0
+        },
+        "main:roads": {
+          "calls": 1,
+          "triangles": 684,
+          "points": 0,
+          "lines": 0
+        },
+        "main:terrain": {
+          "calls": 13,
+          "triangles": 50179,
+          "points": 0,
+          "lines": 0
+        },
+        "main:paths": {
+          "calls": 8,
+          "triangles": 9657,
+          "points": 0,
+          "lines": 0
+        },
+        "main:land": {
+          "calls": 1,
+          "triangles": 4464,
+          "points": 0,
+          "lines": 0
+        },
+        "main:buildings": {
+          "calls": 6,
+          "triangles": 2623,
+          "points": 0,
+          "lines": 0
+        },
+        "main:landmarks:": {
+          "calls": 1,
+          "triangles": 48,
+          "points": 0,
+          "lines": 0
+        },
+        "main:water": {
+          "calls": 23,
+          "triangles": 18702,
+          "points": 4590,
+          "lines": 0
+        },
+        "main:details": {
+          "calls": 21,
+          "triangles": 54296,
+          "points": 0,
+          "lines": 574
+        },
+        "main:trees": {
+          "calls": 8,
+          "triangles": 28986,
+          "points": 0,
+          "lines": 0
+        },
+        "main:visual-only-Copernicus-GLO30-2to45km": {
+          "calls": 1,
+          "triangles": 13038,
+          "points": 0,
+          "lines": 0
+        },
+        "main:visual-only-inferred-between-core-and-DEM": {
+          "calls": 1,
+          "triangles": 1024,
+          "points": 0,
+          "lines": 0
+        },
+        "main:markings": {
+          "calls": 1,
+          "triangles": 862,
+          "points": 0,
+          "lines": 0
+        },
+        "main:landmarks:override-1069549958": {
+          "calls": 8,
+          "triangles": 10993,
+          "points": 0,
+          "lines": 0
+        },
+        "main:landmarks:override-1069549959": {
+          "calls": 10,
+          "triangles": 13286,
+          "points": 0,
+          "lines": 0
+        },
+        "main:landmarks:override-1069549960": {
+          "calls": 10,
+          "triangles": 13646,
+          "points": 0,
+          "lines": 0
+        },
+        "main:landmarks:override-1069827450": {
+          "calls": 11,
+          "triangles": 24014,
+          "points": 0,
+          "lines": 0
+        },
+        "main:landmarks:override-1375034135": {
+          "calls": 30,
+          "triangles": 140702,
+          "points": 0,
+          "lines": 0
+        },
+        "main:landmarks:override-1375030279": {
+          "calls": 11,
+          "triangles": 18385,
+          "points": 0,
+          "lines": 0
+        },
+        "main:landmarks:override-592240464": {
+          "calls": 9,
+          "triangles": 12564,
+          "points": 0,
+          "lines": 0
+        },
+        "main:landmarks:override-592230691": {
+          "calls": 8,
+          "triangles": 2608,
+          "points": 0,
+          "lines": 0
+        },
+        "main:landmarks:override-1375050314": {
+          "calls": 8,
+          "triangles": 9371,
+          "points": 0,
+          "lines": 0
+        },
+        "main:landmarks:override-528417507": {
+          "calls": 17,
+          "triangles": 63001,
+          "points": 0,
+          "lines": 0
+        },
+        "main:landmarks:override-528417503": {
+          "calls": 7,
+          "triangles": 5361,
+          "points": 0,
+          "lines": 0
+        },
+        "main:landmarks:override-592240463": {
+          "calls": 11,
+          "triangles": 97182,
+          "points": 0,
+          "lines": 0
+        },
+        "main:landmarks:override-592240462": {
+          "calls": 11,
+          "triangles": 91740,
+          "points": 0,
+          "lines": 0
+        },
+        "main:drive-user-animated-character": {
+          "calls": 1,
+          "triangles": 9664,
+          "points": 0,
+          "lines": 0
+        },
+        "main:drive-user-minibus": {
+          "calls": 5,
+          "triangles": 173014,
+          "points": 0,
+          "lines": 0
+        }
+      },
+      "topSubmittedMeshes": {
+        "main:scene:Mesh:ac14dedf-376e-4e04-984c-3ebe7eafad16": [
+          [
+            "Mesh",
+            {
+              "calls": 1,
+              "triangles": 12
+            }
+          ]
+        ],
+        "main:roads": [
+          [
+            "Mesh",
+            {
+              "calls": 1,
+              "triangles": 684
+            }
+          ]
+        ],
+        "main:terrain": [
+          [
+            "Mesh",
+            {
+              "calls": 13,
+              "triangles": 50179
+            }
+          ]
+        ],
+        "main:paths": [
+          [
+            "Mesh",
+            {
+              "calls": 6,
+              "triangles": 9424
+            }
+          ],
+          [
+            "stage8-photo-informed-southwest-green-edge",
+            {
+              "calls": 1,
+              "triangles": 216
+            }
+          ],
+          [
+            "rudaki-east-ashlar-pbr-patch",
+            {
+              "calls": 1,
+              "triangles": 17
+            }
+          ]
+        ],
+        "main:land": [
+          [
+            "Mesh",
+            {
+              "calls": 1,
+              "triangles": 4464
+            }
+          ]
+        ],
+        "main:buildings": [
+          [
+            "Mesh",
+            {
+              "calls": 6,
+              "triangles": 2623
+            }
+          ]
+        ],
+        "main:landmarks:": [
+          [
+            "Mesh",
+            {
+              "calls": 1,
+              "triangles": 48
+            }
+          ]
+        ],
+        "main:water": [
+          [
+            "Mesh",
+            {
+              "calls": 15,
+              "triangles": 12378
+            }
+          ],
+          [
+            "coalescing-water-jet-cores",
+            {
+              "calls": 1,
+              "triangles": 6120
+            }
+          ],
+          [
+            "spray-impact-foam",
+            {
+              "calls": 6,
+              "triangles": 204
+            }
+          ],
+          [
+            "fine-water-spray-particles",
+            {
+              "calls": 1,
+              "triangles": 0
+            }
+          ]
+        ],
+        "main:details": [
+          [
+            "Mesh",
+            {
+              "calls": 20,
+              "triangles": 54296
+            }
+          ],
+          [
+            "OSM-trolley-wire-alignment-approx",
+            {
+              "calls": 1,
+              "triangles": 0
+            }
+          ]
+        ],
+        "main:trees": [
+          [
+            "Mesh",
+            {
+              "calls": 5,
+              "triangles": 12106
+            }
+          ],
+          [
+            "photo-informed-conifer-needle-cards",
+            {
+              "calls": 2,
+              "triangles": 8456
+            }
+          ],
+          [
+            "tree-trunks-realized",
+            {
+              "calls": 1,
+              "triangles": 8424
+            }
+          ]
+        ],
+        "main:visual-only-Copernicus-GLO30-2to45km": [
+          [
+            "visual-only-Copernicus-GLO30-2to45km",
+            {
+              "calls": 1,
+              "triangles": 13038
+            }
+          ]
+        ],
+        "main:visual-only-inferred-between-core-and-DEM": [
+          [
+            "visual-only-inferred-between-core-and-DEM",
+            {
+              "calls": 1,
+              "triangles": 1024
+            }
+          ]
+        ],
+        "main:markings": [
+          [
+            "Mesh",
+            {
+              "calls": 1,
+              "triangles": 862
+            }
+          ]
+        ],
+        "main:landmarks:override-1069549958": [
+          [
+            "telecom_1069549958_glassBlue",
+            {
+              "calls": 1,
+              "triangles": 5829
+            }
+          ],
+          [
+            "telecom_1069549958_glassFrame",
+            {
+              "calls": 1,
+              "triangles": 2942
+            }
+          ],
+          [
+            "telecom_1069549958_stoneLedge",
+            {
+              "calls": 1,
+              "triangles": 942
+            }
+          ],
+          [
+            "telecom_1069549958_glassBlue3",
+            {
+              "calls": 1,
+              "triangles": 768
+            }
+          ],
+          [
+            "telecom_1069549958_glassBlue2",
+            {
+              "calls": 1,
+              "triangles": 396
+            }
+          ],
+          [
+            "telecom_1069549958_stone",
+            {
+              "calls": 1,
+              "triangles": 56
+            }
+          ],
+          [
+            "telecom_1069549958_bridgeBlue",
+            {
+              "calls": 1,
+              "triangles": 48
+            }
+          ],
+          [
+            "telecom_1069549958_telecomLattice",
+            {
+              "calls": 1,
+              "triangles": 12
+            }
+          ]
+        ],
+        "main:landmarks:override-1069549959": [
+          [
+            "telecom_1069549959_glassBlue",
+            {
+              "calls": 1,
+              "triangles": 7414
+            }
+          ],
+          [
+            "telecom_1069549959_glassFrame",
+            {
+              "calls": 1,
+              "triangles": 3470
+            }
+          ],
+          [
+            "telecom_1069549959_stoneLedge",
+            {
+              "calls": 1,
+              "triangles": 942
+            }
+          ],
+          [
+            "telecom_1069549959_glassBlue3",
+            {
+              "calls": 1,
+              "triangles": 672
+            }
+          ],
+          [
+            "telecom_1069549959_glassBlue2",
+            {
+              "calls": 1,
+              "triangles": 480
+            }
+          ],
+          [
+            "telecom_1069549959_stoneShade",
+            {
+              "calls": 1,
+              "triangles": 124
+            }
+          ],
+          [
+            "telecom_1069549959_roof",
+            {
+              "calls": 1,
+              "triangles": 68
+            }
+          ],
+          [
+            "telecom_1069549959_stone",
+            {
+              "calls": 1,
+              "triangles": 56
+            }
+          ],
+          [
+            "telecom_1069549959_bridgeBlue",
+            {
+              "calls": 1,
+              "triangles": 48
+            }
+          ],
+          [
+            "telecom_1069549959_telecomLattice",
+            {
+              "calls": 1,
+              "triangles": 12
+            }
+          ]
+        ],
+        "main:landmarks:override-1069549960": [
+          [
+            "telecom_1069549960_glassBlue",
+            {
+              "calls": 1,
+              "triangles": 6798
+            }
+          ],
+          [
+            "telecom_1069549960_glassFrame",
+            {
+              "calls": 1,
+              "triangles": 4452
+            }
+          ],
+          [
+            "telecom_1069549960_glassBlue3",
+            {
+              "calls": 1,
+              "triangles": 756
+            }
+          ],
+          [
+            "telecom_1069549960_glassBlue2",
+            {
+              "calls": 1,
+              "triangles": 636
+            }
+          ],
+          [
+            "telecom_1069549960_stoneLedge",
+            {
+              "calls": 1,
+              "triangles": 400
+            }
+          ],
+          [
+            "telecom_1069549960_stoneShade",
+            {
+              "calls": 1,
+              "triangles": 392
+            }
+          ],
+          [
+            "telecom_1069549960_stone",
+            {
+              "calls": 1,
+              "triangles": 152
+            }
+          ],
+          [
+            "telecom_1069549960_telecomLattice",
+            {
+              "calls": 1,
+              "triangles": 24
+            }
+          ],
+          [
+            "telecom_1069549960_bridgeBlue",
+            {
+              "calls": 1,
+              "triangles": 24
+            }
+          ],
+          [
+            "telecom_1069549960_ledOff",
+            {
+              "calls": 1,
+              "triangles": 12
+            }
+          ]
+        ],
+        "main:landmarks:override-1069827450": [
+          [
+            "telecom_podium_stoneLedge",
+            {
+              "calls": 1,
+              "triangles": 17108
+            }
+          ],
+          [
+            "telecom_podium_glassFrame",
+            {
+              "calls": 1,
+              "triangles": 2112
+            }
+          ],
+          [
+            "telecom_podium_glass",
+            {
+              "calls": 1,
+              "triangles": 1944
+            }
+          ],
+          [
+            "telecom_podium_stoneShade",
+            {
+              "calls": 1,
+              "triangles": 1908
+            }
+          ],
+          [
+            "telecom_podium_domeRib",
+            {
+              "calls": 1,
+              "triangles": 482
+            }
+          ],
+          [
+            "telecom_podium_dome",
+            {
+              "calls": 1,
+              "triangles": 244
+            }
+          ],
+          [
+            "telecom_podium_goldShade",
+            {
+              "calls": 1,
+              "triangles": 108
+            }
+          ],
+          [
+            "telecom_podium_dark",
+            {
+              "calls": 1,
+              "triangles": 36
+            }
+          ],
+          [
+            "telecom_podium_roof",
+            {
+              "calls": 1,
+              "triangles": 24
+            }
+          ],
+          [
+            "telecom_podium_podiumSignOff",
+            {
+              "calls": 1,
+              "triangles": 24
+            }
+          ],
+          [
+            "telecom_podium_stone",
+            {
+              "calls": 1,
+              "triangles": 24
+            }
+          ]
+        ],
+        "main:landmarks:override-1375034135": [
+          [
+            "Somoni-game001_5",
+            {
+              "calls": 1,
+              "triangles": 32088
+            }
+          ],
+          [
+            "Somoni-game001_4",
+            {
+              "calls": 1,
+              "triangles": 20443
+            }
+          ],
+          [
+            "Somoni-game001_9",
+            {
+              "calls": 1,
+              "triangles": 17230
+            }
+          ],
+          [
+            "Somoni-game001_10",
+            {
+              "calls": 1,
+              "triangles": 13181
+            }
+          ],
+          [
+            "Somoni-game001_3",
+            {
+              "calls": 1,
+              "triangles": 10082
+            }
+          ],
+          [
+            "PlazaPorticoes_3",
+            {
+              "calls": 1,
+              "triangles": 8512
+            }
+          ],
+          [
+            "PlazaPorticoes_1",
+            {
+              "calls": 1,
+              "triangles": 7504
+            }
+          ],
+          [
+            "UserSupplied_SomoniStatue",
+            {
+              "calls": 1,
+              "triangles": 7066
+            }
+          ],
+          [
+            "Somoni-game001",
+            {
+              "calls": 1,
+              "triangles": 6896
+            }
+          ],
+          [
+            "Somoni-game001_1",
+            {
+              "calls": 1,
+              "triangles": 3648
+            }
+          ],
+          [
+            "Somoni-game001_2",
+            {
+              "calls": 1,
+              "triangles": 2878
+            }
+          ],
+          [
+            "PlazaPodium",
+            {
+              "calls": 1,
+              "triangles": 2222
+            }
+          ]
+        ],
+        "main:landmarks:override-1375030279": [
+          [
+            "new_parliament_clipped_stoneLedge",
+            {
+              "calls": 1,
+              "triangles": 9036
+            }
+          ],
+          [
+            "new_parliament_clipped_glassFrame",
+            {
+              "calls": 1,
+              "triangles": 6012
+            }
+          ],
+          [
+            "new_parliament_clipped_glass",
+            {
+              "calls": 1,
+              "triangles": 1052
+            }
+          ],
+          [
+            "new_parliament_clipped_stoneShade",
+            {
+              "calls": 1,
+              "triangles": 996
+            }
+          ],
+          [
+            "new_parliament_clipped_domeRib",
+            {
+              "calls": 1,
+              "triangles": 498
+            }
+          ],
+          [
+            "new_parliament_clipped_parliamentStone",
+            {
+              "calls": 1,
+              "triangles": 364
+            }
+          ],
+          [
+            "new_parliament_clipped_dome",
+            {
+              "calls": 1,
+              "triangles": 244
+            }
+          ],
+          [
+            "new_parliament_clipped_dark",
+            {
+              "calls": 1,
+              "triangles": 72
+            }
+          ],
+          [
+            "new_parliament_clipped_parliamentRoof",
+            {
+              "calls": 1,
+              "triangles": 64
+            }
+          ],
+          [
+            "new_parliament_clipped_parliamentShadow",
+            {
+              "calls": 1,
+              "triangles": 36
+            }
+          ],
+          [
+            "new_parliament_clipped_goldFret",
+            {
+              "calls": 1,
+              "triangles": 11
+            }
+          ]
+        ],
+        "main:landmarks:override-592240464": [
+          [
+            "rudaki_53_ribbon_office_acGrille",
+            {
+              "calls": 1,
+              "triangles": 8268
+            }
+          ],
+          [
+            "rudaki_53_ribbon_office_recess",
+            {
+              "calls": 1,
+              "triangles": 1200
+            }
+          ],
+          [
+            "rudaki_53_ribbon_office_taupe",
+            {
+              "calls": 1,
+              "triangles": 1200
+            }
+          ],
+          [
+            "rudaki_53_ribbon_office_grayGlass",
+            {
+              "calls": 1,
+              "triangles": 600
+            }
+          ],
+          [
+            "rudaki_53_ribbon_office_blueGreen2",
+            {
+              "calls": 1,
+              "triangles": 600
+            }
+          ],
+          [
+            "rudaki_53_ribbon_office_cream",
+            {
+              "calls": 1,
+              "triangles": 336
+            }
+          ],
+          [
+            "rudaki_53_ribbon_office_ivoryPanel",
+            {
+              "calls": 1,
+              "triangles": 312
+            }
+          ],
+          [
+            "rudaki_53_ribbon_office_taupeDark",
+            {
+              "calls": 1,
+              "triangles": 36
+            }
+          ],
+          [
+            "rudaki_53_ribbon_office_roof",
+            {
+              "calls": 1,
+              "triangles": 12
+            }
+          ]
+        ],
+        "main:landmarks:override-592230691": [
+          [
+            "rudaki_40_clipped_wing_cream",
+            {
+              "calls": 1,
+              "triangles": 1476
+            }
+          ],
+          [
+            "rudaki_40_clipped_wing_ac",
+            {
+              "calls": 1,
+              "triangles": 504
+            }
+          ],
+          [
+            "rudaki_40_clipped_wing_recess",
+            {
+              "calls": 1,
+              "triangles": 336
+            }
+          ],
+          [
+            "rudaki_40_clipped_wing_grayGlass",
+            {
+              "calls": 1,
+              "triangles": 168
+            }
+          ],
+          [
+            "rudaki_40_clipped_wing_acGrille",
+            {
+              "calls": 1,
+              "triangles": 84
+            }
+          ],
+          [
+            "rudaki_40_clipped_wing_redShade",
+            {
+              "calls": 1,
+              "triangles": 24
+            }
+          ],
+          [
+            "rudaki_40_clipped_wing_roof",
+            {
+              "calls": 1,
+              "triangles": 8
+            }
+          ],
+          [
+            "rudaki_40_clipped_wing_redWall",
+            {
+              "calls": 1,
+              "triangles": 8
+            }
+          ]
+        ],
+        "main:landmarks:override-1375050314": [
+          [
+            "ikromi_4_smartcity_bronzeMullion",
+            {
+              "calls": 1,
+              "triangles": 4176
+            }
+          ],
+          [
+            "ikromi_4_smartcity_sandShadow",
+            {
+              "calls": 1,
+              "triangles": 1640
+            }
+          ],
+          [
+            "ikromi_4_smartcity_sandStone",
+            {
+              "calls": 1,
+              "triangles": 1476
+            }
+          ],
+          [
+            "ikromi_4_smartcity_marblePale",
+            {
+              "calls": 1,
+              "triangles": 659
+            }
+          ],
+          [
+            "ikromi_4_smartcity_bronzeGlassDark",
+            {
+              "calls": 1,
+              "triangles": 528
+            }
+          ],
+          [
+            "ikromi_4_smartcity_bronzeGlass",
+            {
+              "calls": 1,
+              "triangles": 518
+            }
+          ],
+          [
+            "ikromi_4_smartcity_blackGranite",
+            {
+              "calls": 1,
+              "triangles": 346
+            }
+          ],
+          [
+            "ikromi_4_smartcity_roof",
+            {
+              "calls": 1,
+              "triangles": 28
+            }
+          ]
+        ],
+        "main:landmarks:override-528417507": [
+          [
+            "old_parliament_stoneLedge",
+            {
+              "calls": 1,
+              "triangles": 44911
+            }
+          ],
+          [
+            "old_parliament_glassFrame",
+            {
+              "calls": 1,
+              "triangles": 5496
+            }
+          ],
+          [
+            "old_parliament_stoneShade",
+            {
+              "calls": 1,
+              "triangles": 5432
+            }
+          ],
+          [
+            "old_parliament_glass",
+            {
+              "calls": 1,
+              "triangles": 5040
+            }
+          ],
+          [
+            "old_parliament_dark",
+            {
+              "calls": 1,
+              "triangles": 372
+            }
+          ],
+          [
+            "old_parliament_goldShade",
+            {
+              "calls": 1,
+              "triangles": 300
+            }
+          ],
+          [
+            "old_parliament_roof",
+            {
+              "calls": 1,
+              "triangles": 236
+            }
+          ],
+          [
+            "old_parliament_warmSteps",
+            {
+              "calls": 1,
+              "triangles": 216
+            }
+          ],
+          [
+            "old_parliament_graniteLight",
+            {
+              "calls": 1,
+              "triangles": 216
+            }
+          ],
+          [
+            "old_parliament_goldLight",
+            {
+              "calls": 1,
+              "triangles": 168
+            }
+          ],
+          [
+            "old_parliament_oldRedShade",
+            {
+              "calls": 1,
+              "triangles": 144
+            }
+          ],
+          [
+            "old_parliament_frieze",
+            {
+              "calls": 1,
+              "triangles": 142
+            }
+          ]
+        ],
+        "main:landmarks:override-528417503": [
+          [
+            "national_library_libTrim",
+            {
+              "calls": 1,
+              "triangles": 5182
+            }
+          ],
+          [
+            "national_library_libStone",
+            {
+              "calls": 1,
+              "triangles": 127
+            }
+          ],
+          [
+            "national_library_libReveal",
+            {
+              "calls": 1,
+              "triangles": 44
+            }
+          ],
+          [
+            "national_library_libGold",
+            {
+              "calls": 1,
+              "triangles": 8
+            }
+          ],
+          [
+            "national_library_libGlassDark",
+            {
+              "calls": 1,
+              "triangles": 0
+            }
+          ],
+          [
+            "national_library_libFrame",
+            {
+              "calls": 1,
+              "triangles": 0
+            }
+          ],
+          [
+            "national_library_libGlass",
+            {
+              "calls": 1,
+              "triangles": 0
+            }
+          ]
+        ],
+        "main:landmarks:override-592240463": [
+          [
+            "rudaki_55_1_poytakht_cream",
+            {
+              "calls": 1,
+              "triangles": 57902
+            }
+          ],
+          [
+            "rudaki_55_1_poytakht_blackstone",
+            {
+              "calls": 1,
+              "triangles": 20500
+            }
+          ],
+          [
+            "rudaki_55_1_poytakht_recess",
+            {
+              "calls": 1,
+              "triangles": 6494
+            }
+          ],
+          [
+            "rudaki_55_1_poytakht_grayGlass",
+            {
+              "calls": 1,
+              "triangles": 3912
+            }
+          ],
+          [
+            "rudaki_55_1_poytakht_blueGreen",
+            {
+              "calls": 1,
+              "triangles": 3646
+            }
+          ],
+          [
+            "rudaki_55_1_poytakht_burgundy",
+            {
+              "calls": 1,
+              "triangles": 1372
+            }
+          ],
+          [
+            "rudaki_55_1_poytakht_peach",
+            {
+              "calls": 1,
+              "triangles": 1168
+            }
+          ],
+          [
+            "rudaki_55_1_poytakht_blueGreen2",
+            {
+              "calls": 1,
+              "triangles": 924
+            }
+          ],
+          [
+            "rudaki_55_1_poytakht_ac",
+            {
+              "calls": 1,
+              "triangles": 624
+            }
+          ],
+          [
+            "rudaki_55_1_poytakht_acGrille",
+            {
+              "calls": 1,
+              "triangles": 624
+            }
+          ],
+          [
+            "rudaki_55_1_poytakht_roof",
+            {
+              "calls": 1,
+              "triangles": 16
+            }
+          ]
+        ],
+        "main:landmarks:override-592240462": [
+          [
+            "rudaki_57_1_highrise_cream",
+            {
+              "calls": 1,
+              "triangles": 66628
+            }
+          ],
+          [
+            "rudaki_57_1_highrise_recess",
+            {
+              "calls": 1,
+              "triangles": 12024
+            }
+          ],
+          [
+            "rudaki_57_1_highrise_grayGlass",
+            {
+              "calls": 1,
+              "triangles": 8472
+            }
+          ],
+          [
+            "rudaki_57_1_highrise_ac",
+            {
+              "calls": 1,
+              "triangles": 1776
+            }
+          ],
+          [
+            "rudaki_57_1_highrise_acGrille",
+            {
+              "calls": 1,
+              "triangles": 1776
+            }
+          ],
+          [
+            "rudaki_57_1_highrise_blueGreen",
+            {
+              "calls": 1,
+              "triangles": 336
+            }
+          ],
+          [
+            "rudaki_57_1_highrise_taupeDark",
+            {
+              "calls": 1,
+              "triangles": 332
+            }
+          ],
+          [
+            "rudaki_57_1_highrise_blueGreen2",
+            {
+              "calls": 1,
+              "triangles": 252
+            }
+          ],
+          [
+            "rudaki_57_1_highrise_taupe",
+            {
+              "calls": 1,
+              "triangles": 92
+            }
+          ],
+          [
+            "rudaki_57_1_highrise_burgundy",
+            {
+              "calls": 1,
+              "triangles": 32
+            }
+          ],
+          [
+            "rudaki_57_1_highrise_roof",
+            {
+              "calls": 1,
+              "triangles": 20
+            }
+          ]
+        ],
+        "main:drive-user-animated-character": [
+          [
+            "tripo_node_4df83f78-6096-48a6-ae0f-cc222a28c381",
+            {
+              "calls": 1,
+              "triangles": 9664
+            }
+          ]
+        ],
+        "main:drive-user-minibus": [
+          [
+            "Body_Exterior_Fused_1",
+            {
+              "calls": 1,
+              "triangles": 153008
+            }
+          ],
+          [
+            "Body_Exterior_Fused_2",
+            {
+              "calls": 2,
+              "triangles": 7336
+            }
+          ],
+          [
+            "Wheel_FR_Roll",
+            {
+              "calls": 1,
+              "triangles": 6440
+            }
+          ],
+          [
+            "Wheel_FL_Roll",
+            {
+              "calls": 1,
+              "triangles": 6230
+            }
+          ]
+        ]
+      },
+      "quality": {
+        "profile": "hybrid",
+        "shadowSize": 1024,
+        "rasterMax": 1,
+        "anisotropy": 8,
+        "ultraSky": {
+          "requested": false,
+          "enabled": false,
+          "reason": "not-requested",
+          "dimensions": null,
+          "extraDrawCalls": 0,
+          "estimatedGpuBytes": 0
+        },
+        "hybrid": {
+          "maxPixelRatio": 1.25,
+          "minRasterFactor": 0.55,
+          "targetFps": 30,
+          "maxAnisotropy": 8,
+          "normalShadow": "verified frozenSun ground atlas; no dynamic shadow pass",
+          "nearVegetationM": 42,
+          "cellMeters": 32,
+          "modelChunkM": 9,
+          "staticChunkM": 18,
+          "maxProjectedErrorPX": 2,
+          "hysteresisM": 9,
+          "secondaryMaps": "1k verified local",
+          "materialHigh": true,
+          "staticShadowOnly": true,
+          "fineCull": true,
+          "libraryDistanceExact": true,
+          "dispersedPrimitiveMinimumTriangles": 1000
+        }
+      },
+      "adaptive": {
+        "enabled": false,
+        "automatic": false,
+        "reason": "capture-disabled",
+        "minRatio": 1,
+        "maxRatio": 1,
+        "targetFps": 30
+      },
+      "policy": {
+        "requested": true,
+        "enabled": true,
+        "occlusion": true,
+        "occlusionChunks": true,
+        "exactFrustum": true,
+        "smartOcclusion": true,
+        "reason": "HYBRID conservative main-view visibility",
+        "exactAllowed": true,
+        "occlusionActive": 0,
+        "smartFilteredOutside": 11,
+        "smartFilteredSmall": 0,
+        "prepassMs": 0.10000000149011612
+      },
+      "lod": {
+        "modelFull": 0,
+        "modelMid": 2,
+        "modelFar": 0,
+        "modelRemote": 11,
+        "treeFull": 47000,
+        "treeSubmitted": 9820,
+        "treeCells": 986
+      },
+      "exact": {
+        "enabled": true,
+        "allowed": true,
+        "static": {
+          "registered": 43,
+          "sourceTriangles": 174314,
+          "selectedTriangles": 88824,
+          "skippedTriangles": 85490,
+          "cells": 4400,
+          "repacked": 0,
+          "skippedUnchanged": 17,
+          "enabled": true,
+          "reason": "LOW main visual render"
+        },
+        "instances": {
+          "prefix": 10995,
+          "submitted": 9820,
+          "culled": 1175
+        }
+      },
+      "occ": {
+        "enabled": true,
+        "chunks": true,
+        "reason": "LOW main visual render",
+        "certificates": 32,
+        "active": 0,
+        "tests": 0,
+        "group": 0,
+        "modelChunk": 0,
+        "treeCell": 0,
+        "ms": 22,
+        "hiddenIds": [],
+        "smart": true,
+        "filteredOutside": 11,
+        "filteredSmall": 0,
+        "prepassMs": 0.10000000149011612,
+        "worldMeterBins": true,
+        "spatialChunks": 6004
+      },
+      "frozen": {
+        "requested": true,
+        "ready": true,
+        "enabled": true,
+        "allowed": true,
+        "reason": "verified content-matched static atlas cache",
+        "bakes": 0,
+        "passCount": 0,
+        "casterMeshes": 273,
+        "casterTriangles": 1663121,
+        "instanceCasters": 47094,
+        "alphaTestMeshes": 6,
+        "receiverMeshes": 25,
+        "receiverTriangles": 108193,
+        "depthSize": 1536,
+        "atlasSize": 1024,
+        "atlasBytes": 1048576,
+        "approxGpuBytesWithMipmaps": 1398102,
+        "shadowedTexels": 319420,
+        "partialTexels": 99073,
+        "lightTexels": 630083,
+        "min": 0,
+        "max": 255,
+        "bakeMs": 674.5,
+        "cached": true,
+        "cacheOnly": true,
+        "cacheStatus": "verified hit",
+        "sourceFingerprint": "76b652c3fc5e0672a486458a3d71eede8c8c17f6c6d43ae5b64ce32b99344532",
+        "sunDirection": [
+          0.36591785478819444,
+          0.60565713895977,
+          0.7065999954530651
+        ],
+        "bounds": [
+          -250,
+          -250,
+          250,
+          250
+        ],
+        "strength": 0.86,
+        "depthBiasM": 0.16
+      },
+      "road": {
+        "enabled": true,
+        "reason": "verified local CC0 scan maps",
+        "bytes": 10708598,
+        "estimatedMippedRGBA8Bytes": 50331644,
+        "mode": "high",
+        "texelsPerMeter": 819.2,
+        "source": "https://polyhaven.com/a/asphalt_07",
+        "geometryTileM": 2.049999713897705,
+        "physicalScanTileM": 2.5,
+        "effectiveScaleM": 2.5,
+        "textureRepeat": 0.819999885559082,
+        "maps": {
+          "color": {
+            "width": 2048,
+            "height": 2048,
+            "hash": "35f807c15f8279eede7efd0fddd0ab704cb4afc6bf3e65d370f8ad20388e143f",
+            "colorSpace": "srgb",
+            "anisotropy": 8,
+            "repeat": [
+              0.819999885559082,
+              0.819999885559082
+            ]
+          },
+          "normal": {
+            "width": 2048,
+            "height": 2048,
+            "hash": "52cdce964db6331be06c2e5b963ff726697ddb58b9973ff02ac67baac7dda38d",
+            "colorSpace": "",
+            "anisotropy": 8,
+            "repeat": [
+              0.819999885559082,
+              0.819999885559082
+            ]
+          },
+          "rough": {
+            "width": 1024,
+            "height": 1024,
+            "hash": "436924f6c2257cbdd7ace206135fc44d011c51ca5ae2318afeca1234a7f691db",
+            "colorSpace": "",
+            "anisotropy": 8,
+            "repeat": [
+              0.819999885559082,
+              0.819999885559082
+            ]
+          }
+        }
+      },
+      "stair": {
+        "enabled": true,
+        "desired": true,
+        "reason": "active: verified three CC0 scan maps",
+        "profile": "low",
+        "source": "Poly Haven granite_tile_03 (CC0)",
+        "physicalScanM": 1.8,
+        "sourceUvM": 2.3,
+        "repeatFactor": 1.2777777777777777,
+        "verifiedGeometry": true,
+        "affectedMeshes": 2,
+        "sharedMaterial": true,
+        "originalMaterialObjectPreserved": true,
+        "sourceTexturesRestored": false,
+        "extraGpuBytesEstimatedRGBA8Mips": 12582912,
+        "staleContextBundleRetained": false,
+        "disabledRetainedTextureCount": 0,
+        "disabledRetainedRGBA8MipsEstimate": 0,
+        "requestedTextureBytes": 775428,
+        "activeTextures": [
+          {
+            "role": "color",
+            "uuid": "dd4e9aad-e301-40a7-8717-d27a235e5ee1",
+            "width": 1024,
+            "height": 1024,
+            "colorSpace": "srgb",
+            "flipY": false,
+            "repeat": [
+              1.2777777777777777,
+              1.2777777777777777
+            ]
+          },
+          {
+            "role": "normal",
+            "uuid": "80530e24-7fc3-4e39-b8b9-8bd29a29b859",
+            "width": 1024,
+            "height": 1024,
+            "colorSpace": "",
+            "flipY": false,
+            "repeat": [
+              1.2777777777777777,
+              1.2777777777777777
+            ]
+          },
+          {
+            "role": "rough",
+            "uuid": "bc67a729-7cc1-4833-b804-792a897f7939",
+            "width": 512,
+            "height": 512,
+            "colorSpace": "",
+            "flipY": false,
+            "repeat": [
+              1.2777777777777777,
+              1.2777777777777777
+            ]
+          }
+        ],
+        "normalScale": [
+          0.65,
+          -0.65
+        ],
+        "metalness": 0,
+        "roughness": 1,
+        "extraDrawCalls": 0,
+        "geometryChanged": false
+      },
+      "poy": {
+        "enabled": true,
+        "reason": "photo-informed dark polished granite PBR",
+        "variant": "low",
+        "affectedNode": "rudaki_55_1_poytakht_blackstone",
+        "material": "blackstone",
+        "textureResolution": 1024,
+        "sourceRepeatM": 1.802,
+        "repeat": 0.9156492785793562,
+        "rotationRadians": 1.5707963267948966,
+        "baseSRGB": true,
+        "normalLinear": true,
+        "armLinear": true,
+        "roughnessFactor": 1,
+        "metalness": 0,
+        "normalScale": [
+          0.3,
+          -0.3
+        ],
+        "aoIntensity": 0.25,
+        "assetBytes": 1016391,
+        "estimatedAddedRGBA8MippedBytes": 16777216,
+        "originalMapsRestored": false,
+        "materialObjectUnchanged": true,
+        "initialGeometryIdentity": false,
+        "geometryChangedByThisModule": false,
+        "extraDrawCalls": 0,
+        "extraTriangles": 0,
+        "extraTextures": 3
+      },
+      "stoneProtected": true,
+      "libraryDetail": "full-or-index",
+      "drive": {
+        "ready": true,
+        "characterReady": true,
+        "mode": "walk",
+        "camera": "orbit",
+        "cameraYaw": 0,
+        "cameraPitch": 0.28,
+        "actualOrbitYaw": 0,
+        "actualOrbitPitch": 0.28,
+        "orbitDistance": 4.4,
+        "cabYaw": 0,
+        "cabPitch": 0,
+        "cameraClearance": 1,
+        "position": [
+          -180,
+          -4.808999999999965,
+          -58.5
+        ],
+        "speed": 0,
+        "heading": 0,
+        "steer": 0,
+        "roll": 0,
+        "roadFit": true,
+        "actor": [
+          -178.65,
+          -4.781150004369755,
+          -60.11562472688682
+        ],
+        "actorHeading": 0,
+        "actorSpeed": 0,
+        "doorDistance": 0,
+        "animation": "Idle",
+        "animationTimeScale": 1,
+        "clips": [
+          "Idle",
+          "Walk",
+          "Run",
+          "SitDown",
+          "IdleSitting",
+          "StandUp"
+        ],
+        "audioEnabled": false,
+        "recordings": [
+          "engine",
+          "rev",
+          "road",
+          "ambient",
+          "footstep",
+          "footstep",
+          "footstep"
+        ],
+        "wheels": 4,
+        "steering": 2,
+        "vehicleLengthM": 6.5,
+        "joystick": {
+          "x": 0,
+          "y": 0,
+          "mag": 0
+        },
+        "pointerRoles": [],
+        "inputStats": {
+          "pointerStarts": 0,
+          "pointerMoves": 0,
+          "pointerEnds": 0,
+          "cancellations": 0,
+          "simSeconds": 0,
+          "lastDt": 0,
+          "maxDt": 0,
+          "movementMeters": 0,
+          "cameraDrags": 0,
+          "maxConcurrent": 0,
+          "collisionStops": 0
+        },
+        "collision": "mapped footprints/water/tree-root approximate radii + car rectangle; no rigid-body physics; camera horizontal ray guard",
+        "limitation": "kinematic road footprint, no traffic/collision physics, fused exterior doors, modeled cabin not interactive"
+      },
+      "camera": [
+        -182.87864392856739,
+        -2.415185150687654,
+        -60.11562472688682
+      ],
+      "target": [
+        -178.65,
+        -3.6311500043697547,
+        -60.11562472688682
+      ],
+      "canvas": [
+        1280,
+        720
+      ],
+      "webgl2": true,
+      "lost": false,
+      "glError": 0,
+      "mode": "hybrid",
+      "pose": "spawn",
+      "sha": "287a1be790e018063b9eb593add348e52ca58be8d36670a845ce8a1f77ffd3f0",
+      "file": "hybrid_spawn.png"
+    },
+    {
+      "render": {
+        "frame": 100,
+        "calls": 242,
+        "triangles": 1880856,
+        "points": 15810,
+        "lines": 574
+      },
+      "memory": {
+        "geometries": 268,
+        "textures": 259
+      },
+      "warmFinishMs": 63.399999998509884,
+      "groups": {
+        "main:scene:Mesh:20972253-c804-493a-9114-8fb7fdd4f5f0": {
+          "calls": 1,
+          "triangles": 12,
+          "points": 0,
+          "lines": 0
+        },
+        "main:ultra-direct-sky": {
+          "calls": 1,
+          "triangles": 12,
+          "points": 0,
+          "lines": 0
+        },
+        "main:roads": {
+          "calls": 1,
+          "triangles": 684,
+          "points": 0,
+          "lines": 0
+        },
+        "main:terrain": {
+          "calls": 1,
+          "triangles": 81339,
+          "points": 0,
+          "lines": 0
+        },
+        "main:paths": {
+          "calls": 8,
+          "triangles": 15252,
+          "points": 0,
+          "lines": 0
+        },
+        "main:land": {
+          "calls": 1,
+          "triangles": 14158,
+          "points": 0,
+          "lines": 0
+        },
+        "main:buildings": {
+          "calls": 6,
+          "triangles": 2623,
+          "points": 0,
+          "lines": 0
+        },
+        "main:landmarks:": {
+          "calls": 1,
+          "triangles": 48,
+          "points": 0,
+          "lines": 0
+        },
+        "main:water": {
+          "calls": 26,
+          "triangles": 25842,
+          "points": 15810,
+          "lines": 0
+        },
+        "main:details": {
+          "calls": 23,
+          "triangles": 77972,
+          "points": 0,
+          "lines": 574
+        },
+        "main:trees": {
+          "calls": 13,
+          "triangles": 409876,
+          "points": 0,
+          "lines": 0
+        },
+        "main:visual-only-Copernicus-GLO30-2to45km": {
+          "calls": 1,
+          "triangles": 50048,
+          "points": 0,
+          "lines": 0
+        },
+        "main:visual-only-inferred-between-core-and-DEM": {
+          "calls": 1,
+          "triangles": 1024,
+          "points": 0,
+          "lines": 0
+        },
+        "main:markings": {
+          "calls": 1,
+          "triangles": 1013,
+          "points": 0,
+          "lines": 0
+        },
+        "main:landmarks:override-1069549958": {
+          "calls": 8,
+          "triangles": 13598,
+          "points": 0,
+          "lines": 0
+        },
+        "main:landmarks:override-1069549959": {
+          "calls": 10,
+          "triangles": 13790,
+          "points": 0,
+          "lines": 0
+        },
+        "main:landmarks:override-1069549960": {
+          "calls": 10,
+          "triangles": 19864,
+          "points": 0,
+          "lines": 0
+        },
+        "main:landmarks:override-1069827450": {
+          "calls": 11,
+          "triangles": 30309,
+          "points": 0,
+          "lines": 0
+        },
+        "main:landmarks:override-1375030279": {
+          "calls": 11,
+          "triangles": 64132,
+          "points": 0,
+          "lines": 0
+        },
+        "main:landmarks:override-592240462": {
+          "calls": 11,
+          "triangles": 116168,
+          "points": 0,
+          "lines": 0
+        },
+        "main:landmarks:override-528417507": {
+          "calls": 17,
+          "triangles": 94852,
+          "points": 0,
+          "lines": 0
+        },
+        "main:landmarks:override-592240464": {
+          "calls": 9,
+          "triangles": 12564,
+          "points": 0,
+          "lines": 0
+        },
+        "main:landmarks:override-592230691": {
+          "calls": 8,
+          "triangles": 2608,
+          "points": 0,
+          "lines": 0
+        },
+        "main:landmarks:override-1375050314": {
+          "calls": 8,
+          "triangles": 27824,
+          "points": 0,
+          "lines": 0
+        },
+        "main:landmarks:override-528417503": {
+          "calls": 7,
+          "triangles": 277294,
+          "points": 0,
+          "lines": 0
+        },
+        "main:landmarks:override-592240463": {
+          "calls": 11,
+          "triangles": 178068,
+          "points": 0,
+          "lines": 0
+        },
+        "main:landmarks:override-1375034135": {
+          "calls": 30,
+          "triangles": 167204,
+          "points": 0,
+          "lines": 0
+        },
+        "main:drive-user-animated-character": {
+          "calls": 1,
+          "triangles": 9664,
+          "points": 0,
+          "lines": 0
+        },
+        "main:drive-user-minibus": {
+          "calls": 5,
+          "triangles": 173014,
+          "points": 0,
+          "lines": 0
+        }
+      },
+      "topSubmittedMeshes": {
+        "main:scene:Mesh:20972253-c804-493a-9114-8fb7fdd4f5f0": [
+          [
+            "Mesh",
+            {
+              "calls": 1,
+              "triangles": 12
+            }
+          ]
+        ],
+        "main:ultra-direct-sky": [
+          [
+            "ultra-direct-sky",
+            {
+              "calls": 1,
+              "triangles": 12
+            }
+          ]
+        ],
+        "main:roads": [
+          [
+            "Mesh",
+            {
+              "calls": 1,
+              "triangles": 684
+            }
+          ]
+        ],
+        "main:terrain": [
+          [
+            "Mesh",
+            {
+              "calls": 1,
+              "triangles": 81339
+            }
+          ]
+        ],
+        "main:paths": [
+          [
+            "Mesh",
+            {
+              "calls": 6,
+              "triangles": 15019
+            }
+          ],
+          [
+            "stage8-photo-informed-southwest-green-edge",
+            {
+              "calls": 1,
+              "triangles": 216
+            }
+          ],
+          [
+            "rudaki-east-ashlar-pbr-patch",
+            {
+              "calls": 1,
+              "triangles": 17
+            }
+          ]
+        ],
+        "main:land": [
+          [
+            "Mesh",
+            {
+              "calls": 1,
+              "triangles": 14158
+            }
+          ]
+        ],
+        "main:buildings": [
+          [
+            "Mesh",
+            {
+              "calls": 6,
+              "triangles": 2623
+            }
+          ]
+        ],
+        "main:landmarks:": [
+          [
+            "Mesh",
+            {
+              "calls": 1,
+              "triangles": 48
+            }
+          ]
+        ],
+        "main:water": [
+          [
+            "Mesh",
+            {
+              "calls": 15,
+              "triangles": 12378
+            }
+          ],
+          [
+            "jet-droplets",
+            {
+              "calls": 3,
+              "triangles": 7140
+            }
+          ],
+          [
+            "coalescing-water-jet-cores",
+            {
+              "calls": 1,
+              "triangles": 6120
+            }
+          ],
+          [
+            "spray-impact-foam",
+            {
+              "calls": 6,
+              "triangles": 204
+            }
+          ],
+          [
+            "fine-water-spray-particles",
+            {
+              "calls": 1,
+              "triangles": 0
+            }
+          ]
+        ],
+        "main:details": [
+          [
+            "Mesh",
+            {
+              "calls": 20,
+              "triangles": 54856
+            }
+          ],
+          [
+            "inferred-contact-ambient-shading",
+            {
+              "calls": 2,
+              "triangles": 23116
+            }
+          ],
+          [
+            "OSM-trolley-wire-alignment-approx",
+            {
+              "calls": 1,
+              "triangles": 0
+            }
+          ]
+        ],
+        "main:trees": [
+          [
+            "Mesh",
+            {
+              "calls": 10,
+              "triangles": 362142
+            }
+          ],
+          [
+            "photo-informed-conifer-needle-cards",
+            {
+              "calls": 2,
+              "triangles": 33478
+            }
+          ],
+          [
+            "tree-trunks-realized",
+            {
+              "calls": 1,
+              "triangles": 14256
+            }
+          ]
+        ],
+        "main:visual-only-Copernicus-GLO30-2to45km": [
+          [
+            "visual-only-Copernicus-GLO30-2to45km",
+            {
+              "calls": 1,
+              "triangles": 50048
+            }
+          ]
+        ],
+        "main:visual-only-inferred-between-core-and-DEM": [
+          [
+            "visual-only-inferred-between-core-and-DEM",
+            {
+              "calls": 1,
+              "triangles": 1024
+            }
+          ]
+        ],
+        "main:markings": [
+          [
+            "Mesh",
+            {
+              "calls": 1,
+              "triangles": 1013
+            }
+          ]
+        ],
+        "main:landmarks:override-1069549958": [
+          [
+            "telecom_1069549958_glassBlue",
+            {
+              "calls": 1,
+              "triangles": 7644
+            }
+          ],
+          [
+            "telecom_1069549958_glassFrame",
+            {
+              "calls": 1,
+              "triangles": 3732
+            }
+          ],
+          [
+            "telecom_1069549958_stoneLedge",
+            {
+              "calls": 1,
+              "triangles": 942
+            }
+          ],
+          [
+            "telecom_1069549958_glassBlue3",
+            {
+              "calls": 1,
+              "triangles": 768
+            }
+          ],
+          [
+            "telecom_1069549958_glassBlue2",
+            {
+              "calls": 1,
+              "triangles": 396
+            }
+          ],
+          [
+            "telecom_1069549958_stone",
+            {
+              "calls": 1,
+              "triangles": 56
+            }
+          ],
+          [
+            "telecom_1069549958_bridgeBlue",
+            {
+              "calls": 1,
+              "triangles": 48
+            }
+          ],
+          [
+            "telecom_1069549958_telecomLattice",
+            {
+              "calls": 1,
+              "triangles": 12
+            }
+          ]
+        ],
+        "main:landmarks:override-1069549959": [
+          [
+            "telecom_1069549959_glassBlue",
+            {
+              "calls": 1,
+              "triangles": 7656
+            }
+          ],
+          [
+            "telecom_1069549959_glassFrame",
+            {
+              "calls": 1,
+              "triangles": 3732
+            }
+          ],
+          [
+            "telecom_1069549959_stoneLedge",
+            {
+              "calls": 1,
+              "triangles": 942
+            }
+          ],
+          [
+            "telecom_1069549959_glassBlue3",
+            {
+              "calls": 1,
+              "triangles": 672
+            }
+          ],
+          [
+            "telecom_1069549959_glassBlue2",
+            {
+              "calls": 1,
+              "triangles": 480
+            }
+          ],
+          [
+            "telecom_1069549959_stoneShade",
+            {
+              "calls": 1,
+              "triangles": 124
+            }
+          ],
+          [
+            "telecom_1069549959_roof",
+            {
+              "calls": 1,
+              "triangles": 68
+            }
+          ],
+          [
+            "telecom_1069549959_stone",
+            {
+              "calls": 1,
+              "triangles": 56
+            }
+          ],
+          [
+            "telecom_1069549959_bridgeBlue",
+            {
+              "calls": 1,
+              "triangles": 48
+            }
+          ],
+          [
+            "telecom_1069549959_telecomLattice",
+            {
+              "calls": 1,
+              "triangles": 12
+            }
+          ]
+        ],
+        "main:landmarks:override-1069549960": [
+          [
+            "telecom_1069549960_glassBlue",
+            {
+              "calls": 1,
+              "triangles": 9540
+            }
+          ],
+          [
+            "telecom_1069549960_glassFrame",
+            {
+              "calls": 1,
+              "triangles": 5736
+            }
+          ],
+          [
+            "telecom_1069549960_stoneLedge",
+            {
+              "calls": 1,
+              "triangles": 2592
+            }
+          ],
+          [
+            "telecom_1069549960_glassBlue3",
+            {
+              "calls": 1,
+              "triangles": 756
+            }
+          ],
+          [
+            "telecom_1069549960_glassBlue2",
+            {
+              "calls": 1,
+              "triangles": 636
+            }
+          ],
+          [
+            "telecom_1069549960_stoneShade",
+            {
+              "calls": 1,
+              "triangles": 392
+            }
+          ],
+          [
+            "telecom_1069549960_stone",
+            {
+              "calls": 1,
+              "triangles": 152
+            }
+          ],
+          [
+            "telecom_1069549960_telecomLattice",
+            {
+              "calls": 1,
+              "triangles": 24
+            }
+          ],
+          [
+            "telecom_1069549960_bridgeBlue",
+            {
+              "calls": 1,
+              "triangles": 24
+            }
+          ],
+          [
+            "telecom_1069549960_ledOff",
+            {
+              "calls": 1,
+              "triangles": 12
+            }
+          ]
+        ],
+        "main:landmarks:override-1069827450": [
+          [
+            "telecom_podium_stoneLedge",
+            {
+              "calls": 1,
+              "triangles": 18049
+            }
+          ],
+          [
+            "telecom_podium_domeRib",
+            {
+              "calls": 1,
+              "triangles": 4032
+            }
+          ],
+          [
+            "telecom_podium_glassFrame",
+            {
+              "calls": 1,
+              "triangles": 2112
+            }
+          ],
+          [
+            "telecom_podium_dome",
+            {
+              "calls": 1,
+              "triangles": 2048
+            }
+          ],
+          [
+            "telecom_podium_glass",
+            {
+              "calls": 1,
+              "triangles": 1944
+            }
+          ],
+          [
+            "telecom_podium_stoneShade",
+            {
+              "calls": 1,
+              "triangles": 1908
+            }
+          ],
+          [
+            "telecom_podium_goldShade",
+            {
+              "calls": 1,
+              "triangles": 108
+            }
+          ],
+          [
+            "telecom_podium_dark",
+            {
+              "calls": 1,
+              "triangles": 36
+            }
+          ],
+          [
+            "telecom_podium_roof",
+            {
+              "calls": 1,
+              "triangles": 24
+            }
+          ],
+          [
+            "telecom_podium_podiumSignOff",
+            {
+              "calls": 1,
+              "triangles": 24
+            }
+          ],
+          [
+            "telecom_podium_stone",
+            {
+              "calls": 1,
+              "triangles": 24
+            }
+          ]
+        ],
+        "main:landmarks:override-1375030279": [
+          [
+            "new_parliament_clipped_stoneLedge",
+            {
+              "calls": 1,
+              "triangles": 42088
+            }
+          ],
+          [
+            "new_parliament_clipped_goldFret",
+            {
+              "calls": 1,
+              "triangles": 7368
+            }
+          ],
+          [
+            "new_parliament_clipped_glassFrame",
+            {
+              "calls": 1,
+              "triangles": 6012
+            }
+          ],
+          [
+            "new_parliament_clipped_domeRib",
+            {
+              "calls": 1,
+              "triangles": 4032
+            }
+          ],
+          [
+            "new_parliament_clipped_dome",
+            {
+              "calls": 1,
+              "triangles": 2048
+            }
+          ],
+          [
+            "new_parliament_clipped_glass",
+            {
+              "calls": 1,
+              "triangles": 1052
+            }
+          ],
+          [
+            "new_parliament_clipped_stoneShade",
+            {
+              "calls": 1,
+              "triangles": 996
+            }
+          ],
+          [
+            "new_parliament_clipped_parliamentStone",
+            {
+              "calls": 1,
+              "triangles": 364
+            }
+          ],
+          [
+            "new_parliament_clipped_dark",
+            {
+              "calls": 1,
+              "triangles": 72
+            }
+          ],
+          [
+            "new_parliament_clipped_parliamentRoof",
+            {
+              "calls": 1,
+              "triangles": 64
+            }
+          ],
+          [
+            "new_parliament_clipped_parliamentShadow",
+            {
+              "calls": 1,
+              "triangles": 36
+            }
+          ]
+        ],
+        "main:landmarks:override-592240462": [
+          [
+            "rudaki_57_1_highrise_cream",
+            {
+              "calls": 1,
+              "triangles": 82176
+            }
+          ],
+          [
+            "rudaki_57_1_highrise_recess",
+            {
+              "calls": 1,
+              "triangles": 12024
+            }
+          ],
+          [
+            "rudaki_57_1_highrise_ac",
+            {
+              "calls": 1,
+              "triangles": 10656
+            }
+          ],
+          [
+            "rudaki_57_1_highrise_grayGlass",
+            {
+              "calls": 1,
+              "triangles": 8472
+            }
+          ],
+          [
+            "rudaki_57_1_highrise_acGrille",
+            {
+              "calls": 1,
+              "triangles": 1776
+            }
+          ],
+          [
+            "rudaki_57_1_highrise_blueGreen",
+            {
+              "calls": 1,
+              "triangles": 336
+            }
+          ],
+          [
+            "rudaki_57_1_highrise_taupeDark",
+            {
+              "calls": 1,
+              "triangles": 332
+            }
+          ],
+          [
+            "rudaki_57_1_highrise_blueGreen2",
+            {
+              "calls": 1,
+              "triangles": 252
+            }
+          ],
+          [
+            "rudaki_57_1_highrise_taupe",
+            {
+              "calls": 1,
+              "triangles": 92
+            }
+          ],
+          [
+            "rudaki_57_1_highrise_burgundy",
+            {
+              "calls": 1,
+              "triangles": 32
+            }
+          ],
+          [
+            "rudaki_57_1_highrise_roof",
+            {
+              "calls": 1,
+              "triangles": 20
+            }
+          ]
+        ],
+        "main:landmarks:override-528417507": [
+          [
+            "old_parliament_stoneLedge",
+            {
+              "calls": 1,
+              "triangles": 75716
+            }
+          ],
+          [
+            "old_parliament_glassFrame",
+            {
+              "calls": 1,
+              "triangles": 5496
+            }
+          ],
+          [
+            "old_parliament_stoneShade",
+            {
+              "calls": 1,
+              "triangles": 5432
+            }
+          ],
+          [
+            "old_parliament_glass",
+            {
+              "calls": 1,
+              "triangles": 5040
+            }
+          ],
+          [
+            "old_parliament_frieze",
+            {
+              "calls": 1,
+              "triangles": 1188
+            }
+          ],
+          [
+            "old_parliament_dark",
+            {
+              "calls": 1,
+              "triangles": 372
+            }
+          ],
+          [
+            "old_parliament_goldShade",
+            {
+              "calls": 1,
+              "triangles": 300
+            }
+          ],
+          [
+            "old_parliament_roof",
+            {
+              "calls": 1,
+              "triangles": 236
+            }
+          ],
+          [
+            "old_parliament_graniteLight",
+            {
+              "calls": 1,
+              "triangles": 216
+            }
+          ],
+          [
+            "old_parliament_warmSteps",
+            {
+              "calls": 1,
+              "triangles": 216
+            }
+          ],
+          [
+            "old_parliament_goldLight",
+            {
+              "calls": 1,
+              "triangles": 168
+            }
+          ],
+          [
+            "old_parliament_oldRedShade",
+            {
+              "calls": 1,
+              "triangles": 144
+            }
+          ]
+        ],
+        "main:landmarks:override-592240464": [
+          [
+            "rudaki_53_ribbon_office_acGrille",
+            {
+              "calls": 1,
+              "triangles": 8268
+            }
+          ],
+          [
+            "rudaki_53_ribbon_office_recess",
+            {
+              "calls": 1,
+              "triangles": 1200
+            }
+          ],
+          [
+            "rudaki_53_ribbon_office_taupe",
+            {
+              "calls": 1,
+              "triangles": 1200
+            }
+          ],
+          [
+            "rudaki_53_ribbon_office_grayGlass",
+            {
+              "calls": 1,
+              "triangles": 600
+            }
+          ],
+          [
+            "rudaki_53_ribbon_office_blueGreen2",
+            {
+              "calls": 1,
+              "triangles": 600
+            }
+          ],
+          [
+            "rudaki_53_ribbon_office_cream",
+            {
+              "calls": 1,
+              "triangles": 336
+            }
+          ],
+          [
+            "rudaki_53_ribbon_office_ivoryPanel",
+            {
+              "calls": 1,
+              "triangles": 312
+            }
+          ],
+          [
+            "rudaki_53_ribbon_office_taupeDark",
+            {
+              "calls": 1,
+              "triangles": 36
+            }
+          ],
+          [
+            "rudaki_53_ribbon_office_roof",
+            {
+              "calls": 1,
+              "triangles": 12
+            }
+          ]
+        ],
+        "main:landmarks:override-592230691": [
+          [
+            "rudaki_40_clipped_wing_cream",
+            {
+              "calls": 1,
+              "triangles": 1476
+            }
+          ],
+          [
+            "rudaki_40_clipped_wing_ac",
+            {
+              "calls": 1,
+              "triangles": 504
+            }
+          ],
+          [
+            "rudaki_40_clipped_wing_recess",
+            {
+              "calls": 1,
+              "triangles": 336
+            }
+          ],
+          [
+            "rudaki_40_clipped_wing_grayGlass",
+            {
+              "calls": 1,
+              "triangles": 168
+            }
+          ],
+          [
+            "rudaki_40_clipped_wing_acGrille",
+            {
+              "calls": 1,
+              "triangles": 84
+            }
+          ],
+          [
+            "rudaki_40_clipped_wing_redShade",
+            {
+              "calls": 1,
+              "triangles": 24
+            }
+          ],
+          [
+            "rudaki_40_clipped_wing_roof",
+            {
+              "calls": 1,
+              "triangles": 8
+            }
+          ],
+          [
+            "rudaki_40_clipped_wing_redWall",
+            {
+              "calls": 1,
+              "triangles": 8
+            }
+          ]
+        ],
+        "main:landmarks:override-1375050314": [
+          [
+            "ikromi_4_smartcity_bronzeMullion",
+            {
+              "calls": 1,
+              "triangles": 14324
+            }
+          ],
+          [
+            "ikromi_4_smartcity_sandStone",
+            {
+              "calls": 1,
+              "triangles": 5004
+            }
+          ],
+          [
+            "ikromi_4_smartcity_sandShadow",
+            {
+              "calls": 1,
+              "triangles": 3480
+            }
+          ],
+          [
+            "ikromi_4_smartcity_marblePale",
+            {
+              "calls": 1,
+              "triangles": 1828
+            }
+          ],
+          [
+            "ikromi_4_smartcity_bronzeGlass",
+            {
+              "calls": 1,
+              "triangles": 1348
+            }
+          ],
+          [
+            "ikromi_4_smartcity_blackGranite",
+            {
+              "calls": 1,
+              "triangles": 1284
+            }
+          ],
+          [
+            "ikromi_4_smartcity_bronzeGlassDark",
+            {
+              "calls": 1,
+              "triangles": 528
+            }
+          ],
+          [
+            "ikromi_4_smartcity_roof",
+            {
+              "calls": 1,
+              "triangles": 28
+            }
+          ]
+        ],
+        "main:landmarks:override-528417503": [
+          [
+            "national_library_libTrim",
+            {
+              "calls": 1,
+              "triangles": 138000
+            }
+          ],
+          [
+            "national_library_libStone",
+            {
+              "calls": 1,
+              "triangles": 70536
+            }
+          ],
+          [
+            "national_library_libFrame",
+            {
+              "calls": 1,
+              "triangles": 46140
+            }
+          ],
+          [
+            "national_library_libReveal",
+            {
+              "calls": 1,
+              "triangles": 8888
+            }
+          ],
+          [
+            "national_library_libGlass",
+            {
+              "calls": 1,
+              "triangles": 6040
+            }
+          ],
+          [
+            "national_library_libGlassDark",
+            {
+              "calls": 1,
+              "triangles": 5470
+            }
+          ],
+          [
+            "national_library_libGold",
+            {
+              "calls": 1,
+              "triangles": 2220
+            }
+          ]
+        ],
+        "main:landmarks:override-592240463": [
+          [
+            "rudaki_55_1_poytakht_cream",
+            {
+              "calls": 1,
+              "triangles": 135668
+            }
+          ],
+          [
+            "rudaki_55_1_poytakht_blackstone",
+            {
+              "calls": 1,
+              "triangles": 20500
+            }
+          ],
+          [
+            "rudaki_55_1_poytakht_recess",
+            {
+              "calls": 1,
+              "triangles": 6494
+            }
+          ],
+          [
+            "rudaki_55_1_poytakht_grayGlass",
+            {
+              "calls": 1,
+              "triangles": 3912
+            }
+          ],
+          [
+            "rudaki_55_1_poytakht_ac",
+            {
+              "calls": 1,
+              "triangles": 3744
+            }
+          ],
+          [
+            "rudaki_55_1_poytakht_blueGreen",
+            {
+              "calls": 1,
+              "triangles": 3646
+            }
+          ],
+          [
+            "rudaki_55_1_poytakht_burgundy",
+            {
+              "calls": 1,
+              "triangles": 1372
+            }
+          ],
+          [
+            "rudaki_55_1_poytakht_peach",
+            {
+              "calls": 1,
+              "triangles": 1168
+            }
+          ],
+          [
+            "rudaki_55_1_poytakht_blueGreen2",
+            {
+              "calls": 1,
+              "triangles": 924
+            }
+          ],
+          [
+            "rudaki_55_1_poytakht_acGrille",
+            {
+              "calls": 1,
+              "triangles": 624
+            }
+          ],
+          [
+            "rudaki_55_1_poytakht_roof",
+            {
+              "calls": 1,
+              "triangles": 16
+            }
+          ]
+        ],
+        "main:landmarks:override-1375034135": [
+          [
+            "Somoni-game001_5",
+            {
+              "calls": 1,
+              "triangles": 34782
+            }
+          ],
+          [
+            "Somoni-game001_9",
+            {
+              "calls": 1,
+              "triangles": 24414
+            }
+          ],
+          [
+            "Somoni-game001_4",
+            {
+              "calls": 1,
+              "triangles": 23754
+            }
+          ],
+          [
+            "Somoni-game001_10",
+            {
+              "calls": 1,
+              "triangles": 20940
+            }
+          ],
+          [
+            "UserSupplied_SomoniStatue",
+            {
+              "calls": 1,
+              "triangles": 10512
+            }
+          ],
+          [
+            "Somoni-game001_3",
+            {
+              "calls": 1,
+              "triangles": 10082
+            }
+          ],
+          [
+            "PlazaPorticoes_3",
+            {
+              "calls": 1,
+              "triangles": 8512
+            }
+          ],
+          [
+            "PlazaPorticoes_1",
+            {
+              "calls": 1,
+              "triangles": 7504
+            }
+          ],
+          [
+            "Somoni-game001",
+            {
+              "calls": 1,
+              "triangles": 6896
+            }
+          ],
+          [
+            "Somoni-game001_1",
+            {
+              "calls": 1,
+              "triangles": 3648
+            }
+          ],
+          [
+            "Somoni-game001_2",
+            {
+              "calls": 1,
+              "triangles": 2878
+            }
+          ],
+          [
+            "PlazaPodium_3",
+            {
+              "calls": 1,
+              "triangles": 2378
+            }
+          ]
+        ],
+        "main:drive-user-animated-character": [
+          [
+            "tripo_node_4df83f78-6096-48a6-ae0f-cc222a28c381",
+            {
+              "calls": 1,
+              "triangles": 9664
+            }
+          ]
+        ],
+        "main:drive-user-minibus": [
+          [
+            "Body_Exterior_Fused_1",
+            {
+              "calls": 1,
+              "triangles": 153008
+            }
+          ],
+          [
+            "Body_Exterior_Fused_2",
+            {
+              "calls": 2,
+              "triangles": 7336
+            }
+          ],
+          [
+            "Wheel_FR_Roll",
+            {
+              "calls": 1,
+              "triangles": 6440
+            }
+          ],
+          [
+            "Wheel_FL_Roll",
+            {
+              "calls": 1,
+              "triangles": 6230
+            }
+          ]
+        ]
+      },
+      "quality": {
+        "profile": "ultra",
+        "shadowSize": 4096,
+        "rasterMax": 1,
+        "anisotropy": 16,
+        "ultraSky": {
+          "requested": true,
+          "enabled": true,
+          "reason": "direct-4k-hdr",
+          "dimensions": [
+            4096,
+            2048
+          ],
+          "extraDrawCalls": 1,
+          "estimatedGpuBytes": 67108864
+        },
+        "hybrid": null
+      },
+      "adaptive": {
+        "enabled": false,
+        "automatic": false,
+        "reason": "capture-disabled",
+        "minRatio": 1,
+        "maxRatio": 1,
+        "targetFps": 45
+      },
+      "policy": {
+        "requested": false,
+        "enabled": false,
+        "occlusion": false,
+        "occlusionChunks": false,
+        "exactFrustum": false,
+        "smartOcclusion": false,
+        "reason": "preset off",
+        "exactAllowed": false,
+        "occlusionActive": 0,
+        "smartFilteredOutside": 0,
+        "smartFilteredSmall": 0,
+        "prepassMs": 0
+      },
+      "lod": {
+        "modelFull": 0,
+        "modelMid": 0,
+        "modelFar": 0,
+        "modelRemote": 0,
+        "treeFull": 0,
+        "treeSubmitted": 0,
+        "treeCells": 0
+      },
+      "exact": {
+        "enabled": false,
+        "allowed": false,
+        "static": {
+          "registered": 0,
+          "sourceTriangles": 0,
+          "selectedTriangles": 0,
+          "skippedTriangles": 0,
+          "cells": 0,
+          "repacked": 0,
+          "skippedUnchanged": 0,
+          "enabled": false,
+          "reason": "fail-open: disabled or unsupported camera/pass"
+        },
+        "instances": {
+          "prefix": 0,
+          "submitted": 0,
+          "culled": 0
+        }
+      },
+      "occ": {
+        "enabled": false,
+        "chunks": false,
+        "reason": "disabled (safe default)",
+        "certificates": 32,
+        "active": 0,
+        "tests": 0,
+        "group": 0,
+        "modelChunk": 0,
+        "treeCell": 0,
+        "ms": 62.69999999925494,
+        "hiddenIds": [],
+        "smart": false,
+        "filteredOutside": 0,
+        "filteredSmall": 0,
+        "prepassMs": 0,
+        "worldMeterBins": true,
+        "spatialChunks": 0
+      },
+      "frozen": {
+        "requested": false,
+        "ready": false,
+        "enabled": false,
+        "allowed": false,
+        "reason": "HIGH unchanged",
+        "bakes": 0,
+        "passCount": 0,
+        "casterMeshes": 0,
+        "casterTriangles": 0,
+        "instanceCasters": 0,
+        "alphaTestMeshes": 0,
+        "receiverMeshes": 0,
+        "receiverTriangles": 0,
+        "depthSize": 0,
+        "atlasSize": 0,
+        "atlasBytes": 0,
+        "approxGpuBytesWithMipmaps": 0,
+        "shadowedTexels": 0,
+        "partialTexels": 0,
+        "lightTexels": 0,
+        "min": 255,
+        "max": 255,
+        "bakeMs": 0,
+        "cached": false,
+        "cacheOnly": false,
+        "cacheStatus": "not attempted",
+        "sourceFingerprint": null,
+        "sunDirection": [
+          0.36591785478819444,
+          0.60565713895977,
+          0.7065999954530651
+        ],
+        "bounds": [
+          -250,
+          -250,
+          250,
+          250
+        ],
+        "strength": 0.86,
+        "depthBiasM": 0.16
+      },
+      "road": {
+        "enabled": true,
+        "reason": "verified local CC0 scan maps",
+        "bytes": 10708598,
+        "estimatedMippedRGBA8Bytes": 50331644,
+        "mode": "high",
+        "texelsPerMeter": 819.2,
+        "source": "https://polyhaven.com/a/asphalt_07",
+        "geometryTileM": 2.049999713897705,
+        "physicalScanTileM": 2.5,
+        "effectiveScaleM": 2.5,
+        "textureRepeat": 0.819999885559082,
+        "maps": {
+          "color": {
+            "width": 2048,
+            "height": 2048,
+            "hash": "35f807c15f8279eede7efd0fddd0ab704cb4afc6bf3e65d370f8ad20388e143f",
+            "colorSpace": "srgb",
+            "anisotropy": 16,
+            "repeat": [
+              0.819999885559082,
+              0.819999885559082
+            ]
+          },
+          "normal": {
+            "width": 2048,
+            "height": 2048,
+            "hash": "52cdce964db6331be06c2e5b963ff726697ddb58b9973ff02ac67baac7dda38d",
+            "colorSpace": "",
+            "anisotropy": 16,
+            "repeat": [
+              0.819999885559082,
+              0.819999885559082
+            ]
+          },
+          "rough": {
+            "width": 1024,
+            "height": 1024,
+            "hash": "436924f6c2257cbdd7ace206135fc44d011c51ca5ae2318afeca1234a7f691db",
+            "colorSpace": "",
+            "anisotropy": 16,
+            "repeat": [
+              0.819999885559082,
+              0.819999885559082
+            ]
+          }
+        }
+      },
+      "stair": {
+        "enabled": true,
+        "desired": true,
+        "reason": "active: verified three CC0 scan maps",
+        "profile": "high",
+        "source": "Poly Haven granite_tile_03 (CC0)",
+        "physicalScanM": 1.8,
+        "sourceUvM": 2.3,
+        "repeatFactor": 1.2777777777777777,
+        "verifiedGeometry": true,
+        "affectedMeshes": 1,
+        "sharedMaterial": true,
+        "originalMaterialObjectPreserved": true,
+        "sourceTexturesRestored": false,
+        "extraGpuBytesEstimatedRGBA8Mips": 50331648,
+        "staleContextBundleRetained": false,
+        "disabledRetainedTextureCount": 0,
+        "disabledRetainedRGBA8MipsEstimate": 0,
+        "requestedTextureBytes": 3424877,
+        "activeTextures": [
+          {
+            "role": "color",
+            "uuid": "28cdfb57-8562-4f9b-a1a9-ced61ee4ba86",
+            "width": 2048,
+            "height": 2048,
+            "colorSpace": "srgb",
+            "flipY": false,
+            "repeat": [
+              1.2777777777777777,
+              1.2777777777777777
+            ]
+          },
+          {
+            "role": "normal",
+            "uuid": "33e9ced9-62df-4dde-9939-fb2e24bb8900",
+            "width": 2048,
+            "height": 2048,
+            "colorSpace": "",
+            "flipY": false,
+            "repeat": [
+              1.2777777777777777,
+              1.2777777777777777
+            ]
+          },
+          {
+            "role": "rough",
+            "uuid": "536dbe65-c884-40a2-a8c8-49e65f3356e0",
+            "width": 1024,
+            "height": 1024,
+            "colorSpace": "",
+            "flipY": false,
+            "repeat": [
+              1.2777777777777777,
+              1.2777777777777777
+            ]
+          }
+        ],
+        "normalScale": [
+          0.8,
+          -0.8
+        ],
+        "metalness": 0,
+        "roughness": 1,
+        "extraDrawCalls": 0,
+        "geometryChanged": false
+      },
+      "poy": {
+        "enabled": true,
+        "reason": "photo-informed dark polished granite PBR",
+        "variant": "high",
+        "affectedNode": "rudaki_55_1_poytakht_blackstone",
+        "material": "blackstone",
+        "textureResolution": 2048,
+        "sourceRepeatM": 1.802,
+        "repeat": 0.9156492785793562,
+        "rotationRadians": 1.5707963267948966,
+        "baseSRGB": true,
+        "normalLinear": true,
+        "armLinear": true,
+        "roughnessFactor": 1,
+        "metalness": 0,
+        "normalScale": [
+          0.42,
+          -0.42
+        ],
+        "aoIntensity": 0.25,
+        "assetBytes": 4017280,
+        "estimatedAddedRGBA8MippedBytes": 67108864,
+        "originalMapsRestored": false,
+        "materialObjectUnchanged": true,
+        "initialGeometryIdentity": true,
+        "geometryChangedByThisModule": false,
+        "extraDrawCalls": 0,
+        "extraTriangles": 0,
+        "extraTextures": 3
+      },
+      "stoneProtected": true,
+      "libraryDetail": "high-full",
+      "drive": {
+        "ready": true,
+        "characterReady": true,
+        "mode": "walk",
+        "camera": "orbit",
+        "cameraYaw": 0,
+        "cameraPitch": 0.28,
+        "actualOrbitYaw": 0,
+        "actualOrbitPitch": 0.28,
+        "orbitDistance": 4.4,
+        "cabYaw": 0,
+        "cabPitch": 0,
+        "cameraClearance": 1,
+        "position": [
+          -180,
+          -4.808999999999965,
+          -58.5
+        ],
+        "speed": 0,
+        "heading": 0,
+        "steer": 0,
+        "roll": 0,
+        "roadFit": true,
+        "actor": [
+          -178.65,
+          -4.781150004369755,
+          -60.11562472688682
+        ],
+        "actorHeading": 0,
+        "actorSpeed": 0,
+        "doorDistance": 0,
+        "animation": "Idle",
+        "animationTimeScale": 1,
+        "clips": [
+          "Idle",
+          "Walk",
+          "Run",
+          "SitDown",
+          "IdleSitting",
+          "StandUp"
+        ],
+        "audioEnabled": false,
+        "recordings": [
+          "engine",
+          "rev",
+          "road",
+          "ambient",
+          "footstep",
+          "footstep",
+          "footstep"
+        ],
+        "wheels": 4,
+        "steering": 2,
+        "vehicleLengthM": 6.5,
+        "joystick": {
+          "x": 0,
+          "y": 0,
+          "mag": 0
+        },
+        "pointerRoles": [],
+        "inputStats": {
+          "pointerStarts": 0,
+          "pointerMoves": 0,
+          "pointerEnds": 0,
+          "cancellations": 0,
+          "simSeconds": 0,
+          "lastDt": 0,
+          "maxDt": 0,
+          "movementMeters": 0,
+          "cameraDrags": 0,
+          "maxConcurrent": 0,
+          "collisionStops": 0
+        },
+        "collision": "mapped footprints/water/tree-root approximate radii + car rectangle; no rigid-body physics; camera horizontal ray guard",
+        "limitation": "kinematic road footprint, no traffic/collision physics, fused exterior doors, modeled cabin not interactive"
+      },
+      "camera": [
+        -182.87864392856739,
+        -2.415185150687654,
+        -60.11562472688682
+      ],
+      "target": [
+        -178.65,
+        -3.6311500043697547,
+        -60.11562472688682
+      ],
+      "canvas": [
+        1280,
+        720
+      ],
+      "webgl2": true,
+      "lost": false,
+      "glError": 0,
+      "mode": "ultra",
+      "pose": "spawn",
+      "sha": "e4a7533465647ec8dd7865356e16f0ceab4671fa7463d930d39857a36ce2ceb3",
+      "file": "ultra_spawn.png"
+    }
+  ],
+  "checks": [
+    {
+      "mode": "hybrid",
+      "name": "actual spawn render guard",
+      "pass": true
+    },
+    {
+      "mode": "ultra",
+      "name": "actual spawn render guard",
+      "pass": true
+    },
+    {
+      "name": "same camera spawn",
+      "pass": true
+    },
+    {
+      "name": "no actual JS/asset errors",
+      "pass": true
+    }
+  ],
+  "errors": [],
+  "failedRequests": [],
+  "status": "PASS"
+}

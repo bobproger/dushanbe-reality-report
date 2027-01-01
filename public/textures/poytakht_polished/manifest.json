@@ -1,0 +1,130 @@
+{
+  "schema": 1,
+  "asset": "granite_tile_03",
+  "license": "CC0 1.0",
+  "author": "Charlotte Baglioni",
+  "sourcePage": "https://polyhaven.com/a/granite_tile_03",
+  "licensePage": "https://polyhaven.com/license",
+  "physicalTileRepeatM": 1.802,
+  "sourceUVRepeatM": 1.65,
+  "repeatFactor": 0.9156492785793562,
+  "rotationRad": 1.5707963267948966,
+  "appearanceEvidence": "Poytakht-80 facade manual-view actual photo 18 Apr 2026: glossy black slab bands/arch surrounds; texture is an appropriate scanned substitute, not exact site scan. Color and roughness remapped to dark polished dielectric; AO/joints/normal from scan unchanged spatially. No source site pixels in asset.",
+  "sourceDownloads": {
+    "Diffuse": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/granite_tile_03/granite_tile_03_diff_2k.jpg",
+      "md5": "2152bc995a6567c2a223490de2964c61",
+      "sha256": "afb8a91d3f8d9a091698285025b50dfa46e4dd27c4f55645ed458dbf68ac302c",
+      "bytes": 4086873
+    },
+    "nor_gl": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/granite_tile_03/granite_tile_03_nor_gl_2k.jpg",
+      "md5": "87b9e70a34011dc112031aeba850c94b",
+      "sha256": "dcc19d681cbf97a1cd4c16eeef0e6a82198d89183860abadb94049ade1216c94",
+      "bytes": 3183841
+    },
+    "Rough": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/granite_tile_03/granite_tile_03_rough_2k.jpg",
+      "md5": "ce9db38d1b730cffae8ffb49c023380d",
+      "sha256": "a96689e55c4e08b8a610cd8181134e9f357cc1ac5db62c72d501545a25ef7622",
+      "bytes": 1572000
+    },
+    "AO": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/granite_tile_03/granite_tile_03_ao_2k.jpg",
+      "md5": "e23b56f3f6fe10caf211e3356d50819e",
+      "sha256": "33f97dad5ef91b0b8584fb3eda7772265b4417d8b0a78c2e72b3e684873619c0",
+      "bytes": 2068206
+    }
+  },
+  "variants": {
+    "low": {
+      "base": {
+        "file": "base_low.jpg",
+        "bytes": 344787,
+        "sha256": "0fad9fe3171125e1917f196454de68e5bce65e76411274ceb16118d17cdc2ca5",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "sRGB"
+      },
+      "arm": {
+        "file": "arm_low.jpg",
+        "bytes": 249936,
+        "sha256": "83a92e70bd742cbb89c295d16b84b3b4120d7893142235edee6831ca6346b93a",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "linear data"
+      },
+      "normal": {
+        "file": "normal_low.jpg",
+        "bytes": 421668,
+        "sha256": "48005410f87cd20cf810be9d87ab8e93e32e10b10d67006fdbc765c66ae9475f",
+        "width": 1024,
+        "height": 1024,
+        "colorSpace": "linear data"
+      }
+    },
+    "high": {
+      "base": {
+        "file": "base_high.jpg",
+        "bytes": 1311667,
+        "sha256": "20c7940ff27c6ef9433e178bee746f8973157dc130e7d58d384d7dedd1cfea2b",
+        "width": 2048,
+        "height": 2048,
+        "colorSpace": "sRGB"
+      },
+      "arm": {
+        "file": "arm_high.jpg",
+        "bytes": 1101856,
+        "sha256": "733e59df08c42b07cad4b2ff34c35a25be82b92958f919ab92fac8a53107c474",
+        "width": 2048,
+        "height": 2048,
+        "colorSpace": "linear data"
+      },
+      "normal": {
+        "file": "normal_high.jpg",
+        "bytes": 1603757,
+        "sha256": "081d0dae41f0b397eba536e23bf68045b5afde6c58ad4d90ffd35cfeb8949cf7",
+        "width": 2048,
+        "height": 2048,
+        "colorSpace": "linear data"
+      }
+    }
+  },
+  "material": {
+    "metalness": 0,
+    "roughnessFactor": 1,
+    "normalScaleLow": 0.3,
+    "normalScaleHigh": 0.42,
+    "aoIntensity": 0.25,
+    "envMapIntensity": 1.12
+  },
+  "statistics": {
+    "baseMedianRGB": [
+      51.0,
+      51.0,
+      51.0
+    ],
+    "basePercentiles": [
+      16.0,
+      42.0,
+      51.0,
+      57.0,
+      68.0
+    ],
+    "roughnessPercentiles": [
+      0.23374181985855103,
+      0.2487257570028305,
+      0.2629603147506714,
+      0.27000001072883606,
+      0.28065216541290283,
+      0.3050224184989929,
+      0.7400000095367432,
+      0.7400000095367432
+    ],
+    "sourceRoughnessMedian": 0.8980392217636108,
+    "AOmedian": 0.95686274766922,
+    "lowGpuRGBA8WithMipsEstimate": 16777216,
+    "highGpuRGBA8WithMipsEstimate": 67108864
+  },
+  "note": "Compressed JPEG transport bytes are not GPU RAM usage. Existing original embedded maps remain resident for reversible fallback."
+}

@@ -1,0 +1,38 @@
+{
+  "rawBaselineStatus": "first benchmark script timed out waiting for ROI-on page; baseline three rows preserved, second independent corrected harness captured final candidate same spawn",
+  "baseline": {
+    "frame": 52,
+    "calls": 243,
+    "triangles": 912084,
+    "points": 4590,
+    "lines": 574
+  },
+  "candidate": {
+    "frame": 52,
+    "calls": 243,
+    "triangles": 870106,
+    "points": 4590,
+    "lines": 574
+  },
+  "triangleReduction": 41978,
+  "triangleReductionPercent": 4.6,
+  "sameCamera": true,
+  "pixelsCompared": 921600,
+  "changedPixels": 6,
+  "changedGT5": 1,
+  "differenceBBox": [
+    897,
+    17,
+    1075,
+    49
+  ],
+  "maxChannelDiff": 30,
+  "fullVehicleUnchanged": true,
+  "protectedMaterial": true,
+  "frozenCache": "verified hit",
+  "warmFinishMsSingleSample": [
+    17.699999999254942,
+    22.600000001490116
+  ],
+  "recommendation": "Candidate reduces submitted triangles modestly, but no verified sustained FPS improvement, normal runtime not tested after scope changed to source handoff. Keep as optional candidate, stable v1 is main."
+}

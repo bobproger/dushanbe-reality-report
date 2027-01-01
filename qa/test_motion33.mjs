@@ -1,0 +1,13 @@
+import assert from 'node:assert/strict';import fs from 'node:fs';
+import {joystick,cameraRelative,cameraLook,angleToward,WalkCollision,walkStep,cameraDistance,carBlocked} from '../src/motion33.ts';
+import {RoadMask,driveAnalogStep} from '../src/driveGeometry.ts';
+const geo=JSON.parse(fs.readFileSync('public/geo/local.json','utf8')),roads=JSON.parse(fs.readFileSync('public/geo/road-surfaces.json','utf8'));
+const mask=new RoadMask(roads.roadTriangles),rings=[...geo.buildings.map(o=>({...o,kind:'building'})),...geo.water.map(o=>({...o,kind:'water'})),...geo.monuments.map(o=>({...o,kind:'monument'}))].filter(o=>o.type==='Polygon');const collision=new WalkCollision(rings,[]);
+const j0=joystick(0,3,60);assert.equal(j0.mag,0);const j=joystick(30,-30,60);assert(j.x>.4&&j.y>.4&&j.mag<1);const max=joystick(0,-180,60);assert.equal(max.y,1);assert.equal(max.mag,1);
+const forward=cameraRelative(0,1,Math.PI/2);assert(Math.abs(forward.x)<1e-8&&forward.z>.999);const right=cameraRelative(1,0,Math.PI/2);assert(right.x<-.999);const diag=cameraRelative(1,1,0);assert(Math.abs(Math.hypot(diag.x,diag.z)-1)<1e-8);
+const look=cameraLook(0,.3,200,-150,900);assert(look.yaw>.8&&look.pitch<.3);assert.equal(cameraLook(0,.3,0,10000,900).pitch,1.04);assert(Math.abs(angleToward(3.13,-3.13,.1)+3.13)<1e-8);
+assert(!collision.blocked(-178.65,-60.15,.28));assert(collision.blocked(0,0,.28));assert(collision.blocked(500,0,.28));
+const s={x:-180,z:-58.5,heading:0,speed:0,steer:0};assert(mask.fits(s.x,s.z,s.heading,3.29,1.15));assert(carBlocked(-180,-58.5,.28,s,3.29,1.15));assert(!carBlocked(-178.65,-60.15,.28,s,3.29,1.15));
+let st=s;for(let i=0;i<160;i++)st=driveAnalogStep(st,{throttle:1,brake:0,turn:0,handbrake:false},.025,mask,3.29,1.15,4.34);assert(st.x>-160&&st.speed>10);
+const splitTest=new WalkCollision([{kind:'building',points:[[0,-2],[2,-2],[2,2],[0,2]]}],[]),slide=walkStep(-.5,0,.4,.5,(x,z)=>splitTest.blocked(x,z,.3));assert.equal(slide.x,-.5);assert.equal(slide.z,.5);assert(cameraDistance({x:-1,z:0},{x:3,z:0},(x,z)=>splitTest.blocked(x,z,.15))<.3);
+console.log(JSON.stringify({status:'PASS',actualRoadTriangles:roads.roadTriangles.length,geographicBlockers:rings.length,forwardTravelM:st.x-s.x,deadzone:j0,radial:j,relative:forward,look,slide}));

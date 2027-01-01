@@ -1,0 +1,163 @@
+{
+  "schema": "dusti-stage20-road-scan/1",
+  "id": "stage20_asphalt07",
+  "source": "https://polyhaven.com/a/asphalt_07",
+  "license": "CC0 1.0",
+  "licenseURL": "https://polyhaven.com/license",
+  "authors": {
+    "Charlotte Baglioni": "All"
+  },
+  "sourceCaptureDescription": "Free 8k texture of weathered asphalt with chipped, granular surface - rough, abrasive paving with subtle worn aggregate and low sheen.",
+  "sourceDimensionsMM": [
+    2500,
+    2500
+  ],
+  "sourceFiles": {
+    "color": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_07/asphalt_07_diff_2k.jpg",
+      "md5": "54b96a5c1243ba7b80ab013987023ccb",
+      "size": 3927774,
+      "sha256": "e2180601bd8acc314f2b462904676d65a912f70650b7f35f61f460dfddc7cf6e",
+      "dimensions": [
+        2048,
+        2048
+      ]
+    },
+    "normal": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_07/asphalt_07_nor_gl_2k.jpg",
+      "md5": "b278d2931f5f2d9d73ec7706dffceafa",
+      "size": 4861669,
+      "sha256": "0a440de339fa2d8c29b43cc2146fb96a194908de4bdd51319be19c66f966527b",
+      "dimensions": [
+        2048,
+        2048
+      ]
+    },
+    "rough": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/asphalt_07/asphalt_07_rough_2k.jpg",
+      "md5": "36f8182210c67f8916575adab1807327",
+      "size": 1420441,
+      "sha256": "dc41e61c78ca0e28c83ffc55042f3f77bd2334ccb543db9deff23fdd5131218b",
+      "dimensions": [
+        2048,
+        2048
+      ]
+    }
+  },
+  "sizeM": [
+    2.5,
+    2.5
+  ],
+  "normalConvention": "OpenGL (+Y)",
+  "variants": {
+    "low": {
+      "maps": {
+        "color": {
+          "file": "color_1024.jpg",
+          "sha256": "0808eec6a24e2111cc63a096637e194bcad0bd36a4127e7acd4276a6365215ec",
+          "bytes": 466299,
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "SRGB"
+        },
+        "normal": {
+          "file": "normal_1024.png",
+          "sha256": "aab64817d497a067f0842ab6eccda88b583223cff725f0462cc4d5bc6dc2e88b",
+          "bytes": 2200587,
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "NoColorSpace"
+        },
+        "rough": {
+          "file": "rough_1k.png",
+          "sha256": "436924f6c2257cbdd7ace206135fc44d011c51ca5ae2318afeca1234a7f691db",
+          "bytes": 358148,
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "NoColorSpace"
+        }
+      },
+      "estimatedMippedRGBA8Bytes": 16777212,
+      "colorStats": {
+        "mean": [
+          0.23802591860294342,
+          0.23064163327217102,
+          0.22408798336982727
+        ],
+        "std": [
+          0.03832650184631348,
+          0.037694960832595825,
+          0.03728267550468445
+        ]
+      },
+      "normalStats": {
+        "rmsTiltDeg": 11.0896577835083,
+        "lengthRange": [
+          0.9999999403953552,
+          1.0,
+          1.0
+        ]
+      },
+      "roughStats": {
+        "mean": 0.9127506017684937,
+        "std": 0.003996740560978651
+      },
+      "texelsPerMeter": 409.6
+    },
+    "high": {
+      "maps": {
+        "color": {
+          "file": "color_2048.jpg",
+          "sha256": "35f807c15f8279eede7efd0fddd0ab704cb4afc6bf3e65d370f8ad20388e143f",
+          "bytes": 2006824,
+          "width": 2048,
+          "height": 2048,
+          "colorSpace": "SRGB"
+        },
+        "normal": {
+          "file": "normal_2048.png",
+          "sha256": "52cdce964db6331be06c2e5b963ff726697ddb58b9973ff02ac67baac7dda38d",
+          "bytes": 8343626,
+          "width": 2048,
+          "height": 2048,
+          "colorSpace": "NoColorSpace"
+        },
+        "rough": {
+          "file": "rough_1k.png",
+          "sha256": "436924f6c2257cbdd7ace206135fc44d011c51ca5ae2318afeca1234a7f691db",
+          "bytes": 358148,
+          "width": 1024,
+          "height": 1024,
+          "colorSpace": "NoColorSpace"
+        }
+      },
+      "estimatedMippedRGBA8Bytes": 50331644,
+      "colorStats": {
+        "mean": [
+          0.23503129184246063,
+          0.22794494032859802,
+          0.22133420407772064
+        ],
+        "std": [
+          0.04869234189391136,
+          0.04814048483967781,
+          0.04780654236674309
+        ]
+      },
+      "normalStats": {
+        "rmsTiltDeg": 13.243354797363281,
+        "lengthRange": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "roughStats": {
+        "mean": 0.9127506017684937,
+        "std": 0.003996740560978651
+      },
+      "texelsPerMeter": 819.2
+    }
+  },
+  "changes": "Genuine original 2K photographic diffuse tone centered at existing site approximate neutral 58.5/255, retaining real grain/luma variation and 15% original chroma; high normal vector normalized from scan, low linear-area vector averaged+renormalized; roughness alpha RMS downsampled, no invented surface geometry, no procedural noise. High2K color/normal, 1K rough. Low1K all maps. Existing road macro material unchanged. Not an exact scan of Dushanbe."
+}

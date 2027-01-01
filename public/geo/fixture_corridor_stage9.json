@@ -1,0 +1,207 @@
+{
+  "schema": "Stage9 illustrative historic public park fixture corridor, no production changes or source edits",
+  "sourceBoundsXZ": [
+    -250,
+    -250,
+    250,
+    250
+  ],
+  "sources": [
+    "OSM contributors ODbL 1.0; exact paths 253745921, 253745922, 486265557, pools 414135822, 414135824; current triangulated paths include authored estimated widths.",
+    "https://commons.wikimedia.org/wiki/File:Fountains_of_Dushanbe,_Tajikistan_-_panoramio_(1).jpg",
+    "https://commons.wikimedia.org/wiki/File:Fountains,_National_Library_of_Tajikistan,_Dushanbe,_Tajikistan_-_panoramio_(2).jpg"
+  ],
+  "historicalObservation": "Two geotagged actual viewpoints dated June1 2015 show cream paired globe lights on BOTH outside edges of parallel fountain promenade, beyond the water and behind outer footways; no lamp or bench obstruction within central path. Their positions, spacing/count and 2026 retention are not measured. Photo-informed illustration only; default off until chosen.",
+  "modernObservation": "2025/26 actual park photos show S-shaped LED head/radial spokes, dark brown slatted benches/cast support and bins elsewhere, not geolocated to this corridor. No modern lamp/bench points recommended; do not mix automatically with historic globe lamps.",
+  "corridors": [
+    {
+      "side": "west",
+      "adjacentPathWay": 253745921,
+      "outer": [
+        [
+          [
+            -168.21692368283473,
+            -155.0
+          ],
+          [
+            -167.48221557943654,
+            -215.0
+          ],
+          [
+            -168.38221557943652,
+            -215.0
+          ],
+          [
+            -169.1169236828347,
+            -155.0
+          ],
+          [
+            -168.21692368283473,
+            -155.0
+          ]
+        ]
+      ],
+      "areaM2": 53.999999999998636,
+      "rawPathAxisOffsetRangeM": [
+        2.8,
+        3.7
+      ],
+      "role": "candidate location band only, no existing lamp positions measured"
+    },
+    {
+      "side": "east",
+      "adjacentPathWay": 253745922,
+      "outer": [
+        [
+          [
+            -134.95784472020932,
+            -215.0
+          ],
+          [
+            -135.8578447202093,
+            -215.0
+          ],
+          [
+            -136.24540751973697,
+            -155.0
+          ],
+          [
+            -135.345407519737,
+            -155.0
+          ],
+          [
+            -134.95784472020932,
+            -215.0
+          ]
+        ]
+      ],
+      "areaM2": 53.999999999998636,
+      "rawPathAxisOffsetRangeM": [
+        2.8,
+        3.7
+      ],
+      "role": "candidate location band only, no existing lamp positions measured"
+    }
+  ],
+  "sampleLamps": [
+    {
+      "side": "west",
+      "xz": [
+        -167.843441,
+        -210
+      ],
+      "adjacentPathWay": 253745921,
+      "reservedBaseRadiusM": 0.45,
+      "baseClearancesM": {
+        "walkingPath": 1.149801,
+        "roadSidewalkTerrace": 141.630437,
+        "water": 5.218058,
+        "otherMapStructures": 240.415477
+      },
+      "onPersistentNDVIMask": true,
+      "optional": true,
+      "estimatedStyle": "historical 2015 cream paired globe lamp with dark curved supports. No 2025/26 geolocated corroboration for this exact pathway."
+    },
+    {
+      "side": "west",
+      "xz": [
+        -168.14957,
+        -185
+      ],
+      "adjacentPathWay": 253745921,
+      "reservedBaseRadiusM": 0.45,
+      "baseClearancesM": {
+        "walkingPath": 1.149801,
+        "roadSidewalkTerrace": 116.63113,
+        "water": 5.477778,
+        "otherMapStructures": 221.794879
+      },
+      "onPersistentNDVIMask": true,
+      "optional": true,
+      "estimatedStyle": "historical 2015 cream paired globe lamp with dark curved supports. No 2025/26 geolocated corroboration for this exact pathway."
+    },
+    {
+      "side": "west",
+      "xz": [
+        -168.455698,
+        -160
+      ],
+      "adjacentPathWay": 253745921,
+      "reservedBaseRadiusM": 0.45,
+      "baseClearancesM": {
+        "walkingPath": 1.149797,
+        "roadSidewalkTerrace": 91.631822,
+        "water": 5.737496,
+        "otherMapStructures": 204.53677
+      },
+      "onPersistentNDVIMask": true,
+      "optional": true,
+      "estimatedStyle": "historical 2015 cream paired globe lamp with dark curved supports. No 2025/26 geolocated corroboration for this exact pathway."
+    },
+    {
+      "side": "east",
+      "xz": [
+        -135.590142,
+        -210
+      ],
+      "adjacentPathWay": 253745922,
+      "reservedBaseRadiusM": 0.45,
+      "baseClearancesM": {
+        "walkingPath": 1.149945,
+        "roadSidewalkTerrace": 141.61398,
+        "water": 5.43152,
+        "otherMapStructures": 221.474075
+      },
+      "onPersistentNDVIMask": false,
+      "optional": true,
+      "estimatedStyle": "historical 2015 cream paired globe lamp with dark curved supports. No 2025/26 geolocated corroboration for this exact pathway."
+    },
+    {
+      "side": "east",
+      "xz": [
+        -135.751626,
+        -185
+      ],
+      "adjacentPathWay": 253745922,
+      "reservedBaseRadiusM": 0.45,
+      "baseClearancesM": {
+        "walkingPath": 1.149948,
+        "roadSidewalkTerrace": 116.613869,
+        "water": 5.316445,
+        "otherMapStructures": 200.976242
+      },
+      "onPersistentNDVIMask": false,
+      "optional": true,
+      "estimatedStyle": "historical 2015 cream paired globe lamp with dark curved supports. No 2025/26 geolocated corroboration for this exact pathway."
+    },
+    {
+      "side": "east",
+      "xz": [
+        -135.913111,
+        -160
+      ],
+      "adjacentPathWay": 253745922,
+      "reservedBaseRadiusM": 0.45,
+      "baseClearancesM": {
+        "walkingPath": 1.149943,
+        "roadSidewalkTerrace": 91.613759,
+        "water": 5.201369,
+        "otherMapStructures": 181.606349
+      },
+      "onPersistentNDVIMask": true,
+      "optional": true,
+      "estimatedStyle": "historical 2015 cream paired globe lamp with dark curved supports. No 2025/26 geolocated corroboration for this exact pathway."
+    }
+  ],
+  "benchCandidates": [],
+  "drainAudit": {
+    "triangles": 98,
+    "areaM2": 12.116017467363902,
+    "outsideCurrentPathM2": 0.0,
+    "waterOverlapM2": 0.0,
+    "roadOverlapM2": 0.0,
+    "straightLengthM": 75.7251211726894,
+    "existingGrateData": "stage9_prepared/park_evidence.json (same geometry)"
+  },
+  "integration": "Keep exact mapped paths, basins and playable bounds unchanged. Before rendering any optional lamp sample, avoid existing actual/illustrative tree trunks and crowns: reserve ~1m radius around pole and test nearest branch/crown extents; drop conflicting points, do not move mapped trees. Sample phase and count are illustrative; no new furniture placement in central walkway."
+}

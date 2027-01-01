@@ -1,0 +1,31 @@
+{
+  "id": "tree_small_02",
+  "source": "https://polyhaven.com/a/tree_small_02",
+  "authors": {
+    "Rico Cilliers": "All"
+  },
+  "license": "CC0",
+  "files": {
+    "alpha": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/tree_small_02/tree_small_02_leaves_alpha_1k.jpg",
+      "md5": "d36f9fbfa91af8dc1bca0cbafee70070",
+      "size": 245083
+    },
+    "leaf": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/tree_small_02/tree_small_02_leaves_diff_1k.jpg",
+      "md5": "315cbc2cebfb399e649ccd39112c109a",
+      "size": 340003
+    },
+    "branch": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/tree_small_02/tree_small_02_branch_diff_1k.jpg",
+      "md5": "88b531469f5dba2fc44ca85df3776e7c",
+      "size": 449977
+    },
+    "branchNormal": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/tree_small_02/tree_small_02_branch_nor_gl_1k.jpg",
+      "md5": "00a3eed0d4d28e7e890d9ec6ac0619af",
+      "size": 581596
+    }
+  },
+  "use": "Textures only, independently authored branch and canopy geometry"
+}

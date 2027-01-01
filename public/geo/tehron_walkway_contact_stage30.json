@@ -1,0 +1,69 @@
+{
+  "schema": "Stage30 bounded open-sidewalk contact closure / authored surface repair",
+  "sourceHashes": {
+    "local.json": "286fc078668be4a1fe12794b1d5a72d1b46f3bc5b834393cb1ffaeb5c516a047",
+    "road-surfaces.json": "13557a7b74e5a9a5b36f1f4bc50c895c78cc0575abbea009af2621b91277cd69",
+    "terrain.json": "69dfd4a456a0626229947633f5b2c8726df52f8d101e7d4c3742779ca88de4b4",
+    "landscape_zones.json": "2ac691a7279505c0cd31e4a26b110f06bed35d6bb631e57537a24b9d95272fdb"
+  },
+  "sourceTriangleIndex": 28,
+  "sourceTriangleXZ": [
+    [
+      -153.57198,
+      -64.949
+    ],
+    [
+      -187.5,
+      -67.87828
+    ],
+    [
+      -187.5,
+      -64.87828
+    ]
+  ],
+  "edgeXZ": [
+    [
+      -187.5,
+      -64.87828
+    ],
+    [
+      -153.57198,
+      -64.949
+    ]
+  ],
+  "boundedEdgeXZ": [
+    [
+      -174,
+      -64.90641957313159
+    ],
+    [
+      -160,
+      -64.93560135267546
+    ]
+  ],
+  "scope": "north detached sidewalk, road-facing south edge, no surveyed wall claimed. High/Ultra opt-in, no Low changes. Exact existing face, not new path.",
+  "sourcePhoto": {
+    "sequenceId": "3082994",
+    "sequenceIndex": 140,
+    "timestamp": "2020-09-28 08:47:58.000 (source capture date/time; timezone unspecified)",
+    "license": "KartaView public imagery CC BY-SA 4.0, reference only, no pixels embedded",
+    "sourceLink": "https://kartaview.org/details/3082994/140",
+    "localXZ": [
+      -166.84,
+      -63.01
+    ],
+    "confidence": "Photo proves adjacent grounded walkway in 2020, not surveyed current width/height. No fabricated retaining wall or sidewalk relocation.",
+    "photoID": "1108932478",
+    "sha256": "d5e08ca0bffec8ad77e5e511077b942f4a73ec55fb0101116611a3d7710115b2",
+    "sourceLicenseAttribution": "CC BY-SA 4.0; Grab and contributor public ID40314; no pixels embedded"
+  },
+  "expectedGroundGapM": [
+    0.33,
+    0.4
+  ],
+  "maxAddedFootprintM2": 0,
+  "scopeX": [
+    -174,
+    -160
+  ]
+}

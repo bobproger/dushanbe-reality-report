@@ -1,0 +1,63 @@
+{
+  "experimental": true,
+  "encoder": "Khronos KTX-Software v4.4.2 (official release) UASTC quality2, full 11 mip levels, zstd5, unmodified 1024px pixels except vertical flip to account for original TextureLoader flipY",
+  "approvedOptInOnly": [
+    {
+      "key": "dusti_asphalt_aggregate/color",
+      "nativeResolution": [
+        1024,
+        1024
+      ],
+      "mips": 11,
+      "originalSHA256": "6c0fbadd22af14c17bbf45348bbc16cbd379bd51b59ae1fb8b248c19fef3ebf6",
+      "ktxSHA256": "fedb09d93b3aa75a6c08a35507cb79bcc53e1a65ea8d8e5d398b884846d302d9",
+      "originalDiskBytes": 649751,
+      "candidateDiskBytes": 1056283,
+      "mippedRGBA8Bytes": 5592404,
+      "mippedASTC4x4Bytes": 1398128,
+      "astcQuality": {
+        "psnrDb": 49.43962408776397,
+        "ssim": 0.9975703358650208,
+        "absMean8bit": 0.5931367874145508,
+        "absP95_8bit": 2.0,
+        "deltaE76Mean": 0.266861108618241,
+        "deltaE76P95": 0.8836929773392547
+      },
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/asphalt_03 + https://polyhaven.com/a/clean_asphalt, existing project-derived material"
+    },
+    {
+      "key": "dusti_asphalt_aggregate/rough",
+      "nativeResolution": [
+        1024,
+        1024
+      ],
+      "mips": 11,
+      "originalSHA256": "283582edfbbbb64a152a88d0295d18a513e4f923772d633f8293c489d1f91d89",
+      "ktxSHA256": "34a6d9d2bb316e5e517ff5ecc715a6d79783ca086cbda784271227b25e4a26ef",
+      "originalDiskBytes": 469198,
+      "candidateDiskBytes": 986218,
+      "mippedRGBA8Bytes": 5592404,
+      "mippedASTC4x4Bytes": 1398128,
+      "astcQuality": {
+        "psnrDb": 50.67022833451781,
+        "ssim": 0.997511088848114,
+        "absMean8bit": 0.4967832565307617,
+        "absP95_8bit": 1.0,
+        "roughAbsMean": 0.0019481696334539675,
+        "roughAbsP95": 0.00392156862745098
+      },
+      "license": "CC0",
+      "source": "https://polyhaven.com/a/asphalt_03 + https://polyhaven.com/a/clean_asphalt, existing project-derived material"
+    }
+  ],
+  "rejected": [
+    "Grass004/color",
+    "Grass004/normal",
+    "dusti_asphalt_aggregate/normal (preserve nearest normal fidelity)",
+    "ETC2 and all non-ASTC formats runtime fallback",
+    "Grass004/rough: existing accepted grass roughnessMap is null, no realized GPU memory benefit; do not preload or package unused derived KTX payload"
+  ],
+  "sourceAssetFilesRemainPresent": true,
+  "transcoder": "Installed Three r188 bundled Basis Universal JS/WASM Apache 2.0"
+}

@@ -1,0 +1,146 @@
+{
+  "originalSHA": "cdf5cb7438e2ce038e064b13baf9c6b6e71fd811406e92539c70e3d77f21734c",
+  "animatedSHA": "c11d9c3150e3473a19f1b77d08f1e39ee6b51f4df1eb6ebfb3508ea869cbddb9",
+  "decodedAnimatedSHA": "667cf05f5f173d16db3ccb4261db9d1e57f3c0988526dad64c5aebcbe9818675",
+  "originalBinaryPrefixPreserved": true,
+  "originalNodesMeshesSkinsMaterialsImagesPreserved": true,
+  "clips": [
+    {
+      "source": "Idle_relaxed.glb",
+      "kind": "Idle",
+      "sourceFrames": 76,
+      "sourceFps": 30,
+      "sourceRange": [
+        0,
+        75
+      ],
+      "sampledFrames": 76,
+      "duration": 2.5,
+      "retargetBodyScale": 0.5090344523545772,
+      "mappedBones": 22,
+      "minMeshYQA": -5.524010068813645e-17,
+      "maxMeshYQA": 0.9422377531049866,
+      "shoulderSlopeQA": {
+        "Left": -0.028556167745283793,
+        "Right": -0.02343140053596962
+      },
+      "sourceLicense": "CC0 Quaternius/KinemIQ; ready Unity Humanoid FBX equivalent",
+      "loop": true
+    },
+    {
+      "source": "Walk_forwards.glb",
+      "kind": "Walk",
+      "sourceFrames": 40,
+      "sourceFps": 30,
+      "sourceRange": [
+        0,
+        39
+      ],
+      "sampledFrames": 40,
+      "duration": 1.2999999523162842,
+      "retargetBodyScale": 0.5090344523545772,
+      "mappedBones": 22,
+      "minMeshYQA": -4.96564594998361e-17,
+      "maxMeshYQA": 0.9580051335546494,
+      "shoulderSlopeQA": {
+        "Left": -0.021699769763151574,
+        "Right": -0.01927721991056841
+      },
+      "sourceLicense": "CC0 Quaternius/KinemIQ; ready Unity Humanoid FBX equivalent",
+      "loop": true
+    },
+    {
+      "source": "Run_jog_forwards.glb",
+      "kind": "Run",
+      "sourceFrames": 27,
+      "sourceFps": 30,
+      "sourceRange": [
+        0,
+        26
+      ],
+      "sampledFrames": 27,
+      "duration": 0.8666666746139526,
+      "retargetBodyScale": 0.5090344523545772,
+      "mappedBones": 22,
+      "minMeshYQA": 2.8189256484623115e-17,
+      "maxMeshYQA": 0.9477938229878251,
+      "shoulderSlopeQA": {
+        "Left": -0.008784240419357214,
+        "Right": -0.012469300178183866
+      },
+      "sourceLicense": "CC0 Quaternius/KinemIQ; ready Unity Humanoid FBX equivalent",
+      "loop": true
+    },
+    {
+      "source": "Action_sit_down.glb",
+      "kind": "SitDown",
+      "sourceFrames": 40,
+      "sourceFps": 30,
+      "sourceRange": [
+        0,
+        39
+      ],
+      "sampledFrames": 40,
+      "duration": 1.2999999523162842,
+      "retargetBodyScale": 0.5090344523545772,
+      "mappedBones": 22,
+      "minMeshYQA": -6.66140591038672e-17,
+      "maxMeshYQA": 0.9414062070479207,
+      "shoulderSlopeQA": {
+        "Left": -0.02075381229089315,
+        "Right": -0.014179174763481633
+      },
+      "sourceLicense": "CC0 Quaternius/KinemIQ; ready Unity Humanoid FBX equivalent",
+      "loop": false
+    },
+    {
+      "source": "Idle_sitting.glb",
+      "kind": "IdleSitting",
+      "sourceFrames": 51,
+      "sourceFps": 30,
+      "sourceRange": [
+        0,
+        50
+      ],
+      "sampledFrames": 51,
+      "duration": 1.6666666269302368,
+      "retargetBodyScale": 0.5090344523545772,
+      "mappedBones": 22,
+      "minMeshYQA": -1.893288043702812e-17,
+      "maxMeshYQA": 0.7503419498840838,
+      "shoulderSlopeQA": {
+        "Left": -0.026021819105102977,
+        "Right": -0.01879244436821403
+      },
+      "sourceLicense": "CC0 Quaternius/KinemIQ; ready Unity Humanoid FBX equivalent",
+      "loop": true
+    },
+    {
+      "source": "Action_stand_up_from_sitting.glb",
+      "kind": "StandUp",
+      "sourceFrames": 32,
+      "sourceFps": 30,
+      "sourceRange": [
+        0,
+        31
+      ],
+      "sampledFrames": 32,
+      "duration": 1.0333333015441895,
+      "retargetBodyScale": 0.5090344523545772,
+      "mappedBones": 22,
+      "minMeshYQA": -3.6591823321385775e-17,
+      "maxMeshYQA": 0.9388134686186637,
+      "shoulderSlopeQA": {
+        "Left": -0.017836737776609452,
+        "Right": -0.00914967045830781
+      },
+      "sourceLicense": "CC0 Quaternius/KinemIQ; ready Unity Humanoid FBX equivalent",
+      "loop": false
+    }
+  ],
+  "sourceURLs": {
+    "Quaternius": "https://quaternius.com/packs/universalanimationlibrary.html",
+    "KinemIQ": "https://github.com/Kinemiq/free-game-animations"
+  },
+  "limitations": "Ready authored Unity Humanoid animation pack (not claimed optical capture), anatomical clavicle/torso rest calibration retained; foot contact correction; generic sitting not car driving."
+}

@@ -1,0 +1,520 @@
+{
+  "schema": "dusti-park-basin-details-stage9/1",
+  "source": "OSM © contributors ODbL; current project local.json unchanged; six amenity=fountain nodes. 2015, 2023, 2024 photos establish active narrow vertical jets and low transverse partitions; exact geometry unknown.",
+  "photoReferences": [
+    {
+      "title": "File:Fountains of Dushanbe, Tajikistan - panoramio (1).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Fountains_of_Dushanbe,_Tajikistan_-_panoramio_(1).jpg",
+      "author": "Hansjoerg Eberle",
+      "date": "Taken on 1 June 2015",
+      "location": [
+        {
+          "lat": 38.576003,
+          "lon": 68.783661,
+          "primary": true,
+          "globe": "earth"
+        }
+      ],
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "sha256_thumbnail": "382ad3d3343508fa1fd8e3c9933194b9284a7769e0b01427b80743f64d2b1b88",
+      "usage": "VISUAL_REFERENCE_ONLY_NO_REDISTRIBUTION; photo license does not clear depicted architecture/sculpture rights; geo tags approximate camera records, not surveyed locations"
+    },
+    {
+      "title": "File:Fountains, National Library of Tajikistan, Dushanbe, Tajikistan - panoramio (2).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Fountains,_National_Library_of_Tajikistan,_Dushanbe,_Tajikistan_-_panoramio_(2).jpg",
+      "author": "Hansjoerg Eberle",
+      "date": "Taken on 1 June 2015",
+      "location": [
+        {
+          "lat": 38.575844,
+          "lon": 68.783653,
+          "primary": true,
+          "globe": "earth"
+        }
+      ],
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "sha256_thumbnail": "b86bee58e2e92a13028c4ac99e250c03724ca8bc38dceec1586fa2bb67e12c8c",
+      "usage": "VISUAL_REFERENCE_ONLY_NO_REDISTRIBUTION; photo license does not clear depicted architecture/sculpture rights; geo tags approximate camera records, not surveyed locations"
+    }
+  ],
+  "additionalSources": [
+    "https://tj.sputniknews.ru/20230214/pushkin-tajikistan-biblioteka-1054907755.html",
+    "https://www.shutterstock.com/search/dushanbe-building?page=6",
+    "2024 Getty exact title Rudaki Park with National Library of Tajikistan in the background, Dushanbe, Tajikistan (preview only)"
+  ],
+  "basins": [
+    {
+      "id": 414135822,
+      "ring": [
+        [
+          -162.148,
+          -224.746
+        ],
+        [
+          -156.135,
+          -224.734
+        ],
+        [
+          -156.274,
+          -145.009
+        ],
+        [
+          -162.296,
+          -145.02
+        ]
+      ],
+      "lengthM": 79.72562914458562,
+      "widthNorthM": 6.013011974044295,
+      "widthSouthM": 6.022010046487792,
+      "anchors": [
+        {
+          "id": 4686740052,
+          "xz": [
+            -159.29,
+            -220.882
+          ],
+          "t": 0.04839423759390378,
+          "metresFromNorth": 3.8582610391465364,
+          "timestamp": "2019-02-11T09:04:50Z"
+        },
+        {
+          "id": 4686740051,
+          "xz": [
+            -159.22,
+            -190.156
+          ],
+          "t": 0.4337888034712784,
+          "metresFromNorth": 34.58408527262468,
+          "timestamp": "2019-02-11T09:04:50Z"
+        },
+        {
+          "id": 4686739729,
+          "xz": [
+            -159.133,
+            -154.467
+          ],
+          "t": 0.8814338829561119,
+          "metresFromNorth": 70.27287086803108,
+          "timestamp": "2019-02-11T09:04:50Z"
+        }
+      ],
+      "cells": [
+        {
+          "fromT": 0,
+          "toT": 0.09656855832857561,
+          "lengthM": 7.698989068331304,
+          "centerT": 0.04839423759390378
+        },
+        {
+          "fromT": 0.09656855832857561,
+          "toT": 0.19291719979791927,
+          "lengthM": 7.681456058369536,
+          "centerT": 0.14474287906324745
+        },
+        {
+          "fromT": 0.19291719979791927,
+          "toT": 0.28926584126726296,
+          "lengthM": 7.681456058369538,
+          "centerT": 0.24109152053259109
+        },
+        {
+          "fromT": 0.28926584126726296,
+          "toT": 0.3856144827366066,
+          "lengthM": 7.681456058369534,
+          "centerT": 0.3374401620019348
+        },
+        {
+          "fromT": 0.3856144827366066,
+          "toT": 0.48974443840688264,
+          "lengthM": 8.301826228610569,
+          "centerT": 0.4337888034712784
+        },
+        {
+          "fromT": 0.48974443840688264,
+          "toT": 0.601655708278091,
+          "lengthM": 8.922196398851597,
+          "centerT": 0.5457000733424868
+        },
+        {
+          "fromT": 0.601655708278091,
+          "toT": 0.7135669781492994,
+          "lengthM": 8.922196398851597,
+          "centerT": 0.6576113432136952
+        },
+        {
+          "fromT": 0.7135669781492994,
+          "toT": 0.8254782480205077,
+          "lengthM": 8.922196398851597,
+          "centerT": 0.7695226130849036
+        },
+        {
+          "fromT": 0.8254782480205077,
+          "toT": 1,
+          "lengthM": 13.913856475980353,
+          "centerT": 0.8814338829561119
+        }
+      ],
+      "dividers": [
+        {
+          "t": 0.09656855832857561,
+          "endpointsXZ": [
+            [
+              -162.09729227395906,
+              -217.0468464624993
+            ],
+            [
+              -156.21342290228125,
+              -217.035200343451
+            ]
+          ],
+          "widthM": 0.38,
+          "topBelowRimM": 0.04
+        },
+        {
+          "t": 0.19291719979791927,
+          "endpointsXZ": [
+            [
+              -162.11155187080752,
+              -209.36535573247613
+            ],
+            [
+              -156.2268153655345,
+              -209.35380384254586
+            ]
+          ],
+          "widthM": 0.38,
+          "topBelowRimM": 0.04
+        },
+        {
+          "t": 0.28926584126726296,
+          "endpointsXZ": [
+            [
+              -162.12581146767388,
+              -201.68386500214757
+            ],
+            [
+              -156.2402078287698,
+              -201.6724073419461
+            ]
+          ],
+          "widthM": 0.38,
+          "topBelowRimM": 0.04
+        },
+        {
+          "t": 0.3856144827366066,
+          "endpointsXZ": [
+            [
+              -162.14007106455807,
+              -194.00237427151373
+            ],
+            [
+              -156.2536002919873,
+              -193.99101084165164
+            ]
+          ],
+          "widthM": 0.38,
+          "topBelowRimM": 0.04
+        },
+        {
+          "t": 0.48974443840688264,
+          "endpointsXZ": [
+            [
+              -162.1554822957983,
+              -185.7005105700924
+            ],
+            [
+              -156.26807435802448,
+              -185.68924898149174
+            ]
+          ],
+          "widthM": 0.38,
+          "topBelowRimM": 0.04
+        },
+        {
+          "t": 0.601655708278091,
+          "endpointsXZ": [
+            [
+              -162.1720451613991,
+              -176.77827389780396
+            ],
+            [
+              -156.2836300268767,
+              -176.76712176154618
+            ]
+          ],
+          "widthM": 0.38,
+          "topBelowRimM": 0.04
+        },
+        {
+          "t": 0.7135669781492994,
+          "endpointsXZ": [
+            [
+              -162.18860802702395,
+              -167.85603722510416
+            ],
+            [
+              -156.29918569570492,
+              -167.8449945420119
+            ]
+          ],
+          "widthM": 0.38,
+          "topBelowRimM": 0.04
+        },
+        {
+          "t": 0.8254782480205077,
+          "endpointsXZ": [
+            [
+              -162.20517089267278,
+              -158.9338005519933
+            ],
+            [
+              -156.31474136450908,
+              -158.92286732288872
+            ]
+          ],
+          "widthM": 0.38,
+          "topBelowRimM": 0.04
+        }
+      ],
+      "geometryConfidence": "OSM outline and six 2019 fountain anchor nodes verified. Interpolated 9 compartments and 8 partitions per basin are conservative visual reconstruction, NOT surveyed counts or positions. Actual operational state unknown."
+    },
+    {
+      "id": 414135824,
+      "ring": [
+        [
+          -147.456,
+          -225.456
+        ],
+        [
+          -141.443,
+          -225.445
+        ],
+        [
+          -141.591,
+          -145.719
+        ],
+        [
+          -147.604,
+          -145.73
+        ]
+      ],
+      "lengthM": 79.7261373703756,
+      "widthNorthM": 6.013010061524903,
+      "widthSouthM": 6.013010061524931,
+      "anchors": [
+        {
+          "id": 4686739733,
+          "xz": [
+            -144.719,
+            -221.282
+          ],
+          "t": 0.05229142214448311,
+          "metresFromNorth": 4.168993105183361,
+          "timestamp": "2019-02-11T09:04:50Z"
+        },
+        {
+          "id": 4686740050,
+          "xz": [
+            -144.65,
+            -190.278
+          ],
+          "t": 0.44117039600875274,
+          "metresFromNorth": 35.17281159593682,
+          "timestamp": "2019-02-11T09:04:50Z"
+        },
+        {
+          "id": 4686739730,
+          "xz": [
+            -144.562,
+            -154.5
+          ],
+          "t": 0.8899288104301909,
+          "metresFromNorth": 70.95058659021234,
+          "timestamp": "2019-02-11T09:04:50Z"
+        }
+      ],
+      "cells": [
+        {
+          "fromT": 0,
+          "toT": 0.10090129387751681,
+          "lengthM": 8.044470416527544,
+          "centerT": 0.05229142214448311
+        },
+        {
+          "fromT": 0.10090129387751681,
+          "toT": 0.19812103734358422,
+          "lengthM": 7.750954622688365,
+          "centerT": 0.1495111656105505
+        },
+        {
+          "fromT": 0.19812103734358422,
+          "toT": 0.29534078080965165,
+          "lengthM": 7.750954622688368,
+          "centerT": 0.24673090907661793
+        },
+        {
+          "fromT": 0.29534078080965165,
+          "toT": 0.392560524275719,
+          "lengthM": 7.750954622688363,
+          "centerT": 0.3439506525426853
+        },
+        {
+          "fromT": 0.392560524275719,
+          "toT": 0.4972651978114325,
+          "lengthM": 8.347699185628624,
+          "centerT": 0.44117039600875274
+        },
+        {
+          "fromT": 0.4972651978114325,
+          "toT": 0.6094548014167921,
+          "lengthM": 8.944443748568881,
+          "centerT": 0.5533599996141123
+        },
+        {
+          "fromT": 0.6094548014167921,
+          "toT": 0.7216444050221515,
+          "lengthM": 8.944443748568874,
+          "centerT": 0.6655496032194719
+        },
+        {
+          "fromT": 0.7216444050221515,
+          "toT": 0.8338340086275111,
+          "lengthM": 8.944443748568881,
+          "centerT": 0.7777392068248313
+        },
+        {
+          "fromT": 0.8338340086275111,
+          "toT": 1,
+          "lengthM": 13.247772654447695,
+          "centerT": 0.8899288104301909
+        }
+      ],
+      "dividers": [
+        {
+          "t": 0.10090129387751681,
+          "endpointsXZ": [
+            [
+              -147.4059335002579,
+              -217.4114245354896
+            ],
+            [
+              -141.52293328272987,
+              -217.40066235315257
+            ]
+          ],
+          "widthM": 0.38,
+          "topBelowRimM": 0.04
+        },
+        {
+          "t": 0.19812103734358422,
+          "endpointsXZ": [
+            [
+              -147.42032202229086,
+              -209.66048326791392
+            ],
+            [
+              -141.53732180476283,
+              -209.64972108557686
+            ]
+          ],
+          "widthM": 0.38,
+          "topBelowRimM": 0.04
+        },
+        {
+          "t": 0.29534078080965165,
+          "endpointsXZ": [
+            [
+              -147.43471054432385,
+              -201.90954200033823
+            ],
+            [
+              -141.5517103267958,
+              -201.89877981800117
+            ]
+          ],
+          "widthM": 0.38,
+          "topBelowRimM": 0.04
+        },
+        {
+          "t": 0.392560524275719,
+          "endpointsXZ": [
+            [
+              -147.44909906635684,
+              -194.15860073276255
+            ],
+            [
+              -141.5660988488288,
+              -194.1478385504255
+            ]
+          ],
+          "widthM": 0.38,
+          "topBelowRimM": 0.04
+        },
+        {
+          "t": 0.4972651978114325,
+          "endpointsXZ": [
+            [
+              -147.46459535804013,
+              -185.81091593045426
+            ],
+            [
+              -141.5815951405121,
+              -185.8001537481172
+            ]
+          ],
+          "widthM": 0.38,
+          "topBelowRimM": 0.04
+        },
+        {
+          "t": 0.6094548014167921,
+          "endpointsXZ": [
+            [
+              -147.48119941937372,
+              -176.86648759341335
+            ],
+            [
+              -141.59819920184566,
+              -176.8557254110763
+            ]
+          ],
+          "widthM": 0.38,
+          "topBelowRimM": 0.04
+        },
+        {
+          "t": 0.7216444050221515,
+          "endpointsXZ": [
+            [
+              -147.49780348070732,
+              -167.92205925637248
+            ],
+            [
+              -141.61480326317928,
+              -167.91129707403542
+            ]
+          ],
+          "widthM": 0.38,
+          "topBelowRimM": 0.04
+        },
+        {
+          "t": 0.8338340086275111,
+          "endpointsXZ": [
+            [
+              -147.5144075420409,
+              -158.97763091933157
+            ],
+            [
+              -141.63140732451285,
+              -158.9668687369945
+            ]
+          ],
+          "widthM": 0.38,
+          "topBelowRimM": 0.04
+        }
+      ],
+      "geometryConfidence": "OSM outline and six 2019 fountain anchor nodes verified. Interpolated 9 compartments and 8 partitions per basin are conservative visual reconstruction, NOT surveyed counts or positions. Actual operational state unknown."
+    }
+  ],
+  "notes": "Retain existing runtime waterY/rimY/shoreline/DEM. Only interior visual dividers and jets. No reference imagery included; no claim of current operation or exact nozzle count."
+}

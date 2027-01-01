@@ -1,0 +1,161 @@
+{
+  "schema": "Dusti near terrain skirt west basin cutout",
+  "source": "Existing mountain_context.json and viewer main.ts insertion-order edge Map, accepted n===1 average midpoint radius<=3000m, n=16 quads [0,1,2],[0,2,3] per edge. Use exact same order. Geometry is visual-only skirt, not surveyed land. Clip only actual OSM western cascade water hole outside playable core.",
+  "sourceMountainCounts": {
+    "positions": 76188,
+    "indices": 150144
+  },
+  "indexRule": "skirt triangle counter increments for every emitted triangle in the existing edge-loop order, even when no cut; triangle index 0 starts with first emitted [0,1,2]. A key maps to list of replacement triangles; each vertex is three barycentric weights for original ordered triangle vertices. Retain original triangle for absent key. An empty replacement array drops face. Preserve original runtime Y and RGB by the same weighted interpolation.",
+  "replacementWeightsByTriangle": {
+    "448": [
+      [
+        [
+          -0.0,
+          1.0,
+          0.0
+        ],
+        [
+          -0.0,
+          -0.0,
+          1.0
+        ],
+        [
+          0.912914390155,
+          0.0,
+          0.087085609845
+        ]
+      ],
+      [
+        [
+          0.912914390155,
+          0.0,
+          0.087085609845
+        ],
+        [
+          0.874272,
+          0.125728,
+          -0.0
+        ],
+        [
+          -0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    ],
+    "449": [
+      [
+        [
+          0.660928,
+          0.08599373913,
+          0.25307826087
+        ],
+        [
+          -0.0,
+          -0.0,
+          1.0
+        ],
+        [
+          0.661179570561,
+          -0.0,
+          0.338820429439
+        ]
+      ],
+      [
+        [
+          0.660928,
+          0.08599373913,
+          0.25307826087
+        ],
+        [
+          0.912914390155,
+          0.087085609845,
+          -0.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ],
+      [
+        [
+          -0.0,
+          -0.0,
+          1.0
+        ],
+        [
+          0.660928,
+          0.08599373913,
+          0.25307826087
+        ],
+        [
+          0.0,
+          1.0,
+          0.0
+        ]
+      ]
+    ],
+    "512": [
+      [
+        [
+          0.150432,
+          0.511053714286,
+          0.338514285714
+        ],
+        [
+          -0.0,
+          0.661179570561,
+          0.338820429439
+        ],
+        [
+          -0.0,
+          -0.0,
+          1.0
+        ]
+      ],
+      [
+        [
+          1.0,
+          -0.0,
+          0.0
+        ],
+        [
+          0.14832,
+          0.85168,
+          0.0
+        ],
+        [
+          0.150432,
+          0.511053714286,
+          0.338514285714
+        ]
+      ],
+      [
+        [
+          0.150432,
+          0.511053714286,
+          0.338514285714
+        ],
+        [
+          -0.0,
+          -0.0,
+          1.0
+        ],
+        [
+          1.0,
+          -0.0,
+          0.0
+        ]
+      ]
+    ]
+  },
+  "proof": {
+    "originalSkirtTriangleCount": 1024,
+    "affectedTriangleCount": 3,
+    "newTriangleCount": 8,
+    "originalWaterOverlapM2": 634.6906299999997,
+    "exactWestHoleAreaM2": 634.6906299999998,
+    "remainingOverlapM2": 2.3733792708924284e-13
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "source": "Tripo_minibus_wheels_Mobile2K.glb",
+  "sha256": "dd34d996bbddcac7e85a07705d7f651c093cc812e59f15d16b0032f4a206d841",
+  "windshieldFaces": 1338,
+  "sideWindowFaces": 2330,
+  "totalGlassFaces": 3668,
+  "bodyFaceCountPreserved": 156676,
+  "noneDeleted": true,
+  "note": "photo-derived model existing geometry and albedo classification; study not yet accepted, no cab window or rear glass claim; may leave opaque fragments; validate actual renders",
+  "exactFacePartition": true,
+  "wheelNodesAndIndicesUnchanged": true,
+  "attributeAccessorsUnchanged": true,
+  "original3MobilePBRBytesUnchanged": true,
+  "additionalTexture": "2K RGBA basecolor with source-derived plaque alpha mask, ~21.3MiB uncompressed mips"
+}

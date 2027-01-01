@@ -1,0 +1,129 @@
+[
+  {
+    "id": 1375034135,
+    "url": "models/somoni_user_hybrid_stage5b.glb",
+    "position": [
+      0.503,
+      0.12,
+      0.204
+    ],
+    "rotationY": 0,
+    "scale": 1
+  },
+  {
+    "id": 528417503,
+    "url": "models/national_library.glb",
+    "position": [
+      -148.544,
+      -9.311,
+      100.443
+    ],
+    "distance": {
+      "url": "models/national_library_distance.glb",
+      "sha256": "ff4715f20d1bba9d45df5697fab510fa741ccc453a3ea8427686c558d2bc4c8d",
+      "bytes": 12876308,
+      "triangles": 191728,
+      "fullNearM": 85,
+      "switchFarM": 115
+    }
+  },
+  {
+    "id": 1069549958,
+    "url": "models/telecom_1069549958.glb",
+    "position": [
+      76.687,
+      1.979,
+      112.185
+    ]
+  },
+  {
+    "id": 1069549959,
+    "url": "models/telecom_1069549959.glb",
+    "position": [
+      141.091,
+      3.198,
+      113.956
+    ]
+  },
+  {
+    "id": 1069549960,
+    "url": "models/telecom_1069549960.glb",
+    "position": [
+      109.482,
+      2.799,
+      136.002
+    ]
+  },
+  {
+    "id": 1069827450,
+    "url": "models/telecom_podium.glb",
+    "position": [
+      104.235,
+      3.205,
+      116.845
+    ]
+  },
+  {
+    "id": 528417507,
+    "url": "models/old_parliament.glb",
+    "position": [
+      205.253,
+      3.119,
+      -4.02
+    ]
+  },
+  {
+    "id": 1375030279,
+    "url": "models/new_parliament_clipped.glb",
+    "position": [
+      204.224,
+      1.256,
+      -210.856
+    ]
+  },
+  {
+    "id": 592240463,
+    "url": "models/rudaki_55_1_poytakht.glb",
+    "position": [
+      227.105,
+      -0.952,
+      208.47
+    ]
+  },
+  {
+    "id": 592240462,
+    "url": "models/rudaki_57_1_highrise.glb",
+    "position": [
+      174.052,
+      0.183,
+      150.726
+    ]
+  },
+  {
+    "id": 592240464,
+    "url": "models/rudaki_53_ribbon_office.glb",
+    "position": [
+      178.4,
+      -2.43,
+      218.804
+    ]
+  },
+  {
+    "id": 592230691,
+    "url": "models/rudaki_40_clipped_wing.glb",
+    "position": [
+      247.681,
+      2.738,
+      112.852
+    ]
+  },
+  {
+    "id": 1375050314,
+    "url": "models/ikromi_4_smartcity.glb",
+    "position": [
+      62.274,
+      -2.061,
+      188.404
+    ]
+  }
+]

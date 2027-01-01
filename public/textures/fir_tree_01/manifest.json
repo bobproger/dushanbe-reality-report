@@ -1,0 +1,20 @@
+{
+  "id": "fir_tree_01_derived_twig_clusters",
+  "source": "https://polyhaven.com/a/fir_tree_01",
+  "license": "CC0",
+  "method": "Official diffuse and alpha twig scans from fir_tree_01. Verified original hashes; independently derived 512px needle-bearing twig clusters, not imported heavy 478MB glTF. Card placement inferred from known Tehron roadside greenery in KartaView 2020/Commons 2025.",
+  "sourceFiles": {
+    "twig_diff.jpg": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/jpg/1k/fir_tree_01/fir_tree_01_twig_diff_1k.jpg",
+      "md5": "d267b1117a5d6dbbbd620bd997fb498e"
+    },
+    "twig_alpha.png": {
+      "url": "https://dl.polyhaven.org/file/ph-assets/Models/png/1k/fir_tree_01/fir_tree_01_twig_alpha_1k.png",
+      "md5": "02ab808c8b2ff77ad9fdb2f92892db80"
+    }
+  },
+  "derived": {
+    "cluster_0.png": "245356729e66b35041a2a9339503f7940c19c52686299682e03c2c36889e32c2",
+    "cluster_1.png": "8e6a457f7ac2328f3b6f22624fd09e36d16d7ec84efaeb23c0d42fc6552db7bb"
+  }
+}

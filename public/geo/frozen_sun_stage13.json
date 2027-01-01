@@ -1,0 +1,49 @@
+{
+  "schema": "dusti-frozen-sun-r8-v1",
+  "fingerprint": "5d59581b204a21c5eb77727978d061216672ea059f242eaa7a0537c66cee14f5",
+  "atlasSize": 1024,
+  "sha256": "eecb96a0c30795e201bdbc128360e508b71346af4c65fdfa9423ed9362a77674",
+  "bytes": 1048576,
+  "orientation": "row 0 = world z=+250 (south), texture UV y=0; one unsigned-byte sunlight visibility sample per texel",
+  "provenance": "Derived from actual project geometry and original alpha-tested tree textures, not surveyed/photographed shadow patterns; exact project revision and flags only",
+  "audit": {
+    "requested": true,
+    "ready": true,
+    "enabled": true,
+    "allowed": true,
+    "reason": "static geometry sun atlas baked once",
+    "bakes": 1,
+    "passCount": 2,
+    "casterMeshes": 273,
+    "casterTriangles": 1663121,
+    "instanceCasters": 47094,
+    "alphaTestMeshes": 6,
+    "receiverMeshes": 25,
+    "receiverTriangles": 107558,
+    "depthSize": 1536,
+    "atlasSize": 1024,
+    "atlasBytes": 1048576,
+    "approxGpuBytesWithMipmaps": 1398102,
+    "shadowedTexels": 319421,
+    "partialTexels": 99072,
+    "lightTexels": 630083,
+    "min": 0,
+    "max": 255,
+    "bakeMs": 3034.199999999255,
+    "cached": false,
+    "sourceFingerprint": "5d59581b204a21c5eb77727978d061216672ea059f242eaa7a0537c66cee14f5",
+    "sunDirection": [
+      0.36591785478819444,
+      0.60565713895977,
+      0.7065999954530651
+    ],
+    "bounds": [
+      -250,
+      -250,
+      250,
+      250
+    ],
+    "strength": 0.86,
+    "depthBiasM": 0.16
+  }
+}

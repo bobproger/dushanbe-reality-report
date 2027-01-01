@@ -1,0 +1,50 @@
+{
+  "source": "https://polyhaven.com/a/granite_tile_03",
+  "author": "Charlotte Baglioni",
+  "license": "CC0 https://polyhaven.com/license",
+  "physical_size_m": [
+    1.8,
+    1.8
+  ],
+  "original_diffuse_sha256": "afb8a91d3f8d9a091698285025b50dfa46e4dd27c4f55645ed458dbf68ac302c",
+  "adaptation": "Verified photograph-based scanned granite interior from Stage19 source. Original grout replaced using aligned adjacent source pixels, no extra geometry/seams. Preserve natural luma/mineral variations, recolor analogue warmer rose-brown with neutral dark grains. Not exact monument quarry. No reference photo pixels. Normal and roughness are the identical vetted Stage19 de-grouted source maps, roughness scalar tuned satin dielectric. Only HIGH / ULTRA optional.",
+  "maps": {
+    "color": {
+      "path": "textures/somoni_base_scan/rose_color.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "9dbcd904d002c8709ca60b3e881810ac7c5911d3796b7b98d7b9bcb56c415b9d",
+      "bytes": 2642369,
+      "mean": [
+        137.99860215187073,
+        101.99583840370178,
+        94.00349402427673
+      ],
+      "std": [
+        30.94708256382848,
+        22.106648957196196,
+        19.97570038466355
+      ]
+    },
+    "normal": {
+      "path": "textures/library_stair_granite03/high/normal.jpg",
+      "dimensions": [
+        2048,
+        2048
+      ],
+      "sha256": "53b2aa41b8aa171c9110d834b509ba4d9b34b2bfa182598fe2a4b11ff9b99120",
+      "bytes": 1442670
+    },
+    "rough": {
+      "path": "textures/library_stair_granite03/high/rough.jpg",
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "sha256": "2da2669221055fbeba454588e7b7dea0747a9a4b2485c429d96c183da2cd1aaa",
+      "bytes": 102512
+    }
+  }
+}

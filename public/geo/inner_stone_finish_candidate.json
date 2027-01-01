@@ -1,0 +1,370 @@
+{
+  "schema": "Stage11 photo-informed inner promenade finishing strips; geometry hypothesis, not alteration of GIS or surveyed real pavement",
+  "sources": {
+    "photos": [
+      {
+        "date": "2015-06-01",
+        "title": "Fountains of Dushanbe, Tajikistan - panoramio (1).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Fountains_of_Dushanbe,_Tajikistan_-_panoramio_(1).jpg",
+        "author": "Hansjoerg Eberle",
+        "photoLicense": "CC BY 3.0",
+        "cameraXZApprox": [
+          -148,
+          -231
+        ]
+      },
+      {
+        "date": "2015-06-01",
+        "title": "Fountains, National Library of Tajikistan, Dushanbe, Tajikistan - panoramio (2).jpg",
+        "url": "https://commons.wikimedia.org/wiki/File:Fountains,_National_Library_of_Tajikistan,_Dushanbe,_Tajikistan_-_panoramio_(2).jpg",
+        "author": "Hansjoerg Eberle",
+        "photoLicense": "CC BY 3.0",
+        "cameraXZApprox": [
+          -149,
+          -213
+        ]
+      },
+      {
+        "date": "2023 article; January 2023 asset",
+        "url": "https://tj.sputniknews.ru/20230214/pushkin-tajikistan-biblioteka-1054907755.html",
+        "photoLicense": "Reuse rights not established; private visual reference"
+      },
+      {
+        "date": "20 July 2024 stock caption",
+        "url": "https://www.shutterstock.com/search/dushanbe-building?page=6",
+        "photoLicense": "Rights-managed stock preview; no raw photo downloaded"
+      }
+    ],
+    "observation": "In every actual view of this paired north-south path, pale paving abuts the inner rose granite coping; there is no visible grass gap. 2024 preview corroborates historic 2015/2023. Photo cameras not metric. Existing OSM source envelopes are exact mapped outlines only, finish expansion is an authored local approximation.",
+    "license": "OSM contributors ODbL 1.0; preserve attribution; photo visual observations only, no image pixels/textures included.",
+    "currentInputFiles": {
+      "local.json": "286fc078668be4a1fe12794b1d5a72d1b46f3bc5b834393cb1ffaeb5c516a047",
+      "twin_basin_promenade.json": "9632307b15a69ad970144837d9a892cb2b0cd3c0f23d5fa62a9de93a79b62899",
+      "road-surfaces.json": "13557a7b74e5a9a5b36f1f4bc50c895c78cc0575abbea009af2621b91277cd69",
+      "plaza_details_stage8.json": "c59201d8c36023822e8aad59492c59d0233fd50b3a18229249f838939551cdc9",
+      "park_evidence.json": "3e25aceeee2794f7bee8f78fbd8312be86a2a37991a705fd1c3d7655931d133f"
+    }
+  },
+  "osmWaterIds": [
+    414135822,
+    414135824
+  ],
+  "sourcePathWay": 486265557,
+  "finishOnly": true,
+  "targetRingXZ": [
+    [
+      -156.135,
+      -224.734
+    ],
+    [
+      -147.4573402905,
+      -224.734
+    ],
+    [
+      -147.604,
+      -145.73
+    ],
+    [
+      -156.2727429414,
+      -145.73
+    ],
+    [
+      -156.135,
+      -224.734
+    ]
+  ],
+  "candidateStrips": [
+    {
+      "side": "west",
+      "ringXZ": [
+        [
+          -156.135,
+          -224.734
+        ],
+        [
+          -156.2727429414,
+          -145.73
+        ],
+        [
+          -154.96543139,
+          -145.73
+        ],
+        [
+          -155.0398,
+          -155.0398
+        ],
+        [
+          -155.2991,
+          -187.5
+        ],
+        [
+          -155.54308,
+          -218.04308
+        ],
+        [
+          -155.59653077,
+          -224.734
+        ],
+        [
+          -156.135,
+          -224.734
+        ]
+      ],
+      "areaM2": 72.91202137852284,
+      "triangles": [
+        [
+          [
+            -155.0398,
+            -155.0398
+          ],
+          [
+            -156.2727429414,
+            -145.73
+          ],
+          [
+            -154.96543139,
+            -145.73
+          ]
+        ],
+        [
+          [
+            -156.2727429414,
+            -145.73
+          ],
+          [
+            -155.0398,
+            -155.0398
+          ],
+          [
+            -155.2991,
+            -187.5
+          ]
+        ],
+        [
+          [
+            -156.135,
+            -224.734
+          ],
+          [
+            -155.54308,
+            -218.04308
+          ],
+          [
+            -155.59653077,
+            -224.734
+          ]
+        ],
+        [
+          [
+            -156.2727429414,
+            -145.73
+          ],
+          [
+            -155.2991,
+            -187.5
+          ],
+          [
+            -156.135,
+            -224.734
+          ]
+        ],
+        [
+          [
+            -155.54308,
+            -218.04308
+          ],
+          [
+            -156.135,
+            -224.734
+          ],
+          [
+            -155.2991,
+            -187.5
+          ]
+        ]
+      ]
+    },
+    {
+      "side": "east",
+      "ringXZ": [
+        [
+          -148.3963009,
+          -224.734
+        ],
+        [
+          -148.28487,
+          -210.78487
+        ],
+        [
+          -148.09887,
+          -187.5
+        ],
+        [
+          -147.78159,
+          -147.78159
+        ],
+        [
+          -147.76520141,
+          -145.73
+        ],
+        [
+          -147.604,
+          -145.73
+        ],
+        [
+          -147.4573402905,
+          -224.734
+        ],
+        [
+          -148.3963009,
+          -224.734
+        ]
+      ],
+      "areaM2": 43.45860609864863,
+      "triangles": [
+        [
+          [
+            -147.604,
+            -145.73
+          ],
+          [
+            -148.09887,
+            -187.5
+          ],
+          [
+            -147.78159,
+            -147.78159
+          ]
+        ],
+        [
+          [
+            -147.78159,
+            -147.78159
+          ],
+          [
+            -147.76520141,
+            -145.73
+          ],
+          [
+            -147.604,
+            -145.73
+          ]
+        ],
+        [
+          [
+            -148.28487,
+            -210.78487
+          ],
+          [
+            -147.4573402905,
+            -224.734
+          ],
+          [
+            -148.3963009,
+            -224.734
+          ]
+        ],
+        [
+          [
+            -147.4573402905,
+            -224.734
+          ],
+          [
+            -148.09887,
+            -187.5
+          ],
+          [
+            -147.604,
+            -145.73
+          ]
+        ],
+        [
+          [
+            -148.09887,
+            -187.5
+          ],
+          [
+            -147.4573402905,
+            -224.734
+          ],
+          [
+            -148.28487,
+            -210.78487
+          ]
+        ]
+      ]
+    }
+  ],
+  "proof": {
+    "targetAreaM2": 685.2175975145077,
+    "acceptedRoseFinishAreaM2": 568.8469700373363,
+    "addedFinishAreaM2": 116.37062747717147,
+    "stripTriangleCount": 10,
+    "triangulationDifferenceM2": 1.74469771963004e-09,
+    "waterOverlapM2": 1.5437322531397517e-09,
+    "acceptedRoseOverlapM2": 0.0,
+    "otherExistingHardSurfaceOverlapM2": 0.0,
+    "optionalDrainOverlapM2": 0.0,
+    "outsideParkM2": 0.0,
+    "uncoveredTargetM2": 2.0096587149964768e-10,
+    "outsideTargetM2": 1.5437322531397517e-09,
+    "sharedZ": [
+      -224.734,
+      -145.73
+    ]
+  },
+  "crossSectionGaps": [
+    {
+      "z": -224.734,
+      "westGapM": 0.538469230000004,
+      "eastGapM": 0.9389606095050738
+    },
+    {
+      "z": -220,
+      "westGapM": 0.5845407376658045,
+      "eastGapM": 0.8923556370341714
+    },
+    {
+      "z": -210,
+      "westGapM": 0.681857246974829,
+      "eastGapM": 0.793908573333681
+    },
+    {
+      "z": -200,
+      "westGapM": 0.7791727940843032,
+      "eastGapM": 0.6954647961880482
+    },
+    {
+      "z": -190,
+      "westGapM": 0.876488341193749,
+      "eastGapM": 0.5970210190424439
+    },
+    {
+      "z": -180,
+      "westGapM": 0.9738052578944973,
+      "eastGapM": 0.4985756257197522
+    },
+    {
+      "z": -170,
+      "westGapM": 1.0711226311256326,
+      "eastGapM": 0.4001296936713743
+    },
+    {
+      "z": -160,
+      "westGapM": 1.1684400043567962,
+      "eastGapM": 0.30168376162296795
+    },
+    {
+      "z": -150,
+      "westGapM": 1.2657571910427237,
+      "eastGapM": 0.20323782957459002
+    },
+    {
+      "z": -145.73,
+      "westGapM": 1.3073115513609253,
+      "eastGapM": 0.16120140999998966
+    }
+  ],
+  "integration": "Optional finish-only overlay merged into existing roseSlabTriangles at the SAME triangleSurface() level(x,z)+.36 and same material/world UV; use current grade and max2.5m subdivision near active TwinTerrace. No change to water/rim/terrain/park tree roots/drain/OSM/path geometry. Enable only when current source hashes/accepted rose geometry match and twin terrace and promenade remain active. Existing park grass stays below stone. No offset stacking, no duplicate material/triangles. Actual runtime check required for seam and contact, preserve optional drain.",
+  "confidence": "High visual confidence that current gap is wrong and target finish abuts coping; geometry 116.37m² is exact local inference from current digital map and OSM water outlines, NOT field surveyed."
+}

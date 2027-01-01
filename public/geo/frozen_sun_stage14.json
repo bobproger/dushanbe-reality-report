@@ -1,0 +1,56 @@
+{
+  "schema": "dusti-frozen-sun-r8-v1",
+  "fingerprint": "76b652c3fc5e0672a486458a3d71eede8c8c17f6c6d43ae5b64ce32b99344532",
+  "atlasSize": 1024,
+  "sha256": "71f64a14bb0e3f790625361dc08b33e25ff8c81950d58d65194350b6e658fb5f",
+  "bytes": 1048576,
+  "orientation": "row 0 geographic south, UV y=0",
+  "provenance": "actual validated project geometry and alpha-tested leaf render; not a measured city shadow",
+  "buildAssets": {
+    "basis_transcoder-VXdx5NbI.wasm": "6cf17dc889352c42e9acf8897107978d127005fe3386c36a0e3845e27967630a",
+    "basis_transcoder-o4Hde_L7.js": "8478b5b6d6b74e7d3082b89f6417321d8d1dc0307f2b30d4484bb11b441696a1",
+    "index-BDPrRSw4.js": "e42f3f780485e359b7eb4641dafc21ddd5ed7814340100066dafa01734e6c3a6"
+  },
+  "audit": {
+    "requested": true,
+    "ready": true,
+    "enabled": true,
+    "allowed": true,
+    "reason": "static geometry sun atlas baked once",
+    "bakes": 1,
+    "passCount": 2,
+    "casterMeshes": 273,
+    "casterTriangles": 1663121,
+    "instanceCasters": 47094,
+    "alphaTestMeshes": 6,
+    "receiverMeshes": 25,
+    "receiverTriangles": 108193,
+    "depthSize": 1536,
+    "atlasSize": 1024,
+    "atlasBytes": 1048576,
+    "approxGpuBytesWithMipmaps": 1398102,
+    "shadowedTexels": 319420,
+    "partialTexels": 99073,
+    "lightTexels": 630083,
+    "min": 0,
+    "max": 255,
+    "bakeMs": 3007.39999999851,
+    "cached": false,
+    "cacheOnly": false,
+    "cacheStatus": "not attempted",
+    "sourceFingerprint": "76b652c3fc5e0672a486458a3d71eede8c8c17f6c6d43ae5b64ce32b99344532",
+    "sunDirection": [
+      0.36591785478819444,
+      0.60565713895977,
+      0.7065999954530651
+    ],
+    "bounds": [
+      -250,
+      -250,
+      250,
+      250
+    ],
+    "strength": 0.86,
+    "depthBiasM": 0.16
+  }
+}

@@ -1,0 +1,572 @@
+[
+  {
+    "id": "asphalt_03",
+    "source": "https://polyhaven.com/a/asphalt_03",
+    "license": "CC0",
+    "size_m": [
+      2.049999713897705,
+      2.049999713897705
+    ],
+    "authors": {
+      "Dario Barresi": "processing",
+      "Charlotte Baglioni": "photography"
+    },
+    "files": {
+      "color": {
+        "size": 788840,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_03/asphalt_03_diff_1k.jpg",
+        "md5": "1dba74b167b3d8460717776b22ca42c5"
+      },
+      "normal": {
+        "size": 974676,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_03/asphalt_03_nor_gl_1k.jpg",
+        "md5": "e24cfa2b2c30c16374424eecbebfc201"
+      },
+      "rough": {
+        "size": 590105,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/asphalt_03/asphalt_03_rough_1k.jpg",
+        "md5": "475b1ae5bce5abb88a73b14abc5eab5d"
+      }
+    }
+  },
+  {
+    "id": "grass_ground",
+    "source": "https://polyhaven.com/a/grass_ground",
+    "license": "CC0",
+    "size_m": [
+      2.509999990463257,
+      2.509999990463257
+    ],
+    "authors": {
+      "Charlotte Baglioni": "All"
+    },
+    "files": {
+      "color": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_ground/grass_ground_diff_1k.jpg",
+        "md5": "299047258586c762735b7284d3c662c3",
+        "size": 876584
+      },
+      "normal": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_ground/grass_ground_nor_gl_1k.jpg",
+        "md5": "d518c5b2af6f2c0297bc807b351f511f",
+        "size": 1310516
+      },
+      "rough": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/grass_ground/grass_ground_rough_1k.jpg",
+        "md5": "2e6afca246cf6b80bdb53f46fe7e5ce5",
+        "size": 328190
+      }
+    }
+  },
+  {
+    "id": "square_concrete_pavers",
+    "source": "https://polyhaven.com/a/square_concrete_pavers",
+    "license": "CC0",
+    "size_m": [
+      1.7999999523162842,
+      1.7999999523162842
+    ],
+    "authors": {
+      "Amal Kumar": "All"
+    },
+    "files": {
+      "color": {
+        "size": 787817,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/square_concrete_pavers/square_concrete_pavers_diff_1k.jpg",
+        "md5": "8bac51f720962209cd9ac7dcabf791f8"
+      },
+      "normal": {
+        "size": 941484,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/square_concrete_pavers/square_concrete_pavers_nor_gl_1k.jpg",
+        "md5": "567e06702250c9fd84d9e43832488052"
+      },
+      "rough": {
+        "size": 639971,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/square_concrete_pavers/square_concrete_pavers_rough_1k.jpg",
+        "md5": "bf9b5ef669ec0c1a7d4a2ec36350cc2a"
+      }
+    }
+  },
+  {
+    "id": "granite_tile",
+    "source": "https://polyhaven.com/a/granite_tile",
+    "license": "CC0",
+    "size_m": [
+      2.299999952316284,
+      2.299999952316284
+    ],
+    "authors": {
+      "Charlotte Baglioni": "All"
+    },
+    "files": {
+      "color": {
+        "size": 676597,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/granite_tile/granite_tile_diff_1k.jpg",
+        "md5": "5dfd6dbdb5c0b22ca04505c6209cea9f"
+      },
+      "normal": {
+        "size": 592362,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/granite_tile/granite_tile_nor_gl_1k.jpg",
+        "md5": "e9053333e3db348d10466a781456ec58"
+      },
+      "rough": {
+        "size": 674755,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/granite_tile/granite_tile_rough_1k.jpg",
+        "md5": "fd4d40cbc28323260038eedb43bc6ff8"
+      }
+    }
+  },
+  {
+    "id": "white_plaster_02",
+    "source": "https://polyhaven.com/a/white_plaster_02",
+    "license": "CC0",
+    "size_m": [
+      1.0,
+      1.0
+    ],
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "files": {
+      "color": {
+        "size": 527219,
+        "md5": "7b10c2686bcfd76d1f309a20fd06b57e",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_plaster_02/white_plaster_02_diff_1k.jpg"
+      },
+      "normal": {
+        "size": 652310,
+        "md5": "55fc03203ebf1dc703a380fde93ff502",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_plaster_02/white_plaster_02_nor_gl_1k.jpg"
+      },
+      "rough": {
+        "size": 295900,
+        "md5": "8b28f263360b8c4ddbdc4f7c650c4eeb",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_plaster_02/white_plaster_02_rough_1k.jpg"
+      }
+    }
+  },
+  {
+    "id": "concrete_tile_facade",
+    "source": "https://polyhaven.com/a/concrete_tile_facade",
+    "license": "CC0",
+    "size_m": [
+      2.0899999141693115,
+      2.0899999141693115
+    ],
+    "authors": {
+      "Charlotte Baglioni": "All"
+    },
+    "files": {
+      "color": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_tile_facade/concrete_tile_facade_diff_1k.jpg",
+        "md5": "73a90c8d921e477164100855aad21bc6",
+        "size": 625160
+      },
+      "normal": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_tile_facade/concrete_tile_facade_nor_gl_1k.jpg",
+        "md5": "1433f810643d6bcbf50abdaf98fe9022",
+        "size": 936569
+      },
+      "rough": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_tile_facade/concrete_tile_facade_rough_1k.jpg",
+        "md5": "736c2fbe839fe1506e016974dc4cbbc0",
+        "size": 336419
+      }
+    }
+  },
+  {
+    "id": "concrete_pavement_02",
+    "source": "https://polyhaven.com/a/concrete_pavement_02",
+    "license": "CC0",
+    "size_m": [
+      1.8000000715255737,
+      1.8000000715255737
+    ],
+    "authors": {
+      "Charlotte Baglioni": "All"
+    },
+    "files": {
+      "color": {
+        "size": 1052909,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_pavement_02/concrete_pavement_02_diff_1k.jpg",
+        "md5": "bdee8d4deebb78609414453a5fb299e2"
+      },
+      "normal": {
+        "size": 1212387,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_pavement_02/concrete_pavement_02_nor_gl_1k.jpg",
+        "md5": "2c8ea332b4274e8728c5aa0ecf467d26"
+      },
+      "rough": {
+        "size": 541803,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_pavement_02/concrete_pavement_02_rough_1k.jpg",
+        "md5": "13784e8a94bc8c6d4c34e908df7646b3"
+      }
+    }
+  },
+  {
+    "id": "clean_asphalt",
+    "source": "https://polyhaven.com/a/clean_asphalt",
+    "license": "CC0",
+    "size_m": [
+      2.0999999046325684,
+      2.0999999046325684
+    ],
+    "authors": {
+      "Dimitrios Savva": "All"
+    },
+    "files": {
+      "color": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clean_asphalt/clean_asphalt_diff_1k.jpg",
+        "md5": "7edccb95cbf72e63889baade8455f9e5",
+        "size": 697630
+      },
+      "normal": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clean_asphalt/clean_asphalt_nor_gl_1k.jpg",
+        "md5": "24dadd366637a722b59c19a672cbbcf6",
+        "size": 776360
+      },
+      "rough": {
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/clean_asphalt/clean_asphalt_rough_1k.jpg",
+        "md5": "4238f2eab76530f4b0c66ddb929b142d",
+        "size": 641634
+      }
+    }
+  },
+  {
+    "id": "stone_tiles_02",
+    "source": "https://polyhaven.com/a/stone_tiles_02",
+    "license": "CC0",
+    "size_m": [
+      2.0,
+      2.0
+    ],
+    "authors": {
+      "Charlotte Baglioni": "All"
+    },
+    "files": {
+      "color": {
+        "size": 817710,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/stone_tiles_02/stone_tiles_02_diff_1k.jpg",
+        "md5": "8d2ebfc3505efbb610aa5010d38d2df8"
+      },
+      "normal": {
+        "size": 873564,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/stone_tiles_02/stone_tiles_02_nor_gl_1k.jpg",
+        "md5": "cca5bd87964b755cc85c01322e8d1a0e"
+      },
+      "rough": {
+        "size": 476160,
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/stone_tiles_02/stone_tiles_02_rough_1k.jpg",
+        "md5": "714fdf8447c0c1745d3c2957bb581af4"
+      }
+    }
+  },
+  {
+    "id": "white_rough_plaster",
+    "source": "https://polyhaven.com/a/white_rough_plaster",
+    "license": "CC0",
+    "size_m": [
+      1.0,
+      1.0
+    ],
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "files": {
+      "color": {
+        "size": 726568,
+        "md5": "a64b86b48c25fb2247142a177d82df98",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_rough_plaster/white_rough_plaster_diff_1k.jpg"
+      },
+      "normal": {
+        "size": 814762,
+        "md5": "3908cf07f28f942983c12d36bda1792a",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_rough_plaster/white_rough_plaster_nor_gl_1k.jpg"
+      },
+      "rough": {
+        "size": 249222,
+        "md5": "5119b8fc9bb66c36e5369358f37f786f",
+        "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/white_rough_plaster/white_rough_plaster_rough_1k.jpg"
+      }
+    }
+  },
+  {
+    "id": "Grass004",
+    "source": "https://ambientcg.com/a/Grass004",
+    "license": "CC0",
+    "size_m": [
+      1.4,
+      1.4
+    ],
+    "authors": {
+      "ambientCG": "creator"
+    },
+    "files": {
+      "color": {
+        "url": "https://ambientcg.com/get?file=Grass004_1K-JPG.zip",
+        "sha256": "9e1c60da44b34a9738b1256ba827541f097dc583521b1d281e61b5f4b4217bc5",
+        "size": 1985561
+      },
+      "normal": {
+        "url": "https://ambientcg.com/get?file=Grass004_1K-JPG.zip",
+        "sha256": "8014a81d896a5c589b60612a769bc39eb1213e48d96f6146f485ea36e9e9610f",
+        "size": 2339612
+      },
+      "rough": {
+        "url": "https://ambientcg.com/get?file=Grass004_1K-JPG.zip",
+        "sha256": "706580983860f942e141acdd68c4128dd683be50fcc5d85b7c67a9a3a8c7bac0",
+        "size": 851664
+      }
+    }
+  },
+  {
+    "id": "dusti_cladding_cream",
+    "license": "CC0-derived",
+    "source": "https://polyhaven.com/a/white_plaster_02",
+    "size_m": [
+      1,
+      1
+    ],
+    "authors": {
+      "Rob Tuytel": "original scan",
+      "project": "author recolor"
+    },
+    "derivation": "Neutral contrast-reduced colorized plaster scan from CC0 source, reused normal/roughness; approximates observed cladding color, not baked from 2GIS photo.",
+    "files": {
+      "color": {
+        "sha256": "ef627bba0236a199c5b0b41975edbc8acdc979dd7bf27ae7ce207603c2e31c95",
+        "size": 199602
+      },
+      "normal": {
+        "sha256": "eb572ca3630d5bfde72e2601b1f02412da23ca005cd19384dced8690be4cb783",
+        "size": 652310
+      },
+      "rough": {
+        "sha256": "4ff1fe957cd161b07f721fe6c28a9459c8c2e8ec65627a26c16e483a07c80d85",
+        "size": 295900
+      }
+    }
+  },
+  {
+    "id": "dusti_cladding_taupe",
+    "license": "CC0-derived",
+    "source": "https://polyhaven.com/a/white_plaster_02",
+    "size_m": [
+      1,
+      1
+    ],
+    "authors": {
+      "Rob Tuytel": "original scan",
+      "project": "author recolor"
+    },
+    "derivation": "Neutral contrast-reduced colorized plaster scan from CC0 source, reused normal/roughness; approximates observed cladding color, not baked from 2GIS photo.",
+    "files": {
+      "color": {
+        "sha256": "5c827de059507eb1938c5a9843d5cc506b2ab6e1c19e20852b8f3b0977af16d3",
+        "size": 199601
+      },
+      "normal": {
+        "sha256": "eb572ca3630d5bfde72e2601b1f02412da23ca005cd19384dced8690be4cb783",
+        "size": 652310
+      },
+      "rough": {
+        "sha256": "4ff1fe957cd161b07f721fe6c28a9459c8c2e8ec65627a26c16e483a07c80d85",
+        "size": 295900
+      }
+    }
+  },
+  {
+    "id": "dusti_cladding_beige",
+    "license": "CC0-derived",
+    "source": "https://polyhaven.com/a/white_plaster_02",
+    "size_m": [
+      1,
+      1
+    ],
+    "authors": {
+      "Rob Tuytel": "original scan",
+      "project": "author recolor"
+    },
+    "derivation": "Neutral contrast-reduced colorized plaster scan from CC0 source, reused normal/roughness; approximates observed cladding color, not baked from 2GIS photo.",
+    "files": {
+      "color": {
+        "sha256": "6c9e05edcae82d17159990e012a36d3db7676c41a67d1c6a3c474387a4e2cf95",
+        "size": 199602
+      },
+      "normal": {
+        "sha256": "eb572ca3630d5bfde72e2601b1f02412da23ca005cd19384dced8690be4cb783",
+        "size": 652310
+      },
+      "rough": {
+        "sha256": "4ff1fe957cd161b07f721fe6c28a9459c8c2e8ec65627a26c16e483a07c80d85",
+        "size": 295900
+      }
+    }
+  },
+  {
+    "id": "dusti_plaza_slab",
+    "source": "https://polyhaven.com/a/concrete_pavement_02",
+    "license": "CC0",
+    "authors": {
+      "Charlotte Baglioni": "All"
+    },
+    "size_m": [
+      2.4,
+      2.4
+    ],
+    "files": {
+      "color": {
+        "size": 473503,
+        "sha256": "8cce050a1a37b8d3bb92baccc1652ccd0663f37a4d8649f03669108783012ac2",
+        "derived_from": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_pavement_02/concrete_pavement_02_diff_1k.jpg"
+      },
+      "normal": {
+        "size": 1212387,
+        "sha256": "26c09320b3373da7f55edb8165562f16d36c07161c9c715787a09daf5910450c",
+        "derived_from": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_pavement_02/concrete_pavement_02_nor_gl_1k.jpg"
+      },
+      "rough": {
+        "size": 541803,
+        "sha256": "966ee3d1a6d343e5e72d5536fde7c04ecd32e6e95efc879a102effc527f5b679",
+        "derived_from": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/concrete_pavement_02/concrete_pavement_02_rough_1k.jpg"
+      }
+    },
+    "changes": "Scan-derived diffuse recolor for Dusti photo-reference tone; physical tile size approximate. Normal/roughness unchanged."
+  },
+  {
+    "id": "dusti_sidewalk_pavers",
+    "source": "https://polyhaven.com/a/square_concrete_pavers",
+    "license": "CC0",
+    "authors": {
+      "Amal Kumar": "All"
+    },
+    "size_m": [
+      1.8,
+      1.8
+    ],
+    "files": {
+      "color": {
+        "size": 369582,
+        "sha256": "a9a167cfa567450379136651536f3130d058c763c13096ef9204c49deae8fe84",
+        "derived_from": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/square_concrete_pavers/square_concrete_pavers_diff_1k.jpg"
+      },
+      "normal": {
+        "size": 941484,
+        "sha256": "b1dc1be9f2b16074c1b63f0c54dafd31237ddbc5a79e0d7654636db75b2973ec",
+        "derived_from": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/square_concrete_pavers/square_concrete_pavers_nor_gl_1k.jpg"
+      },
+      "rough": {
+        "size": 639971,
+        "sha256": "a993c1db60d4f3a3d9343537d4aa614182bce4dd045c4798744509c7a6f105a5",
+        "derived_from": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/square_concrete_pavers/square_concrete_pavers_rough_1k.jpg"
+      }
+    },
+    "changes": "Scan-derived diffuse recolor for Dusti photo-reference tone; physical tile size approximate. Normal/roughness unchanged."
+  },
+  {
+    "id": "dusti_basin_granite",
+    "source": "https://polyhaven.com/a/granite_tile",
+    "license": "CC0",
+    "authors": {
+      "Charlotte Baglioni": "All"
+    },
+    "size_m": [
+      2.3,
+      2.3
+    ],
+    "files": {
+      "color": {
+        "size": 326775,
+        "sha256": "b48df16dad4f347acec722c60b2e1f7c5e2a06a658df7e8da9cb738f3a8f2c95",
+        "derived_from": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/granite_tile/granite_tile_diff_1k.jpg"
+      },
+      "normal": {
+        "size": 592362,
+        "sha256": "bb9a122e0a1171c52458fc9ac82f588f4e100f1f7b461cc15028bed1c63fe961",
+        "derived_from": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/granite_tile/granite_tile_nor_gl_1k.jpg"
+      },
+      "rough": {
+        "size": 674755,
+        "sha256": "0bb28aebdb75b850714f936bfb180ffcbb6607342f925ad27f0bfcb5a31ca8de",
+        "derived_from": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/1k/granite_tile/granite_tile_rough_1k.jpg"
+      }
+    },
+    "changes": "Scan-derived diffuse recolor for Dusti photo-reference tone; physical tile size approximate. Normal/roughness unchanged."
+  },
+  {
+    "id": "dusti_fountain_pavers",
+    "source": "https://polyhaven.com/a/white_plaster_02",
+    "license": "CC0",
+    "authors": {
+      "Rob Tuytel": "All"
+    },
+    "size_m": [
+      2.4,
+      2.4
+    ],
+    "files": {
+      "color": {
+        "size": 332711,
+        "sha256": "80d11fa3598a0e56f335fb0a39007b02b9db11730c4d76208f50fad4035a41a6"
+      },
+      "normal": {
+        "size": 268038,
+        "sha256": "2e1831a2b314510004148980ec5df69a6678083a5f410b9869a0436f5477a78f"
+      },
+      "rough": {
+        "size": 154083,
+        "sha256": "14718d43a294804c82bd45c0a3b698fa562e8787424d122a9118ab9362d958cc"
+      }
+    },
+    "changes": "Independently authored approx 20cm muted hex pattern, geometry seam normal and roughness, CC0 white plaster scan diffuse grain; photo 043 used only to visually infer pattern/tones, no reference photo pixels."
+  },
+  {
+    "id": "dusti_asphalt_aggregate",
+    "source": "https://polyhaven.com/a/asphalt_03",
+    "secondarySource": "https://polyhaven.com/a/clean_asphalt",
+    "license": "CC0",
+    "authors": {
+      "Dario Barresi": "processing",
+      "Charlotte Baglioni": "photography"
+    },
+    "size_m": [
+      2.049999713897705,
+      2.049999713897705
+    ],
+    "files": {
+      "color": {
+        "size": 649751,
+        "sha256": "6c0fbadd22af14c17bbf45348bbc16cbd379bd51b59ae1fb8b248c19fef3ebf6"
+      },
+      "normal": {
+        "size": 1155836,
+        "sha256": "8be8b1a6d91b5f81bfb2639b2064f1e7ccdb3f7d25f2ac6aedd964f1b6148844"
+      },
+      "rough": {
+        "size": 469198,
+        "sha256": "283582edfbbbb64a152a88d0295d18a513e4f923772d633f8293c489d1f91d89"
+      }
+    },
+    "changes": "Desaturated asphalt scan aggregate, diffuse microcontrast enhanced and modestly modulated by second scan clean_asphalt; normalized enhanced original normal and high dry roughness card. The observed Rudaki asphalt tone is visual reference only."
+  },
+  {
+    "id": "dusti_road_paint",
+    "source": "https://polyhaven.com/a/asphalt_03",
+    "license": "CC0",
+    "authors": {
+      "Dario Barresi": "processing",
+      "Charlotte Baglioni": "photography"
+    },
+    "size_m": [
+      2.049999713897705,
+      2.049999713897705
+    ],
+    "files": {
+      "color": {
+        "size": 571566,
+        "sha256": "bff434b9d934834eeaa44fd5e1f1231e34606b33259e9f39c1e6cbcfc3c69e26"
+      }
+    },
+    "changes": "Authored paint wear derived from real CC0 asphalt grain diffuse. No road paint positions claimed beyond OSM crossing geometry."
+  }
+]

@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "atlas": "ground_contact_ao.rg8",
+  "format": "RG8 unsigned byte; row0 z=-250; x east z south; clamp; linear color; mipmaps",
+  "width": 1024,
+  "height": 1024,
+  "bytes": 2097152,
+  "sha256": "ac677866c65c79e6dcafb49ce749e0aacc81136961e2be17f5580e42589b6f93",
+  "originXZ": [
+    -250,
+    -250
+  ],
+  "extentM": 500,
+  "pixelMeters": 0.48828125,
+  "sources": {
+    "localGeoSHA": "286fc078668be4a1fe12794b1d5a72d1b46f3bc5b834393cb1ffaeb5c516a047",
+    "roadSurfacesSHA": "13557a7b74e5a9a5b36f1f4bc50c895c78cc0575abbea009af2621b91277cd69",
+    "actualTreeCenterSHA": "06316cad7b3b381e70e85c9c895482d7c555fde7d915e8c21c15eab6cb81b535"
+  },
+  "buildingPolygons": 24,
+  "actualTreeCenters": 396,
+  "curbPolylines": 64,
+  "redMinMax": [
+    181,
+    255
+  ],
+  "greenMinMax": [
+    0,
+    216
+  ],
+  "affectedTexelsAO": 233883,
+  "affectedTexelsWear": 17863,
+  "confidence": "derived static contact lighting and approximate edge sediment from mapped footprints and existing rendered tree centers; no surveyed shadow, material deterioration or object locations claimed",
+  "method": "2x supersample mask distance transforms, compact smooth falloff, max blending, 3.5m core boundary fade, LANCZOS downsample, RG8; all geometry unchanged"
+}

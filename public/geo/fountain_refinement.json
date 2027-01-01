@@ -1,0 +1,1094 @@
+{
+  "schema": "Dusti Stage5 optional cascade fountain internal reconstruction",
+  "source": "Actual OSM mapped outer water polygons ways 33180824 / 33180840 / 33180846 (west context appended from same mapped way). Capella Space 2024-12-08 SAR georeferenced optical-independent radar: 3/1/3 bright diamond-like clusters and paired bright longitudinal rows; geographic x positions visually read to ~1-2m, z centerline taken from actual OSM. Advantour Dusti Square historical image allee.jpg looks west along cascade, likely first eastern basin; historical photo demonstrates angular granite compartments, split channels, multi-step coping, sloped/stepped stone panels and tightly clustered tall jets. NewsAsia November 2026 fountain1 confirms active tall clusters and same axis, but not exact geometry. Exact internal building dimensions and hydraulic layout not established. No raw images in this file.",
+  "license": "OSM contributors ODbL 1.0; Capella Space CC BY 4.0 radar source (visual observation only); reference photos used for factual visual analysis, no pixels embedded.",
+  "localCoordinates": "x east,z south,y up; meters; original origin 38.57393,68.78536; 500x500m playable bounds unchanged",
+  "confidence": "High for exact OSM source rings and visible 3/1/3 topology; medium for approximate cluster x positions and angular stone coping appearance; low for wall/ramp/construction dimensions, exact nozzle pattern and operation mode. Candidate internal geometry is not verified survey.",
+  "keepExistingOuterRings": true,
+  "noConnectingWaterBetweenSeparateOSMWays": true,
+  "basins": [
+    {
+      "id": 33180824,
+      "outerRing": [
+        [
+          -142.096,
+          8.914
+        ],
+        [
+          -65.053,
+          8.725
+        ],
+        [
+          -65.096,
+          -8.403
+        ],
+        [
+          -142.14,
+          -8.215
+        ],
+        [
+          -142.096,
+          8.914
+        ]
+      ],
+      "playableCoreClipBounds": [
+        -250,
+        -250,
+        250,
+        250
+      ],
+      "outerAreaM2": 1319.648,
+      "centerlineBearingDeg": 89.8598,
+      "crossSectionEstimate": {
+        "copingWidthM": 0.6,
+        "outerStepRiseM": 0.16,
+        "waterBelowCopingM": 0.28,
+        "wallRiseM": 0.3,
+        "outerStepCountEstimate": 2,
+        "waterY": -5.53,
+        "deckY": -5.67,
+        "rimY": -5.25,
+        "keepExistingFlatWaterLevel": true
+      },
+      "clusters": [
+        {
+          "observedSarXApproxM": -132,
+          "centerXZ": [
+            -132.0,
+            0.325
+          ],
+          "diamondRingXZ": [
+            [
+              -136.1,
+              0.335
+            ],
+            [
+              -132.01,
+              -3.775
+            ],
+            [
+              -127.9,
+              0.315
+            ],
+            [
+              -131.99,
+              4.425
+            ]
+          ],
+          "diamondHalfDiagonalsEstimateM": [
+            4.1,
+            4.1
+          ],
+          "nozzleCenterXZ": [
+            -132.0,
+            0.325
+          ],
+          "nozzleGridSpacingEstimateM": [
+            0.75,
+            1.05
+          ],
+          "tallJetHeightRangeM": [
+            4.8,
+            7.5
+          ],
+          "outerJetHeightRangeM": [
+            1.15,
+            2.6
+          ],
+          "confidence": "medium for bright cluster topology and approximate longitudinal position; low for actual wall contour, nozzle count, and elevations"
+        },
+        {
+          "observedSarXApproxM": -102,
+          "centerXZ": [
+            -102.0,
+            0.251
+          ],
+          "diamondRingXZ": [
+            [
+              -106.1,
+              0.261
+            ],
+            [
+              -102.01,
+              -3.849
+            ],
+            [
+              -97.9,
+              0.241
+            ],
+            [
+              -101.99,
+              4.351
+            ]
+          ],
+          "diamondHalfDiagonalsEstimateM": [
+            4.1,
+            4.1
+          ],
+          "nozzleCenterXZ": [
+            -102.0,
+            0.251
+          ],
+          "nozzleGridSpacingEstimateM": [
+            0.75,
+            1.05
+          ],
+          "tallJetHeightRangeM": [
+            4.8,
+            7.5
+          ],
+          "outerJetHeightRangeM": [
+            1.15,
+            2.6
+          ],
+          "confidence": "medium for bright cluster topology and approximate longitudinal position; low for actual wall contour, nozzle count, and elevations"
+        },
+        {
+          "observedSarXApproxM": -72,
+          "centerXZ": [
+            -72.0,
+            0.178
+          ],
+          "diamondRingXZ": [
+            [
+              -76.1,
+              0.188
+            ],
+            [
+              -72.01,
+              -3.922
+            ],
+            [
+              -67.9,
+              0.168
+            ],
+            [
+              -71.99,
+              4.278
+            ]
+          ],
+          "diamondHalfDiagonalsEstimateM": [
+            4.1,
+            4.1
+          ],
+          "nozzleCenterXZ": [
+            -72.0,
+            0.178
+          ],
+          "nozzleGridSpacingEstimateM": [
+            0.75,
+            1.05
+          ],
+          "tallJetHeightRangeM": [
+            4.8,
+            7.5
+          ],
+          "outerJetHeightRangeM": [
+            1.15,
+            2.6
+          ],
+          "confidence": "medium for bright cluster topology and approximate longitudinal position; low for actual wall contour, nozzle count, and elevations"
+        }
+      ],
+      "angularWalls": [
+        {
+          "kind": "diamond-compartment-coping",
+          "pointsXZ": [
+            [
+              -136.1,
+              0.335
+            ],
+            [
+              -132.01,
+              -3.775
+            ],
+            [
+              -127.9,
+              0.315
+            ],
+            [
+              -131.99,
+              4.425
+            ],
+            [
+              -136.1,
+              0.335
+            ]
+          ],
+          "widthM": 0.42,
+          "riseAboveWaterM": 0.3,
+          "confidence": "photo-informed; not measured"
+        },
+        {
+          "kind": "diamond-compartment-coping",
+          "pointsXZ": [
+            [
+              -106.1,
+              0.261
+            ],
+            [
+              -102.01,
+              -3.849
+            ],
+            [
+              -97.9,
+              0.241
+            ],
+            [
+              -101.99,
+              4.351
+            ],
+            [
+              -106.1,
+              0.261
+            ]
+          ],
+          "widthM": 0.42,
+          "riseAboveWaterM": 0.3,
+          "confidence": "photo-informed; not measured"
+        },
+        {
+          "kind": "diamond-compartment-coping",
+          "pointsXZ": [
+            [
+              -76.1,
+              0.188
+            ],
+            [
+              -72.01,
+              -3.922
+            ],
+            [
+              -67.9,
+              0.168
+            ],
+            [
+              -71.99,
+              4.278
+            ],
+            [
+              -76.1,
+              0.188
+            ]
+          ],
+          "widthM": 0.42,
+          "riseAboveWaterM": 0.3,
+          "confidence": "photo-informed; not measured"
+        },
+        {
+          "kind": "longitudinal-angular-flank",
+          "pointsXZ": [
+            [
+              -129.208,
+              -2.832
+            ],
+            [
+              -126.013,
+              -4.99
+            ],
+            [
+              -108.013,
+              -5.034
+            ],
+            [
+              -104.808,
+              -2.892
+            ]
+          ],
+          "widthM": 0.4,
+          "riseAboveWaterM": 0.26,
+          "confidence": "linear rows visible in SAR; diagonals and .40m width reconstructed"
+        },
+        {
+          "kind": "longitudinal-angular-flank",
+          "pointsXZ": [
+            [
+              -129.192,
+              3.468
+            ],
+            [
+              -125.987,
+              5.61
+            ],
+            [
+              -107.987,
+              5.566
+            ],
+            [
+              -104.792,
+              3.408
+            ]
+          ],
+          "widthM": 0.4,
+          "riseAboveWaterM": 0.26,
+          "confidence": "linear rows visible in SAR; diagonals and .40m width reconstructed"
+        },
+        {
+          "kind": "longitudinal-angular-flank",
+          "pointsXZ": [
+            [
+              -99.208,
+              -2.905
+            ],
+            [
+              -96.013,
+              -5.063
+            ],
+            [
+              -78.013,
+              -5.107
+            ],
+            [
+              -74.808,
+              -2.965
+            ]
+          ],
+          "widthM": 0.4,
+          "riseAboveWaterM": 0.26,
+          "confidence": "linear rows visible in SAR; diagonals and .40m width reconstructed"
+        },
+        {
+          "kind": "longitudinal-angular-flank",
+          "pointsXZ": [
+            [
+              -99.192,
+              3.394
+            ],
+            [
+              -95.987,
+              5.537
+            ],
+            [
+              -77.987,
+              5.493
+            ],
+            [
+              -74.792,
+              3.335
+            ]
+          ],
+          "widthM": 0.4,
+          "riseAboveWaterM": 0.26,
+          "confidence": "linear rows visible in SAR; diagonals and .40m width reconstructed"
+        }
+      ],
+      "channelRamps": [
+        {
+          "cornersXZ": [
+            [
+              -119.408,
+              -3.156
+            ],
+            [
+              -114.608,
+              -3.168
+            ],
+            [
+              -114.615,
+              -5.968
+            ],
+            [
+              -119.415,
+              -5.956
+            ]
+          ],
+          "lengthM": 4.8,
+          "widthM": 2.8,
+          "riseM": 0.48,
+          "stepsEstimate": 5,
+          "direction": "transverse-inward toward central water (illustrative; hydraulic slope unknown)",
+          "optionalAppearanceOnly": true,
+          "confidence": "medium historical view shows stepped/sloping stone panels; low for this exact placement, repeat count or height"
+        },
+        {
+          "cornersXZ": [
+            [
+              -119.392,
+              3.744
+            ],
+            [
+              -114.592,
+              3.732
+            ],
+            [
+              -114.585,
+              6.532
+            ],
+            [
+              -119.385,
+              6.544
+            ]
+          ],
+          "lengthM": 4.8,
+          "widthM": 2.8,
+          "riseM": 0.48,
+          "stepsEstimate": 5,
+          "direction": "transverse-inward toward central water (illustrative; hydraulic slope unknown)",
+          "optionalAppearanceOnly": true,
+          "confidence": "medium historical view shows stepped/sloping stone panels; low for this exact placement, repeat count or height"
+        },
+        {
+          "cornersXZ": [
+            [
+              -89.408,
+              -3.229
+            ],
+            [
+              -84.608,
+              -3.241
+            ],
+            [
+              -84.615,
+              -6.041
+            ],
+            [
+              -89.415,
+              -6.029
+            ]
+          ],
+          "lengthM": 4.8,
+          "widthM": 2.8,
+          "riseM": 0.48,
+          "stepsEstimate": 5,
+          "direction": "transverse-inward toward central water (illustrative; hydraulic slope unknown)",
+          "optionalAppearanceOnly": true,
+          "confidence": "medium historical view shows stepped/sloping stone panels; low for this exact placement, repeat count or height"
+        },
+        {
+          "cornersXZ": [
+            [
+              -89.392,
+              3.671
+            ],
+            [
+              -84.592,
+              3.659
+            ],
+            [
+              -84.585,
+              6.459
+            ],
+            [
+              -89.385,
+              6.47
+            ]
+          ],
+          "lengthM": 4.8,
+          "widthM": 2.8,
+          "riseM": 0.48,
+          "stepsEstimate": 5,
+          "direction": "transverse-inward toward central water (illustrative; hydraulic slope unknown)",
+          "optionalAppearanceOnly": true,
+          "confidence": "medium historical view shows stepped/sloping stone panels; low for this exact placement, repeat count or height"
+        }
+      ]
+    },
+    {
+      "id": 33180840,
+      "outerRing": [
+        [
+          -157.721,
+          8.969
+        ],
+        [
+          -195.123,
+          9.114
+        ],
+        [
+          -195.184,
+          -8.015
+        ],
+        [
+          -157.782,
+          -8.159
+        ],
+        [
+          -157.721,
+          8.969
+        ]
+      ],
+      "playableCoreClipBounds": [
+        -250,
+        -250,
+        250,
+        250
+      ],
+      "outerAreaM2": 640.649,
+      "centerlineBearingDeg": 89.7786,
+      "crossSectionEstimate": {
+        "copingWidthM": 0.6,
+        "outerStepRiseM": 0.16,
+        "waterBelowCopingM": 0.28,
+        "wallRiseM": 0.3,
+        "outerStepCountEstimate": 2,
+        "waterY": -5.15,
+        "deckY": -5.29,
+        "rimY": -4.87,
+        "keepExistingFlatWaterLevel": true
+      },
+      "clusters": [
+        {
+          "observedSarXApproxM": -174,
+          "centerXZ": [
+            -174.0,
+            0.468
+          ],
+          "diamondRingXZ": [
+            [
+              -178.1,
+              0.484
+            ],
+            [
+              -174.016,
+              -3.632
+            ],
+            [
+              -169.9,
+              0.452
+            ],
+            [
+              -173.984,
+              4.568
+            ]
+          ],
+          "diamondHalfDiagonalsEstimateM": [
+            4.1,
+            4.1
+          ],
+          "nozzleCenterXZ": [
+            -174.0,
+            0.468
+          ],
+          "nozzleGridSpacingEstimateM": [
+            0.75,
+            1.05
+          ],
+          "tallJetHeightRangeM": [
+            4.8,
+            7.5
+          ],
+          "outerJetHeightRangeM": [
+            1.15,
+            2.6
+          ],
+          "confidence": "medium for bright cluster topology and approximate longitudinal position; low for actual wall contour, nozzle count, and elevations"
+        }
+      ],
+      "angularWalls": [
+        {
+          "kind": "diamond-compartment-coping",
+          "pointsXZ": [
+            [
+              -178.1,
+              0.484
+            ],
+            [
+              -174.016,
+              -3.632
+            ],
+            [
+              -169.9,
+              0.452
+            ],
+            [
+              -173.984,
+              4.568
+            ],
+            [
+              -178.1,
+              0.484
+            ]
+          ],
+          "widthM": 0.42,
+          "riseAboveWaterM": 0.3,
+          "confidence": "photo-informed; not measured"
+        }
+      ],
+      "channelRamps": []
+    },
+    {
+      "id": 33180846,
+      "outerRing": [
+        [
+          -212.229,
+          9.136
+        ],
+        [
+          -212.299,
+          -7.993
+        ],
+        [
+          -250.0,
+          -7.858
+        ],
+        [
+          -287.086,
+          -7.726
+        ],
+        [
+          -287.025,
+          9.402
+        ],
+        [
+          -250.0,
+          9.27
+        ],
+        [
+          -212.229,
+          9.136
+        ]
+      ],
+      "playableCoreClipBounds": [
+        -250,
+        -250,
+        250,
+        250
+      ],
+      "outerAreaM2": 1281.056,
+      "centerlineBearingDeg": 89.7958,
+      "crossSectionEstimate": {
+        "copingWidthM": 0.6,
+        "outerStepRiseM": 0.16,
+        "waterBelowCopingM": 0.28,
+        "wallRiseM": 0.3,
+        "outerStepCountEstimate": 2,
+        "waterY": -6.45,
+        "deckY": -6.59,
+        "rimY": -6.17,
+        "keepExistingFlatWaterLevel": true
+      },
+      "clusters": [
+        {
+          "observedSarXApproxM": -278,
+          "centerXZ": [
+            -278.0,
+            0.806
+          ],
+          "diamondRingXZ": [
+            [
+              -282.1,
+              0.82
+            ],
+            [
+              -278.015,
+              -3.294
+            ],
+            [
+              -273.9,
+              0.791
+            ],
+            [
+              -277.985,
+              4.906
+            ]
+          ],
+          "diamondHalfDiagonalsEstimateM": [
+            4.1,
+            4.1
+          ],
+          "nozzleCenterXZ": [
+            -278.0,
+            0.806
+          ],
+          "nozzleGridSpacingEstimateM": [
+            0.75,
+            1.05
+          ],
+          "tallJetHeightRangeM": [
+            4.8,
+            7.5
+          ],
+          "outerJetHeightRangeM": [
+            1.15,
+            2.6
+          ],
+          "confidence": "medium for bright cluster topology and approximate longitudinal position; low for actual wall contour, nozzle count, and elevations"
+        },
+        {
+          "observedSarXApproxM": -247,
+          "centerXZ": [
+            -247.0,
+            0.695
+          ],
+          "diamondRingXZ": [
+            [
+              -251.1,
+              0.71
+            ],
+            [
+              -247.015,
+              -3.405
+            ],
+            [
+              -242.9,
+              0.681
+            ],
+            [
+              -246.985,
+              4.795
+            ]
+          ],
+          "diamondHalfDiagonalsEstimateM": [
+            4.1,
+            4.1
+          ],
+          "nozzleCenterXZ": [
+            -247.0,
+            0.695
+          ],
+          "nozzleGridSpacingEstimateM": [
+            0.75,
+            1.05
+          ],
+          "tallJetHeightRangeM": [
+            4.8,
+            7.5
+          ],
+          "outerJetHeightRangeM": [
+            1.15,
+            2.6
+          ],
+          "confidence": "medium for bright cluster topology and approximate longitudinal position; low for actual wall contour, nozzle count, and elevations"
+        },
+        {
+          "observedSarXApproxM": -216,
+          "centerXZ": [
+            -218.0,
+            0.592
+          ],
+          "diamondRingXZ": [
+            [
+              -222.1,
+              0.607
+            ],
+            [
+              -218.015,
+              -3.508
+            ],
+            [
+              -213.9,
+              0.577
+            ],
+            [
+              -217.985,
+              4.692
+            ]
+          ],
+          "diamondHalfDiagonalsEstimateM": [
+            4.1,
+            4.1
+          ],
+          "nozzleCenterXZ": [
+            -218.0,
+            0.592
+          ],
+          "nozzleGridSpacingEstimateM": [
+            0.75,
+            1.05
+          ],
+          "tallJetHeightRangeM": [
+            4.8,
+            7.5
+          ],
+          "outerJetHeightRangeM": [
+            1.15,
+            2.6
+          ],
+          "confidence": "medium for bright cluster topology and approximate longitudinal position; low for actual wall contour, nozzle count, and elevations"
+        }
+      ],
+      "angularWalls": [
+        {
+          "kind": "diamond-compartment-coping",
+          "pointsXZ": [
+            [
+              -282.1,
+              0.82
+            ],
+            [
+              -278.015,
+              -3.294
+            ],
+            [
+              -273.9,
+              0.791
+            ],
+            [
+              -277.985,
+              4.906
+            ],
+            [
+              -282.1,
+              0.82
+            ]
+          ],
+          "widthM": 0.42,
+          "riseAboveWaterM": 0.3,
+          "confidence": "photo-informed; not measured"
+        },
+        {
+          "kind": "diamond-compartment-coping",
+          "pointsXZ": [
+            [
+              -251.1,
+              0.71
+            ],
+            [
+              -247.015,
+              -3.405
+            ],
+            [
+              -242.9,
+              0.681
+            ],
+            [
+              -246.985,
+              4.795
+            ],
+            [
+              -251.1,
+              0.71
+            ]
+          ],
+          "widthM": 0.42,
+          "riseAboveWaterM": 0.3,
+          "confidence": "photo-informed; not measured"
+        },
+        {
+          "kind": "diamond-compartment-coping",
+          "pointsXZ": [
+            [
+              -222.1,
+              0.607
+            ],
+            [
+              -218.015,
+              -3.508
+            ],
+            [
+              -213.9,
+              0.577
+            ],
+            [
+              -217.985,
+              4.692
+            ],
+            [
+              -222.1,
+              0.607
+            ]
+          ],
+          "widthM": 0.42,
+          "riseAboveWaterM": 0.3,
+          "confidence": "photo-informed; not measured"
+        },
+        {
+          "kind": "longitudinal-angular-flank",
+          "pointsXZ": [
+            [
+              -275.211,
+              -2.354
+            ],
+            [
+              -272.019,
+              -4.516
+            ],
+            [
+              -253.019,
+              -4.583
+            ],
+            [
+              -249.811,
+              -2.445
+            ]
+          ],
+          "widthM": 0.4,
+          "riseAboveWaterM": 0.26,
+          "confidence": "linear rows visible in SAR; diagonals and .40m width reconstructed"
+        },
+        {
+          "kind": "longitudinal-angular-flank",
+          "pointsXZ": [
+            [
+              -275.189,
+              3.946
+            ],
+            [
+              -271.981,
+              6.084
+            ],
+            [
+              -252.981,
+              6.017
+            ],
+            [
+              -249.789,
+              3.855
+            ]
+          ],
+          "widthM": 0.4,
+          "riseAboveWaterM": 0.26,
+          "confidence": "linear rows visible in SAR; diagonals and .40m width reconstructed"
+        },
+        {
+          "kind": "longitudinal-angular-flank",
+          "pointsXZ": [
+            [
+              -244.211,
+              -2.465
+            ],
+            [
+              -241.019,
+              -4.626
+            ],
+            [
+              -224.019,
+              -4.687
+            ],
+            [
+              -220.811,
+              -2.548
+            ]
+          ],
+          "widthM": 0.4,
+          "riseAboveWaterM": 0.26,
+          "confidence": "linear rows visible in SAR; diagonals and .40m width reconstructed"
+        },
+        {
+          "kind": "longitudinal-angular-flank",
+          "pointsXZ": [
+            [
+              -244.189,
+              3.835
+            ],
+            [
+              -240.981,
+              5.974
+            ],
+            [
+              -223.981,
+              5.913
+            ],
+            [
+              -220.789,
+              3.752
+            ]
+          ],
+          "widthM": 0.4,
+          "riseAboveWaterM": 0.26,
+          "confidence": "linear rows visible in SAR; diagonals and .40m width reconstructed"
+        }
+      ],
+      "channelRamps": [
+        {
+          "cornersXZ": [
+            [
+              -264.912,
+              -2.691
+            ],
+            [
+              -260.112,
+              -2.708
+            ],
+            [
+              -260.122,
+              -5.508
+            ],
+            [
+              -264.922,
+              -5.491
+            ]
+          ],
+          "lengthM": 4.8,
+          "widthM": 2.8,
+          "riseM": 0.48,
+          "stepsEstimate": 5,
+          "direction": "transverse-inward toward central water (illustrative; hydraulic slope unknown)",
+          "optionalAppearanceOnly": true,
+          "confidence": "medium historical view shows stepped/sloping stone panels; low for this exact placement, repeat count or height"
+        },
+        {
+          "cornersXZ": [
+            [
+              -264.888,
+              4.209
+            ],
+            [
+              -260.088,
+              4.192
+            ],
+            [
+              -260.078,
+              6.992
+            ],
+            [
+              -264.878,
+              7.009
+            ]
+          ],
+          "lengthM": 4.8,
+          "widthM": 2.8,
+          "riseM": 0.48,
+          "stepsEstimate": 5,
+          "direction": "transverse-inward toward central water (illustrative; hydraulic slope unknown)",
+          "optionalAppearanceOnly": true,
+          "confidence": "medium historical view shows stepped/sloping stone panels; low for this exact placement, repeat count or height"
+        },
+        {
+          "cornersXZ": [
+            [
+              -234.912,
+              -2.798
+            ],
+            [
+              -230.112,
+              -2.815
+            ],
+            [
+              -230.122,
+              -5.615
+            ],
+            [
+              -234.922,
+              -5.598
+            ]
+          ],
+          "lengthM": 4.8,
+          "widthM": 2.8,
+          "riseM": 0.48,
+          "stepsEstimate": 5,
+          "direction": "transverse-inward toward central water (illustrative; hydraulic slope unknown)",
+          "optionalAppearanceOnly": true,
+          "confidence": "medium historical view shows stepped/sloping stone panels; low for this exact placement, repeat count or height"
+        },
+        {
+          "cornersXZ": [
+            [
+              -234.888,
+              4.102
+            ],
+            [
+              -230.088,
+              4.085
+            ],
+            [
+              -230.078,
+              6.885
+            ],
+            [
+              -234.878,
+              6.902
+            ]
+          ],
+          "lengthM": 4.8,
+          "widthM": 2.8,
+          "riseM": 0.48,
+          "stepsEstimate": 5,
+          "direction": "transverse-inward toward central water (illustrative; hydraulic slope unknown)",
+          "optionalAppearanceOnly": true,
+          "confidence": "medium historical view shows stepped/sloping stone panels; low for this exact placement, repeat count or height"
+        }
+      ]
+    }
+  ]
+}
