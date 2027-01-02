@@ -1,3 +1,4 @@
 /** every recognisable place of the city */
 import * as A from './lm_a.mjs';import * as B from './lm_b.mjs';import * as C from './lm_c.mjs';import * as D from './lm_d.mjs';import * as E from './lm_e.mjs';
 const skip=new Set(['W','flag','lamp','figure','model']);export const LANDMARKS={};for(const m of[A,B,C,D,E])for(const[n,f]of Object.entries(m))if(typeof f==='function'&&!skip.has(n))LANDMARKS[n]={build:f};
+if(process.env.HOUSES){const{house}=await import('./houses.mjs');const H={h_sov:{t:'soviet',w:46,d:14,fl:4,shop:1,seed:5},h_pan:{t:'panel',w:52,d:13,fl:9,seed:7},h_tow:{t:'tower',w:27,d:22,fl:15,seed:9},h_off:{t:'office',w:34,d:20,fl:8,seed:3},h_sch:{t:'school',w:52,d:14,fl:3,seed:4},h_shp:{t:'shops',w:30,d:12,fl:2,seed:6},h_mah:{t:'mahalla',w:19,d:23,fl:1,seed:8}};for(const n in H)LANDMARKS[n]={build:k=>house(k,H[n])};}

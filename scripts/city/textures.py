@@ -185,4 +185,24 @@ a=np.asarray(im,np.float32)/255;save('sign',[1,1],a*.92,np.dstack([np.full((M,M)
 # ---------- water-worn river stone wall
 k=14;pts=rng.random((k*k,2));pts=(np.stack(np.meshgrid(np.arange(k),np.arange(k)),-1).reshape(-1,2)+.15+.7*pts)/k;from scipy.spatial import cKDTree
 T=np.concatenate([pts+np.array([i,j]) for i in(-1,0,1) for j in(-1,0,1)]);ds,ix=cKDTree(T).query(np.stack([x.ravel(),y.ravel()],1),k=2);e=((ds[:,1]-ds[:,0])*N).reshape(N,N);tone=rng.random(k*k)[ix[:,0]%(k*k)].reshape(N,N);mm=np.clip((e-3)/12,0,1);c=(.45+.35*tone)*(.35+.65*mm)*(.85+.3*noise(N,40,4,71));save('rubble',2.6,np.dstack([c*1.02,c,c*.95]),h2n(np.sqrt(mm)*16,.45),.9,.42)
+# ---------- far facades 4 bays x 4 storeys (one quad per wall beyond ~300 m); windows come from the atlas above
+WA=np.asarray(Image.open(OUT+'/a_%02d.png'%ORDER.index('window')).convert('RGB'),np.float32)/255
+def far(name,size,mean,ww,wh,wy,deco):
+    a=np.full((N,N,3),mean,np.float32);a*=(1+.05*(noise(N,6,3,91)-.5))[...,None];r=np.full((N,N),.8,np.float32);c=N//4;q=np.random.default_rng(len(name)*7+int(ww*100))
+    for j in range(4):
+        for i in range(4):
+            x0,y0=int((i+.5-ww/2)*c),int((j+1-wy-wh)*c);w,h=int(ww*c),int(wh*c);deco(a,r,i,j,c,x0,y0,w,h,0)
+            u,v=q.integers(4),q.integers(3);p=Image.fromarray((WA[v*c+4:(v+1)*c-4,u*c+4:(u+1)*c-4]*255).astype(np.uint8)).resize((w,h),Image.BOX);a[y0:y0+h,x0:x0+w]=np.asarray(p,np.float32)/255;a[y0:y0+max(3,h//9),x0:x0+w]*=.45;r[y0:y0+h,x0:x0+w]=.14;deco(a,r,i,j,c,x0,y0,w,h,1)
+    save(name,size,a,np.dstack([np.full((M,M),.5)]*2+[np.ones((M,M))]),down(np.dstack([r]*3))[...,0],None);META[name]['mean']=[.272]*3
+def d1(a,r,i,j,c,x,y,w,h,k):
+    if k:a[y+h:y+h+7,x-8:x+w+8]=.78;a[y+h+7:y+h+13,x-8:x+w+8]=.40;a[y-12:y-3,x-8:x+w+8]=.76
+    elif i==0:a[j*c:j*c+6]=.48
+def d2(a,r,i,j,c,x,y,w,h,k):
+    if k and i%2==0:Y=y+int(h*.52);a[Y:Y+int(c*.34),x-20:x+w+20]=[.70,.66,.60] if (i+j)%3 else [.52,.60,.62];a[Y+int(c*.34):Y+int(c*.34)+14,x-20:x+w+20]=.26;a[y:Y,x-20:x-8]=.5
+    elif not k and i==0:a[j*c:j*c+4]=.45
+def d3(a,r,i,j,c,x,y,w,h,k):
+    if k and i==0:
+        for z in range(4):a[j*c:(j+1)*c,z*c:z*c+22]=.72;a[j*c:(j+1)*c,z*c+22:z*c+30]=.44
+        a[j*c:j*c+12]=.74;a[j*c+12:j*c+20]=.42
+far('far1',[13.2,12.6],.62,.44,.55,.27,d1);far('far2',[13.2,12.0],.60,.60,.56,.24,d2);far('far3',[12.0,12.8],.62,.50,.60,.22,d3)
 json.dump({'size':[N,M],'layers':META},open(OUT+'/layers.json','w'),indent=0);print(len(ORDER),' '.join(f'{i}:{n}' for i,n in enumerate(ORDER)))

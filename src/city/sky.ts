@@ -7,7 +7,7 @@ export const SUN_DIR=new T.Vector3(.46,.63,.60).normalize();
 export async function loadSky(base:string,renderer:T.WebGLRenderer,scene:T.Scene,extra?:T.Object3D[]){
  const tex=await new HDRLoader().loadAsync(base+'textures/sky/pure_sky_1k.hdr') as T.DataTexture;tex.mapping=T.EquirectangularReflectionMapping;tex.wrapS=T.RepeatWrapping;tex.minFilter=T.LinearMipmapLinearFilter;tex.generateMipmaps=true;tex.needsUpdate=true;
  LIGHT.uSun.value.copy(SUN_DIR);LIGHT.uSunCol.value.setRGB(3.05,2.80,2.38);measureSky(tex,1.0);
- const mat=new T.ShaderMaterial({name:'sky',side:T.BackSide,depthWrite:false,depthTest:true,fog:false,uniforms:{map:{value:tex},uSun:LIGHT.uSun,uHaze:{value:new T.Color(.60,.70,.80)},uRot:{value:0}},
+ const mat=new T.ShaderMaterial({name:'sky',side:T.BackSide,depthWrite:false,depthTest:true,fog:false,uniforms:{map:{value:tex},uSun:LIGHT.uSun,uHaze:LIGHT.uHaze,uRot:{value:0}},
   vertexShader:`varying vec3 vD;void main(){vD=position;vec4 p=projectionMatrix*mat4(mat3(modelViewMatrix))*vec4(position,1.);gl_Position=p.xyww;}`,
   fragmentShader:`uniform sampler2D map;uniform vec3 uSun,uHaze;uniform float uRot;varying vec3 vD;void main(){vec3 d=normalize(vD);float y=max(d.y,.012);vec2 uv=vec2(atan(d.z,d.x)*.15915494+.5+uRot,asin(clamp(y,-1.,1.))*.31830989+.5);vec3 c=textureLod(map,uv,0.).rgb;c=min(c,vec3(6.));
   float s=max(0.,dot(d,uSun));vec3 haze=uHaze+vec3(1.,.82,.55)*(.28*pow(s,6.));c=mix(haze,c,smoothstep(-.02,.26,d.y));c+=vec3(1.,.93,.8)*(pow(s,900.)*18.+pow(s,60.)*.5);gl_FragColor=vec4(c,1.);

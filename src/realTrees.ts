@@ -101,10 +101,10 @@ export class RealTrees{
   const mat=impostorMaterial({color:this.assets.textures.get('impostor_color')!,normal:this.assets.textures.get('impostor_normal')!,columns,rows:order.length*2,alphaTest,light:this.light,translucency:.5,shade:1,coverage:this.rich||this.smooth});
   this.impostor=new T.InstancedMesh(g,mat,n);this.impostor.instanceMatrix.setUsage(T.DynamicDrawUsage);this.impostor.name='real-tree-impostors';this.impostor.count=0;this.impostor.visible=false;this.impostor.frustumCulled=false;this.impostor.castShadow=this.impostor.receiveShadow=false;this.impostor.raycast=()=>{};this.group.add(this.impostor);}
  /** Packs only the trees that are really in view. frustum=null keeps everything (secondary cameras). */
- update(camera:T.Camera,frustum:T.Frustum|null,hidden:(s:T.Sphere)=>boolean,showContext:boolean,time:number){
+ update(camera:T.Camera,frustum:T.Frustum|null,hidden:(s:T.Sphere)=>boolean,showContext:boolean,time:number,off?:(i:number)=>boolean){
   this.uTime.value=time;const [l0,l1]=this.range,b0=l0*.16,b1=l1*.12,p=camera.position,S=FADE_STEPS,step=S*Math.min(.12,Math.max(0,time-this.clock))/FADE_S;let changed=false,inView=0;if(frustum){this.clock=time;this.fading=false;}
   for(let i=0;i<this.trees.length;i++){const t=this.trees[i];let code=0,seen=false;
-   if((!t.context||showContext)&&(!frustum||frustum.intersectsSphere(t.sphere)&&!hidden(t.sphere))){inView++;
+   if(!(off&&off(i))&&(!t.context||showContext)&&(!frustum||frustum.intersectsSphere(t.sphere)&&!hidden(t.sphere))){inView++;
     const dy=Math.max(0,Math.abs(p.y-(t.y+t.h*.5))-t.h*.5),d=Math.hypot(p.x-t.x,p.z-t.z,dy)*(12/Math.max(6,t.h));this.dist[i]=d;
     // code 1: full, 2..S: full->reduced, 101: reduced, 102..100+S: reduced->impostor, 201: impostor
     if(!frustum)code=201;else{seen=true;const was=this.pos[i],lod=was<0?-1:was<S*.5?0:was<S*1.5?1:2,a=l0-b0*(lod===0?.3:.7),b=l1-b1*(lod===2?.7:.3),goal=d<a?0:d<b?S:2*S;
@@ -127,5 +127,7 @@ export class RealTrees{
   Object.assign(this.metrics,{full,reduced,impostors:far.length});}
  /** HIGH/ULTRA: trees inside the current sun frustum only. */
  updateCasters(x:number,z:number,extent:number,showContext:boolean){for(const c of this.shadowCasters){let n=0;const r=extent*1.45+18;for(const i of c.ids){const t=this.trees[i];if(t.context&&!showContext||Math.hypot(t.x-x,t.z-z)>r)continue;c.leaf.setMatrixAt(n++,t.matrix);}c.count=n;c.leaf.instanceMatrix.needsUpdate=true;}}
+ /** the trees round a point, for a separate sun map */
+ near(x:number,z:number,r:number,cb:(species:string,m:T.Matrix4)=>void){for(const t of this.trees)if(Math.abs(t.x-x)<r&&Math.abs(t.z-z)<r)cb(t.species,t.matrix);}
  get speciesCount(){const o:Record<string,number>={};for(const t of this.trees)if(!t.context)o[t.species]=(o[t.species]||0)+1;return o;}
 }

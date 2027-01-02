@@ -1,0 +1,5 @@
+// footprints.mjs OUT : ground outline (convex hull below 3.5 m) of every landmark in its own frame, for plan.py
+import fs from 'node:fs';import {Kit} from './kit.mjs';import {LANDMARKS} from './landmarks.mjs';
+const o={};for(const n in LANDMARKS){const k=new Kit(1);LANDMARKS[n].build(k);const pick=(y0,y1)=>{const p=[];for(let i=0;i<k.P.length;i+=3)if(k.P[i+1]>y0&&k.P[i+1]<y1)p.push([k.P[i],k.P[i+2]]);p.sort((a,b)=>a[0]-b[0]||a[1]-b[1]);const c=(a,b,d)=>(b[0]-a[0])*(d[1]-a[1])-(b[1]-a[1])*(d[0]-a[0]),h=[];for(const q of[p,[...p].reverse()]){const s=h.length;for(const v of q){while(h.length>=s+2&&c(h.at(-2),h.at(-1),v)<=0)h.pop();h.push(v);}h.pop();}return h.map(v=>v.map(x=>+x.toFixed(2)));};let top=0;for(let i=1;i<k.P.length;i+=3)top=Math.max(top,k.P[i]);
+ o[n]={base:pick(-9,3.5),body:pick(3.5,12),top:+top.toFixed(1),extra:k.extra};const xs=o[n].base.map(p=>p[0]),zs=o[n].base.map(p=>p[1]);console.log(n,Math.min(...xs),Math.max(...xs),'z',Math.min(...zs),Math.max(...zs),'top',o[n].top);}
+fs.writeFileSync(process.argv[2],JSON.stringify(o));

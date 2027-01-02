@@ -1,0 +1,22 @@
+// assets.mjs DIR PUBLIC : collects everything the game loads into PUBLIC/city (see src/city/data.ts)
+import fs from 'node:fs';import zlib from 'node:zlib';const[,,D,PUB]=process.argv,O=PUB+'/city';fs.rmSync(O+'/c',{recursive:true,force:true});fs.mkdirSync(O+'/c',{recursive:true});
+const J=f=>JSON.parse(fs.readFileSync(f)),P=J(D+'/plan.json'),X=J(D+'/extra.json'),m=[0,1,2].map(l=>J(`${D}/out/man${l}.json`)),defl=b=>zlib.deflateRawSync(b,{level:9});
+for(const l of[0,1])for(const k in m[l])fs.copyFileSync(`${D}/out/${l}_${k}.bin`,`${O}/c/${l}_${k}.bin`);for(const f of['far.bin','props.bin','props.json'])fs.copyFileSync(`${D}/out/${f}`,`${O}/${f}`);
+// walk grid: 400 tiles, each deflated on its own, one file
+{const w=fs.readFileSync(D+'/walk.bin'),parts=[],ix=[0];for(let i=0;i<400;i++){const c=defl(w.subarray(i*131072,(i+1)*131072));parts.push(c);ix.push(ix.at(-1)+c.length);}const h=Buffer.from(new Uint32Array(ix).buffer);fs.writeFileSync(O+'/walk.bin',Buffer.concat([h,...parts]));}
+fs.writeFileSync(O+'/shade.bin',defl(fs.readFileSync(D+'/shade.raw')));fs.writeFileSync(O+'/pvs.bin',defl(fs.readFileSync(D+'/pvs.bin')));
+const KT={fruit:0,plane:6},cellOf=(x,z)=>Math.max(0,Math.min(23,Math.floor((z+768)/64)))*24+Math.max(0,Math.min(23,Math.floor((x+768)/64)));
+const byCell=(a,x,z)=>a.map(v=>[cellOf(v[x],v[z]),v]).sort((p,q)=>p[0]-q[0]).map(p=>p[1]);
+const trees=byCell([...P.trees,...X.trees.map(t=>[t[0],t[1],t[3]??6,t[4]??2,KT[t[2]]??0])],0,1);
+const props={};for(const p of[...P.props,...X.props])(props[p[0]]??=[]).push([p[1],p[2]||.15,p[3],p[4]]);
+for(const r of P.roads){for(const[a,b]of[[r.p[0],r.p[1]],[r.p.at(-1),r.p.at(-2)]]){if(Math.max(Math.abs(a[0]),Math.abs(a[1]))<700)continue;const d=[b[0]-a[0],b[1]-a[1]],ax=Math.abs(d[0])>Math.abs(d[1])?0:1,L=Math.sign(a[ax])*641;/* where the road crosses the edge of the playable area */let q=null;for(let i=0;i+1<r.p.length;i++){const u=r.p[i],v=r.p[i+1];if((u[ax]-L)*(v[ax]-L)<=0){const t=(L-u[ax])/((v[ax]-u[ax])||1);q=[u[0]+(v[0]-u[0])*t,u[1]+(v[1]-u[1])*t];}}if(!q)continue;const n=Math.ceil(r.w/3.1);for(let i=0;i<n;i++){const o=(i-(n-1)/2)*3.1;(props.barrier??=[]).push(ax===1?[q[0]+o,0,q[1],a[1]>0?Math.PI:0]:[q[0],0,q[1]+o,a[0]>0?-Math.PI/2:Math.PI/2]);}}}
+for(const k in props)props[k]=byCell(props[k],0,2).map(p=>p.map(v=>+v.toFixed(3)));
+// arrival points: in front of every place, far enough to see it, on free ground
+const F=J(new URL('./footprints.json',import.meta.url)),raw=fs.readFileSync(D+'/walk.bin'),dist=(x,z)=>{const i=Math.floor((x+640)*4),j=Math.floor((z+640)*4);if(i<0||j<0||i>=5120||j>=5120)return-4;return(raw[((j>>8)*20+(i>>8))*131072+65536+(j&255)*256+(i&255)]-128)/32;};
+const BACK={istiqlol:72,flagpole:80,somoni:58,rudaki:34,plaza:46,circus:26,amphi:10,stadium:24,mosque:-58,navruz:16,palace:16,library:-8,theatre:14,museum:18,parliament:12,telecom:14,tajikistan:20,serena:34,vahdat:18,rohat:12,antiquities:12,station:24,airport:26,korvon:14,mehrgon:14,gate:22,ismaili:14,rudaki42:10};
+const spawn=m=>{const f=F[m.n],s=P.marks.find(q=>q.n===m.n).s,zm=Math.max(...f.base.map(q=>q[1]))*s,dx=Math.sin(m.ry),dz=Math.cos(m.ry);for(let w=0;w<40;w+=2)for(const e of[1,-1])for(const sd of[0,3,-3,7,-7,12,-12]){const d=zm+(BACK[m.n]??16)+w*e,x=m.x+dx*d+dz*sd,z=m.z+dz*d-dx*sd;if(Math.abs(x)<630&&Math.abs(z)<630&&dist(x,z)>1.2)return[+x.toFixed(1),+z.toFixed(1),+Math.atan2(m.x-x,m.z-z).toFixed(3)];}console.log('no arrival point:',m.n);return[m.x,m.z,0];};
+const W={v:1,S:P.S,OUT:P.OUT,cells:m.map((q,l)=>q),marks:P.marks.map(m=>({n:m.n,t:m.t,x:m.x,z:m.z,ry:m.ry,r:+(Math.sqrt(F[m.n].base.reduce((s,q)=>Math.max(s,q[0]**2+q[1]**2),0))*m.s*.8).toFixed(1),spawn:spawn(m)})),roads:P.roads.map(({n,t,w,p})=>({n,t,w,p})),cross:P.cross,lanes:P.lanes,ped:P.ped,water:X.water,flags:X.flags,props,cars:byCell(P.cars,0,1)};
+fs.writeFileSync(O+'/world.json',JSON.stringify(W));const t=new Float32Array(trees.length*5);trees.forEach((q,i)=>t.set(q.slice(0,5),i*5));fs.writeFileSync(O+'/trees.bin',Buffer.from(t.buffer));
+for(const[a,b]of[[D+'/ktx/albedo.ktx2','albedo.ktx2'],[D+'/ktx/normal.ktx2','normal.ktx2']])fs.copyFileSync(a,O+'/'+b);
+fs.copyFileSync('node_modules/three/LICENSE',O+'/LICENSE-three.txt');
+let n=0,s=0;const w=d=>{for(const e of fs.readdirSync(d,{withFileTypes:true})){if(e.isDirectory())w(d+'/'+e.name);else{n++;s+=fs.statSync(d+'/'+e.name).size;}}};w(O);console.log('files',n,'MB',(s/1e6).toFixed(1));for(const f of['walk.bin','shade.bin','pvs.bin','world.json','trees.bin','far.bin'])console.log(f,(fs.statSync(O+'/'+f).size/1e6).toFixed(2));
