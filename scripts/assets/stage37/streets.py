@@ -164,5 +164,61 @@ for p in med[:1]:
             if core.buffer(-2).contains(q):arch.append([round(q.x,2),round(q.y,2),round(math.atan2(e.y-q.y,e.x-q.x),4),1 if k<7 else 0])
         s+=26
 out['pergola']=arch
+# ---- Stage 38: park in front of the new parliament (photos of 2024-2026, camera positions from the three-photo fit in stage38/build_parliament.py)
+def row(x0,z0,x1,z1,step,f):
+    n_=int(math.hypot(x1-x0,z1-z0)/step);return[f(x0+(x1-x0)*k/n_,z0+(z1-z0)*k/n_) for k in range(n_+1)]
+grown=lambda x,z:[round(x,2),round(z,2),round(rnd.uniform(6.6,8.2),1),round(rnd.uniform(1.75,2.2),2),7]
+young=lambda x,z:[round(x,2),round(z,2),round(rnd.uniform(3.8,4.8),1),round(rnd.uniform(1.05,1.3),2),7]   # rows mapped in December 2026, lawn without trees in the 2024 photo
+mag=[]
+for r in L['treeRows']:
+    f=grown if r['id'] in(1590621810,1590621811) else young if r['id'] in(1590621814,1590621815,1590621817,1590621818) else None
+    if f:(x0,z0),(x1,z1)=r['points'];mag+=row(x0,z0,x1,z1,7.8,f)
+out['park']={'clear':[128,-250,250,-66],'trees':mag,
+ 'goldLamps':[[202.1,-153.4],[242.2,-152.8],[184.,-232.4]],   # first and third triangulated, second mirrored about the axis of the south porch
+ 'lanterns':[[round(x,1),z] for x,z in [(152.3,-94),(152.3,-115),(152.3,-137),(152.3,-164),(152.3,-190),(152.3,-216),(168.3,-90),(168.3,-109.6),(168.3,-127),(168.3,-147),(168.3,-165),(168.3,-183),(168.3,-203),(168.3,-223),(188,-138.4),(199,-141.8),(214,-141.8),(229,-141.8),(244,-141.8)]],
+ 'benches':[[149.6,z+d,0] for z in(-111.8,-146.5,-182,-217) for d in(-1.35,1.35)],
+ 'sign':{'x':183.,'z':-119.9,'length':10.3,'height':3.2},
+ 'basinCuts':{'22275700':[-117,-137.8,-160.2,-181.2,-202.3],'486282350':[-108,-123,-197,-212,-235]},'greyBasins':[22275700]}
+# ---- Stage 38: Dusti square as on a 2024/25 walking video. Scale: two men (1.75 m) and the 43 m monument; the near and the far lamp come out equally far (18 m) from the kerb line,
+# 28 m apart and 20 m high; the two lamps south of the steps are their mirror images and the low beds beside the steps are placed by eye.
+# Stage 38, photographs of January 2024 from the monument and the night frame from Rudaki: the avenue starts level, the 2000 SRTM nodes there are 2 m too high (trees and roofs)
+# ground before the National Library: level between both ends of its front on tg 97200 (2026-03-30); the 2 m SRTM node at its west end is a roof or a tree top
+out['terrain']=[[125,62.5,2],[187.5,62.5,3],[-250,62.5,-7.5],[-187.5,62.5,-8],[-125,62.5,-8],[-62.5,62.5,-7.8]]
+# level forecourt [x0,z0,x1,z1] and its pale slabs up to the new flights and basins
+out['library']={'deck':[-180,39.5,-118,57],'paving':[-176.5,41.55,-117,56]}
+# ---- Stage 38: park between Tehron street and the library. Cameras fitted to the facade: tg 98412 (2026-04-23, east lawns), tg 97200 (2026-03-30, both sides, an older frame),
+# tg 96519 (2026-03-17, paving). Mapped basins and lawns fix the remaining 3 m of play in the distance from the camera. Beyond the photographed part the thujas and lamps repeat their rhythm.
+W,E,N,Z1=-195.5,-105.,-53.6,29.25;PW,PE=-155.2,-141.9;pk=box(W,N,E,Z1)
+lawns=[[W,-50.4,PW,-36.2],[PE,-50.4,E,-36.2],[W,-32.6,PW,-20.5],[PE,-32.6,E,-20.5],[W,13.2,PW,27.2],[PE,13.2,E,27.2]]
+basins=unary_union([Polygon(f['points']).buffer(0) for f in L['water'] if f['id'] in(33180840,33180824,33180846)])
+pave=pk.difference(unary_union([box(*q) for q in lawns]+[basins]))
+q=out['patch']['pathTriangles'];gone=set(q['remove']);old=T('pathTriangles');rest=[]
+for i,t in enumerate(old):
+    if i not in gone and t.intersection(pk).area>.002:q['remove'].append(i);rest.append(t.difference(pk))
+keep=[]
+for t in q['add']:
+    t_=Polygon(t)
+    if t_.intersection(pk).area>.002:rest.append(t_.difference(pk))
+    else:keep.append(t)
+q['remove'].sort();q['add']=keep+tris(unary_union(rest).buffer(-.0015).buffer(.0015,join_style='mitre'))
+thuja=lambda x,z,h=None,r=None:[x,z,h or round(rnd.uniform(3.7,4.4),1),r or round(rnd.uniform(.36,.44),2),8]
+lt=[thuja(*q) for q in [(-124.5,-31.8,4.,.42),(-128.8,-31.9,3.8,.42),(-137.5,-31.8,4.4,.36),(-141.1,-31.7,3.8,.38),(-127.5,-37.2,4.5,.46),(-133.4,-37.2,4.,.42),(-138.3,-37.2,3.9,.4),(-141.2,-37.3,4.,.42),   # east, 2026
+ (-138.9,-24.3,7.,1.05),(-155.9,-37.2,4.,.4),(-163.,-37.3,3.9,.4),(-156.,-31.8,4.,.38),(-161.6,-31.7,4.1,.4),(-157.7,-25.,6.6,1.),(-170.7,-24.7,6.5,1.),                                     # west
+ (-139.9,14.9,6.2,1.45),(-157.4,14.9,6.5,1.45),(-173.4,25.3,6.5,1.15),(-176.,15.,5.8,1.25),(-193.,25.8,5.7,1.3),(-188.,15.2,5.6,1.2),(-127.4,15.,6.4,1.),(-106.6,25.7,5.5,1.2),(-117.,25.4,5.,1.)]]
+lt+=[thuja(x,-37.3) for x in(-121.,-114.5,-108.,-169.5,-176.,-182.5,-189.)]+[thuja(x,-31.8) for x in(-118.,-111.5,-168.1,-174.6,-181.1,-187.6)]
+lt+=[[-131.5,-28.8,6.9,2.7,9],[-123.4,-22.9,6.8,1.9,1],[-161.8,-43.2,7.4,2.2,9],[-184.,-26.5,6.6,1.9,1],[-112.5,-26.,6.9,1.9,1]]
+out['libraryPark']={'rect':[W,N,E,Z1],'clear':[[W,-43.5,E,Z1],[-158.5,N,-118,-43]],'pillarGap':[-145,-120],'paving':tris(pave),'lawns':lawns,'raised':[2,3],
+ 'borders':[[PE,-50.2,PE+1,-36.4],[PE,-32.2,PE+1,-20.7],[PE,13.4,PE+1,27],[PW-1,-50.2,PW,-36.4],[PW-1,-32.2,PW,-20.7],[PW-1,13.4,PW,27],[-178,-27,-159,-25.6],[-175,13.6,-156.6,14.5]],
+ 'lamps':[[x,z,n_] for x,z,n_ in [(-132.5,-36.,1),(-141.7,-32.8,3),(-141.6,-36.,3),(-141.6,-20.2,3),(-130.5,-20.2,2),(-117.5,-20.2,2),(-119.5,-36.,1),(-106.5,-36.,1),(-155.4,-32.8,3),(-155.5,-36.,3),(-155.5,-20.2,3),(-168.,-20.2,2),(-181.,-20.2,2),(-164.6,-36.,1),(-177.6,-36.,1),(-190.6,-36.,1),(-193.5,-20.2,2),(-141.6,12.9,2),(-155.5,12.9,2)]],
+ 'whiteLamps':[[x,27.6] for x in(-191.5,-181.,-171.,-160.5,-136.5,-126,-116,-106.5)],
+ 'benches':[[x,-20.,-1.5708] for x in(-136.9,-134.2,-127.6,-122.4,-171.5,-174.2,-163.2)],'bins':[[-140.3,-35.5],[-157.2,-35.4],[-139.,-19.9]],'cabinet':[-126.2,-21.6]}
+lt=[t for t in lt if W<t[0]<E];out['libraryPark']['trees']=lt
+# clock tower at the start of the median, triangulated from the same three photographs
+out['clockTower']=[160,62]
+# nothing stands between Tehron street and the telecom building on the night frame: guessed conifers there go
+out['clear']=[[[38,-83],[52,-83],[120,-46],[130,20],[40,20]]]
+out['square']={'paving':[-27.5,-53.2,31.2,-32.6],'lamps':[[16,-33.5],[44,-33.5],[16,33.5],[44,33.5]],
+ 'salvia':{'x0':-50,'x1':-26,'z0':-51.5,'z1':-40.2,'back':1.25,'x2':2,'z2':-47.6},   # bank rises towards the street; east of x1 it leans on the mapped strip of clumps
+ 'begonia':{'c':[-20,0],'r0':36,'r1':39,'a0':27,'a1':56}}
 json.dump(out,open(os.path.join(ROOT,'public/geo/photo_streets_stage37.json'),'w'),separators=(',',':'))
 print({k:(len(v) if isinstance(v,list) else {a:(len(b['remove']),len(b['add'])) for a,b in v.items()} if k=='patch' else '') for k,v in out.items()},'area road %.0f -> %.0f, sidewalk %.0f -> %.0f, path %.0f -> %.0f, verge %.0f'%(roads.area,roads2.area,side.area,side2.area,path.area,path2.area,verge.area))

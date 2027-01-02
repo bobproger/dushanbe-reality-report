@@ -1,4 +1,4 @@
-# Stage 34, 35 and 37 offline asset steps
+# Stage 34, 35, 37 and 38 offline asset steps
 Not needed to run or build the app: results are committed under `public/`.
 
 | Script | Result |
@@ -7,6 +7,10 @@ Not needed to run or build the app: results are committed under `public/`.
 | `build_remote_lod.mjs` | `public/models/lod/remote34` far tiers of landmark models |
 | `build_base_lod.mjs <osm id> <glb>` | one model in `public/models/lod` |
 | `stage37/streets.py`, `stage37/parliament.py` | `public/geo/photo_streets_stage37.json`, `public/models/old_parliament.glb` |
+| `stage38/build_parliament.py`, `build_library.py <any glb> <out.glb>` | `public/models/new_parliament.glb`, `national_library.glb` |
+| `stage38/build_telecom.py <any glb> public/models` | `public/models/telecom_*.glb` |
+| `stage38/rudaki42.py <stage37 glb> <out.glb>` | `public/models/old_parliament.glb`; input `git show 9130f54:public/models/old_parliament.glb` |
+| `stage38/square_textures.py` | `public/textures/square_*`, `park_*`, `forecourt_slab` |
 | `build_car_lod.mjs` | `public/gameplay/minibus_lod34.*` (body tiers, 4 wheel levels) |
 | `build_clusters.mjs`, then `build_clusters.mjs merge` (models that were not rebuilt keep their entry) | `public/models/clusters35` cluster levels of the landmark models |
 | `build_clusters.mjs car` | `public/gameplay/minibus_clusters35.*` |

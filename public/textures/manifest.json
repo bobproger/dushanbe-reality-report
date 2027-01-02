@@ -568,5 +568,155 @@
       }
     },
     "changes": "Authored paint wear derived from real CC0 asphalt grain diffuse. No road paint positions claimed beyond OSM crossing geometry."
+  },
+  {
+    "id": "square_granite",
+    "source": "scripts/assets/stage38/square_textures.py",
+    "license": "project-authored procedural texture",
+    "authors": {
+      "Dusti project": "All"
+    },
+    "size_m": [
+      6.7882,
+      6.7882
+    ],
+    "files": {
+      "color": {
+        "size": 317761,
+        "sha256": "64bbed1854d70ef4512e24e9c0faacb0864cfa7a95897354f29a3d116bea910b"
+      },
+      "normal": {
+        "size": 313432,
+        "sha256": "f99da93fa8be12970a284ed8557cb6f7aa2238d7895e399431d1156db6e4fd2d"
+      },
+      "rough": {
+        "size": 337558,
+        "sha256": "f963c1eb5804839d5c6e1e2b2db00c78247df5bbeaae3b62131649275150d138"
+      }
+    },
+    "changes": "0.6 m flamed granite slabs, four tones, laid diagonally"
+  },
+  {
+    "id": "square_salvia",
+    "source": "scripts/assets/stage38/square_textures.py",
+    "license": "project-authored procedural texture",
+    "authors": {
+      "Dusti project": "All"
+    },
+    "size_m": [
+      10.4,
+      10.4
+    ],
+    "files": {
+      "color": {
+        "size": 926459,
+        "sha256": "8d8ad2d57414cedbd03a367fd1f90282e9103254f761903018e3dc5f25bd9c4b"
+      },
+      "normal": {
+        "size": 1204895,
+        "sha256": "96fc6afee0012cad1c4b3acd3665adc8bf4755c34aaf79d756e34fe0bebb54ee"
+      }
+    },
+    "changes": "scarlet bedding with yellow scrolls"
+  },
+  {
+    "id": "square_begonia",
+    "source": "scripts/assets/stage38/square_textures.py",
+    "license": "project-authored procedural texture",
+    "authors": {
+      "Dusti project": "All"
+    },
+    "size_m": [
+      2.6,
+      2.6
+    ],
+    "files": {
+      "color": {
+        "size": 588038,
+        "sha256": "844752b930980bd34ddae63e7362274fa9db1ea4d4c6ca09602ab200243e7816"
+      },
+      "normal": {
+        "size": 853904,
+        "sha256": "810d2d48d66c235a407aed7fad6ad4d945eee8eb153895fa49e50a52b24335e6"
+      }
+    },
+    "changes": "rose and cream bedding"
+  },
+  {
+    "id": "park_salvia",
+    "source": "scripts/assets/stage38/square_textures.py",
+    "license": "project-authored procedural texture",
+    "authors": {
+      "Dusti project": "All"
+    },
+    "size_m": [
+      2.6,
+      2.6
+    ],
+    "files": {
+      "color": {
+        "size": 507977,
+        "sha256": "d5393b48fd0ee2e4dce4060477bad6bec47510ee37375acf6998c5370161ef3f"
+      },
+      "normal": {
+        "size": 797327,
+        "sha256": "5fe1b4da083703b237d0b99a6cdba729a4fa16b834638b0297632e10d110aea7"
+      }
+    },
+    "changes": "scarlet and orange salvia border"
+  },
+  {
+    "id": "park_chevron",
+    "source": "scripts/assets/stage38/square_textures.py",
+    "license": "project-authored procedural texture",
+    "authors": {
+      "Dusti project": "All"
+    },
+    "size_m": [
+      4.8,
+      4.8
+    ],
+    "files": {
+      "color": {
+        "size": 327869,
+        "sha256": "3f909a75a8cee26c3a6ef3eed6279542b114a21cb2256b98ea9d2004c4850f47"
+      },
+      "normal": {
+        "size": 402102,
+        "sha256": "d12aad543db4590a30ec2ef6027fb5e7ca1bcdc0693e11c6f3254a8172e8119a"
+      },
+      "rough": {
+        "size": 330533,
+        "sha256": "beb1a5fe0862d33ac1cfb460539bc38fc933f117549670372dbbc76d8f89fc7b"
+      }
+    },
+    "changes": "0.2 x 0.1 m concrete pavers, cream, rose and grey chevron bands"
+  },
+  {
+    "id": "forecourt_slab",
+    "source": "scripts/assets/stage38/square_textures.py",
+    "license": "project-authored procedural texture",
+    "authors": {
+      "Dusti project": "All"
+    },
+    "size_m": [
+      3.6,
+      3.6
+    ],
+    "files": {
+      "color": {
+        "size": 221046,
+        "sha256": "1697bfa62f3252fff22b157306793dfe0ecf88ea29a422e4a37030f81750aba7"
+      },
+      "normal": {
+        "size": 278098,
+        "sha256": "6181a9cb83e5d7044242123f41a9a10931ab75ad3168307be12ee25a68f05c84"
+      },
+      "rough": {
+        "size": 298964,
+        "sha256": "cab289c42c4a3bac573eef80ca0a4feedf2d8ea792b4d31dd36cd838283f6c07"
+      }
+    },
+    "changes": "0.6 x 0.3 m pale grey slabs"
   }
 ]

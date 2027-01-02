@@ -10,6 +10,9 @@ Cluster LOD, software occlusion culling, dynamic resolution with an upscaler, 4x
 ## Stage 37
 Streets, lamps, planting and houses corrected after dated photographs: [STAGE37_PHOTO_MATCH.md](STAGE37_PHOTO_MATCH.md), sources: [PHOTO_SOURCES37.md](PHOTO_SOURCES37.md).
 
+## Stage 38
+New parliament, National Library with its park, telecom towers, Rudaki 42 and the square rebuilt after photographs of 2018-2026: [STAGE38_PHOTO_REBUILD.md](STAGE38_PHOTO_REBUILD.md).
+
 ## Android app
 Walk around the square with the character; works offline. The car is off by default everywhere (`?car=1` brings it back in the browser).
 ```sh

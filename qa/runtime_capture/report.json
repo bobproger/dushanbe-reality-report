@@ -10,39 +10,43 @@
         },
         "trees": {
           "calls": 18,
-          "triangles": 50473
+          "triangles": 48675
         },
         "roads": {
           "calls": 1,
-          "triangles": 528
+          "triangles": 823
         },
         "terrain": {
           "calls": 12,
-          "triangles": 6427
+          "triangles": 6371
         },
         "paths": {
-          "calls": 8,
-          "triangles": 7073
+          "calls": 10,
+          "triangles": 7695
         },
         "land": {
-          "calls": 1,
-          "triangles": 2920
+          "calls": 2,
+          "triangles": 3389
         },
         "buildings": {
-          "calls": 6,
-          "triangles": 2623
+          "calls": 4,
+          "triangles": 175
         },
         "landmarks": {
-          "calls": 127,
-          "triangles": 147175
+          "calls": 129,
+          "triangles": 175477
         },
         "water": {
-          "calls": 23,
-          "triangles": 13806
+          "calls": 62,
+          "triangles": 45380
+        },
+        "markings": {
+          "calls": 2,
+          "triangles": 1030
         },
         "details": {
-          "calls": 11,
-          "triangles": 35430
+          "calls": 53,
+          "triangles": 137351
         },
         "visual-only-Copernicus-GLO30-2to45km": {
           "calls": 1,
@@ -52,13 +56,9 @@
           "calls": 1,
           "triangles": 1024
         },
-        "markings": {
-          "calls": 1,
-          "triangles": 793
-        },
         "drive-user-animated-character": {
-          "calls": 1,
-          "triangles": 9664
+          "calls": 2,
+          "triangles": 9666
         },
         "drive-user-minibus": {
           "calls": 5,
@@ -151,8 +151,8 @@
       },
       "render": {
         "frame": 51,
-        "calls": 217,
-        "triangles": 408047,
+        "calls": 303,
+        "triangles": 567167,
         "points": 4590,
         "lines": 574
       },
@@ -192,26 +192,26 @@
         "reason": "verified content-matched static atlas cache",
         "bakes": 0,
         "passCount": 0,
-        "casterMeshes": 268,
-        "casterTriangles": 2719268,
-        "instanceCasters": 7970,
+        "casterMeshes": 289,
+        "casterTriangles": 2997858,
+        "instanceCasters": 6387,
         "alphaTestMeshes": 6,
-        "receiverMeshes": 25,
-        "receiverTriangles": 108193,
+        "receiverMeshes": 26,
+        "receiverTriangles": 109194,
         "depthSize": 4096,
         "atlasSize": 2048,
         "atlasBytes": 4194304,
         "approxGpuBytesWithMipmaps": 5592406,
-        "shadowedTexels": 1304075,
-        "partialTexels": 251281,
-        "lightTexels": 2638948,
+        "shadowedTexels": 1456872,
+        "partialTexels": 300091,
+        "lightTexels": 2437341,
         "min": 0,
         "max": 255,
-        "bakeMs": 332.6000000005588,
+        "bakeMs": 204,
         "cached": true,
         "cacheOnly": true,
         "cacheStatus": "verified hit",
-        "sourceFingerprint": "f50dd29b2201f2d6e8974097b071c21604fcc22fed9e90e7c05e70d7135bb966",
+        "sourceFingerprint": "4f5f98ef9b3eedcf6e9408f084c4f660151a59766889e8ef5d1c9f7951ef862c",
         "sunDirection": [
           0.36591785478819444,
           0.60565713895977,
@@ -259,39 +259,43 @@
         },
         "trees": {
           "calls": 18,
-          "triangles": 59317
+          "triangles": 48673
         },
         "roads": {
           "calls": 1,
-          "triangles": 528
+          "triangles": 823
         },
         "terrain": {
           "calls": 12,
-          "triangles": 6416
+          "triangles": 6371
         },
         "paths": {
-          "calls": 8,
-          "triangles": 7073
+          "calls": 10,
+          "triangles": 7695
         },
         "land": {
-          "calls": 1,
-          "triangles": 2911
+          "calls": 2,
+          "triangles": 3380
         },
         "buildings": {
-          "calls": 6,
-          "triangles": 2623
+          "calls": 4,
+          "triangles": 175
         },
         "landmarks": {
-          "calls": 127,
-          "triangles": 147175
+          "calls": 129,
+          "triangles": 175430
         },
         "water": {
-          "calls": 23,
-          "triangles": 13806
+          "calls": 62,
+          "triangles": 45380
+        },
+        "markings": {
+          "calls": 2,
+          "triangles": 1030
         },
         "details": {
-          "calls": 11,
-          "triangles": 35430
+          "calls": 53,
+          "triangles": 136799
         },
         "visual-only-Copernicus-GLO30-2to45km": {
           "calls": 1,
@@ -301,13 +305,9 @@
           "calls": 1,
           "triangles": 1024
         },
-        "markings": {
-          "calls": 1,
-          "triangles": 793
-        },
         "drive-user-animated-character": {
-          "calls": 1,
-          "triangles": 9664
+          "calls": 2,
+          "triangles": 9666
         },
         "drive-user-minibus": {
           "calls": 5,
@@ -402,8 +402,8 @@
       },
       "render": {
         "frame": 52,
-        "calls": 217,
-        "triangles": 394521,
+        "calls": 303,
+        "triangles": 544207,
         "points": 4590,
         "lines": 574
       },
@@ -443,26 +443,26 @@
         "reason": "verified content-matched static atlas cache",
         "bakes": 0,
         "passCount": 0,
-        "casterMeshes": 268,
-        "casterTriangles": 2719268,
-        "instanceCasters": 7970,
+        "casterMeshes": 289,
+        "casterTriangles": 2997858,
+        "instanceCasters": 6387,
         "alphaTestMeshes": 6,
-        "receiverMeshes": 25,
-        "receiverTriangles": 108193,
+        "receiverMeshes": 26,
+        "receiverTriangles": 109194,
         "depthSize": 4096,
         "atlasSize": 2048,
         "atlasBytes": 4194304,
         "approxGpuBytesWithMipmaps": 5592406,
-        "shadowedTexels": 1304075,
-        "partialTexels": 251281,
-        "lightTexels": 2638948,
+        "shadowedTexels": 1456872,
+        "partialTexels": 300091,
+        "lightTexels": 2437341,
         "min": 0,
         "max": 255,
-        "bakeMs": 332.6000000005588,
+        "bakeMs": 204,
         "cached": true,
         "cacheOnly": true,
         "cacheStatus": "verified hit",
-        "sourceFingerprint": "f50dd29b2201f2d6e8974097b071c21604fcc22fed9e90e7c05e70d7135bb966",
+        "sourceFingerprint": "4f5f98ef9b3eedcf6e9408f084c4f660151a59766889e8ef5d1c9f7951ef862c",
         "sunDirection": [
           0.36591785478819444,
           0.60565713895977,
@@ -510,40 +510,44 @@
           "triangles": 12
         },
         "trees": {
-          "calls": 19,
-          "triangles": 46763
+          "calls": 18,
+          "triangles": 41704
         },
         "roads": {
           "calls": 1,
-          "triangles": 587
+          "triangles": 983
         },
         "terrain": {
           "calls": 12,
-          "triangles": 6416
+          "triangles": 6362
         },
         "paths": {
-          "calls": 9,
-          "triangles": 7573
+          "calls": 11,
+          "triangles": 8303
         },
         "land": {
-          "calls": 1,
-          "triangles": 1595
+          "calls": 2,
+          "triangles": 2327
         },
         "buildings": {
-          "calls": 26,
-          "triangles": 21740
+          "calls": 20,
+          "triangles": 5396
         },
         "landmarks": {
-          "calls": 106,
-          "triangles": 122608
+          "calls": 96,
+          "triangles": 107514
         },
         "water": {
-          "calls": 11,
-          "triangles": 7114
+          "calls": 14,
+          "triangles": 9972
+        },
+        "markings": {
+          "calls": 2,
+          "triangles": 1297
         },
         "details": {
-          "calls": 11,
-          "triangles": 35430
+          "calls": 49,
+          "triangles": 137902
         },
         "visual-only-Copernicus-GLO30-2to45km": {
           "calls": 1,
@@ -553,13 +557,9 @@
           "calls": 1,
           "triangles": 1024
         },
-        "markings": {
-          "calls": 1,
-          "triangles": 693
-        },
         "drive-user-animated-character": {
-          "calls": 1,
-          "triangles": 9664
+          "calls": 2,
+          "triangles": 9666
         },
         "drive-user-minibus": {
           "calls": 5,
@@ -655,8 +655,8 @@
       },
       "render": {
         "frame": 53,
-        "calls": 206,
-        "triangles": 335351,
+        "calls": 235,
+        "triangles": 406594,
         "points": 4590,
         "lines": 574
       },
@@ -696,26 +696,26 @@
         "reason": "verified content-matched static atlas cache",
         "bakes": 0,
         "passCount": 0,
-        "casterMeshes": 268,
-        "casterTriangles": 2719268,
-        "instanceCasters": 7970,
+        "casterMeshes": 289,
+        "casterTriangles": 2997858,
+        "instanceCasters": 6387,
         "alphaTestMeshes": 6,
-        "receiverMeshes": 25,
-        "receiverTriangles": 108193,
+        "receiverMeshes": 26,
+        "receiverTriangles": 109194,
         "depthSize": 4096,
         "atlasSize": 2048,
         "atlasBytes": 4194304,
         "approxGpuBytesWithMipmaps": 5592406,
-        "shadowedTexels": 1304075,
-        "partialTexels": 251281,
-        "lightTexels": 2638948,
+        "shadowedTexels": 1456872,
+        "partialTexels": 300091,
+        "lightTexels": 2437341,
         "min": 0,
         "max": 255,
-        "bakeMs": 332.6000000005588,
+        "bakeMs": 204,
         "cached": true,
         "cacheOnly": true,
         "cacheStatus": "verified hit",
-        "sourceFingerprint": "f50dd29b2201f2d6e8974097b071c21604fcc22fed9e90e7c05e70d7135bb966",
+        "sourceFingerprint": "4f5f98ef9b3eedcf6e9408f084c4f660151a59766889e8ef5d1c9f7951ef862c",
         "sunDirection": [
           0.36591785478819444,
           0.60565713895977,
@@ -762,40 +762,44 @@
           "triangles": 12
         },
         "trees": {
-          "calls": 19,
-          "triangles": 46837
+          "calls": 18,
+          "triangles": 41778
         },
         "roads": {
           "calls": 1,
-          "triangles": 587
+          "triangles": 983
         },
         "terrain": {
           "calls": 12,
-          "triangles": 6416
+          "triangles": 6362
         },
         "paths": {
-          "calls": 9,
-          "triangles": 7573
+          "calls": 11,
+          "triangles": 8303
         },
         "land": {
-          "calls": 1,
-          "triangles": 1595
+          "calls": 2,
+          "triangles": 2327
         },
         "buildings": {
-          "calls": 26,
-          "triangles": 21740
+          "calls": 20,
+          "triangles": 5396
         },
         "landmarks": {
-          "calls": 106,
-          "triangles": 122608
+          "calls": 96,
+          "triangles": 107514
         },
         "water": {
-          "calls": 11,
-          "triangles": 7114
+          "calls": 14,
+          "triangles": 9972
+        },
+        "markings": {
+          "calls": 2,
+          "triangles": 1297
         },
         "details": {
-          "calls": 11,
-          "triangles": 35430
+          "calls": 49,
+          "triangles": 137758
         },
         "visual-only-Copernicus-GLO30-2to45km": {
           "calls": 1,
@@ -805,13 +809,9 @@
           "calls": 1,
           "triangles": 1024
         },
-        "markings": {
-          "calls": 1,
-          "triangles": 693
-        },
         "drive-user-animated-character": {
-          "calls": 1,
-          "triangles": 9664
+          "calls": 2,
+          "triangles": 9666
         },
         "drive-user-minibus": {
           "calls": 5,
@@ -904,8 +904,8 @@
       },
       "render": {
         "frame": 54,
-        "calls": 206,
-        "triangles": 334585,
+        "calls": 235,
+        "triangles": 405684,
         "points": 4590,
         "lines": 574
       },
@@ -945,26 +945,26 @@
         "reason": "verified content-matched static atlas cache",
         "bakes": 0,
         "passCount": 0,
-        "casterMeshes": 268,
-        "casterTriangles": 2719268,
-        "instanceCasters": 7970,
+        "casterMeshes": 289,
+        "casterTriangles": 2997858,
+        "instanceCasters": 6387,
         "alphaTestMeshes": 6,
-        "receiverMeshes": 25,
-        "receiverTriangles": 108193,
+        "receiverMeshes": 26,
+        "receiverTriangles": 109194,
         "depthSize": 4096,
         "atlasSize": 2048,
         "atlasBytes": 4194304,
         "approxGpuBytesWithMipmaps": 5592406,
-        "shadowedTexels": 1304075,
-        "partialTexels": 251281,
-        "lightTexels": 2638948,
+        "shadowedTexels": 1456872,
+        "partialTexels": 300091,
+        "lightTexels": 2437341,
         "min": 0,
         "max": 255,
-        "bakeMs": 332.6000000005588,
+        "bakeMs": 204,
         "cached": true,
         "cacheOnly": true,
         "cacheStatus": "verified hit",
-        "sourceFingerprint": "f50dd29b2201f2d6e8974097b071c21604fcc22fed9e90e7c05e70d7135bb966",
+        "sourceFingerprint": "4f5f98ef9b3eedcf6e9408f084c4f660151a59766889e8ef5d1c9f7951ef862c",
         "sunDirection": [
           0.36591785478819444,
           0.60565713895977,
@@ -1012,40 +1012,44 @@
           "triangles": 12
         },
         "trees": {
-          "calls": 21,
-          "triangles": 58643
+          "calls": 19,
+          "triangles": 41517
         },
         "roads": {
           "calls": 1,
-          "triangles": 560
+          "triangles": 855
         },
         "terrain": {
           "calls": 13,
-          "triangles": 6467
+          "triangles": 6437
         },
         "paths": {
-          "calls": 8,
-          "triangles": 6991
+          "calls": 10,
+          "triangles": 7599
         },
         "land": {
-          "calls": 1,
-          "triangles": 2619
+          "calls": 2,
+          "triangles": 3088
         },
         "landmarks": {
-          "calls": 136,
-          "triangles": 143337
+          "calls": 131,
+          "triangles": 168007
         },
         "buildings": {
-          "calls": 7,
-          "triangles": 4207
+          "calls": 4,
+          "triangles": 175
         },
         "water": {
-          "calls": 23,
-          "triangles": 13806
+          "calls": 62,
+          "triangles": 45380
+        },
+        "markings": {
+          "calls": 2,
+          "triangles": 1080
         },
         "details": {
-          "calls": 11,
-          "triangles": 35430
+          "calls": 53,
+          "triangles": 136930
         },
         "visual-only-Copernicus-GLO30-2to45km": {
           "calls": 1,
@@ -1055,13 +1059,9 @@
           "calls": 1,
           "triangles": 1024
         },
-        "markings": {
-          "calls": 1,
-          "triangles": 793
-        },
         "drive-user-animated-character": {
-          "calls": 1,
-          "triangles": 9664
+          "calls": 2,
+          "triangles": 9666
         },
         "drive-user-minibus": {
           "calls": 2,
@@ -1154,8 +1154,8 @@
       },
       "render": {
         "frame": 55,
-        "calls": 228,
-        "triangles": 304115,
+        "calls": 304,
+        "triangles": 442332,
         "points": 4590,
         "lines": 574
       },
@@ -1195,26 +1195,26 @@
         "reason": "verified content-matched static atlas cache",
         "bakes": 0,
         "passCount": 0,
-        "casterMeshes": 268,
-        "casterTriangles": 2719268,
-        "instanceCasters": 7970,
+        "casterMeshes": 289,
+        "casterTriangles": 2997858,
+        "instanceCasters": 6387,
         "alphaTestMeshes": 6,
-        "receiverMeshes": 25,
-        "receiverTriangles": 108193,
+        "receiverMeshes": 26,
+        "receiverTriangles": 109194,
         "depthSize": 4096,
         "atlasSize": 2048,
         "atlasBytes": 4194304,
         "approxGpuBytesWithMipmaps": 5592406,
-        "shadowedTexels": 1304075,
-        "partialTexels": 251281,
-        "lightTexels": 2638948,
+        "shadowedTexels": 1456872,
+        "partialTexels": 300091,
+        "lightTexels": 2437341,
         "min": 0,
         "max": 255,
-        "bakeMs": 332.6000000005588,
+        "bakeMs": 204,
         "cached": true,
         "cacheOnly": true,
         "cacheStatus": "verified hit",
-        "sourceFingerprint": "f50dd29b2201f2d6e8974097b071c21604fcc22fed9e90e7c05e70d7135bb966",
+        "sourceFingerprint": "4f5f98ef9b3eedcf6e9408f084c4f660151a59766889e8ef5d1c9f7951ef862c",
         "sunDirection": [
           0.36591785478819444,
           0.60565713895977,
@@ -1262,40 +1262,44 @@
           "triangles": 12
         },
         "trees": {
-          "calls": 21,
-          "triangles": 58643
+          "calls": 19,
+          "triangles": 41517
         },
         "roads": {
           "calls": 1,
-          "triangles": 560
+          "triangles": 855
         },
         "terrain": {
           "calls": 13,
-          "triangles": 6467
+          "triangles": 6437
         },
         "paths": {
-          "calls": 8,
-          "triangles": 6991
+          "calls": 10,
+          "triangles": 7599
         },
         "land": {
-          "calls": 1,
-          "triangles": 2619
+          "calls": 2,
+          "triangles": 3088
         },
         "landmarks": {
-          "calls": 136,
-          "triangles": 143337
+          "calls": 131,
+          "triangles": 168007
         },
         "buildings": {
-          "calls": 7,
-          "triangles": 4207
+          "calls": 4,
+          "triangles": 175
         },
         "water": {
-          "calls": 23,
-          "triangles": 13806
+          "calls": 62,
+          "triangles": 45380
+        },
+        "markings": {
+          "calls": 2,
+          "triangles": 1080
         },
         "details": {
-          "calls": 11,
-          "triangles": 35430
+          "calls": 53,
+          "triangles": 136930
         },
         "visual-only-Copernicus-GLO30-2to45km": {
           "calls": 1,
@@ -1305,13 +1309,9 @@
           "calls": 1,
           "triangles": 1024
         },
-        "markings": {
-          "calls": 1,
-          "triangles": 793
-        },
         "drive-user-animated-character": {
-          "calls": 1,
-          "triangles": 9664
+          "calls": 2,
+          "triangles": 9666
         },
         "drive-user-minibus": {
           "calls": 2,
@@ -1404,8 +1404,8 @@
       },
       "render": {
         "frame": 56,
-        "calls": 228,
-        "triangles": 304115,
+        "calls": 304,
+        "triangles": 442332,
         "points": 4590,
         "lines": 574
       },
@@ -1445,26 +1445,26 @@
         "reason": "verified content-matched static atlas cache",
         "bakes": 0,
         "passCount": 0,
-        "casterMeshes": 268,
-        "casterTriangles": 2719268,
-        "instanceCasters": 7970,
+        "casterMeshes": 289,
+        "casterTriangles": 2997858,
+        "instanceCasters": 6387,
         "alphaTestMeshes": 6,
-        "receiverMeshes": 25,
-        "receiverTriangles": 108193,
+        "receiverMeshes": 26,
+        "receiverTriangles": 109194,
         "depthSize": 4096,
         "atlasSize": 2048,
         "atlasBytes": 4194304,
         "approxGpuBytesWithMipmaps": 5592406,
-        "shadowedTexels": 1304075,
-        "partialTexels": 251281,
-        "lightTexels": 2638948,
+        "shadowedTexels": 1456872,
+        "partialTexels": 300091,
+        "lightTexels": 2437341,
         "min": 0,
         "max": 255,
-        "bakeMs": 332.6000000005588,
+        "bakeMs": 204,
         "cached": true,
         "cacheOnly": true,
         "cacheStatus": "verified hit",
-        "sourceFingerprint": "f50dd29b2201f2d6e8974097b071c21604fcc22fed9e90e7c05e70d7135bb966",
+        "sourceFingerprint": "4f5f98ef9b3eedcf6e9408f084c4f660151a59766889e8ef5d1c9f7951ef862c",
         "sunDirection": [
           0.36591785478819444,
           0.60565713895977,
@@ -1513,31 +1513,35 @@
         },
         "trees": {
           "calls": 14,
-          "triangles": 30804
+          "triangles": 30840
         },
         "roads": {
           "calls": 1,
-          "triangles": 257
+          "triangles": 398
         },
         "terrain": {
           "calls": 6,
-          "triangles": 3742
+          "triangles": 3354
         },
         "paths": {
-          "calls": 6,
-          "triangles": 2229
+          "calls": 7,
+          "triangles": 2957
         },
         "land": {
-          "calls": 1,
-          "triangles": 736
+          "calls": 2,
+          "triangles": 1324
         },
         "buildings": {
-          "calls": 50,
-          "triangles": 41164
+          "calls": 31,
+          "triangles": 5913
+        },
+        "markings": {
+          "calls": 2,
+          "triangles": 445
         },
         "details": {
-          "calls": 3,
-          "triangles": 5208
+          "calls": 21,
+          "triangles": 17178
         },
         "visual-only-Copernicus-GLO30-2to45km": {
           "calls": 1,
@@ -1547,21 +1551,17 @@
           "calls": 1,
           "triangles": 1024
         },
-        "markings": {
-          "calls": 1,
-          "triangles": 104
-        },
         "water": {
           "calls": 20,
           "triangles": 8248
         },
         "landmarks": {
-          "calls": 18,
-          "triangles": 150259
+          "calls": 21,
+          "triangles": 87057
         },
         "drive-user-animated-character": {
-          "calls": 1,
-          "triangles": 9664
+          "calls": 2,
+          "triangles": 9666
         },
         "drive-user-minibus": {
           "calls": 7,
@@ -1654,8 +1654,8 @@
       },
       "render": {
         "frame": 57,
-        "calls": 131,
-        "triangles": 388268,
+        "calls": 137,
+        "triangles": 303233,
         "points": 9045,
         "lines": 0
       },
@@ -1695,26 +1695,26 @@
         "reason": "verified content-matched static atlas cache",
         "bakes": 0,
         "passCount": 0,
-        "casterMeshes": 268,
-        "casterTriangles": 2719268,
-        "instanceCasters": 7970,
+        "casterMeshes": 289,
+        "casterTriangles": 2997858,
+        "instanceCasters": 6387,
         "alphaTestMeshes": 6,
-        "receiverMeshes": 25,
-        "receiverTriangles": 108193,
+        "receiverMeshes": 26,
+        "receiverTriangles": 109194,
         "depthSize": 4096,
         "atlasSize": 2048,
         "atlasBytes": 4194304,
         "approxGpuBytesWithMipmaps": 5592406,
-        "shadowedTexels": 1304075,
-        "partialTexels": 251281,
-        "lightTexels": 2638948,
+        "shadowedTexels": 1456872,
+        "partialTexels": 300091,
+        "lightTexels": 2437341,
         "min": 0,
         "max": 255,
-        "bakeMs": 332.6000000005588,
+        "bakeMs": 204,
         "cached": true,
         "cacheOnly": true,
         "cacheStatus": "verified hit",
-        "sourceFingerprint": "f50dd29b2201f2d6e8974097b071c21604fcc22fed9e90e7c05e70d7135bb966",
+        "sourceFingerprint": "4f5f98ef9b3eedcf6e9408f084c4f660151a59766889e8ef5d1c9f7951ef862c",
         "sunDirection": [
           0.36591785478819444,
           0.60565713895977,
@@ -1762,39 +1762,43 @@
         },
         "trees": {
           "calls": 18,
-          "triangles": 50473
+          "triangles": 48675
         },
         "roads": {
           "calls": 1,
-          "triangles": 528
+          "triangles": 823
         },
         "terrain": {
           "calls": 12,
-          "triangles": 6427
+          "triangles": 6371
         },
         "paths": {
-          "calls": 8,
-          "triangles": 7073
+          "calls": 10,
+          "triangles": 7695
         },
         "land": {
-          "calls": 1,
-          "triangles": 2920
+          "calls": 2,
+          "triangles": 3389
         },
         "buildings": {
-          "calls": 6,
-          "triangles": 2623
+          "calls": 4,
+          "triangles": 175
         },
         "landmarks": {
-          "calls": 127,
-          "triangles": 147175
+          "calls": 129,
+          "triangles": 175477
         },
         "water": {
-          "calls": 23,
-          "triangles": 13806
+          "calls": 62,
+          "triangles": 45380
+        },
+        "markings": {
+          "calls": 2,
+          "triangles": 1030
         },
         "details": {
-          "calls": 11,
-          "triangles": 35430
+          "calls": 53,
+          "triangles": 137351
         },
         "visual-only-Copernicus-GLO30-2to45km": {
           "calls": 1,
@@ -1804,13 +1808,9 @@
           "calls": 1,
           "triangles": 1024
         },
-        "markings": {
-          "calls": 1,
-          "triangles": 793
-        },
         "drive-user-animated-character": {
-          "calls": 1,
-          "triangles": 9664
+          "calls": 2,
+          "triangles": 9666
         },
         "drive-user-minibus": {
           "calls": 5,
@@ -1903,8 +1903,8 @@
       },
       "render": {
         "frame": 58,
-        "calls": 217,
-        "triangles": 407891,
+        "calls": 303,
+        "triangles": 567011,
         "points": 4590,
         "lines": 574
       },
@@ -1944,26 +1944,26 @@
         "reason": "verified content-matched static atlas cache",
         "bakes": 0,
         "passCount": 0,
-        "casterMeshes": 268,
-        "casterTriangles": 2719268,
-        "instanceCasters": 7970,
+        "casterMeshes": 289,
+        "casterTriangles": 2997858,
+        "instanceCasters": 6387,
         "alphaTestMeshes": 6,
-        "receiverMeshes": 25,
-        "receiverTriangles": 108193,
+        "receiverMeshes": 26,
+        "receiverTriangles": 109194,
         "depthSize": 4096,
         "atlasSize": 2048,
         "atlasBytes": 4194304,
         "approxGpuBytesWithMipmaps": 5592406,
-        "shadowedTexels": 1304075,
-        "partialTexels": 251281,
-        "lightTexels": 2638948,
+        "shadowedTexels": 1456872,
+        "partialTexels": 300091,
+        "lightTexels": 2437341,
         "min": 0,
         "max": 255,
-        "bakeMs": 332.6000000005588,
+        "bakeMs": 204,
         "cached": true,
         "cacheOnly": true,
         "cacheStatus": "verified hit",
-        "sourceFingerprint": "f50dd29b2201f2d6e8974097b071c21604fcc22fed9e90e7c05e70d7135bb966",
+        "sourceFingerprint": "4f5f98ef9b3eedcf6e9408f084c4f660151a59766889e8ef5d1c9f7951ef862c",
         "sunDirection": [
           0.36591785478819444,
           0.60565713895977,
@@ -2011,40 +2011,44 @@
           "triangles": 12
         },
         "trees": {
-          "calls": 18,
-          "triangles": 47122
+          "calls": 15,
+          "triangles": 36404
         },
         "roads": {
           "calls": 1,
-          "triangles": 528
+          "triangles": 789
         },
         "terrain": {
           "calls": 12,
-          "triangles": 6416
+          "triangles": 6329
         },
         "paths": {
-          "calls": 8,
-          "triangles": 7025
+          "calls": 10,
+          "triangles": 7452
         },
         "land": {
-          "calls": 1,
-          "triangles": 2688
+          "calls": 2,
+          "triangles": 3116
         },
         "landmarks": {
-          "calls": 127,
-          "triangles": 147174
+          "calls": 124,
+          "triangles": 174077
         },
         "buildings": {
-          "calls": 5,
-          "triangles": 2622
+          "calls": 3,
+          "triangles": 174
         },
         "water": {
-          "calls": 23,
-          "triangles": 13806
+          "calls": 62,
+          "triangles": 45380
+        },
+        "markings": {
+          "calls": 2,
+          "triangles": 1030
         },
         "details": {
-          "calls": 11,
-          "triangles": 35430
+          "calls": 53,
+          "triangles": 135097
         },
         "visual-only-Copernicus-GLO30-2to45km": {
           "calls": 1,
@@ -2054,13 +2058,9 @@
           "calls": 1,
           "triangles": 1024
         },
-        "markings": {
-          "calls": 1,
-          "triangles": 793
-        },
         "drive-user-animated-character": {
-          "calls": 1,
-          "triangles": 9664
+          "calls": 2,
+          "triangles": 9666
         },
         "drive-user-minibus": {
           "calls": 5,
@@ -2156,8 +2156,8 @@
       },
       "render": {
         "frame": 59,
-        "calls": 216,
-        "triangles": 339391,
+        "calls": 294,
+        "triangles": 485637,
         "points": 4590,
         "lines": 574
       },
@@ -2197,26 +2197,26 @@
         "reason": "verified content-matched static atlas cache",
         "bakes": 0,
         "passCount": 0,
-        "casterMeshes": 268,
-        "casterTriangles": 2719268,
-        "instanceCasters": 7970,
+        "casterMeshes": 289,
+        "casterTriangles": 2997858,
+        "instanceCasters": 6387,
         "alphaTestMeshes": 6,
-        "receiverMeshes": 25,
-        "receiverTriangles": 108193,
+        "receiverMeshes": 26,
+        "receiverTriangles": 109194,
         "depthSize": 4096,
         "atlasSize": 2048,
         "atlasBytes": 4194304,
         "approxGpuBytesWithMipmaps": 5592406,
-        "shadowedTexels": 1304075,
-        "partialTexels": 251281,
-        "lightTexels": 2638948,
+        "shadowedTexels": 1456872,
+        "partialTexels": 300091,
+        "lightTexels": 2437341,
         "min": 0,
         "max": 255,
-        "bakeMs": 332.6000000005588,
+        "bakeMs": 204,
         "cached": true,
         "cacheOnly": true,
         "cacheStatus": "verified hit",
-        "sourceFingerprint": "f50dd29b2201f2d6e8974097b071c21604fcc22fed9e90e7c05e70d7135bb966",
+        "sourceFingerprint": "4f5f98ef9b3eedcf6e9408f084c4f660151a59766889e8ef5d1c9f7951ef862c",
         "sunDirection": [
           0.36591785478819444,
           0.60565713895977,
@@ -2263,40 +2263,44 @@
           "triangles": 12
         },
         "trees": {
-          "calls": 18,
-          "triangles": 47122
+          "calls": 16,
+          "triangles": 36462
         },
         "roads": {
           "calls": 1,
-          "triangles": 528
+          "triangles": 789
         },
         "terrain": {
           "calls": 12,
-          "triangles": 6416
+          "triangles": 6329
         },
         "paths": {
-          "calls": 8,
-          "triangles": 6977
+          "calls": 10,
+          "triangles": 7404
         },
         "land": {
-          "calls": 1,
-          "triangles": 2688
+          "calls": 2,
+          "triangles": 3116
         },
         "landmarks": {
-          "calls": 126,
-          "triangles": 147071
+          "calls": 123,
+          "triangles": 173974
         },
         "buildings": {
-          "calls": 5,
-          "triangles": 2622
+          "calls": 3,
+          "triangles": 174
         },
         "water": {
-          "calls": 23,
-          "triangles": 13806
+          "calls": 62,
+          "triangles": 45380
+        },
+        "markings": {
+          "calls": 2,
+          "triangles": 1030
         },
         "details": {
-          "calls": 11,
-          "triangles": 35430
+          "calls": 53,
+          "triangles": 135153
         },
         "visual-only-Copernicus-GLO30-2to45km": {
           "calls": 1,
@@ -2306,13 +2310,9 @@
           "calls": 1,
           "triangles": 1024
         },
-        "markings": {
-          "calls": 1,
-          "triangles": 793
-        },
         "drive-user-animated-character": {
-          "calls": 1,
-          "triangles": 9664
+          "calls": 2,
+          "triangles": 9666
         },
         "drive-user-minibus": {
           "calls": 5,
@@ -2405,8 +2405,8 @@
       },
       "render": {
         "frame": 60,
-        "calls": 215,
-        "triangles": 336103,
+        "calls": 294,
+        "triangles": 482463,
         "points": 4590,
         "lines": 574
       },
@@ -2446,26 +2446,26 @@
         "reason": "verified content-matched static atlas cache",
         "bakes": 0,
         "passCount": 0,
-        "casterMeshes": 268,
-        "casterTriangles": 2719268,
-        "instanceCasters": 7970,
+        "casterMeshes": 289,
+        "casterTriangles": 2997858,
+        "instanceCasters": 6387,
         "alphaTestMeshes": 6,
-        "receiverMeshes": 25,
-        "receiverTriangles": 108193,
+        "receiverMeshes": 26,
+        "receiverTriangles": 109194,
         "depthSize": 4096,
         "atlasSize": 2048,
         "atlasBytes": 4194304,
         "approxGpuBytesWithMipmaps": 5592406,
-        "shadowedTexels": 1304075,
-        "partialTexels": 251281,
-        "lightTexels": 2638948,
+        "shadowedTexels": 1456872,
+        "partialTexels": 300091,
+        "lightTexels": 2437341,
         "min": 0,
         "max": 255,
-        "bakeMs": 332.6000000005588,
+        "bakeMs": 204,
         "cached": true,
         "cacheOnly": true,
         "cacheStatus": "verified hit",
-        "sourceFingerprint": "f50dd29b2201f2d6e8974097b071c21604fcc22fed9e90e7c05e70d7135bb966",
+        "sourceFingerprint": "4f5f98ef9b3eedcf6e9408f084c4f660151a59766889e8ef5d1c9f7951ef862c",
         "sunDirection": [
           0.36591785478819444,
           0.60565713895977,
@@ -2514,39 +2514,43 @@
         },
         "trees": {
           "calls": 18,
-          "triangles": 52174
+          "triangles": 51832
         },
         "roads": {
           "calls": 1,
-          "triangles": 528
+          "triangles": 823
         },
         "terrain": {
           "calls": 13,
-          "triangles": 6573
+          "triangles": 6508
         },
         "paths": {
-          "calls": 8,
-          "triangles": 7137
+          "calls": 10,
+          "triangles": 7757
         },
         "land": {
-          "calls": 1,
-          "triangles": 2920
+          "calls": 2,
+          "triangles": 3389
         },
         "buildings": {
-          "calls": 6,
-          "triangles": 2623
+          "calls": 4,
+          "triangles": 175
         },
         "landmarks": {
-          "calls": 136,
-          "triangles": 159883
+          "calls": 131,
+          "triangles": 181138
         },
         "water": {
-          "calls": 24,
-          "triangles": 14346
+          "calls": 63,
+          "triangles": 45920
+        },
+        "markings": {
+          "calls": 2,
+          "triangles": 1030
         },
         "details": {
-          "calls": 11,
-          "triangles": 35430
+          "calls": 53,
+          "triangles": 137524
         },
         "visual-only-Copernicus-GLO30-2to45km": {
           "calls": 1,
@@ -2555,10 +2559,6 @@
         "visual-only-inferred-between-core-and-DEM": {
           "calls": 1,
           "triangles": 1024
-        },
-        "markings": {
-          "calls": 1,
-          "triangles": 793
         },
         "drive-user-minibus": {
           "calls": 7,
@@ -2651,8 +2651,8 @@
       },
       "render": {
         "frame": 61,
-        "calls": 229,
-        "triangles": 430594,
+        "calls": 307,
+        "triangles": 584283,
         "points": 4590,
         "lines": 574
       },
@@ -2692,26 +2692,26 @@
         "reason": "verified content-matched static atlas cache",
         "bakes": 0,
         "passCount": 0,
-        "casterMeshes": 268,
-        "casterTriangles": 2719268,
-        "instanceCasters": 7970,
+        "casterMeshes": 289,
+        "casterTriangles": 2997858,
+        "instanceCasters": 6387,
         "alphaTestMeshes": 6,
-        "receiverMeshes": 25,
-        "receiverTriangles": 108193,
+        "receiverMeshes": 26,
+        "receiverTriangles": 109194,
         "depthSize": 4096,
         "atlasSize": 2048,
         "atlasBytes": 4194304,
         "approxGpuBytesWithMipmaps": 5592406,
-        "shadowedTexels": 1304075,
-        "partialTexels": 251281,
-        "lightTexels": 2638948,
+        "shadowedTexels": 1456872,
+        "partialTexels": 300091,
+        "lightTexels": 2437341,
         "min": 0,
         "max": 255,
-        "bakeMs": 332.6000000005588,
+        "bakeMs": 204,
         "cached": true,
         "cacheOnly": true,
         "cacheStatus": "verified hit",
-        "sourceFingerprint": "f50dd29b2201f2d6e8974097b071c21604fcc22fed9e90e7c05e70d7135bb966",
+        "sourceFingerprint": "4f5f98ef9b3eedcf6e9408f084c4f660151a59766889e8ef5d1c9f7951ef862c",
         "sunDirection": [
           0.36591785478819444,
           0.60565713895977,
@@ -2760,39 +2760,43 @@
         },
         "trees": {
           "calls": 18,
-          "triangles": 52244
+          "triangles": 51898
         },
         "roads": {
           "calls": 1,
-          "triangles": 528
+          "triangles": 823
         },
         "terrain": {
           "calls": 13,
-          "triangles": 6537
+          "triangles": 6465
         },
         "paths": {
-          "calls": 8,
-          "triangles": 7075
+          "calls": 10,
+          "triangles": 7689
         },
         "land": {
-          "calls": 1,
-          "triangles": 2920
+          "calls": 2,
+          "triangles": 3389
         },
         "buildings": {
-          "calls": 6,
-          "triangles": 2623
+          "calls": 4,
+          "triangles": 175
         },
         "landmarks": {
-          "calls": 135,
-          "triangles": 149407
+          "calls": 131,
+          "triangles": 179862
         },
         "water": {
-          "calls": 24,
-          "triangles": 14046
+          "calls": 62,
+          "triangles": 45380
+        },
+        "markings": {
+          "calls": 2,
+          "triangles": 1030
         },
         "details": {
-          "calls": 11,
-          "triangles": 35430
+          "calls": 53,
+          "triangles": 137443
         },
         "visual-only-Copernicus-GLO30-2to45km": {
           "calls": 1,
@@ -2801,10 +2805,6 @@
         "visual-only-inferred-between-core-and-DEM": {
           "calls": 1,
           "triangles": 1024
-        },
-        "markings": {
-          "calls": 1,
-          "triangles": 793
         },
         "drive-user-minibus": {
           "calls": 7,
@@ -2900,8 +2900,8 @@
       },
       "render": {
         "frame": 62,
-        "calls": 228,
-        "triangles": 419090,
+        "calls": 306,
+        "triangles": 581641,
         "points": 4590,
         "lines": 574
       },
@@ -2941,26 +2941,26 @@
         "reason": "verified content-matched static atlas cache",
         "bakes": 0,
         "passCount": 0,
-        "casterMeshes": 268,
-        "casterTriangles": 2719268,
-        "instanceCasters": 7970,
+        "casterMeshes": 289,
+        "casterTriangles": 2997858,
+        "instanceCasters": 6387,
         "alphaTestMeshes": 6,
-        "receiverMeshes": 25,
-        "receiverTriangles": 108193,
+        "receiverMeshes": 26,
+        "receiverTriangles": 109194,
         "depthSize": 4096,
         "atlasSize": 2048,
         "atlasBytes": 4194304,
         "approxGpuBytesWithMipmaps": 5592406,
-        "shadowedTexels": 1304075,
-        "partialTexels": 251281,
-        "lightTexels": 2638948,
+        "shadowedTexels": 1456872,
+        "partialTexels": 300091,
+        "lightTexels": 2437341,
         "min": 0,
         "max": 255,
-        "bakeMs": 332.6000000005588,
+        "bakeMs": 204,
         "cached": true,
         "cacheOnly": true,
         "cacheStatus": "verified hit",
-        "sourceFingerprint": "f50dd29b2201f2d6e8974097b071c21604fcc22fed9e90e7c05e70d7135bb966",
+        "sourceFingerprint": "4f5f98ef9b3eedcf6e9408f084c4f660151a59766889e8ef5d1c9f7951ef862c",
         "sunDirection": [
           0.36591785478819444,
           0.60565713895977,
@@ -3008,40 +3008,44 @@
           "triangles": 12
         },
         "trees": {
-          "calls": 21,
-          "triangles": 71378
+          "calls": 19,
+          "triangles": 50983
         },
         "roads": {
           "calls": 1,
-          "triangles": 598
+          "triangles": 930
         },
         "terrain": {
           "calls": 14,
-          "triangles": 6945
+          "triangles": 6928
         },
         "paths": {
-          "calls": 8,
-          "triangles": 7197
+          "calls": 10,
+          "triangles": 7792
         },
         "land": {
-          "calls": 1,
-          "triangles": 2690
+          "calls": 2,
+          "triangles": 3273
         },
         "buildings": {
-          "calls": 18,
-          "triangles": 18723
+          "calls": 15,
+          "triangles": 5219
         },
         "landmarks": {
-          "calls": 141,
-          "triangles": 133730
+          "calls": 137,
+          "triangles": 150579
         },
         "water": {
-          "calls": 24,
-          "triangles": 14826
+          "calls": 63,
+          "triangles": 46400
+        },
+        "markings": {
+          "calls": 2,
+          "triangles": 1188
         },
         "details": {
-          "calls": 11,
-          "triangles": 35430
+          "calls": 53,
+          "triangles": 137342
         },
         "visual-only-Copernicus-GLO30-2to45km": {
           "calls": 1,
@@ -3050,10 +3054,6 @@
         "visual-only-inferred-between-core-and-DEM": {
           "calls": 1,
           "triangles": 1024
-        },
-        "markings": {
-          "calls": 1,
-          "triangles": 793
         },
         "drive-user-minibus": {
           "calls": 3,
@@ -3146,8 +3146,8 @@
       },
       "render": {
         "frame": 63,
-        "calls": 246,
-        "triangles": 338099,
+        "calls": 322,
+        "triangles": 456423,
         "points": 4590,
         "lines": 574
       },
@@ -3187,26 +3187,26 @@
         "reason": "verified content-matched static atlas cache",
         "bakes": 0,
         "passCount": 0,
-        "casterMeshes": 268,
-        "casterTriangles": 2719268,
-        "instanceCasters": 7970,
+        "casterMeshes": 289,
+        "casterTriangles": 2997858,
+        "instanceCasters": 6387,
         "alphaTestMeshes": 6,
-        "receiverMeshes": 25,
-        "receiverTriangles": 108193,
+        "receiverMeshes": 26,
+        "receiverTriangles": 109194,
         "depthSize": 4096,
         "atlasSize": 2048,
         "atlasBytes": 4194304,
         "approxGpuBytesWithMipmaps": 5592406,
-        "shadowedTexels": 1304075,
-        "partialTexels": 251281,
-        "lightTexels": 2638948,
+        "shadowedTexels": 1456872,
+        "partialTexels": 300091,
+        "lightTexels": 2437341,
         "min": 0,
         "max": 255,
-        "bakeMs": 332.6000000005588,
+        "bakeMs": 204,
         "cached": true,
         "cacheOnly": true,
         "cacheStatus": "verified hit",
-        "sourceFingerprint": "f50dd29b2201f2d6e8974097b071c21604fcc22fed9e90e7c05e70d7135bb966",
+        "sourceFingerprint": "4f5f98ef9b3eedcf6e9408f084c4f660151a59766889e8ef5d1c9f7951ef862c",
         "sunDirection": [
           0.36591785478819444,
           0.60565713895977,
@@ -3381,26 +3381,26 @@
           "reason": "verified content-matched static atlas cache",
           "bakes": 0,
           "passCount": 0,
-          "casterMeshes": 268,
-          "casterTriangles": 2719268,
-          "instanceCasters": 7970,
+          "casterMeshes": 289,
+          "casterTriangles": 2997858,
+          "instanceCasters": 6387,
           "alphaTestMeshes": 6,
-          "receiverMeshes": 25,
-          "receiverTriangles": 108193,
+          "receiverMeshes": 26,
+          "receiverTriangles": 109194,
           "depthSize": 4096,
           "atlasSize": 2048,
           "atlasBytes": 4194304,
           "approxGpuBytesWithMipmaps": 5592406,
-          "shadowedTexels": 1304075,
-          "partialTexels": 251281,
-          "lightTexels": 2638948,
+          "shadowedTexels": 1456872,
+          "partialTexels": 300091,
+          "lightTexels": 2437341,
           "min": 0,
           "max": 255,
-          "bakeMs": 332.6000000005588,
+          "bakeMs": 204,
           "cached": true,
           "cacheOnly": true,
           "cacheStatus": "verified hit",
-          "sourceFingerprint": "f50dd29b2201f2d6e8974097b071c21604fcc22fed9e90e7c05e70d7135bb966",
+          "sourceFingerprint": "4f5f98ef9b3eedcf6e9408f084c4f660151a59766889e8ef5d1c9f7951ef862c",
           "sunDirection": [
             0.36591785478819444,
             0.60565713895977,
@@ -4493,5 +4493,5 @@
   ],
   "errors": [],
   "status": "PASS",
-  "url": "http://127.0.0.1:8941/?drive=1&quality=hybrid&perfCull=1&capture=1&ui=0"
+  "url": "http://127.0.0.1:8941/?drive=1&car=1&quality=hybrid&perfCull=1&capture=1&ui=0"
 }

@@ -17,15 +17,7 @@
       -148.544,
       -9.311,
       100.443
-    ],
-    "distance": {
-      "url": "models/national_library_distance.glb",
-      "sha256": "ff4715f20d1bba9d45df5697fab510fa741ccc453a3ea8427686c558d2bc4c8d",
-      "bytes": 12876308,
-      "triangles": 191728,
-      "fullNearM": 85,
-      "switchFarM": 115
-    }
+    ]
   },
   {
     "id": 1069549958,
@@ -74,7 +66,7 @@
   },
   {
     "id": 1375030279,
-    "url": "models/new_parliament_clipped.glb",
+    "url": "models/new_parliament.glb",
     "position": [
       204.224,
       1.256,

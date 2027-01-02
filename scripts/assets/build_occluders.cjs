@@ -7,7 +7,7 @@ const {chromium}=require('playwright'),fs=require('fs'),path=require('path');
  await p.goto(url);await p.waitForFunction(()=>document.documentElement.dataset.ready==='yes',null,{timeout:110000});
  const res=await p.evaluate(async()=>{const D=window.Dusti,V=D.camera.position.constructor;const roots=[];for(const c of D.scene.children)if(c.name==='buildings'||c.name==='landmarks')for(const g of c.children)if(g.visible)roots.push(g);
   // world position and half size of model openings that lead into an empty shell
-  const PLUGS={'override-528417503':[[-135.6,-2.8,64.7,1.6]]};const GROUND=0,all=[],owner=[],rows=[];const shown=o=>{for(let q=o;q;q=q.parent)if(!q.visible)return false;return true;};
+  const PLUGS={};const GROUND=0,all=[],owner=[],rows=[];const shown=o=>{for(let q=o;q;q=q.parent)if(!q.visible)return false;return true;};
   const solid=m=>m.visible!==false&&!m.transparent&&m.opacity===1&&!(m.alphaTest>0)&&!m.alphaHash&&m.depthWrite!==false&&!m.wireframe;
   for(const root of roots){const tri=[];root.updateWorldMatrix(true,true);root.traverse(o=>{if(!o.isMesh||!shown(o))return;const ms=Array.isArray(o.material)?o.material:[o.material];if(!ms.every(solid))return;const g=o.geometry,P=g.attributes.position,ix=g.index,n=ix?ix.count:P.count,a=new V,M=o.matrixWorld.clone(),I=o.matrixWorld.clone();
      if(o.isInstancedMesh){g.computeBoundingBox();const s=g.boundingBox.getSize(new V);}

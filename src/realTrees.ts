@@ -54,8 +54,8 @@ export async function loadTreeAssets(base:string,renderer:T.WebGLRenderer):Promi
 }
 const hash=(x:number,z:number,k:number)=>{let h=Math.imul(Math.round(x*64)|0,73856093)^Math.imul(Math.round(z*64)|0,19349663)^Math.imul(k+1,83492791);h=Math.imul(h^h>>>15,0x2c1b3c6d);h=Math.imul(h^h>>>12,0x297a2d39);return((h^h>>>15)>>>0)/4294967296;};
 const q12=(v:number)=>Math.round(v*4096)/4096; // platform-stable matrices for the content-hashed sun atlas
-/** t 0-3 broadleaf, 4 conifer, 5 columnar: families come from the existing plan, species are a visual choice, not a tree survey. */
-function speciesOf(p:TreeSpot):Species{const k=hash(p.x,p.z,1);if(p.t===6)return'plane';if(p.t===5)return'cypress';if(p.t===4)return k<.8?'spruce':'cypress';return k<.45?'plane':k<.70?'ash':k<.89?'urban':'poplar';}
+/** t 0-3 broadleaf, 4 conifer, 5 columnar, 6 plane tree, 7 dark evergreen magnolia (plane crown, darker), 8 garden thuja (cypress, may be wider), 9 spruce: families come from the existing plan, species are a visual choice, not a tree survey. */
+function speciesOf(p:TreeSpot):Species{const k=hash(p.x,p.z,1);if(p.t===6||p.t===7)return'plane';if(p.t===5||p.t===8)return'cypress';if(p.t===9)return'spruce';if(p.t===4)return k<.8?'spruce':'cypress';return k<.45?'plane':k<.70?'ash':k<.89?'urban':'poplar';}
 type Tree={species:Species,si:number,matrix:T.Matrix4,sphere:T.Sphere,x:number,y:number,z:number,h:number,sx:number,yaw:number,tint:number,context:boolean};
 type Batch={leaf:T.InstancedMesh,bark:T.InstancedMesh,core:T.InstancedMesh|null,fade:T.InstancedBufferAttribute,list:number[]};
 export class RealTrees{
@@ -68,9 +68,9 @@ export class RealTrees{
  constructor(private assets:TreeAssets,spots:TreeSpot[],contextSpots:TreeSpot[],level:(x:number,z:number)=>number,readonly tier:TreeTier,private wind:boolean,private light:FoliageLight,private smooth=false){this.rich=tier==='high'||tier==='ultra';
   this.group.name='realistic-trees-stage34';this.casterGroup.name='realistic-tree-casters';this.range=RANGE[tier];this.metrics.tier=tier;this.metrics.range=this.range;
   const all=[...spots.map(s=>({s,context:false})),...contextSpots.map(s=>({s,context:true}))];
-  for(const {s,context} of all){const species=speciesOf(s),m=assets.meta.species[species],yaw=Math.floor(hash(s.x,s.z,2)*64)/64*Math.PI*2,h=q12(s.h*(species==='poplar'?1.12:1)),sx=q12(T.MathUtils.clamp(s.r/(m.radius*h),.84,1.22)*(.96+.08*hash(s.x,s.z,3))),y=q12(level(s.x,s.z)+.05),c=Math.cos(yaw),n=Math.sin(yaw),k=h*sx;
+  for(const {s,context} of all){const species=speciesOf(s),m=assets.meta.species[species],yaw=Math.floor(hash(s.x,s.z,2)*64)/64*Math.PI*2,h=q12(s.h*(species==='poplar'?1.12:1)),sx=q12(T.MathUtils.clamp(s.r/(m.radius*h),.84,s.t===8?1.9:1.22)*(.96+.08*hash(s.x,s.z,3))),y=q12(level(s.x,s.z)+.05),c=Math.cos(yaw),n=Math.sin(yaw),k=h*sx;
    const matrix=new T.Matrix4().set(q12(c*k),0,q12(n*k),q12(s.x),0,h,0,y,q12(-n*k),0,q12(c*k),q12(s.z),0,0,0,1);const half=Math.max(.53,m.impostor.R*sx)*h*1.06;
-   this.trees.push({species,si:SPECIES.indexOf(species),matrix,sphere:new T.Sphere(new T.Vector3(s.x,y+h*.5,s.z),half),x:s.x,y,z:s.z,h,sx,yaw,tint:(.9+.2*hash(s.x,s.z,4))*(TONE[species]??1),context});}
+   this.trees.push({species,si:SPECIES.indexOf(species),matrix,sphere:new T.Sphere(new T.Vector3(s.x,y+h*.5,s.z),half),x:s.x,y,z:s.z,h,sx,yaw,tint:(.9+.2*hash(s.x,s.z,4))*(TONE[species]??1)*(s.t===7?.6:s.t===8?.72:1),context});}
   this.state=new Int16Array(this.trees.length).fill(-1);this.next=new Int16Array(this.trees.length);this.dist=new Float32Array(this.trees.length);this.pos=new Float32Array(this.trees.length).fill(-1);this.metrics.trees=spots.length;
   this.buildMeshes();this.buildImpostors();
  }

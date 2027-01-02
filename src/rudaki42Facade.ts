@@ -27,7 +27,7 @@ export class Rudaki42Facade {
   const frame=this.root.getObjectByName('old_parliament_glassFrame'),plinth=this.root.getObjectByName('old_parliament_plinth'),stone=this.root.getObjectByName('old_parliament_stoneLedge');
   if(!(frame instanceof T.Mesh)||!(plinth instanceof T.Mesh)||!(stone instanceof T.Mesh)||!(frame.material instanceof T.MeshStandardMaterial)||!(plinth.material instanceof T.MeshStandardMaterial)||!(stone.material instanceof T.MeshStandardMaterial)){this.reason='accepted mesh signature missing';return;}
   const g=frame.geometry,p=g.getAttribute('position'),ix=g.index;
-  if(p.itemSize!==3||p.count!==10464||ix?.count!==15696||frame.material.name!=='glassFrame'||plinth.material.name!=='plinth'||stone.material.name!=='stoneLedge'){this.reason='accepted primitive signature mismatch';return;}
+  if(p.itemSize!==3||p.count!==8904||ix?.count!==13356||frame.material.name!=='glassFrame'||plinth.material.name!=='plinth'||stone.material.name!=='stoneLedge'){this.reason='accepted primitive signature mismatch';return;}
   // Exact welded disconnected box components. Window mullions + 38 black portal bars.
   const parent=Int32Array.from({length:p.count},(_,i)=>i),weld=new Map<string,number>();
   const find=(a:number)=>{while(parent[a]!==a){parent[a]=parent[parent[a]];a=parent[a];}return a;};
@@ -41,10 +41,10 @@ export class Rudaki42Facade {
    const min=new T.Vector3(Infinity,Infinity,Infinity),max=new T.Vector3(-Infinity,-Infinity,-Infinity);
    for(const i of a){const pt=new T.Vector3(p.getX(i),p.getY(i),p.getZ(i));min.min(pt);max.max(pt);}
    const d=max.clone().sub(min),center=min.clone().add(max).multiplyScalar(.5);
-   // Only 77 exact front-exterior mullions (Stage 37 geometry; the new portico bays have white joinery of their own). Tall + horizontal black portal bars do not match.
+   // Only 57 exact front-exterior mullions (Stage 38 geometry; the new portico, corner and avenue bays have white joinery of their own). Tall + horizontal black portal bars do not match.
    if(d.y>=2&&d.y<=2.55&&Math.max(d.x,d.z)<.13&&center.x< -16){for(const i of a)mask[i]=1;selected++;}
   }
-  if(groups.size!==436||selected!==77){this.reason='scope mismatch; original preserved';return;}
+  if(groups.size!==371||selected!==57){this.reason='scope mismatch; original preserved';return;}
   this.frame=frame;this.plinth=plinth;this.originalFrame=frame.material;this.originalPlinth=plinth.material;this.components=groups.size;this.selectedComponents=selected;
   // Additional attribute only; exact vertices/indices remain intact and copied by original LOD builder.
   g.setAttribute('rudaki42Joinery',new T.BufferAttribute(mask,1));

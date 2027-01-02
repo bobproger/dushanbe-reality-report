@@ -10,7 +10,7 @@ from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 from PIL import Image
 ROOT=sys.argv[1] if len(sys.argv)>1 else os.path.join(os.path.dirname(__file__),'..','..');PUB=os.path.join(ROOT,'public');OUT=os.path.join(PUB,'textures_ktx2','stage34');KTX=os.environ['KTX'];ENV={**os.environ,'LD_LIBRARY_PATH':os.path.join(KTX,'lib')}
-NEAR={'concrete_pavement_02','dusti_plaza_slab','dusti_fountain_pavers','dusti_sidewalk_pavers','Grass004','asphalt_03','stage20_asphalt07','stage34_worn_asphalt','stage34_grunge','library_stair_granite03','somoni_base_scan'}
+NEAR={'concrete_pavement_02','dusti_plaza_slab','square_granite','dusti_fountain_pavers','dusti_sidewalk_pavers','Grass004','asphalt_03','stage20_asphalt07','stage34_worn_asphalt','stage34_grunge','library_stair_granite03','somoni_base_scan'}
 UASTC=lambda l:['--encode','uastc','--uastc-quality','2','--uastc-rdo','--uastc-rdo-l',str(l),'--zstd','19'];ETC=['--encode','basis-lz','--clevel','3','--qlevel','235']
 jobs={};keys={}
 def add(key,data,role,flip,near):
