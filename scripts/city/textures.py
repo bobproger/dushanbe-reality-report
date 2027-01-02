@@ -20,7 +20,8 @@ def save(name,size,alb,nrm,rough,neutral=None,strength=1.):
     """neutral: bring a scan to this mean (linear) and remove its hue, colour then comes from the vertex tint"""
     i=len(ORDER);ORDER.append(name);l=lin(np.clip(alb,0,1))
     if neutral is not None:
-        y=l@np.array([.2126,.7152,.0722]);hue=l/(y[...,None]+1e-4);k=.35;l=y[...,None]*(1+k*(hue/hue.mean((0,1))-1));l=l/l.mean((0,1))*neutral
+        y=l@np.array([.2126,.7152,.0722]);hue=l/(y[...,None]+1e-4);k=.35;lo=gauss(np.pad(y,200,mode='wrap'),55)[200:-200,200:-200];y=y/(lo/lo.mean())**.8;y=y.mean()+(y-y.mean())*.85;  # large stains out: they repeat and make a clean wall look dirty
+        l=y[...,None]*(1+k*(hue/hue.mean((0,1))-1));l=l/l.mean((0,1))*neutral
         over=np.clip(l,0,1);l=over*(neutral/max(1e-3,over.mean()));l=np.clip(l,0,1)
     a=srgb(l);Image.fromarray((np.clip(a,0,1)*255+.5).astype(np.uint8)).save(f'{OUT}/a_{i:02d}.png')
     if nrm.shape[0]!=M:nrm=down(nrm)
@@ -49,11 +50,13 @@ def scan(name,d,size,neutral=.62,strength=1.,c='color.jpg',n='normal.jpg',r='rou
 scan('stucco','white_plaster_02',2.2,strength=.8);scan('ashlar','rudaki_east_ashlar_1k',3.2,.6)
 scan('panel','dusti_cladding_cream',2.4,.62);scan('concrete','concrete_pavement_02',2.2,.5);scan('tilefacade','concrete_tile_facade',2.6,.55)
 scan('granite','granite_tile',2.3,.42);scan('slab','dusti_plaza_slab',2.4,.5);scan('pavers','dusti_sidewalk_pavers',1.9,.5);scan('sqpavers','square_concrete_pavers',1.8,.45);scan('chevron','park_chevron',2.,.45)
-scan('asphalt','stage20_asphalt07',4.,None,c='color_1024.jpg',n='normal_1024.png',r='rough_1k.png')
+# sun-bleached city asphalt: the scan is fresh and too dark for a street of ten summers
+aa=lin(load(TEX+'stage20_asphalt07/color_1024.jpg'));aa=aa/aa.mean((0,1))*np.array([.102,.099,.095]);save('asphalt',4.,srgb(np.clip(aa,0,1)),load(TEX+'stage20_asphalt07/normal_1024.png',M),load(TEX+'stage20_asphalt07/rough_1k.png',M,'L'))
 scan('paint','stage20_asphalt07',4.,.74,.6,c='color_1024.jpg',n='normal_1024.png',r='rough_1k.png')
 def gauss3(a,r):return np.dstack([blur(a[...,k],r) for k in range(a.shape[2])])
-g=load(TEX+'Grass004/color.jpg');save('grass',2.6,g*np.array([.96,1.,.9]),load(TEX+'Grass004/normal.jpg',M),.95)
-for nm,d in (('begonia','square_begonia'),):save(nm,1.6,load(TEX+d+'/color.jpg'),load(TEX+d+'/normal.jpg',M),.9)
+g=load(TEX+'Grass004/color.jpg');save('grass',2.6,g*np.array([.74,.84,.70]),load(TEX+'Grass004/normal.jpg',M),.95)
+# flower beds: calmer blossoms, green leaves between them
+bg=load(TEX+'square_begonia/color.jpg');bm=bg.mean((0,1));bg=bm+(bg-bm)*.72;wl=np.clip(bg.min(2)*2.2-.35,0,1)[...,None];bg=bg*(1-wl*.55)+np.array([.55,.10,.12])*wl*.55;lf=np.clip((noise(N,26,4,31)-.47)*6,0,1)[...,None]*.85;gl=np.array([.20,.30,.10])*(.55+.9*noise(N,90,3,32)[...,None]);save('begonia',1.6,bg*(1-lf)+gl*lf,load(TEX+'square_begonia/normal.jpg',M),.9)
 # fine roughcast render: even tone, small grain, faint rain streaks
 y,x=np.mgrid[0:N,0:N]/N;gp=noise(N,150,3,81);lp=noise(N,4,4,82);st_=noise(N,40,2,83);c=.80+.10*(gp-.5)+.09*(lp-.5)+.03*(st_-.5);save('plaster',2.4,np.dstack([c,c*.995,c*.98]),h2n(gp*3.2,.5),.9,.62)
 # ---------- brick (beige facing brick, laid in running bond) 1.5 m tile
@@ -63,7 +66,7 @@ def brick(rows,cols,bump=1.2,var=.16,seed=3):
     gr=noise(N,64,4,seed);h=m*5*bump+gr*1.6;c=(.80*tone*(.9+.2*gr))*m+(.70*(.9+.2*gr))*(1-m);return c,h,m
 c,h,m=brick(20,6);save('brick',1.5,np.dstack([c]*3),h2n(h,.55),.86+.1*down(m),.58)
 # ---------- polished marble / white composite stone, 1.2 x .6 m slabs, 2.4 m tile
-y,x=np.mgrid[0:N,0:N]/N;w=noise(N,4,5,11)*1.4+noise(N,9,4,12)*.5;v=np.abs(((x*2+y*2+w*1.2)%1)-.5)*2;vein=np.clip(1-v*5,0,1)**2*.13*noise(N,6,3,13);cl=.94-.10*noise(N,3,5,14)-vein
+y,x=np.mgrid[0:N,0:N]/N;w=noise(N,4,5,11)*1.4+noise(N,9,4,12)*.5;v=np.abs(((x*2+y*2+w*1.2)%1)-.5)*2;vein=np.clip(1-v*5,0,1)**2*.13*noise(N,6,3,13);cl=.94-.05*noise(N,3,5,14)-vein*.8
 fx=(x*2)%1;fy=(y*4)%1;j=np.minimum(np.minimum(fx,1-fx)*N/2,np.minimum(fy,1-fy)*N/4);jm=np.clip((j-.8)/1.6,0,1);tone=rng.random((4,2));cl*=.965+.05*tone[(y*4).astype(int),(x*2).astype(int)];cl=cl*(.72+.28*jm)
 save('marble',2.4,np.dstack([cl,cl*.992,cl*.975]),h2n(jm*2.2,.5),.28+.3*(1-down(jm)),.66)
 # ---------- girih: eight-pointed star strapwork carved in white stone (ganch)

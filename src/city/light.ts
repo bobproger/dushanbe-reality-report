@@ -18,6 +18,8 @@ vec2 sunSky(vec3 P,vec3 N){
  if(uNearOn>.5){vec3 q=(uNearM*vec4(P+N*.05,1.)).xyz;vec2 e=abs(q.xy-.5);float m=max(e.x,e.y);if(m<.5&&q.z<1.){vec2 d=vec2(.00034,.00021);float n=(texture(uNear,vec3(q.xy+d,q.z))+texture(uNear,vec3(q.xy-d,q.z)))*.5;sun=mix(n,sun,smoothstep(.43,.5,m));}}
  if(uDynOn>.5){vec3 q=(uDynM*vec4(P+N*.02,1.)).xyz;vec2 e=abs(q.xy-.5);if(max(e.x,e.y)<.495&&q.z<1.)sun*=texture(uDyn,q);}
  return vec2(sun,sky);}
+/* light of the open sky plus what comes back from sunlit ground and walls: shade under trees stays readable, as the eye sees it */
+float skyOpen(float s){return .36+.64*s*(.6+.4*s);}
 vec3 ambient(vec3 N){return N.y>0.?mix(uSide,uUp,N.y):mix(uSide,uDown,-N.y);}
 ${HAZE_GLSL}`;
 /** sky colours measured from the panorama, so that walls, trees and people agree */
@@ -27,4 +29,5 @@ export function measureSky(tex:T.DataTexture,k:number){const up=new T.Color(0,0,
  up.multiplyScalar(k/Math.PI);side.multiplyScalar(k/Math.PI);
  // the lower half of a facade sees sunlit streets: warm bounce instead of the black lower half of the panorama
  const sun=LIGHT.uSunCol.value,b=LIGHT.uSun.value.y*.24;down.setRGB(sun.r*b*1.02,sun.g*b*.96,sun.b*b*.86);side.r+=down.r*.42;side.g+=down.g*.42;side.b+=down.b*.42;down.r+=side.r*.12;down.g+=side.g*.12;down.b+=side.b*.12;
+ for(const c of[up,side]){const g=c.r*.2126+c.g*.7152+c.b*.0722;c.lerp(new T.Color(g*1.05,g,g*.97),.38);}// light thrown back by warm walls and paving takes the blue out of the shade
  LIGHT.uUp.value.copy(up);LIGHT.uSide.value.copy(side);LIGHT.uDown.value.copy(down);}

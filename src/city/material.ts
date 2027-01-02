@@ -60,7 +60,7 @@ void main(){
  vec3 T0=abs(N0.y)>.97?vec3(1.,0.,0.):normalize(vec3(N0.z,0.,-N0.x)),B0=cross(N0,T0);vec2 nx=(m.rg*2.-1.)*(1.-smoothstep(60.,160.,dist)*.7);
  vec3 N=normalize(N1+T0*nx.x+B0*nx.y);
  vec2 ss=sunSky(vW,N0);float ao=vC.a,sky=ss.y*ao,nl=max(0.,dot(N,uSun))*smoothstep(-.02,.12,dot(N0,uSun));
- vec3 col=alb*(ambient(N)*sky*(.35+.65*sky)+uSunCol*(nl*ss.x));
+ vec3 col=alb*(ambient(N)*skyOpen(sky)+uSunCol*(nl*ss.x));
  float nv=max(0.,dot(N,V)),f0=mix(.035,.09,glass),F=f0+(1.-f0)*pow(1.-nv,5.)*(1.-rough*.8);
  if(rough<.62){vec3 R=reflect(-V,N);R.y=abs(R.y)*.96+.02;vec3 e=textureLod(uEnv,R,rough*5.5).rgb*uEnvK;col+=e*(F*mix(sky*sky,mix(.45,1.,ss.y),glass));
   vec3 H=normalize(V+uSun);float ar=max(.045,rough*rough),d=dot(N,H);d=d*d*(ar*ar-1.)+1.;col+=uSunCol*(min(60.,ar*ar/(d*d))*.25*F*nl*ss.x);}

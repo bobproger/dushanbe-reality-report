@@ -5,7 +5,7 @@ import {GLTFLoader} from 'three/addons/loaders/GLTFLoader.js';
 import {MeshoptDecoder} from 'three/addons/libs/meshopt_decoder.module.js';
 import {LIGHT,LIGHT_GLSL} from './light';
 import type {WalkGrid} from './walk';
-export type Input={x:number,y:number,lookX:number,lookY:number,sprint:boolean,jump:boolean,zoom:number};
+export type Input={x:number,y:number,lookX:number,lookY:number,sprint:boolean,jump:boolean,use:boolean,zoom:number};
 const wrap=(a:number)=>Math.atan2(Math.sin(a),Math.cos(a)),clamp=T.MathUtils.clamp,WALK=1.55,JOG=3.5,SPRINT=6.3,R=.30;
 export class Player{readonly pos=new T.Vector3();heading=0;speed=0;vy=0;air=false;yaw=0;pitch=.13;zoom=3.7;readonly actor=new T.Group();private lean=new T.Group();private mixer!:T.AnimationMixer;private act:Record<string,T.AnimationAction>={};private w={Idle:1,Walk:0,Run:0} as Record<string,number>;private arm=3.7;private pivot=new T.Vector3();private sinceLook=9;private fov=60;private bob=0;private turn=0;private stepPhase=0;onStep:((run:boolean)=>void)|null=null;readonly shadow:T.SkinnedMesh[]=[];travelled=0;touching=false;idle=0;
  constructor(private grid:WalkGrid){this.actor.add(this.lean);this.actor.name='player';}
@@ -17,7 +17,7 @@ varying vec3 vW,vNn;varying vec2 vU;void main(){vU=uv;vec3 objectNormal=normal;v
 #include <skinnormal_vertex>
 #include <skinning_vertex>
 vec4 w=modelMatrix*vec4(transformed,1.);vW=w.xyz;vNn=normalize(mat3(modelMatrix)*objectNormal);gl_Position=projectionMatrix*viewMatrix*w;}`,
-   fragmentShader:`uniform sampler2D map;varying vec3 vW,vNn;varying vec2 vU;${LIGHT_GLSL}void main(){vec3 V=cameraPosition-vW;float d=length(V);V/=d;vec3 N=normalize(vNn),a=texture2D(map,vU).rgb;vec2 s=sunSky(vW,N);float nl=max(0.,dot(N,uSun)),rim=pow(1.-max(0.,dot(N,V)),4.);vec3 c=a*(ambient(N)*s.y+uSunCol*(nl*s.x))+(uSide*.10*s.y)*rim;gl_FragColor=vec4(haze(c,-V,d),1.);
+   fragmentShader:`uniform sampler2D map;varying vec3 vW,vNn;varying vec2 vU;${LIGHT_GLSL}void main(){vec3 V=cameraPosition-vW;float d=length(V);V/=d;vec3 N=normalize(vNn),a=texture2D(map,vU).rgb;vec2 s=sunSky(vW,N);float nl=max(0.,dot(N,uSun)),rim=pow(1.-max(0.,dot(N,V)),4.);vec3 c=a*(ambient(N)*skyOpen(s.y)+uSunCol*(nl*s.x))+(uSide*.10*s.y)*rim;gl_FragColor=vec4(haze(c,-V,d),1.);
 #include <tonemapping_fragment>
 #include <colorspace_fragment>
 }`});m.frustumCulled=false;this.shadow.push(m);});
