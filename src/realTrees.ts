@@ -55,7 +55,7 @@ export async function loadTreeAssets(base:string,renderer:T.WebGLRenderer):Promi
 const hash=(x:number,z:number,k:number)=>{let h=Math.imul(Math.round(x*64)|0,73856093)^Math.imul(Math.round(z*64)|0,19349663)^Math.imul(k+1,83492791);h=Math.imul(h^h>>>15,0x2c1b3c6d);h=Math.imul(h^h>>>12,0x297a2d39);return((h^h>>>15)>>>0)/4294967296;};
 const q12=(v:number)=>Math.round(v*4096)/4096; // platform-stable matrices for the content-hashed sun atlas
 /** t 0-3 broadleaf, 4 conifer, 5 columnar: families come from the existing plan, species are a visual choice, not a tree survey. */
-function speciesOf(p:TreeSpot):Species{const k=hash(p.x,p.z,1);if(p.t===5)return'cypress';if(p.t===4)return k<.8?'spruce':'cypress';return k<.45?'plane':k<.70?'ash':k<.89?'urban':'poplar';}
+function speciesOf(p:TreeSpot):Species{const k=hash(p.x,p.z,1);if(p.t===6)return'plane';if(p.t===5)return'cypress';if(p.t===4)return k<.8?'spruce':'cypress';return k<.45?'plane':k<.70?'ash':k<.89?'urban':'poplar';}
 type Tree={species:Species,si:number,matrix:T.Matrix4,sphere:T.Sphere,x:number,y:number,z:number,h:number,sx:number,yaw:number,tint:number,context:boolean};
 type Batch={leaf:T.InstancedMesh,bark:T.InstancedMesh,core:T.InstancedMesh|null,fade:T.InstancedBufferAttribute,list:number[]};
 export class RealTrees{

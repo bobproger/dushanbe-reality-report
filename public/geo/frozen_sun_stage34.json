@@ -1,10 +1,10 @@
 {
  "schema": "dusti-frozen-sun-r8-v1",
- "fingerprint": "f50dd29b2201f2d6e8974097b071c21604fcc22fed9e90e7c05e70d7135bb966",
+ "fingerprint": "33150ab15bcdbd9224bc46c43bd9956e2f70b47cde1996305e090cea6c640f4c",
  "atlasSize": 2048,
- "sha256": "ca3275e41d74dfc338084077a7900b528dd086956dded6525fb9184bbad66bd2",
+ "sha256": "8208d74bf321719b10079155594b226bd1150d74ca1c8369915b16683c15e40f",
  "bytes": 4194304,
  "orientation": "row 0 geographic south, UV y=0",
- "provenance": "actual stage34 project geometry incl. alpha-tested tree casters; not a measured city shadow",
+ "provenance": "actual stage37 project geometry incl. alpha-tested tree casters; not a measured city shadow",
  "bakeUrl": "?quality=hybrid&frozenSun=1 then Dusti.frozenSun.exportAtlas()"
 }

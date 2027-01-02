@@ -7,6 +7,9 @@ Realistic trees, hedges and lawn, ready-made traffic lights, weathered PBR groun
 ## Stage 35
 Cluster LOD, software occlusion culling, dynamic resolution with an upscaler, 4x MSAA and an on-device benchmark (`?bench=1`): 45 % fewer triangles in the heaviest view. Flags, numbers and limits: [STAGE35_OPTIMIZATION.md](STAGE35_OPTIMIZATION.md).
 
+## Stage 37
+Streets, lamps, planting and houses corrected after dated photographs: [STAGE37_PHOTO_MATCH.md](STAGE37_PHOTO_MATCH.md), sources: [PHOTO_SOURCES37.md](PHOTO_SOURCES37.md).
+
 ## Android app
 Walk around the square with the character; works offline. The car is off by default everywhere (`?car=1` brings it back in the browser).
 ```sh

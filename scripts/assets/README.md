@@ -1,12 +1,14 @@
-# Stage 34 and 35 offline asset steps
+# Stage 34, 35 and 37 offline asset steps
 Not needed to run or build the app: results are committed under `public/`.
 
 | Script | Result |
 |---|---|
 | `build_ktx2.py` (`KTX=<KTX-Software 4.4.2 dir>`) | `public/textures_ktx2/stage34` |
 | `build_remote_lod.mjs` | `public/models/lod/remote34` far tiers of landmark models |
+| `build_base_lod.mjs <osm id> <glb>` | one model in `public/models/lod` |
+| `stage37/streets.py`, `stage37/parliament.py` | `public/geo/photo_streets_stage37.json`, `public/models/old_parliament.glb` |
 | `build_car_lod.mjs` | `public/gameplay/minibus_lod34.*` (body tiers, 4 wheel levels) |
-| `build_clusters.mjs`, then `build_clusters.mjs merge` | `public/models/clusters35` cluster levels of the landmark models |
+| `build_clusters.mjs`, then `build_clusters.mjs merge` (models that were not rebuilt keep their entry) | `public/models/clusters35` cluster levels of the landmark models |
 | `build_clusters.mjs car` | `public/gameplay/minibus_clusters35.*` |
 | `build_occluders.cjs <preview url>` | `public/geo/occluders_stage35.json` solids for the occlusion buffer |
 | `verify_occluders.cjs <preview url> seed seconds out.json`, then `verify_occluders.cjs merge out.json` | random views with and without occlusion; differing cells are stored as `keep` |

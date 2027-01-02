@@ -7,7 +7,8 @@
 import fs from 'node:fs';import path from 'node:path';import crypto from 'node:crypto';import {fileURLToPath} from 'node:url';
 import {MeshoptSimplifier as S,MeshoptEncoder as Enc} from 'meshoptimizer';
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..'),pub=path.join(root,'public'),out=path.join(pub,'models/clusters35');fs.mkdirSync(out,{recursive:true});
-if(process.argv[2]==='merge'){const models={};let errorsM;for(const f of fs.readdirSync(out).sort())if(/^\d+\.json$/.test(f)){const j=JSON.parse(fs.readFileSync(path.join(out,f)));errorsM=j.errorsM;models[j.id]=j.model;fs.unlinkSync(path.join(out,f));}
+if(process.argv[2]==='merge'){const was=fs.existsSync(path.join(out,'manifest.json'))?JSON.parse(fs.readFileSync(path.join(out,'manifest.json'))):{};const models={...was.models};let errorsM=was.errorsM; // models without a new <id>.json keep their entry
+ for(const f of fs.readdirSync(out).sort())if(/^\d+\.json$/.test(f)){const j=JSON.parse(fs.readFileSync(path.join(out,f)));errorsM=j.errorsM;models[j.id]=j.model;fs.unlinkSync(path.join(out,f));}
  fs.writeFileSync(path.join(out,'manifest.json'),JSON.stringify({schema:'dusti-clusters-v1',method:'octree cells 16..4 m, per-cell index-only levels over untouched source vertices, shared cell vertices locked, direction buckets with normal cones; visual LOD, not a survey',errorsM,models})+'\n');console.log('merged',Object.keys(models).length);process.exit();}
 await S.ready;await Enc.ready;
 // two grids: fine cells for near levels, 40 m cells for far levels (a model uses one grid at a time, so their borders never meet)

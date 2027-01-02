@@ -38,6 +38,6 @@ if __name__=='__main__':
     for s,(a,b,wh) in BK.items():
         for f,k in((a,'bark'),(b,'bark_n')):
             if not f:continue
-            o=S+'out/lv/%s_%s.png'%(s,k);Image.open(W+f).convert('RGB').resize(wh,Image.LANCZOS).save(o);jobs.append(([o],T+s+'_'+k+'.ktx2',k=='bark',0,('--encode','uastc','--uastc-quality','2','--uastc-rdo','--uastc-rdo-l','1.0','--zstd','19'),True))
+            o=S+'out/lv/%s_%s.png'%(s,k);im=Image.open(W+f).convert('RGB').resize(wh,Image.LANCZOS);im=calm(im) if (s,k)==('plane','bark') else im;im.save(o);jobs.append(([o],T+s+'_'+k+'.ktx2',k=='bark',0,('--encode','uastc','--uastc-quality','2','--uastc-rdo','--uastc-rdo-l','1.0','--zstd','19'),True))
     with ThreadPoolExecutor(3) as p:
         for j,r in zip(jobs,p.map(lambda j:ktx(*j),jobs)):print(os.path.basename(j[1]),round(r,2))

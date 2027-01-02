@@ -1,13 +1,13 @@
 <!doctype html><body><script type="module">
 import * as T from 'three';
 const AZ=12,EL=[4,40],FW=168,FH=256,SS=3;const j=await(await fetch('out/trees/trees.json')).json(),buf=await(await fetch('out/trees/trees.bin')).arrayBuffer();
-const BARK={plane:'ef48_2.jpeg',urban:'c6c7_2.jpeg',ash:'ez_13.jpg',poplar:'ec7c_3.png',cypress:'249d_0.png',spruce:'7505_1.jpeg'};
+const BARK={plane:'out/tex/plane_bark.png',urban:'c6c7_2.jpeg',ash:'ez_13.jpg',poplar:'ec7c_3.png',cypress:'249d_0.png',spruce:'7505_1.jpeg'};
 const geo=(g)=>{const b=new T.BufferGeometry();b.setAttribute('position',new T.InterleavedBufferAttribute(new T.InterleavedBuffer(new Int16Array(buf,g.p[0],g.p[1]),4),3,0,true));b.setAttribute('normal',new T.InterleavedBufferAttribute(new T.InterleavedBuffer(new Int8Array(buf,g.n[0],g.n[1]),4),3,0,true));b.setAttribute('uv',new T.BufferAttribute(new Float32Array(buf,g.uv[0],g.uv[1]),2));if(g.c)b.setAttribute('color',new T.BufferAttribute(new Uint8Array(buf,g.c[0],g.c[1]),4,true));b.setIndex(new T.BufferAttribute(g.wide?new Uint32Array(buf,g.i[0],g.i[1]):new Uint16Array(buf,g.i[0],g.i[1]),1));return b;};
 const L=new T.TextureLoader(),tex=async(u,leaf)=>{const t=await L.loadAsync(u);t.colorSpace=T.SRGBColorSpace;t.flipY=false;t.wrapS=t.wrapT=T.RepeatWrapping;t.anisotropy=8;return t;};
 const nrm=(map,cut)=>new T.ShaderMaterial({side:T.DoubleSide,uniforms:{m:{value:map},c:{value:cut}},vertexShader:'varying vec2 u;varying vec3 n;void main(){u=uv;n=normal;gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}',fragmentShader:'uniform sampler2D m;uniform float c;varying vec2 u;varying vec3 n;void main(){if(texture2D(m,u).a<c)discard;gl_FragColor=vec4(normalize(n)*.5+.5,1.);}'});
 const r=new T.WebGLRenderer({antialias:false,preserveDrawingBuffer:true,alpha:true,premultipliedAlpha:false});r.setClearColor(0,0);r.toneMapping=T.NoToneMapping;r.autoClear=false;
 window.species=Object.keys(j.species);
-window.bake=async(name,lod=0)=>{const s=j.species[name],g=s.lods[lod],scene=new T.Scene(),lt=await tex('out/tex/'+name+'_leaf.png',1),bt=await tex('tex/'+BARK[name]);const leaf=new T.Mesh(geo(g.leaf)),bark=new T.Mesh(geo(g.bark));leaf.scale.setScalar(g.leaf.scale);bark.scale.setScalar(g.bark.scale);scene.add(leaf,bark);
+window.bake=async(name,lod=0)=>{const s=j.species[name],g=s.lods[lod],scene=new T.Scene(),lt=await tex('out/tex/'+name+'_leaf.png',1),bt=await tex((BARK[name].startsWith('out/')?'':'tex/')+BARK[name]);const leaf=new T.Mesh(geo(g.leaf)),bark=new T.Mesh(geo(g.bark));leaf.scale.setScalar(g.leaf.scale);bark.scale.setScalar(g.bark.scale);scene.add(leaf,bark);
  let R=0,top=0;for(const m of[leaf,bark]){const p=m.geometry.attributes.position;for(let i=0;i<p.count;i++){R=Math.max(R,Math.hypot(p.getX(i),p.getZ(i))*m.scale.x);top=Math.max(top,p.getY(i)*m.scale.x);}}R*=1.03;top*=1.01;
  const W=AZ*FW*SS,H=EL.length*FH*SS;r.setSize(W,H,false);const out={R,top,rows:[]};
  const passes={color:[new T.MeshBasicMaterial({map:lt,vertexColors:true,alphaTest:.4,side:T.DoubleSide}),new T.MeshBasicMaterial({map:bt,color:0xb8b8b8,side:T.DoubleSide})],normal:[nrm(lt,.4),nrm(bt,-1)]};

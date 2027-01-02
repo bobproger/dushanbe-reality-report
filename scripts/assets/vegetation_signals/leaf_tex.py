@@ -51,21 +51,27 @@ def paste(dst,leaf,x,y,ang,size,shade):
     l=leaf.resize((int(size*leaf.width/leaf.height),int(size)),Image.LANCZOS);pad=Image.new('RGBA',(int(size*2.2),)*2);pad.paste(l,(pad.width//2-l.width//2,pad.height//2))
     pad=pad.rotate(ang,Image.BICUBIC);a=np.asarray(pad).astype(np.float32);a[...,:3]=(a[...,:3]*shade).clip(0,255);pad=Image.fromarray(a.astype(np.uint8));
     dst.alpha_composite(pad,(0,0)) if False else dst.paste(Image.alpha_composite(dst.crop((int(x-pad.width/2),int(y-pad.height/2),int(x-pad.width/2)+pad.width,int(y-pad.height/2)+pad.height)),pad),(int(x-pad.width/2),int(y-pad.height/2)))
+def calm(im,keep=.5,tone=(126,116,97)):
+    """Stage 37: bark of the old Dushanbe street chinars is an even olive grey-brown in the photos, patches are faint"""
+    a=np.asarray(im).astype(np.float32);m=a.mean((0,1));return Image.fromarray(((a-m)*keep+np.array(tone,np.float32)).clip(0,255).astype(np.uint8))
 if __name__=='__main__':
     random.seed(7)
     # plane tree (chinar): dense summer spray composed from the scanned leaf + twig
     leaf=hsv_shift(load('ef48_0.png'),hue=92,sat=.78,val=.60);leaf=leaf.crop(leaf.getbbox())
+    # Stage 37: about 25 cm leaves on the 15-20 m street chinars of the photos (the first card had twice larger ones)
     N=1024;M=300;cv=Image.new('RGBA',(N+2*M,N+2*M))
     from PIL import ImageDraw
-    d=ImageDraw.Draw(cv);d.line([(M+N/2,M+4),(M+N/2+18,M+N*.45),(M+N/2-10,M+N*.8)],fill=(84,70,48,255),width=9)
-    spots=[]
-    for i in range(34):
-        t=.02+.80*(i/33);side=(-1)**i;spots.append((t,side*(random.uniform(4,84)*(1-.35*t)),random.uniform(250,372)*(1-.18*t)))
-    spots.sort(key=lambda s:-abs(s[1]));
-    for k,(t,ang,sz) in enumerate(spots):
-        x=M+N/2+math.sin(math.radians(ang))*18;y=M+N*t*.86
-        paste(cv,leaf,x,y,ang,sz,.66+.40*k/len(spots)+random.uniform(-.06,.06))
+    d=ImageDraw.Draw(cv);twig=(84,70,48,255);d.line([(M+N/2,M+4),(M+N/2+18,M+N*.45),(M+N/2-10,M+N*.86)],fill=twig,width=8);spots=[]
+    for i in range(9):
+        t=.04+.64*i/8;side=(-1)**i;x0=M+N/2+14*math.sin(3*t);y0=M+N*t;L=N*(.25-.10*abs(t-.45));an=math.radians(random.uniform(38,62));x1=x0+side*L*math.sin(an);y1=y0+L*math.cos(an)*.9
+        d.line([(x0,y0),((x0+x1)/2+random.uniform(-8,8),(y0+y1)/2-10),(x1,y1)],fill=twig,width=5)
+        for k in range(12):
+            u=(k+.6)/12;spots.append((x0+(x1-x0)*u+random.uniform(-16,16),y0+(y1-y0)*u+random.uniform(-14,14),side*random.uniform(-25,85),random.uniform(112,172)))
+    for i in range(18):t=.02+.78*i/17;spots.append((M+N/2+random.uniform(-24,24),M+N*t,(-1)**i*random.uniform(5,70),random.uniform(120,172)))
+    random.shuffle(spots)
+    for k,(x,y,ang,sz) in enumerate(spots):paste(cv,leaf,x,min(y,M+N*.815),ang,sz,.60+.46*k/len(spots)+random.uniform(-.08,.08))
     plane=cv.crop((M,M,M+N,M+N));plane.save(S+'out/tex/plane_leaf.png')
+    calm(Image.open(S+'work/tex/ef48_2.jpeg').convert('RGB')).save(S+'out/tex/plane_bark.png') # read by bake.html
     # urban tree keeps its authored cluster atlas, neutral summer grade
     hsv_shift(load('c6c7_0.png'),hue=88,sat=.80,val=1.0,hspread=.8).save(S+'out/tex/urban_leaf.png')
     hsv_shift(load('249d_3.png'),hue=104,sat=.70,val=1.05,hspread=.6).save(S+'out/tex/cypress_leaf.png')

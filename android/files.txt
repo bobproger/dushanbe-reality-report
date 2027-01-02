@@ -26,6 +26,7 @@ geo/occluders_stage35.json
 geo/park_basin_details_stage9.json
 geo/park_evidence.json
 geo/park_tree_plan_stage9.json
+geo/photo_streets_stage37.json
 geo/plaza_details_stage8.json
 geo/road-surfaces.json
 geo/rudaki_east_ashlar.json
@@ -220,6 +221,7 @@ textures_ktx2/stage34/b9e358e09d12cn.ktx2
 textures_ktx2/stage34/bb9a122e0a11tv.ktx2
 textures_ktx2/stage34/bdd1881849addn.ktx2
 textures_ktx2/stage34/bff434b9d934cv.ktx2
+textures_ktx2/stage34/c59b6c34689ccn.ktx2
 textures_ktx2/stage34/c72265c0c9a0cn.ktx2
 textures_ktx2/stage34/c8db6fb795e2cn.ktx2
 textures_ktx2/stage34/c976fe73b47dcn.ktx2
@@ -242,6 +244,7 @@ textures_ktx2/stage34/eb572ca3630dtv.ktx2
 textures_ktx2/stage34/ec8c44cc98b8cn.ktx2
 textures_ktx2/stage34/eee7cf3e14bcdn.ktx2
 textures_ktx2/stage34/ef627bba0236cv.ktx2
+textures_ktx2/stage34/f289f0d2acdetn.ktx2
 textures_ktx2/stage34/f96439c04ee3dn.ktx2
 textures_ktx2/stage34/fa8f6c1a9063dn.ktx2
 textures_ktx2/stage34/faecb95f6f03dv.ktx2

@@ -1,0 +1,16 @@
+// Offline: refresh one model in public/models/lod (index-only tiers used by the non-hybrid low profile) after its GLB changed.
+// Same rule as the original manifest: meshoptimizer with absolute error and normal/UV attributes, locked borders, glass/structural and small meshes stay full.
+// Usage: node scripts/assets/build_base_lod.mjs <osm id> public/models/<file>.glb
+import fs from 'node:fs';import path from 'node:path';import crypto from 'node:crypto';import {fileURLToPath} from 'node:url';import {MeshoptSimplifier as S} from 'meshoptimizer';
+await S.ready;const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'../..'),dir=path.join(root,'public/models/lod'),[,,id,file]=process.argv,mf=path.join(dir,'manifest.json'),M=JSON.parse(fs.readFileSync(mf,'utf8')),old=M.models[id];
+const b=fs.readFileSync(path.resolve(root,file)),n=b.readUInt32LE(12),j=JSON.parse(b.subarray(20,20+n).toString()),o=28+n,sha=x=>crypto.createHash('sha256').update(x).digest('hex');
+const acc=i=>{const a=j.accessors[i],v=j.bufferViews[a.bufferView],c={SCALAR:1,VEC2:2,VEC3:3,VEC4:4}[a.type],s={5121:1,5123:2,5125:4,5126:4}[a.componentType],st=v.byteStride||c*s,at=o+(v.byteOffset||0)+(a.byteOffset||0),r=new(a.componentType===5126?Float32Array:Uint32Array)(a.count*c);for(let k=0;k<a.count;k++)for(let q=0;q<c;q++){const p=at+k*st+q*s;r[k*c+q]=a.componentType===5126?b.readFloatLE(p):s===4?b.readUInt32LE(p):s===2?b.readUInt16LE(p):b[p];}return r;};
+const keep=new Map(old.primitives.map(p=>[p.material,p.keepFull])),chunks=[];let bytes=0;const tri=[0,0,0];let total=0,tiersFull=null;const primitives=[];
+j.meshes.forEach((m,mi)=>m.primitives.forEach((p,pi)=>{const name=j.materials[p.material]?.name||'',ix=acc(p.indices),P=acc(p.attributes.POSITION),N=acc(p.attributes.NORMAL),U=p.attributes.TEXCOORD_0!==undefined?acc(p.attributes.TEXCOORD_0):null,nv=P.length/3;total+=ix.length/3;
+ const full=keep.get(name)??(ix.length<3000||/glass|frame|recess|dark/i.test(name)),A=new Float32Array(nv*5);for(let i=0;i<nv;i++){A.set(N.subarray(3*i,3*i+3),5*i);if(U)A.set(U.subarray(2*i,2*i+2),5*i+3);}
+ const type=nv<65536?5123:5125,tiers=M.tiers.map((t,k)=>{let out=ix,err=0;if(!full){const r=S.simplifyWithAttributes(ix,P,3,A,5,[.5,.5,.5,.25,.25],null,Math.floor(ix.length*t.ratio/3)*3,t.error,['LockBorder','ErrorAbsolute']);if(r[0].length<ix.length*.97){out=r[0];err=r[1];}}
+  tri[k]+=out.length/3;if(out===ix){if(k&&tiersFull)return{...tiersFull};}
+  const d=type===5123?new Uint16Array(out):new Uint32Array(out),buf=Buffer.from(d.buffer),pad=Buffer.alloc(-buf.length&3),rec={offset:bytes,count:out.length,componentType:type,error:err,...(out===ix?{full:true}:{})};chunks.push(buf,pad);bytes+=buf.length+pad.length;if(out===ix)tiersFull={...rec};return rec;});
+ primitives.push({mesh:mi,primitive:pi,material:name,keepFull:!!full,original:ix.length,tiers});tiersFull=null;}));
+const bin=Buffer.concat(chunks);fs.writeFileSync(path.join(dir,id+'.bin'),bin);M.models[id]={url:old.url,sourceBytes:b.length,sourceSha256:sha(b),lodSha256:sha(bin),originalTriangles:total,tierTriangles:tri,bytes:bin.length,primitives};
+fs.writeFileSync(mf,JSON.stringify(M,null,/\n  "/.test(fs.readFileSync(mf,'utf8'))?2:0));console.log(id,total,'->',tri,bin.length,'bytes');
