@@ -1,4 +1,18 @@
-# DUSHANBE REALITY — Dusti DRIVE (Stage33 CONTROL / HYBRID v1)
+# Душанбе: compact city
+A GTA-like walk and drive through an invented compact city with 28 recognisable places of Dushanbe: Dusti square with the Somoni monument, the 165 m flagpole, the National Library and Museum, Istiqlol, Kohi Navruz, the cathedral mosque, the station, the airport and more. Three.js and TypeScript, runs in a browser and as an offline Android app.
+
+- What was built, how, and what is invented: [STAGE40_CITY.md](STAGE40_CITY.md)
+- 20 optimizations and "what if" cases (Russian): [ОПТИМИЗАЦИИ_И_ВОПРОСЫ.md](ОПТИМИЗАЦИИ_И_ВОПРОСЫ.md)
+- Photographs looked at: [PHOTO_SOURCES40.md](PHOTO_SOURCES40.md); authors and licences: [public/city/CREDITS.md](public/city/CREDITS.md)
+
+```sh
+npm ci
+npm run dev        # http://localhost:5173/
+ANDROID_HOME=<Android SDK> node scripts/android/build.mjs   # the app, about 86 MB, see android/README.md
+```
+Phone: left thumb walks or steers, right thumb looks; buttons for run, jump, getting into a car. Keyboard: WASD, Shift, Space, F for a car, M for the map, Esc for the menu.
+
+# The former 1:1 map of Dusti square (`/old.html`)
 Playable Three.js / TypeScript reconstruction study of a 500 × 500 m section of central Dushanbe. This repository snapshot is the complete current verified web application's source and runtime assets, not an Android APK or Unity project. Geographic origin latitude 38.57393, longitude 68.78536; 1 unit = 1 m, X east, Y up, Z south. Core map unchanged from Stage31. App uses independently licensed GIS data and authored building geometry, **not** original 2GIS mesh/vector exports or a survey-grade copy.
 
 ## Stage 34
@@ -13,20 +27,13 @@ Streets, lamps, planting and houses corrected after dated photographs: [STAGE37_
 ## Stage 38
 New parliament, National Library with its park, telecom towers, Rudaki 42 and the square rebuilt after photographs of 2018-2026: [STAGE38_PHOTO_REBUILD.md](STAGE38_PHOTO_REBUILD.md).
 
-## Android app
-Walk around the square with the character; works offline. The car is off by default everywhere (`?car=1` brings it back in the browser).
-```sh
-ANDROID_HOME=<Android SDK> node scripts/android/build.mjs
-```
-Result: `android/app/build/outputs/apk/release/app-release.apk` (about 115 MB). See [android/README.md](android/README.md).
-
 ## Run
 Node.js 20.19+ or 22.12+ recommended (Vite 7).
 ```sh
 npm ci
 npm run dev
 ```
-Open `http://localhost:5173/?drive=1&quality=hybrid&perfCull=1` (add `&car=1` for the minibus); fallback `?drive=1&quality=low&perfCull=1`; remove drive=1 for scene-only survey camera. `npm run build` makes static dist with root-relative asset URLs; run `npm run preview` or serve dist via HTTP (not file://). All runtime maps/models/audio are bundled locally; initial npm dependency installation needs a package registry.
+Open `http://localhost:5173/old.html?drive=1&quality=hybrid&perfCull=1` (add `&car=1` for the minibus); fallback `?drive=1&quality=low&perfCull=1`; remove drive=1 for scene-only survey camera. `npm run build` makes static dist with root-relative asset URLs; run `npm run preview` or serve dist via HTTP (not file://). All runtime maps/models/audio are bundled locally; initial npm dependency installation needs a package registry.
 
 ## Controls and behavior
 See [STAGE33_CONTROLS.md](STAGE33_CONTROLS.md) for mobile and keyboard operation. Starts walking near driver door; analog touch joystick, independent right-side camera look, sprint, enter/exit while stopped, vehicle steering/throttle, brake/handbrake, approximate cabin camera, real recorded sound (button user gesture required). Graphics LOW/FAST/HYBRID/HYBRID+/HIGH/ULTRA, diagnostics and adaptive resolution. No physical phone FPS result: HYBRID targets 30 FPS, does not guarantee it.

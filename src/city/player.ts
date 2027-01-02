@@ -23,7 +23,7 @@ vec4 w=modelMatrix*vec4(transformed,1.);vW=w.xyz;vNn=normalize(mat3(modelMatrix)
 }`});m.frustumCulled=false;this.shadow.push(m);});
   this.mixer=new T.AnimationMixer(g.scene);for(const n of['Idle','Walk','Run']){const clip=g.animations.find(a=>a.name===n);if(!clip)throw Error('clip '+n);const a=this.mixer.clipAction(clip);a.play();a.setEffectiveWeight(n==='Idle'?1:0);this.act[n]=a;}this.mixer.update(.01);}
  /** put the player somewhere and look along yaw */
- place(x:number,z:number,yaw:number){const p=this.grid.free(x,z);this.pos.set(p.x,this.grid.floor(p.x,p.z,.3),p.z);this.heading=this.yaw=yaw;this.speed=this.vy=0;this.air=false;this.pitch=.06;this.pivot.copy(this.pos);this.arm=this.zoom;this.sinceLook=9;this.sync();}
+ place(x:number,z:number,yaw:number,pitch=.06){const p=this.grid.free(x,z);this.pos.set(p.x,this.grid.floor(p.x,p.z,.3),p.z);this.heading=this.yaw=yaw;this.speed=this.vy=0;this.air=false;this.pitch=pitch;this.pivot.copy(this.pos);this.arm=this.zoom;this.sinceLook=9;this.sync();}
  private sync(){this.actor.position.copy(this.pos);this.actor.rotation.y=this.heading;}
  step(dt:number,i:Input,obstacles:(p:{x:number,z:number},r:number)=>void){dt=Math.min(dt,.1);if(i.lookX||i.lookY){this.yaw=wrap(this.yaw-i.lookX);this.pitch=clamp(this.pitch+i.lookY,-.42,1.15);this.sinceLook=0;}else this.sinceLook+=dt;this.zoom=clamp(this.zoom+i.zoom,1.9,9);
   const m=Math.min(1,Math.hypot(i.x,i.y)),f={x:Math.sin(this.yaw),z:Math.cos(this.yaw)};let want=0;this.turn*=Math.exp(-dt*8);

@@ -1,7 +1,7 @@
 /** Files of public/city (written by scripts/city/assets.mjs) and the unpacking worker. */
 import {cell,inflate,type Cell} from './worker';
 export type CellInfo=[count:number,index:number,ve:number,ie:number,x0:number,y0:number,z0:number,x1:number,y1:number,z1:number,offset?:number];
-export type Mark={n:string,t:string,x:number,z:number,ry:number,r:number,spawn:[number,number,number]};
+export type Mark={n:string,t:string,x:number,z:number,ry:number,r:number,spawn:[number,number,number,number]};
 export type WorldData={v:number,S:number,OUT:number,cells:[Record<string,CellInfo>,Record<string,CellInfo>,Record<string,CellInfo>],marks:Mark[],roads:{n:string,t:string,w:number,p:[number,number][]}[],cross:{x:number,z:number,ns:string,ew:string,hn:number,he:number}[],lanes:{r:string,p:[number,number][]}[],ped:[number,number][][],water:{p:[number,number][],y:number,rim?:boolean,river?:number}[],flags:[number,number,number,number,number][],props:Record<string,[number,number,number,number][]>,cars:[number,number,number,number][]};
 export class Jobs{private w:Worker[]=[];private cb=new Map<number,[(v:any)=>void,(e:any)=>void]>();private id=0;private next=0;
  constructor(n:number){try{for(let i=0;i<n;i++){const w=new Worker(new URL('./worker.ts',import.meta.url),{type:'module'});w.onmessage=e=>{const c=this.cb.get(e.data.id);if(!c)return;this.cb.delete(e.data.id);e.data.error?c[1](Error(e.data.error)):c[0](e.data);};w.onerror=()=>this.fail();this.w.push(w);}}catch{this.w=[];}}

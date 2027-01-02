@@ -1,4 +1,16 @@
 # Project rules
+**The current game is the compact city (Stage 40), requested by the owner.** See STAGE40_CITY.md. It replaces the 500×500 m map and its "retain GIS coordinates" and "houses only from photographs" rules; those apply only to the former map (`old.html`, Stages 33-38 below).
+
+Compact city rules:
+- The 28 places follow dated photographs as closely as possible (log them in PHOTO_SOURCES40.md with date and licence, keep the photos out of the repo); everything between them may be invented. Say so, never call it a survey.
+- Nothing may hang in the air, no slits in walls, every place reachable on foot: run scripts/city/checks.py after each world build. Add an exception only after looking at the spot.
+- After a world build run walk_test.cjs and pvs_test.cjs; budget per view at medium quality: 130 draw calls, 650k triangles.
+- Draw calls, HLOD and instancing first, no visible loss close to the camera. Do not quote phone FPS before a phone has been measured.
+- After adding a runtime file outside public/city re-record android/files.txt (scripts/android/record.cjs), then build and run scripts/android/play_test.cjs. Never commit APK files or signing keys.
+
+Rules that hold for every stage: no proprietary 2GIS tiles or meshes (the 2GIS app only for looking); independently authored geometry, licensed textures with an exact licence list; genuine captures of the game, never concept pictures; keep the supplied monument, car and character identities unless a replacement is requested; keep credentials, signed URLs and private photos out of the repo; test before replacing a build.
+
+# The former 1:1 map (Stages 33-38)
 Only 500×500 m, 1 metre/unit, retain GIS coordinates. No use of proprietary downloaded 2GIS tiles/meshes; 2GIS application for manually inspected visual facts only. Do not claim approximated structures or inferred heights as accurate measured models. Independently authored geometry, licensed PBR source maps, exact licensing manifest. Show genuine scene renderer captures, never generated concept illustrations as evidence. Test before replacing static production build. Preserve map-specific local file integrity; no gameplay or Android packaging unless separately requested.
 
 Current scope Stage33 CONTROL/HYBRID v1: playable browser walking/driving study requested by owner. Preserve all map geography and the supplied monument, car and character model identities unless a specific replacement is requested. Use documented opt-in fallback and strict runtime A/B checks before promoting optimization. User wants authentic PBR materials, close visual detail and high FPS; do not claim physical-device performance from software Chromium. Current gameplay app is not a Unity project, although avatar source animations are compatible-targeted. Keep raw reference imagery, access credentials, signed model URLs and private photos out of the repository; respect attribution and asset provenance. Do not turn speculative ROI/render-culling experiments into active code until tested.
