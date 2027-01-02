@@ -56,7 +56,7 @@ scan('paint','stage20_asphalt07',4.,.74,.6,c='color_1024.jpg',n='normal_1024.png
 def gauss3(a,r):return np.dstack([blur(a[...,k],r) for k in range(a.shape[2])])
 g=load(TEX+'Grass004/color.jpg');save('grass',2.6,g*np.array([.74,.84,.70]),load(TEX+'Grass004/normal.jpg',M),.95)
 # flower beds: calmer blossoms, green leaves between them
-bg=load(TEX+'square_begonia/color.jpg');bm=bg.mean((0,1));bg=bm+(bg-bm)*.72;wl=np.clip(bg.min(2)*2.2-.35,0,1)[...,None];bg=bg*(1-wl*.55)+np.array([.55,.10,.12])*wl*.55;lf=np.clip((noise(N,26,4,31)-.47)*6,0,1)[...,None]*.85;gl=np.array([.20,.30,.10])*(.55+.9*noise(N,90,3,32)[...,None]);save('begonia',1.6,bg*(1-lf)+gl*lf,load(TEX+'square_begonia/normal.jpg',M),.9)
+bg=load(TEX+'square_begonia/color.jpg');bl=bg.mean(2,keepdims=True);bl=.5+(bl-bl.mean())*1.5;bg=np.clip(bl,.12,1)*np.array([1.16,.13,.15])+np.clip(bl-.78,0,1)*np.array([.3,.55,.6]);lf=np.clip((noise(N,34,4,31)-.52)*7,0,1)[...,None]*.9;gl=np.array([.20,.33,.10])*(.5+1.*noise(N,90,3,32)[...,None]);bg=np.clip(bg,0,1);bg=bg*(1-lf)+gl*lf;save('begonia',1.6,bg,load(TEX+'square_begonia/normal.jpg',M),.9)
 # fine roughcast render: even tone, small grain, faint rain streaks
 y,x=np.mgrid[0:N,0:N]/N;gp=noise(N,150,3,81);lp=noise(N,4,4,82);st_=noise(N,40,2,83);c=.80+.10*(gp-.5)+.09*(lp-.5)+.03*(st_-.5);save('plaster',2.4,np.dstack([c,c*.995,c*.98]),h2n(gp*3.2,.5),.9,.62)
 # ---------- brick (beige facing brick, laid in running bond) 1.5 m tile

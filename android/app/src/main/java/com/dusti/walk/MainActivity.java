@@ -37,7 +37,7 @@ public class MainActivity extends Activity {
     private static final String TAG = "Dusti";
     /** address reserved by Google for content inside an app; it never leaves the phone */
     private static final String HOST = "appassets.androidplatform.net";
-    private static final String START = "https://" + HOST + "/index.html?drive=1&quality=hybrid&perfCull=1&app=1";
+    private static final String START = "https://" + HOST + "/index.html?app=1";
     private FrameLayout root;
     private WebView web;
     private long backAt;
@@ -159,6 +159,12 @@ public class MainActivity extends Activity {
     @Override protected void onDestroy() { if (web != null) { root.removeView(web); web.destroy(); web = null; } super.onDestroy(); }
 
     @Override public void onBackPressed() {
+        if (web == null) { leave(); return; }
+        // the game closes its map or menu first
+        web.evaluateJavascript("!!(window.dustiBack&&dustiBack())", done -> { if (!"true".equals(done)) leave(); });
+    }
+
+    private void leave() {
         long now = SystemClock.elapsedRealtime();
         if (now - backAt < 2500) { finish(); return; }
         backAt = now;
